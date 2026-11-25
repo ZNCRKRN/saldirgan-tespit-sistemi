@@ -1,5 +1,7 @@
 # Kapalı alanlarda şiddet algılama için veri envanteri
 
+25 Kasım 2026 güncellemesinde UBI-Fights videoları ve kare etiketleri eşleştirildi. 1.000 dosyadan 972 ayrı içerik eğitim adayı oldu. Bu adayların 504'ü kapalı alanda sabit kamerayla çekildi. [Yeni veri, yakın kopyalar ve Kaggle kontrolü](ubi_hazirlik.md)
+
 24 Kasım 2026 tarihinde yerel arşivdeki 560 videoya Edinburgh Üniversitesi CAVIAR arşivinden sekiz kapalı alan kaydı eklendi. [Envanterde](envanter.jsonl) her satır bir video içerir. Etiket, videonun tamamında şiddet olayı bulunup bulunmadığını belirtir. Uzun bir kayıtta olay öncesindeki her kareye aynı etiketi vermek hatalı olur.
 
 ## Kullanım planı

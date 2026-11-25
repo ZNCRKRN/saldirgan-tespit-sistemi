@@ -1,0 +1,30 @@
+{
+  "dayanak": "Her dosya çifti üç karede gözle karşılaştırıldı. Görüntü düzeni, kişiler ve arka plan ortak. Eğitim, doğrulama ve test ayrımında grup birlikte tutulur. Liste yalnızca bu taramada doğrulananları içerir.",
+  "gruplar": [
+    [
+      "RLVS/NonViolence/NV_103.mp4",
+      "RLVS/NonViolence/NV_188.mp4"
+    ],
+    [
+      "RLVS/NonViolence/NV_262.mp4",
+      "RLVS/NonViolence/NV_263.mp4"
+    ],
+    [
+      "RLVS/NonViolence/NV_289.mp4",
+      "RLVS/NonViolence/NV_290.mp4"
+    ],
+    [
+      "RLVS/NonViolence/NV_374.mp4",
+      "RLVS/NonViolence/NV_375.mp4",
+      "RLVS/NonViolence/NV_377.mp4"
+    ],
+    [
+      "RLVS/NonViolence/NV_725.mp4",
+      "RLVS/NonViolence/NV_728.mp4"
+    ],
+    [
+      "RLVS/NonViolence/NV_754.mp4",
+      "RLVS/NonViolence/NV_755.mp4"
+    ]
+  ]
+}
