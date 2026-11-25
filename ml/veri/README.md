@@ -1,5 +1,21 @@
 # Kapalı alanlarda şiddet algılama için veri envanteri
 
+## İlk model için sabit veri ayrımı
+
+[Kaggle eğitim defteri](../kaggle_ilk_egitim.ipynb) dört kaynaktan gelen eğitim ve doğrulama kayıtlarını içerir. Bölümler [video listesinde](egitim_ayrimi_v1.jsonl) kayıtlıdır. 3.568 arşiv dosyasında 3.527 farklı içerik bulunur. Etiketi çelişkili bir RLVS ve bir UBI-Fights kaydı ayrılınca 3.525 kayıt kalır.
+
+| Kaynak | Eğitim | Doğrulama |
+|---|---:|---:|
+| RLVS | 1.732 | 253 |
+| UBI-Fights | 867 | 105 |
+| SCFD | 100 | 27 |
+| AIRTLab | 84 | 28 |
+| **Toplam** | **2.783** | **413** |
+
+Kalan 329 videonun 63'ü etiketli geri bildirimle güncelleme provası, 227'si geçmiş modelle karşılaştırma, sekizi son kamera testi için ayrıldı. Kaynağı belirsiz 31 kesit eğitim ve ölçüm dışında tutuldu.
+
+UBI-Fights adayları hem kendi içinde hem de önceki arşivle yedişer örnek kare üzerinden tarandı. On olası eşleşmenin tamamı UBI-Fights içinde bulundu. Bu çiftler aynı bölüme atandı. Kısa ortak kesitler, kırpılmış görüntüler ve aynı kameranın farklı saatlerdeki kayıtları bu taramayla gözden kaçabilir. Geliştirme verisinde ölçülen sonuçlar yeni bir kamera için bağımsız başarım tahmini vermez. [Tarama çıktısı](ubi_benzerlik_kontrolu.json)
+
 25 Kasım 2026 güncellemesinde UBI-Fights videoları ve kare etiketleri eşleştirildi. 1.000 dosyadan 972 ayrı içerik eğitim adayı oldu. Bu adayların 504'ü kapalı alanda sabit kamerayla çekildi. [Yeni veri, yakın kopyalar ve Kaggle kontrolü](ubi_hazirlik.md)
 
 24 Kasım 2026 tarihinde yerel arşivdeki 560 videoya Edinburgh Üniversitesi CAVIAR arşivinden sekiz kapalı alan kaydı eklendi. [Envanterde](envanter.jsonl) her satır bir video içerir. Etiket, videonun tamamında şiddet olayı bulunup bulunmadığını belirtir. Uzun bir kayıtta olay öncesindeki her kareye aynı etiketi vermek hatalı olur.
