@@ -57,7 +57,7 @@ function Sidebar({ model }) {
       </nav>
 
       <div className="px-4 py-4 border-t border-white/5 text-[11px] text-slate-500">
-        <p className="mb-1 font-semibold text-slate-400">Model Durumu</p>
+        <p className="mb-1 font-semibold text-slate-400">Canlı akış modeli</p>
         {model ? (
           <>
             <p className="truncate">⚙ {model.behavior_classifier}</p>

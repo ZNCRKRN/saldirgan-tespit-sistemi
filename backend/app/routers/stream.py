@@ -10,6 +10,7 @@ import base64
 import time
 import uuid
 from pathlib import Path
+from typing import Literal
 
 import cv2
 import numpy as np
@@ -20,6 +21,7 @@ from .. import crud
 from ..config import settings
 from ..database import SessionLocal, get_db
 from ..ml.demo_source import DemoScene
+from ..ml import indoor_video
 from ..ml.pipeline import get_pipeline
 
 router = APIRouter(tags=["stream"])
@@ -190,6 +192,7 @@ async def analyze_video(
     file: UploadFile = File(...),
     camera_id: int | None = None,
     db: Session = Depends(get_db),
+    mode: Literal["standard", "indoor"] = "standard",
 ):
     """Yüklenen bir videoyu kare kare analiz eder ve özet döndürür.
 
@@ -199,6 +202,20 @@ async def analyze_video(
         raise HTTPException(400, "Dosya adı yok")
 
     dest = settings.upload_dir / f"{uuid.uuid4().hex}_{Path(file.filename).name}"
+    if mode == "indoor":
+        model_path = settings.model_dir / "ubi_r3d18.pt"
+        if not model_path.is_file():
+            raise HTTPException(503, "Kapalı alan modeli yüklü değil.")
+        try:
+            with dest.open("wb") as f:
+                while chunk := await file.read(1024 * 1024):
+                    f.write(chunk)
+            result = await asyncio.to_thread(indoor_video.analyze, dest, model_path)
+            return dict(filename=file.filename, **result)
+        except indoor_video.VideoReadError as exc:
+            raise HTTPException(422, str(exc)) from exc
+        finally:
+            dest.unlink(missing_ok=True)
     with dest.open("wb") as f:
         f.write(await file.read())
 
