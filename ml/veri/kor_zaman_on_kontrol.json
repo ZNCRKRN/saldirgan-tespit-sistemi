@@ -1,0 +1,67 @@
+{
+  "study": "ubi-zaman-10-v1",
+  "checkpoint_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "validation": {
+    "validation_videos": 59,
+    "frames_checked": 352320,
+    "matched_timestamps": 59,
+    "max_frame_error": 1.4551915228366852e-11,
+    "identical_rule": {
+      "actual": {
+        "events": 28,
+        "proposals": 24,
+        "hits30": 4,
+        "hits50": 3,
+        "overlapping_both_ends_within_1s": 0,
+        "event_f1_30": 0.15384615384615385,
+        "time_iou": 0.1651585142061634,
+        "time_recall": 0.3445544554455446,
+        "time_precision": 0.24081933936150582,
+        "false_videos": 1,
+        "normal_ranges": 14,
+        "normal_seconds": 82.60000000000001,
+        "mean_abs_start_s": 5.808333333333333,
+        "mean_abs_end_s": 3.3
+      },
+      "label_occupancy": {
+        "events": 28,
+        "proposals": 21,
+        "hits30": 21,
+        "hits50": 21,
+        "overlapping_both_ends_within_1s": 20,
+        "event_f1_30": 0.8571428571428571,
+        "time_iou": 0.9512102395133698,
+        "time_recall": 0.9908910891089111,
+        "time_precision": 0.9596011250319612,
+        "false_videos": 0,
+        "normal_ranges": 0,
+        "normal_seconds": 0,
+        "mean_abs_start_s": 0.24126984126984125,
+        "mean_abs_end_s": 0.3158730158730158
+      }
+    }
+  },
+  "review_sample": {
+    "split": "egitim",
+    "videos": 10,
+    "duration_s": 480.0,
+    "distinct_files": 10,
+    "selection": "Duration-matched complete 30 fps training videos, one per class at 16,32,48,64,80 s; deterministic hash ordering independent of predictions.",
+    "model_vs_existing_annotation": {
+      "videos": 10,
+      "video_decision_agreement": 10,
+      "predicted_events": 6,
+      "reference_events": 20,
+      "matched_events": 4,
+      "unmatched_predictions": 2,
+      "unmatched_reference": 16,
+      "matched_with_two_observed_boundaries": 1,
+      "both_within_1s": 0,
+      "median_abs_start_s": 1.0666666666666667,
+      "n_start": 2,
+      "median_abs_end_s": 12.116666666666667,
+      "n_end": 2
+    }
+  },
+  "independent_reviews_received": 0
+}
