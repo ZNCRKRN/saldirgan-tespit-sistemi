@@ -12,7 +12,7 @@ export default function VideoAnalysis() {
   const player = useRef(null);
   useEffect(() => {
     setPreviewError(false);
-    if (!file) return;
+    if (!file) { setPreview(""); return; }
     const url = URL.createObjectURL(file);
     setPreview(url);
     return () => URL.revokeObjectURL(url);
@@ -60,19 +60,25 @@ export default function VideoAnalysis() {
           Analiz yöntemi
           <select className="block mt-1 w-full rounded bg-ink-700 p-2"
             value={mode} disabled={busy}
-            onChange={e => { setMode(e.target.value); setResult(null); setError(null); }}>
+            onChange={e => { setMode(e.target.value); setResult(null); setError(null); setPreviewError(false); }}>
             <option value="standard">Standart analiz</option>
             <option value="indoor">Kapalı alan · Sabit kamera (R3D-18)</option>
+            <option value="review">Modelden bağımsız etiketleme</option>
           </select>
         </label>
 
-        <button
+        {mode === "review" ? (file && preview && <div key={preview} className="mt-4 space-y-3">
+          <video ref={player} src={preview} controls preload="metadata" className="w-full rounded-lg"
+            onError={() => setPreviewError(true)} />
+          {previewError ? <p>Tarayıcı bu video biçimini oynatamıyor.</p>
+            : <EventReview player={player} file={file} independent />}
+        </div>) : <button
           onClick={run}
           disabled={!file || busy}
           className="btn-primary w-full mt-4"
         >
           {busy ? "Analiz ediliyor… (bu işlem sürebilir)" : "Analizi Başlat"}
-        </button>
+        </button>}
 
         {error && (
           <p className="mt-4 text-sm text-threat bg-threat/10 rounded-lg px-4 py-3">
@@ -140,10 +146,11 @@ export default function VideoAnalysis() {
   );
 }
 
-function EventReview({ player, file }) {
+function EventReview({ player, file, independent = false }) {
   const [start, setStart] = useState(null);
   const [marks, setMarks] = useState([]);
   const [message, setMessage] = useState("");
+  const [normal, setNormal] = useState(false);
   function mark(isStart) {
     const el = player.current;
     if (!el || el.readyState < 2 || el.seeking) {
@@ -153,10 +160,15 @@ function EventReview({ player, file }) {
     el.pause();
     const time = Number(el.currentTime.toFixed(3));
     if (isStart) {
+      setNormal(false);
       setStart(time);
     } else {
       if (start === null || time <= start) {
         setMessage("Bitiş için başlangıçtan sonraki bir anı seçin.");
+        return;
+      }
+      if (marks.some(m => start < m.end_s && time > m.start_s)) {
+        setMessage("Seçilen aralık önceki bir işaretle örtüşüyor.");
         return;
       }
       setMarks([...marks, { start_s: start, end_s: time }]);
@@ -166,6 +178,7 @@ function EventReview({ player, file }) {
   }
   function download() {
     const payload = { video: file.name, size_bytes: file.size, source: "manual_review",
+      model_output_visible: !independent, coverage: normal ? "whole_video_reviewed_normal" : "selected_intervals",
       unit: "seconds", intervals: [...marks].sort((a, b) => a.start_s - b.start_s) };
     const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }));
     const link = document.createElement("a");
@@ -174,7 +187,7 @@ function EventReview({ player, file }) {
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
-  return <details className="rounded-lg bg-ink-700 p-3 text-sm">
+  return <details open={independent || undefined} className="rounded-lg bg-ink-700 p-3 text-sm">
     <summary className="cursor-pointer font-semibold">Olay zamanını elle işaretle</summary>
     <p className="my-2 text-slate-400">Videoda olayın başladığı ve bittiği kareleri seçin. İşaretlerinizi dosya olarak indirebilirsiniz.</p>
     <div className="flex flex-wrap gap-4">
@@ -182,12 +195,18 @@ function EventReview({ player, file }) {
       <button className="underline disabled:opacity-50" disabled={start === null} onClick={() => mark(false)}>Bitişi işaretle</button>
     </div>
     {start !== null && <p>Seçilen başlangıç {start.toLocaleString("tr-TR")} sn</p>}
+    {start !== null && <button className="underline" onClick={() => { setStart(null); setMessage(""); }}>Başlangıcı iptal et</button>}
     {message && <p role="status">{message}</p>}
     {marks.map((m, i) => <div key={i} className="mt-1 flex gap-4">
       <span>{m.start_s.toLocaleString("tr-TR")}–{m.end_s.toLocaleString("tr-TR")} sn</span>
       <button className="underline" onClick={() => setMarks(marks.filter((_, j) => i !== j))}>Kaldır</button>
     </div>)}
-    {marks.length > 0 && <button className="mt-2 underline" onClick={download}>İşaretlenen zamanları indir</button>}
+    {independent && marks.length === 0 && start === null && <label className="mt-3 flex items-center gap-2">
+      <input type="checkbox" checked={normal} onChange={e => setNormal(e.target.checked)} />
+      Videonun tamamını izledim ve şiddet olayı görmedim.
+    </label>}
+    {(marks.length > 0 || normal) && start === null &&
+      <button className="mt-2 underline" onClick={download}>{normal ? "Normal video etiketini indir" : "İşaretlenen zamanları indir"}</button>}
   </details>;
 }
 

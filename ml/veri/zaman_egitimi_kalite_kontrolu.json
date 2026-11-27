@@ -1,0 +1,21 @@
+{
+  "scope": "Strict sequential video decoding on all 199 inputs of the initial occupancy experiment",
+  "method": "PyAV with FFmpeg err_detect=explode, corrupt-frame check and decoded count compared with the original CSV length",
+  "fit_checked": 116,
+  "calibration_checked": 24,
+  "validation_checked": 59,
+  "files_passing_decode": 198,
+  "fit_exclusions": [
+    {
+      "id": "UBI_FIGHTS/normal/N_153_0_0_1_0.mp4",
+      "sha": "18f802394ed277621cf093149c787c34deb1e35006f541504fccec05e6ae8325",
+      "reason": "InvalidDataError after 5748 decoded frames; annotation contains 11040 frames"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_138_0_0_0_0.mp4",
+      "sha": "7fe06c4bf2acaf641a7b5b7f57f10329f9261148685bbc6d4f8036d0ca7975f1",
+      "reason": "Pending independent timing review of physical contact and fall around 18.5-19.5 s in an interval marked normal"
+    }
+  ],
+  "policy": "Set aside entire files for the timing-head sensitivity analysis. Preserve original annotations, base backbone, calibration and validation splits."
+}
