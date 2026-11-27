@@ -6,6 +6,7 @@ from threading import Lock
 
 import cv2
 import numpy as np
+from .olay_zamani import estimate
 
 
 _scan_lock = Lock()
@@ -125,7 +126,13 @@ def analyze(path: Path, model_path: Path):
         finally:
             cap.release()
     alarms = alarm_intervals(starts, scores, span, fps, threshold)
+    # Selected on 30 training recordings for the project's 0.82 R3D-18 checkpoint.
+    estimates = []
+    if alarms and threshold == 0.82:
+        for a, b, peak, _ in estimate(starts, scores, span, frame_count, threshold, 0.35, 0):
+            estimates.append(dict(start_frame=a, end_frame_exclusive=b, start_s=round(a/fps, 3),
+                                  end_s=round(b/fps, 3), peak_s=round(peak/fps, 3)))
     return dict(model="R3D-18", threshold=threshold, unit="pencere",
                 processed_frames=len(scores), attacker_frames=sum(s >= threshold for s in scores),
-                max_threat_score=round(max(scores), 4), intervals=alarms,
+                max_threat_score=round(max(scores), 4), intervals=alarms, estimated_events=estimates,
                 verdict="Şiddet şüphesi tespit edildi" if alarms else "Alarm eşiği aşılmadı")

@@ -110,6 +110,20 @@ export default function VideoAnalysis() {
               <video ref={player} src={preview} controls preload="metadata" className="w-full rounded-lg"
                 onError={() => setPreviewError(true)} />
               {previewError && <p className="text-sm text-slate-400">Tarayıcı bu video biçimini oynatamıyor.</p>}
+              {!previewError && <EventReview player={player} file={file} />}
+              {result.estimated_events?.length > 0 && <details className="space-y-2 rounded-lg bg-ink-700 p-3">
+                <summary className="cursor-pointer font-semibold">Deneysel olay zamanı tahmini</summary>
+                <p className="text-sm text-slate-400">Başlangıç ve bitiş model tahminidir. Görüntüyü kontrol etmek için zamana tıklayın.</p>
+                <ul className="space-y-1">{result.estimated_events.map(event =>
+                  <li key={event.start_frame} className="flex flex-wrap items-center gap-4 text-sm">
+                    <button className="underline" disabled={previewError} onClick={() => { player.current.currentTime = event.start_s; }}>
+                      {event.start_s.toLocaleString("tr-TR")}–{event.end_s.toLocaleString("tr-TR")} sn
+                    </button>
+                    <button className="text-slate-400 underline" disabled={previewError} onClick={() => { player.current.currentTime = event.peak_s; }}>
+                      En güçlü pencerenin ortası {event.peak_s.toLocaleString("tr-TR")} sn
+                    </button>
+                  </li>)}</ul>
+              </details>}
               {result.intervals.length > 0 && <h2 className="font-semibold">Alarm verilen zamanlar</h2>}
               {result.intervals.map(({ start_s, end_s, peak_score }) => (
                 <button key={start_s} disabled={previewError} className="block text-sm text-left underline disabled:no-underline"
@@ -124,6 +138,57 @@ export default function VideoAnalysis() {
       </div>
     </div>
   );
+}
+
+function EventReview({ player, file }) {
+  const [start, setStart] = useState(null);
+  const [marks, setMarks] = useState([]);
+  const [message, setMessage] = useState("");
+  function mark(isStart) {
+    const el = player.current;
+    if (!el || el.readyState < 2 || el.seeking) {
+      setMessage("Video karesi yüklendikten sonra tekrar deneyin.");
+      return;
+    }
+    el.pause();
+    const time = Number(el.currentTime.toFixed(3));
+    if (isStart) {
+      setStart(time);
+    } else {
+      if (start === null || time <= start) {
+        setMessage("Bitiş için başlangıçtan sonraki bir anı seçin.");
+        return;
+      }
+      setMarks([...marks, { start_s: start, end_s: time }]);
+      setStart(null);
+    }
+    setMessage("");
+  }
+  function download() {
+    const payload = { video: file.name, size_bytes: file.size, source: "manual_review",
+      unit: "seconds", intervals: [...marks].sort((a, b) => a.start_s - b.start_s) };
+    const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = file.name + ".olaylar.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+  return <details className="rounded-lg bg-ink-700 p-3 text-sm">
+    <summary className="cursor-pointer font-semibold">Olay zamanını elle işaretle</summary>
+    <p className="my-2 text-slate-400">Videoda olayın başladığı ve bittiği kareleri seçin. İşaretlerinizi dosya olarak indirebilirsiniz.</p>
+    <div className="flex flex-wrap gap-4">
+      <button className="underline" onClick={() => mark(true)}>Başlangıcı işaretle</button>
+      <button className="underline disabled:opacity-50" disabled={start === null} onClick={() => mark(false)}>Bitişi işaretle</button>
+    </div>
+    {start !== null && <p>Seçilen başlangıç {start.toLocaleString("tr-TR")} sn</p>}
+    {message && <p role="status">{message}</p>}
+    {marks.map((m, i) => <div key={i} className="mt-1 flex gap-4">
+      <span>{m.start_s.toLocaleString("tr-TR")}–{m.end_s.toLocaleString("tr-TR")} sn</span>
+      <button className="underline" onClick={() => setMarks(marks.filter((_, j) => i !== j))}>Kaldır</button>
+    </div>)}
+    {marks.length > 0 && <button className="mt-2 underline" onClick={download}>İşaretlenen zamanları indir</button>}
+  </details>;
 }
 
 function Metric({ k, v }) {
