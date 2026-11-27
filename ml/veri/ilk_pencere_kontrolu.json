@@ -1,0 +1,96 @@
+{
+  "threshold": 0.82,
+  "experiment": "Isolated first alarming window; frozen input repeats sample 8 of 16 (zero-indexed).",
+  "controls": [
+    {
+      "id": "UBI_FIGHTS/fight/F_140_0_0_0_0.mp4",
+      "start_s": 0.8,
+      "end_s": 2.4,
+      "score_archived": 0.893344521522522,
+      "score_window_only": 0.8933293223381042,
+      "score_repeated_middle_frame": 0.7014119625091553,
+      "next_strong_start_s": 11.2,
+      "first_csv_interval_s": [
+        0.0,
+        16.0
+      ]
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_155_0_0_1_0.mp4",
+      "start_s": 2.4,
+      "end_s": 4.0,
+      "score_archived": 0.9401408433914185,
+      "score_window_only": 0.9401535987854004,
+      "score_repeated_middle_frame": 0.014072509482502937,
+      "next_strong_start_s": 3.2,
+      "first_csv_interval_s": [
+        3.7666666666666666,
+        10.4
+      ]
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_173_0_0_1_0.mp4",
+      "start_s": 7.2,
+      "end_s": 8.8,
+      "score_archived": 0.9181268215179443,
+      "score_window_only": 0.9181714653968811,
+      "score_repeated_middle_frame": 0.1791151911020279,
+      "next_strong_start_s": 9.6,
+      "first_csv_interval_s": [
+        0.0,
+        16.0
+      ]
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_4_0_0_0_0.mp4",
+      "start_s": 0.0,
+      "end_s": 1.6,
+      "score_archived": 0.9159616827964783,
+      "score_window_only": 0.9159747958183289,
+      "score_repeated_middle_frame": 0.8216063976287842,
+      "next_strong_start_s": 0.8,
+      "first_csv_interval_s": [
+        0.0,
+        0.6666666666666666
+      ]
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_95_0_0_0_0.mp4",
+      "start_s": 0.0,
+      "end_s": 1.6,
+      "score_archived": 0.9823771715164185,
+      "score_window_only": 0.9823838472366333,
+      "score_repeated_middle_frame": 0.9816129207611084,
+      "next_strong_start_s": 0.8,
+      "first_csv_interval_s": [
+        6.5,
+        12.933333333333334
+      ]
+    }
+  ],
+  "reference": "First UBI CSV interval. Video-level counts, half-open frame boundaries.",
+  "indoor_validation": {
+    "videos": 59,
+    "normal_videos": 53,
+    "normal_with_alarm": 1,
+    "positives": 6,
+    "starts_at_frame_zero": 2,
+    "observable_with_alarm": 4,
+    "observable_no_alarm": 0,
+    "early": 2,
+    "overlapping_first_onset": 0,
+    "first_alarm_after_first_onset": 2
+  },
+  "outdoor_fixed_validation": {
+    "videos": 10,
+    "normal_videos": 5,
+    "normal_with_alarm": 0,
+    "positives": 5,
+    "starts_at_frame_zero": 3,
+    "observable_with_alarm": 2,
+    "observable_no_alarm": 0,
+    "early": 0,
+    "overlapping_first_onset": 0,
+    "first_alarm_after_first_onset": 2
+  }
+}

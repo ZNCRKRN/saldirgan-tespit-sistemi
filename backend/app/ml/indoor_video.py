@@ -126,13 +126,18 @@ def analyze(path: Path, model_path: Path):
         finally:
             cap.release()
     alarms = alarm_intervals(starts, scores, span, fps, threshold)
+    first_start = next((s for s, score in zip(starts, scores) if score >= threshold), None)
+    first_window = None if first_start is None else dict(
+        start_s=round(first_start / fps, 3), end_s=round((first_start + span) / fps, 3))
     # Selected on 30 training recordings for the project's 0.82 R3D-18 checkpoint.
     estimates = []
     if alarms and threshold == 0.82:
         for a, b, peak, _ in estimate(starts, scores, span, frame_count, threshold, 0.35, 0):
             estimates.append(dict(start_frame=a, end_frame_exclusive=b, start_s=round(a/fps, 3),
-                                  end_s=round(b/fps, 3), peak_s=round(peak/fps, 3)))
+                                  end_s=round(b/fps, 3), peak_s=round(peak/fps, 3),
+                                  reaches_video_end=(b == frame_count)))
     return dict(model="R3D-18", threshold=threshold, unit="pencere",
                 processed_frames=len(scores), attacker_frames=sum(s >= threshold for s in scores),
                 max_threat_score=round(max(scores), 4), intervals=alarms, estimated_events=estimates,
+                first_alert_window=first_window,
                 verdict="Şiddet şüphesi tespit edildi" if alarms else "Alarm eşiği aşılmadı")

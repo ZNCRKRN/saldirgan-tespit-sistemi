@@ -44,12 +44,12 @@ def within_one_second(pred, truth, fps):
     return int(valid[left, right].sum())
 
 
-def summarize(rows, threshold, rule):
+def summarize(rows, threshold, rule, *, predict=boundaries):
     per_video = []
     intersection = union = tagged = predicted = 0.
     for r in rows:
         fps = r["fps"]
-        pred, truth = boundaries(r, threshold, rule), r["truth"]
+        pred, truth = predict(r, threshold, rule), r["truth"]
         gt = np.zeros(r["frames"], dtype=bool)
         mask = np.zeros_like(gt)
         for a, b in pred:
