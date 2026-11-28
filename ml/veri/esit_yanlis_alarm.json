@@ -1,0 +1,1344 @@
+{
+  "checkpoint": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "candidate_sha": "371794242b2b3202ecce8fb66bb3a491cfeff1889bbcf03eed7150bea798d29d",
+  "threshold_selection": "Lowest cut within 13.53 seconds per normal camera hour on calibration only.",
+  "target_seconds_per_hour": 13.53,
+  "calibration_budget_seconds": 9.02,
+  "calibration_videos": [
+    "UBI_FIGHTS/fight/F_108_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_10_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_112_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_128_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_134_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_139_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_141_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_151_0_0_1_0.mp4",
+    "UBI_FIGHTS/fight/F_64_0_0_0_0.mp4",
+    "UBI_FIGHTS/fight/F_87_0_0_0_0.mp4",
+    "UBI_FIGHTS/normal/N_160_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_248_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_275_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_299_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_305_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_390_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_39_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_421_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_459_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_464_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_56_0_0_1_0.mp4",
+    "UBI_FIGHTS/normal/N_94_0_0_1_0.mp4"
+  ],
+  "calibration": {
+    "base": {
+      "threshold": 0.82,
+      "positive_videos": 10,
+      "normal_videos": 12,
+      "positive_videos_with_alarm": 10,
+      "normal_videos_with_alarm": 0,
+      "normal_ranges": 0,
+      "normal_alarm_seconds": 0,
+      "labeled_intervals": 49,
+      "intervals_covered_at_least_half": 36,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 80.45,
+      "alarm_seconds_labeled_pct": 22.44,
+      "intervals_with_completed_alarm": 37,
+      "normal_hours": 0.6666666666666666,
+      "false_alarm_seconds_per_hour": 0.0
+    },
+    "candidate_original_threshold": {
+      "threshold": 0.82,
+      "positive_videos": 10,
+      "normal_videos": 12,
+      "positive_videos_with_alarm": 10,
+      "normal_videos_with_alarm": 0,
+      "normal_ranges": 0,
+      "normal_alarm_seconds": 0,
+      "labeled_intervals": 49,
+      "intervals_covered_at_least_half": 46,
+      "matches_iou50": 5,
+      "labeled_seconds_covered_pct": 93.54,
+      "alarm_seconds_labeled_pct": 21.62,
+      "intervals_with_completed_alarm": 44,
+      "normal_hours": 0.6666666666666666,
+      "false_alarm_seconds_per_hour": 0.0
+    },
+    "candidate_calibrated": {
+      "threshold": 0.09021452069282533,
+      "positive_videos": 10,
+      "normal_videos": 12,
+      "positive_videos_with_alarm": 10,
+      "normal_videos_with_alarm": 4,
+      "normal_ranges": 4,
+      "normal_alarm_seconds": 8.933,
+      "labeled_intervals": 49,
+      "intervals_covered_at_least_half": 49,
+      "matches_iou50": 0,
+      "labeled_seconds_covered_pct": 100.0,
+      "alarm_seconds_labeled_pct": 15.91,
+      "intervals_with_completed_alarm": 45,
+      "normal_hours": 0.6666666666666666,
+      "false_alarm_seconds_per_hour": 13.3995
+    }
+  },
+  "calibration_video_rechecks": [
+    {
+      "id": "UBI_FIGHTS/fight/F_108_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_10_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_112_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_128_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_134_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_139_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_141_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_151_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_64_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_87_0_0_0_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_160_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_248_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_275_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_299_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_305_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_390_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_39_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_421_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_459_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_464_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_56_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_94_0_0_1_0.mp4",
+      "windows": 6,
+      "max_difference": 0.0
+    }
+  ],
+  "development_validation": {
+    "base": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 15,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 19.14,
+      "alarm_seconds_labeled_pct": 25.31,
+      "intervals_with_completed_alarm": 8,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "candidate_original_threshold": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 5,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 26,
+      "normal_alarm_seconds": 161.833,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 14,
+      "matches_iou50": 3,
+      "labeled_seconds_covered_pct": 40.53,
+      "alarm_seconds_labeled_pct": 20.93,
+      "intervals_with_completed_alarm": 17,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 52.6191112716763
+    },
+    "candidate_calibrated": {
+      "threshold": 0.09021452069282533,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 19,
+      "normal_ranges": 278,
+      "normal_alarm_seconds": 1757.167,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 25,
+      "matches_iou50": 3,
+      "labeled_seconds_covered_pct": 85.15,
+      "alarm_seconds_labeled_pct": 9.18,
+      "intervals_with_completed_alarm": 26,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 571.333200867052
+    }
+  },
+  "checks": {
+    "more_events": true,
+    "preserves_positive_videos": true,
+    "preserves_false_alarm_load": false,
+    "preserves_iou50": true
+  },
+  "candidate_passed": false,
+  "cases": {
+    "F_163": {
+      "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "fps": 30.0,
+      "truth": [
+        [
+          0,
+          480
+        ],
+        [
+          929,
+          2252
+        ]
+      ],
+      "base": {
+        "threshold": 0.82,
+        "score_max": 0.9437519311904907,
+        "alarms": [
+          {
+            "start_s": 15.2,
+            "end_s": 17.6,
+            "peak_score": 0.9438
+          }
+        ],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 0,
+            "end_frame_exclusive": 480,
+            "window_end_count": 20,
+            "peak_score": 0.2626437246799469
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 929,
+            "end_frame_exclusive": 2252,
+            "window_end_count": 61,
+            "peak_score": 0.8074682354927063
+          }
+        ]
+      },
+      "candidate": {
+        "threshold": 0.82,
+        "score_max": 0.7578303813934326,
+        "alarms": [],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 0,
+            "end_frame_exclusive": 480,
+            "window_end_count": 20,
+            "peak_score": 0.1072562113404274
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 929,
+            "end_frame_exclusive": 2252,
+            "window_end_count": 61,
+            "peak_score": 0.7578303813934326
+          }
+        ]
+      },
+      "calibrated": {
+        "threshold": 0.09021452069282533,
+        "score_max": 0.7578303813934326,
+        "alarms": [
+          {
+            "start_s": 14.267,
+            "end_s": 18.4,
+            "peak_score": 0.7173
+          },
+          {
+            "start_s": 23.2,
+            "end_s": 52.0,
+            "peak_score": 0.6248
+          },
+          {
+            "start_s": 54.4,
+            "end_s": 60.0,
+            "peak_score": 0.2718
+          },
+          {
+            "start_s": 62.4,
+            "end_s": 75.2,
+            "peak_score": 0.7578
+          }
+        ],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 0,
+            "end_frame_exclusive": 480,
+            "window_end_count": 20,
+            "peak_score": 0.1072562113404274
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 929,
+            "end_frame_exclusive": 2252,
+            "window_end_count": 61,
+            "peak_score": 0.7578303813934326
+          }
+        ]
+      },
+      "same_validation_load": {
+        "threshold": 0.9718216657638551,
+        "score_max": 0.7578303813934326,
+        "alarms": [],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 0,
+            "end_frame_exclusive": 480,
+            "window_end_count": 20,
+            "peak_score": 0.1072562113404274
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "start_frame": 929,
+            "end_frame_exclusive": 2252,
+            "window_end_count": 61,
+            "peak_score": 0.7578303813934326
+          }
+        ]
+      }
+    },
+    "F_164": {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "fps": 30.0,
+      "truth": [
+        [
+          175,
+          480
+        ],
+        [
+          960,
+          965
+        ],
+        [
+          1440,
+          1789
+        ],
+        [
+          1882,
+          1920
+        ],
+        [
+          2018,
+          2165
+        ],
+        [
+          2351,
+          2672
+        ],
+        [
+          2880,
+          3341
+        ],
+        [
+          4320,
+          4345
+        ],
+        [
+          4575,
+          4800
+        ],
+        [
+          5615,
+          5760
+        ]
+      ],
+      "base": {
+        "threshold": 0.82,
+        "score_max": 0.9189409017562866,
+        "alarms": [
+          {
+            "start_s": 42.4,
+            "end_s": 44.8,
+            "peak_score": 0.9189
+          }
+        ],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 175,
+            "end_frame_exclusive": 480,
+            "window_end_count": 12,
+            "peak_score": 0.41666996479034424
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 960,
+            "end_frame_exclusive": 965,
+            "window_end_count": 1,
+            "peak_score": 0.11162485927343369
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1440,
+            "end_frame_exclusive": 1789,
+            "window_end_count": 16,
+            "peak_score": 0.3714253902435303
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1882,
+            "end_frame_exclusive": 1920,
+            "window_end_count": 1,
+            "peak_score": 0.12152423709630966
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2018,
+            "end_frame_exclusive": 2165,
+            "window_end_count": 6,
+            "peak_score": 0.1746128648519516
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2351,
+            "end_frame_exclusive": 2672,
+            "window_end_count": 14,
+            "peak_score": 0.4561431109905243
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2880,
+            "end_frame_exclusive": 3341,
+            "window_end_count": 20,
+            "peak_score": 0.23301595449447632
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4320,
+            "end_frame_exclusive": 4345,
+            "window_end_count": 2,
+            "peak_score": 0.05138741433620453
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4575,
+            "end_frame_exclusive": 4800,
+            "window_end_count": 9,
+            "peak_score": 0.09600487351417542
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 5615,
+            "end_frame_exclusive": 5760,
+            "window_end_count": 7,
+            "peak_score": 0.0026603229343891144
+          }
+        ]
+      },
+      "candidate": {
+        "threshold": 0.82,
+        "score_max": 0.9941768646240234,
+        "alarms": [
+          {
+            "start_s": 2.4,
+            "end_s": 6.4,
+            "peak_score": 0.8829
+          },
+          {
+            "start_s": 41.6,
+            "end_s": 48.8,
+            "peak_score": 0.9942
+          },
+          {
+            "start_s": 70.4,
+            "end_s": 74.4,
+            "peak_score": 0.9566
+          },
+          {
+            "start_s": 88.0,
+            "end_s": 89.6,
+            "peak_score": 0.8334
+          }
+        ],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 175,
+            "end_frame_exclusive": 480,
+            "window_end_count": 12,
+            "peak_score": 0.8752289414405823
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 960,
+            "end_frame_exclusive": 965,
+            "window_end_count": 1,
+            "peak_score": 0.2375487983226776
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1440,
+            "end_frame_exclusive": 1789,
+            "window_end_count": 16,
+            "peak_score": 0.8624342083930969
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1882,
+            "end_frame_exclusive": 1920,
+            "window_end_count": 1,
+            "peak_score": 0.6663376092910767
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2018,
+            "end_frame_exclusive": 2165,
+            "window_end_count": 6,
+            "peak_score": 0.8962867856025696
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2351,
+            "end_frame_exclusive": 2672,
+            "window_end_count": 14,
+            "peak_score": 0.7895936965942383
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2880,
+            "end_frame_exclusive": 3341,
+            "window_end_count": 20,
+            "peak_score": 0.781356692314148
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4320,
+            "end_frame_exclusive": 4345,
+            "window_end_count": 2,
+            "peak_score": 0.4213162958621979
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4575,
+            "end_frame_exclusive": 4800,
+            "window_end_count": 9,
+            "peak_score": 0.3572829067707062
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 5615,
+            "end_frame_exclusive": 5760,
+            "window_end_count": 7,
+            "peak_score": 0.030692819505929947
+          }
+        ]
+      },
+      "calibrated": {
+        "threshold": 0.09021452069282533,
+        "score_max": 0.9941768646240234,
+        "alarms": [
+          {
+            "start_s": 1.6,
+            "end_s": 10.4,
+            "peak_score": 0.8829
+          },
+          {
+            "start_s": 13.6,
+            "end_s": 15.2,
+            "peak_score": 0.2304
+          },
+          {
+            "start_s": 16.0,
+            "end_s": 19.2,
+            "peak_score": 0.328
+          },
+          {
+            "start_s": 23.2,
+            "end_s": 24.8,
+            "peak_score": 0.2582
+          },
+          {
+            "start_s": 25.6,
+            "end_s": 55.2,
+            "peak_score": 0.9942
+          },
+          {
+            "start_s": 58.4,
+            "end_s": 79.2,
+            "peak_score": 0.9566
+          },
+          {
+            "start_s": 84.8,
+            "end_s": 130.4,
+            "peak_score": 0.8334
+          },
+          {
+            "start_s": 131.2,
+            "end_s": 148.8,
+            "peak_score": 0.6443
+          },
+          {
+            "start_s": 150.1,
+            "end_s": 155.2,
+            "peak_score": 0.3573
+          },
+          {
+            "start_s": 156.0,
+            "end_s": 160.0,
+            "peak_score": 0.1359
+          },
+          {
+            "start_s": 161.6,
+            "end_s": 163.2,
+            "peak_score": 0.1575
+          },
+          {
+            "start_s": 167.2,
+            "end_s": 169.6,
+            "peak_score": 0.2752
+          },
+          {
+            "start_s": 170.4,
+            "end_s": 172.0,
+            "peak_score": 0.1117
+          },
+          {
+            "start_s": 178.4,
+            "end_s": 180.0,
+            "peak_score": 0.1874
+          },
+          {
+            "start_s": 182.4,
+            "end_s": 184.0,
+            "peak_score": 0.1348
+          },
+          {
+            "start_s": 206.4,
+            "end_s": 208.0,
+            "peak_score": 0.1629
+          }
+        ],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 175,
+            "end_frame_exclusive": 480,
+            "window_end_count": 12,
+            "peak_score": 0.8752289414405823
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 960,
+            "end_frame_exclusive": 965,
+            "window_end_count": 1,
+            "peak_score": 0.2375487983226776
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1440,
+            "end_frame_exclusive": 1789,
+            "window_end_count": 16,
+            "peak_score": 0.8624342083930969
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1882,
+            "end_frame_exclusive": 1920,
+            "window_end_count": 1,
+            "peak_score": 0.6663376092910767
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2018,
+            "end_frame_exclusive": 2165,
+            "window_end_count": 6,
+            "peak_score": 0.8962867856025696
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2351,
+            "end_frame_exclusive": 2672,
+            "window_end_count": 14,
+            "peak_score": 0.7895936965942383
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2880,
+            "end_frame_exclusive": 3341,
+            "window_end_count": 20,
+            "peak_score": 0.781356692314148
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4320,
+            "end_frame_exclusive": 4345,
+            "window_end_count": 2,
+            "peak_score": 0.4213162958621979
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4575,
+            "end_frame_exclusive": 4800,
+            "window_end_count": 9,
+            "peak_score": 0.3572829067707062
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 5615,
+            "end_frame_exclusive": 5760,
+            "window_end_count": 7,
+            "peak_score": 0.030692819505929947
+          }
+        ]
+      },
+      "same_validation_load": {
+        "threshold": 0.9718216657638551,
+        "score_max": 0.9941768646240234,
+        "alarms": [
+          {
+            "start_s": 41.6,
+            "end_s": 45.6,
+            "peak_score": 0.9942
+          }
+        ],
+        "events": [
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 175,
+            "end_frame_exclusive": 480,
+            "window_end_count": 12,
+            "peak_score": 0.8752289414405823
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 960,
+            "end_frame_exclusive": 965,
+            "window_end_count": 1,
+            "peak_score": 0.2375487983226776
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1440,
+            "end_frame_exclusive": 1789,
+            "window_end_count": 16,
+            "peak_score": 0.8624342083930969
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 1882,
+            "end_frame_exclusive": 1920,
+            "window_end_count": 1,
+            "peak_score": 0.6663376092910767
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2018,
+            "end_frame_exclusive": 2165,
+            "window_end_count": 6,
+            "peak_score": 0.8962867856025696
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2351,
+            "end_frame_exclusive": 2672,
+            "window_end_count": 14,
+            "peak_score": 0.7895936965942383
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 2880,
+            "end_frame_exclusive": 3341,
+            "window_end_count": 20,
+            "peak_score": 0.781356692314148
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4320,
+            "end_frame_exclusive": 4345,
+            "window_end_count": 2,
+            "peak_score": 0.4213162958621979
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 4575,
+            "end_frame_exclusive": 4800,
+            "window_end_count": 9,
+            "peak_score": 0.3572829067707062
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+            "start_frame": 5615,
+            "end_frame_exclusive": 5760,
+            "window_end_count": 7,
+            "peak_score": 0.030692819505929947
+          }
+        ]
+      }
+    },
+    "N_253": {
+      "id": "UBI_FIGHTS/normal/N_253_0_0_1_0.mp4",
+      "fps": 30.0,
+      "truth": [],
+      "base": {
+        "threshold": 0.82,
+        "score_max": 0.9613687992095947,
+        "alarms": [
+          {
+            "start_s": 69.6,
+            "end_s": 74.4,
+            "peak_score": 0.9214
+          },
+          {
+            "start_s": 80.8,
+            "end_s": 82.4,
+            "peak_score": 0.8507
+          },
+          {
+            "start_s": 91.2,
+            "end_s": 93.6,
+            "peak_score": 0.8675
+          },
+          {
+            "start_s": 99.2,
+            "end_s": 100.8,
+            "peak_score": 0.8286
+          },
+          {
+            "start_s": 102.4,
+            "end_s": 105.6,
+            "peak_score": 0.8627
+          },
+          {
+            "start_s": 108.0,
+            "end_s": 112.0,
+            "peak_score": 0.9568
+          },
+          {
+            "start_s": 124.0,
+            "end_s": 125.6,
+            "peak_score": 0.8474
+          },
+          {
+            "start_s": 132.0,
+            "end_s": 136.0,
+            "peak_score": 0.9376
+          },
+          {
+            "start_s": 140.8,
+            "end_s": 143.2,
+            "peak_score": 0.9614
+          },
+          {
+            "start_s": 155.2,
+            "end_s": 159.2,
+            "peak_score": 0.9532
+          },
+          {
+            "start_s": 400.0,
+            "end_s": 402.4,
+            "peak_score": 0.8554
+          },
+          {
+            "start_s": 696.0,
+            "end_s": 698.4,
+            "peak_score": 0.8744
+          },
+          {
+            "start_s": 734.4,
+            "end_s": 737.6,
+            "peak_score": 0.8886
+          },
+          {
+            "start_s": 739.2,
+            "end_s": 741.6,
+            "peak_score": 0.8628
+          },
+          {
+            "start_s": 764.8,
+            "end_s": 766.4,
+            "peak_score": 0.8444
+          }
+        ],
+        "events": []
+      },
+      "candidate": {
+        "threshold": 0.82,
+        "score_max": 0.9932531714439392,
+        "alarms": [
+          {
+            "start_s": 12.0,
+            "end_s": 13.6,
+            "peak_score": 0.8861
+          },
+          {
+            "start_s": 31.2,
+            "end_s": 35.2,
+            "peak_score": 0.9361
+          },
+          {
+            "start_s": 61.6,
+            "end_s": 112.8,
+            "peak_score": 0.9905
+          },
+          {
+            "start_s": 113.6,
+            "end_s": 144.8,
+            "peak_score": 0.9933
+          },
+          {
+            "start_s": 145.6,
+            "end_s": 150.4,
+            "peak_score": 0.9405
+          },
+          {
+            "start_s": 150.967,
+            "end_s": 163.2,
+            "peak_score": 0.9848
+          },
+          {
+            "start_s": 188.0,
+            "end_s": 189.6,
+            "peak_score": 0.873
+          },
+          {
+            "start_s": 204.8,
+            "end_s": 206.4,
+            "peak_score": 0.9165
+          },
+          {
+            "start_s": 238.4,
+            "end_s": 240.0,
+            "peak_score": 0.9137
+          },
+          {
+            "start_s": 242.4,
+            "end_s": 244.0,
+            "peak_score": 0.9257
+          },
+          {
+            "start_s": 288.0,
+            "end_s": 291.2,
+            "peak_score": 0.9323
+          },
+          {
+            "start_s": 292.8,
+            "end_s": 295.2,
+            "peak_score": 0.9774
+          },
+          {
+            "start_s": 299.2,
+            "end_s": 300.8,
+            "peak_score": 0.9331
+          },
+          {
+            "start_s": 400.0,
+            "end_s": 403.2,
+            "peak_score": 0.9658
+          },
+          {
+            "start_s": 438.4,
+            "end_s": 440.0,
+            "peak_score": 0.8453
+          },
+          {
+            "start_s": 612.8,
+            "end_s": 615.2,
+            "peak_score": 0.8586
+          },
+          {
+            "start_s": 692.0,
+            "end_s": 694.4,
+            "peak_score": 0.869
+          },
+          {
+            "start_s": 695.2,
+            "end_s": 700.0,
+            "peak_score": 0.9469
+          },
+          {
+            "start_s": 700.8,
+            "end_s": 702.4,
+            "peak_score": 0.9131
+          },
+          {
+            "start_s": 724.0,
+            "end_s": 727.2,
+            "peak_score": 0.8625
+          },
+          {
+            "start_s": 730.4,
+            "end_s": 732.8,
+            "peak_score": 0.8755
+          },
+          {
+            "start_s": 733.6,
+            "end_s": 742.4,
+            "peak_score": 0.9768
+          },
+          {
+            "start_s": 748.8,
+            "end_s": 752.8,
+            "peak_score": 0.9297
+          },
+          {
+            "start_s": 763.2,
+            "end_s": 768.0,
+            "peak_score": 0.9545
+          },
+          {
+            "start_s": 772.0,
+            "end_s": 774.4,
+            "peak_score": 0.9088
+          },
+          {
+            "start_s": 798.4,
+            "end_s": 800.0,
+            "peak_score": 0.8232
+          }
+        ],
+        "events": []
+      },
+      "calibrated": {
+        "threshold": 0.09021452069282533,
+        "score_max": 0.9932531714439392,
+        "alarms": [
+          {
+            "start_s": 0.0,
+            "end_s": 42.4,
+            "peak_score": 0.9361
+          },
+          {
+            "start_s": 44.0,
+            "end_s": 172.0,
+            "peak_score": 0.9933
+          },
+          {
+            "start_s": 175.2,
+            "end_s": 224.8,
+            "peak_score": 0.9165
+          },
+          {
+            "start_s": 226.4,
+            "end_s": 257.6,
+            "peak_score": 0.9257
+          },
+          {
+            "start_s": 258.4,
+            "end_s": 264.8,
+            "peak_score": 0.7658
+          },
+          {
+            "start_s": 266.4,
+            "end_s": 323.2,
+            "peak_score": 0.9774
+          },
+          {
+            "start_s": 324.0,
+            "end_s": 337.6,
+            "peak_score": 0.8109
+          },
+          {
+            "start_s": 341.6,
+            "end_s": 343.2,
+            "peak_score": 0.1156
+          },
+          {
+            "start_s": 349.6,
+            "end_s": 352.0,
+            "peak_score": 0.4802
+          },
+          {
+            "start_s": 353.6,
+            "end_s": 356.0,
+            "peak_score": 0.1903
+          },
+          {
+            "start_s": 357.6,
+            "end_s": 360.0,
+            "peak_score": 0.1163
+          },
+          {
+            "start_s": 372.8,
+            "end_s": 374.4,
+            "peak_score": 0.0988
+          },
+          {
+            "start_s": 384.0,
+            "end_s": 392.8,
+            "peak_score": 0.802
+          },
+          {
+            "start_s": 393.6,
+            "end_s": 405.6,
+            "peak_score": 0.9658
+          },
+          {
+            "start_s": 406.4,
+            "end_s": 416.8,
+            "peak_score": 0.4496
+          },
+          {
+            "start_s": 419.2,
+            "end_s": 430.4,
+            "peak_score": 0.5007
+          },
+          {
+            "start_s": 431.2,
+            "end_s": 460.0,
+            "peak_score": 0.8453
+          },
+          {
+            "start_s": 471.2,
+            "end_s": 476.0,
+            "peak_score": 0.1837
+          },
+          {
+            "start_s": 477.6,
+            "end_s": 483.2,
+            "peak_score": 0.4174
+          },
+          {
+            "start_s": 485.6,
+            "end_s": 487.2,
+            "peak_score": 0.1956
+          },
+          {
+            "start_s": 489.6,
+            "end_s": 492.8,
+            "peak_score": 0.1612
+          },
+          {
+            "start_s": 501.6,
+            "end_s": 508.8,
+            "peak_score": 0.5726
+          },
+          {
+            "start_s": 542.4,
+            "end_s": 544.0,
+            "peak_score": 0.1685
+          },
+          {
+            "start_s": 568.0,
+            "end_s": 569.6,
+            "peak_score": 0.1118
+          },
+          {
+            "start_s": 588.0,
+            "end_s": 592.8,
+            "peak_score": 0.4958
+          },
+          {
+            "start_s": 593.6,
+            "end_s": 595.2,
+            "peak_score": 0.1021
+          },
+          {
+            "start_s": 602.4,
+            "end_s": 604.0,
+            "peak_score": 0.0982
+          },
+          {
+            "start_s": 607.2,
+            "end_s": 608.8,
+            "peak_score": 0.1622
+          },
+          {
+            "start_s": 612.0,
+            "end_s": 620.0,
+            "peak_score": 0.8586
+          },
+          {
+            "start_s": 620.8,
+            "end_s": 623.2,
+            "peak_score": 0.2115
+          },
+          {
+            "start_s": 624.0,
+            "end_s": 629.6,
+            "peak_score": 0.3392
+          },
+          {
+            "start_s": 632.0,
+            "end_s": 634.4,
+            "peak_score": 0.264
+          },
+          {
+            "start_s": 636.0,
+            "end_s": 663.2,
+            "peak_score": 0.7848
+          },
+          {
+            "start_s": 665.6,
+            "end_s": 818.4,
+            "peak_score": 0.9768
+          },
+          {
+            "start_s": 819.2,
+            "end_s": 832.0,
+            "peak_score": 0.7041
+          }
+        ],
+        "events": []
+      },
+      "same_validation_load": {
+        "threshold": 0.9718216657638551,
+        "score_max": 0.9932531714439392,
+        "alarms": [
+          {
+            "start_s": 68.8,
+            "end_s": 80.0,
+            "peak_score": 0.9905
+          },
+          {
+            "start_s": 80.8,
+            "end_s": 84.0,
+            "peak_score": 0.9854
+          },
+          {
+            "start_s": 90.4,
+            "end_s": 93.6,
+            "peak_score": 0.9822
+          },
+          {
+            "start_s": 94.4,
+            "end_s": 97.6,
+            "peak_score": 0.9741
+          },
+          {
+            "start_s": 104.0,
+            "end_s": 105.6,
+            "peak_score": 0.9775
+          },
+          {
+            "start_s": 110.4,
+            "end_s": 112.0,
+            "peak_score": 0.9859
+          },
+          {
+            "start_s": 124.0,
+            "end_s": 125.6,
+            "peak_score": 0.9746
+          },
+          {
+            "start_s": 132.0,
+            "end_s": 137.6,
+            "peak_score": 0.9887
+          },
+          {
+            "start_s": 140.0,
+            "end_s": 143.2,
+            "peak_score": 0.9933
+          },
+          {
+            "start_s": 155.2,
+            "end_s": 157.6,
+            "peak_score": 0.9848
+          },
+          {
+            "start_s": 293.6,
+            "end_s": 295.2,
+            "peak_score": 0.9774
+          },
+          {
+            "start_s": 734.4,
+            "end_s": 736.8,
+            "peak_score": 0.9768
+          }
+        ],
+        "events": []
+      }
+    }
+  },
+  "same_validation_load_diagnostic": {
+    "scope": "Retrospective: the development recordings also determine this cutoff. Descriptive upper bound on coverage for the fixed scores under the observed load cap.",
+    "results": {
+      "threshold": 0.9718216657638551,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 5,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 12,
+      "normal_alarm_seconds": 40.8,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 4,
+      "matches_iou50": 3,
+      "labeled_seconds_covered_pct": 12.55,
+      "alarm_seconds_labeled_pct": 25.35,
+      "intervals_with_completed_alarm": 6,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.265895953757225
+    }
+  }
+}
