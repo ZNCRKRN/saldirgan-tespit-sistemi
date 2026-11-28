@@ -1,0 +1,1263 @@
+{
+  "checkpoint": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "earlier_candidate": "371794242b2b3202ecce8fb66bb3a491cfeff1889bbcf03eed7150bea798d29d",
+  "multi_source_sha": "69c14cfaa362953b24efa6a9ab0ead4802461ca33a6008bc5d54fa465b340e56",
+  "same_development_false_alarm_load": {
+    "method": "Retrospective cutoff from the development videos, for comparison only.",
+    "metrics": {
+      "threshold": 0.9553132057189943,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 5,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 12,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 5,
+      "matches_iou50": 3,
+      "labeled_seconds_covered_pct": 14.53,
+      "alarm_seconds_labeled_pct": 26.0,
+      "intervals_with_completed_alarm": 6,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    }
+  },
+  "fitted_recordings": [
+    {
+      "id": "AIRTLab/non-violent-cam1-1",
+      "group": "AIRTLab/non-violent-cam1-1",
+      "sha": "3a4506ecff9513682c7e03d42982d57ccda7f85d51519790ca6835acfe681525",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-10",
+      "group": "AIRTLab/non-violent-cam1-10",
+      "sha": "43271cea16f552fcd30695718cdd9c0feb0a5ff2694ac1b43de6fe09ff05220f",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-11",
+      "group": "AIRTLab/non-violent-cam1-11",
+      "sha": "3e5bffc42d78f5efafa7a4da3be8fa10a0e607e1ca8707469ffc6e7577da37a8",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-12",
+      "group": "AIRTLab/non-violent-cam1-12",
+      "sha": "b7c9675b601cfdc3b7da5acce9cd4cdca65d5655d0b68cc79bc6120391c6908a",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-13",
+      "group": "AIRTLab/non-violent-cam1-13",
+      "sha": "1fc8e8393400567ef3fb56f3d6084aa04b745d1ea2b5dfb0e9fc1ca4da7713d5",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-15",
+      "group": "AIRTLab/non-violent-cam1-15",
+      "sha": "946c26f4e2403ef079ebaebcb9ecd4f7d4724783aed6e25873e3a1e3001eece8",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-16",
+      "group": "AIRTLab/non-violent-cam1-16",
+      "sha": "cebd563791f6d3ae975dc1e989db70f660ff702be5d4e43d878b4756a51cbe47",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-18",
+      "group": "AIRTLab/non-violent-cam1-18",
+      "sha": "c762e3a77ce57bddf74cd2bdb6b98a40f083b8a33d923b084116500e20576e65",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-19",
+      "group": "AIRTLab/non-violent-cam1-19",
+      "sha": "0a68def5d2f36c0916c6a394a561bcc2789c57d597deafa6e9a752fa613acfad",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-2",
+      "group": "AIRTLab/non-violent-cam1-2",
+      "sha": "5211939c5e4dc36ad2a2703b9cd89c91d755810b3645ae735ab04524252fe542",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-28",
+      "group": "AIRTLab/non-violent-cam1-28",
+      "sha": "18d8222a2640af12b7e5fcec5154b72c80db8fa244607c5bdb4ac460ee7151bc",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-31",
+      "group": "AIRTLab/non-violent-cam1-31",
+      "sha": "8b71797b473b854be09920568506f94f5f44eb2cbb2674958ce369cf58727696",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-32",
+      "group": "AIRTLab/non-violent-cam1-32",
+      "sha": "b14bc3f601b36b9f983fc611617f4bc993d3a8d8b9c6dcde9b4f42f200f4104e",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-4",
+      "group": "AIRTLab/non-violent-cam1-4",
+      "sha": "b4b584f7c43b32596eb7ada515255bdfacc159fc3aa9ad0d6d6c1734abf51d28",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-44",
+      "group": "AIRTLab/non-violent-cam1-44",
+      "sha": "8a455e4232f1246a19feee0b697a372909506d8933a98a6812b82dbbbe1a6160",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-52",
+      "group": "AIRTLab/non-violent-cam1-52",
+      "sha": "e0ce4a78a8f31fc50e63938848138c5d91c92432007b8f0c4906ff61bd0be4e0",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-56",
+      "group": "AIRTLab/non-violent-cam1-56",
+      "sha": "e05e43ca426ae506b09efbd8575b4c7e92553670b584730737a8bdbe4a96724b",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam1-6",
+      "group": "AIRTLab/non-violent-cam1-6",
+      "sha": "18a18720e3f73838ca4de8a61bd00e0f8e984032ec4bb33ff93487cf304fe310",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-1",
+      "group": "AIRTLab/non-violent-cam1-1",
+      "sha": "d6e21bf5ac06eae030139a5d5f700fb2c01c6639e7920cdb43c0ee04fcc2b698",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-10",
+      "group": "AIRTLab/non-violent-cam1-10",
+      "sha": "456a2ac8df6db730ca3fa9a82e2527800cae02728926a052d5b65aeb9e347b2e",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-11",
+      "group": "AIRTLab/non-violent-cam1-11",
+      "sha": "8caa88e11df8ad1a155946d9438622a4b90fa25326a0f89459e4b832fb2afd86",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-12",
+      "group": "AIRTLab/non-violent-cam1-12",
+      "sha": "e4724baf7ddbdc405523a41696f2b39df4dbd8c5313c1239a9d21e7a30d545f7",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-13",
+      "group": "AIRTLab/non-violent-cam1-13",
+      "sha": "469c9fb05d2f3171aa40c467f44dc7c99b7c8c3dede4900a723ab956f6389ed3",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-15",
+      "group": "AIRTLab/non-violent-cam1-15",
+      "sha": "fb63a9772562cd1cda41ec3298533035bf6d5098f22978fe436c5c8a17bc285f",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-16",
+      "group": "AIRTLab/non-violent-cam1-16",
+      "sha": "3d81161832093c208a5f1d74f823483e5ee8b6619d729ee63cd7370598f27e5c",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-18",
+      "group": "AIRTLab/non-violent-cam1-18",
+      "sha": "6596ad1973a0f80bcc0db212836742ec639da575160bccf0b1fe7fe813d9702f",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-19",
+      "group": "AIRTLab/non-violent-cam1-19",
+      "sha": "b7f091e1033a0151e3326ae7b01ff672c45c045b33287638a4f2488bb80e7168",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-2",
+      "group": "AIRTLab/non-violent-cam1-2",
+      "sha": "7ca3d42f626c86d54af822db37ab45bfce4fc1c339565fdb43dfe019c19dd2be",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-28",
+      "group": "AIRTLab/non-violent-cam1-28",
+      "sha": "9308d234d3b2d7f545cbd7806ed9bd3f27d5c2a00834dc089f1d54818abae2d3",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-31",
+      "group": "AIRTLab/non-violent-cam1-31",
+      "sha": "57b7ae5cb1e7bb99c58c04e70be620a5afbeb1308d5fadf3afd565209f28f4a3",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-32",
+      "group": "AIRTLab/non-violent-cam1-32",
+      "sha": "163e95b20f52b886d09e136b2b8a12154630a17ca0fdb4aa83a3e4d46e18ca16",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-4",
+      "group": "AIRTLab/non-violent-cam1-4",
+      "sha": "733db733ea4b604cdee0acafb74ba00ef52dff742338c977b6cc57da8bb4cb1a",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-44",
+      "group": "AIRTLab/non-violent-cam1-44",
+      "sha": "1e62f20a93087be73761e8e30990511dc26d2cbcfb86cce0bc852839de374dba",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-52",
+      "group": "AIRTLab/non-violent-cam1-52",
+      "sha": "0cd5e68b8ca15214b36a2573235d2f14be87755c5d04f79156a4a6da784825f0",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-56",
+      "group": "AIRTLab/non-violent-cam1-56",
+      "sha": "5e43bef060a90f850ce84ca64291f60e1686af25009332fbc13de252eb199470",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/non-violent-cam2-6",
+      "group": "AIRTLab/non-violent-cam1-6",
+      "sha": "f0c3d229b7cee1a2fef31611bae845eb492231a0f38b57eae44303ba2427f8e3",
+      "label": 0
+    },
+    {
+      "id": "AIRTLab/violent-cam1-1",
+      "group": "AIRTLab/violent-cam1-1",
+      "sha": "4c94625d8b6c4a6b75e67fa1a1a605f88e452e2688bf0883dac7973d77a0c6a8",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-103",
+      "group": "AIRTLab/violent-cam1-103",
+      "sha": "1b34b44f96b67ea3df351c2c9d59545fe75e31d2b57a313714c6159baae480c7",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-104",
+      "group": "AIRTLab/violent-cam1-104",
+      "sha": "3160a1d17100de934a5317c4bd3c3bea96d1e6c30366a0b54d11bb9125693394",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-113",
+      "group": "AIRTLab/violent-cam1-113",
+      "sha": "f43aae7ecb5c28ca6c655b6522506e6320caad7d82247274c6f4f15c7fc54613",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-114",
+      "group": "AIRTLab/violent-cam1-114",
+      "sha": "fc4ec9f857dd0f66bd722cc76bcd735eaa7c08cc45abecc7e33caa9e998d0c70",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-115",
+      "group": "AIRTLab/violent-cam1-115",
+      "sha": "cc6529c92edd9867392874c3fa8443d667cacbca797575c454fa7091718dac4e",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-17",
+      "group": "AIRTLab/violent-cam1-17",
+      "sha": "9a8fb798fda9f1502c885cdad725df6beb946336d7bd8f8783ae5410904cc54b",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-21",
+      "group": "AIRTLab/violent-cam1-21",
+      "sha": "0d9329c155090351bf63f3d50ca71c367438870a0e75d00db6dd8790b9afda1a",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-3",
+      "group": "AIRTLab/violent-cam1-3",
+      "sha": "c4bdd22f8763f6694b2494f266258e6055a68816c056a147656e7dd2b56e2226",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-30",
+      "group": "AIRTLab/violent-cam1-30",
+      "sha": "4f7eb57576df1f65ceb1519b462d689f031754fda06ea24e658c6e645a561147",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-4",
+      "group": "AIRTLab/violent-cam1-4",
+      "sha": "c15976a5799e28364ff2c5365e028404031e1af71850caedfe1ec271d8c46d0d",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-44",
+      "group": "AIRTLab/violent-cam1-44",
+      "sha": "5f08a166adce59b81c7ee4f716bbc6179bfbdc1c281db9ad697db148f0e9c0cc",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-45",
+      "group": "AIRTLab/violent-cam1-45",
+      "sha": "b2346c5fa0181b4a79397a5c9626d858e40ec2ddaa51e45951dc10cb57409b49",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-51",
+      "group": "AIRTLab/violent-cam1-51",
+      "sha": "ba70b17e471066667b0f270c938015f0fca03656e7cf5984b3eda95f0e53615f",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-60",
+      "group": "AIRTLab/violent-cam1-60",
+      "sha": "4275ee98ce8d59f94a794a95132ab7cd66bc60c5a1e530da2d8e38ecc3d685b7",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-62",
+      "group": "AIRTLab/violent-cam1-62",
+      "sha": "b57a4b5d5d89d580de348d5201262164c52b21caa1a6204f9a9bc8594bd6803f",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-7",
+      "group": "AIRTLab/violent-cam1-7",
+      "sha": "34e86452a18f56f33171b78fcaa90119f07f18153cac366e411d2819f3cc04fd",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-73",
+      "group": "AIRTLab/violent-cam1-73",
+      "sha": "b459cb72777b1f32b4d74df099b2d1aed3116d087e7f1933f4179d3f452e5c2c",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-74",
+      "group": "AIRTLab/violent-cam1-74",
+      "sha": "d6716fc7c1944b7b26415dd3e625a97a086a29fd8791e552a36d38ff7ce268fb",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-78",
+      "group": "AIRTLab/violent-cam1-78",
+      "sha": "74c4b355de1ede08a8dce755ee1f0b4ac76110bef839024e8ab291135cf4cdcf",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-79",
+      "group": "AIRTLab/violent-cam1-79",
+      "sha": "09167c6a8ea2fbffb6c07472d3521901f236884352b080cab43361114515c1ea",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-86",
+      "group": "AIRTLab/violent-cam1-86",
+      "sha": "0b9e0bc3016f8a5225745d9146597ea24cb2951ec6a9693fe1924414e2c7921a",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-9",
+      "group": "AIRTLab/violent-cam1-9",
+      "sha": "1ee09f90f9e36db91885b5d9f90e981cd7fe448efcbb01ddb0cc8e4595609ec3",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam1-94",
+      "group": "AIRTLab/violent-cam1-94",
+      "sha": "bbe9e3c6deeb21d8b120cdfe31dd57f27cd3deba80f17ef7d7736f145da9adb1",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-1",
+      "group": "AIRTLab/violent-cam1-1",
+      "sha": "55c007a17bea85b730dff33c0c69b0ee8b25c2330d0a3265a0785a1e08078008",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-103",
+      "group": "AIRTLab/violent-cam1-103",
+      "sha": "f2a6bff5c71088aa1eaab4b2d6e7a76d8b9ae820e21ca7abef03c75f60b7aa3d",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-104",
+      "group": "AIRTLab/violent-cam1-104",
+      "sha": "452a6b9599aeeefa547b5da70f59c5e0bb07cf40e714eb201ae38833f9b1346b",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-113",
+      "group": "AIRTLab/violent-cam1-113",
+      "sha": "abeacc8d55cf2fec958df28898f3ded2565e01e1d3463be22364d1a8ef210bac",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-114",
+      "group": "AIRTLab/violent-cam1-114",
+      "sha": "c989c01a4bfda69244b550d602ee750fa396d1692f549c61779521223efea93a",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-115",
+      "group": "AIRTLab/violent-cam1-115",
+      "sha": "f36dca2323c1a108a0ebaf446a66d89e686aea0c8edb3e0984b8d58774c11e58",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-17",
+      "group": "AIRTLab/violent-cam1-17",
+      "sha": "acd844023fb325f8b5b3f21724e28536f0ac8a0e761a473c0371558a12be910c",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-21",
+      "group": "AIRTLab/violent-cam1-21",
+      "sha": "6f2f63be5766bdc52c36f0688ed5b76b0def05db4a981f896841c0a447d516ad",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-3",
+      "group": "AIRTLab/violent-cam1-3",
+      "sha": "eba9621effd936fce0eba8a8b6013f18b1b9b378d5edca791aee3cabf38ea70e",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-30",
+      "group": "AIRTLab/violent-cam1-30",
+      "sha": "8d5cb5fb060d8eb897ac5573f24d954f30887fcacf55d720140841819f595b26",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-4",
+      "group": "AIRTLab/violent-cam1-4",
+      "sha": "efc8b3c004d4673013a568330047f8851635d6ec81ebcda0c804480913b0fa1d",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-44",
+      "group": "AIRTLab/violent-cam1-44",
+      "sha": "b9aa87f5e65c12caa5758be1748fda6ffa009795a5b20d829f886c5f728daf05",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-45",
+      "group": "AIRTLab/violent-cam1-45",
+      "sha": "a179eee4a5c6e7cd4548ee5efa6b351ec4d57ea4eca75302105dd1a01c7000aa",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-51",
+      "group": "AIRTLab/violent-cam1-51",
+      "sha": "f6e3a0ff8e15eebb18020aff9d3612ad7c9d0e6fb374f21fbfedffd51724919f",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-60",
+      "group": "AIRTLab/violent-cam1-60",
+      "sha": "ac3a6e6cff83b6f7e500125f9cc3326f87fe305757b8b1c50be6acc3af5d1796",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-62",
+      "group": "AIRTLab/violent-cam1-62",
+      "sha": "9639d560448cc11b290232a0c83142912485b47f0e64980111b53ee55c747886",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-7",
+      "group": "AIRTLab/violent-cam1-7",
+      "sha": "6ec8ee550eefb227df959d1b07a0fea3a5cf73d71ba2b38bd89abe98b7679c83",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-73",
+      "group": "AIRTLab/violent-cam1-73",
+      "sha": "697395492ef8e95ea8b321c6902ab698008f8dfbfcf22d924ebaaff4d7744534",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-74",
+      "group": "AIRTLab/violent-cam1-74",
+      "sha": "22787d0bfb0d6434840d7933508baaaee4c2fba97928527f014aed0737b71566",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-78",
+      "group": "AIRTLab/violent-cam1-78",
+      "sha": "91222203915692ef9a0aee2559de941e8593e90b2ec1fbef20f7566884cba78d",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-79",
+      "group": "AIRTLab/violent-cam1-79",
+      "sha": "46613a67c6238f7ba76f8deacac01702fa7ef8b97c6122da756077bad9abe2a4",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-86",
+      "group": "AIRTLab/violent-cam1-86",
+      "sha": "b42c6a1aaa6e34359a0672055ad5b3f4c3703e47442ca24394c17844cb921b86",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-9",
+      "group": "AIRTLab/violent-cam1-9",
+      "sha": "6ae7e095b3654988f54011c7617208e0c14889b01fd15900de0c9034f8986334",
+      "label": 1
+    },
+    {
+      "id": "AIRTLab/violent-cam2-94",
+      "group": "AIRTLab/violent-cam1-94",
+      "sha": "12754504c306def44e9c4a00c6f41896d847d4cb41de37b7aa1f72f69911c452",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi005",
+      "group": "SCFD/fi005",
+      "sha": "ade04b1731db4abedec889bc648fda2bbd48a4e3798e106227649bf8bd5889bd",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi006",
+      "group": "SCFD/fi005",
+      "sha": "7ced218741b5bb61005582eca4043dcf0a02a40eca144a375747b17600337cd1",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi007",
+      "group": "SCFD/fi005",
+      "sha": "6345ccd81ac2d36b4bd21250e88d80c5925147bc41c023d882535319e28f3b0e",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi008",
+      "group": "SCFD/fi005",
+      "sha": "bef932c1cd42ce3db86cb1decbc5b6d4c80a801a76e44a030e4d229b4eef406b",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi009",
+      "group": "SCFD/fi005",
+      "sha": "8a7f06dfb2617d682c6fee2320a799601d55ebe17fc2dc5184cc59663d619a2d",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi010",
+      "group": "SCFD/fi005",
+      "sha": "e92b3272fd1e2e67859eaecc3099847e9196d65e7bd6cb68cec4cb4908d39604",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi011",
+      "group": "SCFD/fi005",
+      "sha": "0b62bc7de66976072f3b2d896ddc82ffa33747fce30c27419c336556e5c1c305",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi012",
+      "group": "SCFD/fi005",
+      "sha": "2598c295b57356f7eef590803f2c375c36e84c620849f4c6857b84530344847e",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi015",
+      "group": "SCFD/fi015",
+      "sha": "55a72e80333d7bd493f8bfdbab960b68ab4a8d8a65a95b5cfe2c8990b1bdcf1f",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi016",
+      "group": "SCFD/fi015",
+      "sha": "16c1fc2bad20e57bba882c67b8d6f2f013c525b1eb93aaa75efadb6cabd637d7",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi017",
+      "group": "SCFD/fi015",
+      "sha": "a3b74ab69e1ff7c28f6d227bde9dedafd60585f956114d98168956db74c8b317",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi019",
+      "group": "SCFD/fi019",
+      "sha": "971dc4a8b97e5b13f0638858aad3d46e14f6a096b38d3083e9ef331766486afc",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi020",
+      "group": "SCFD/fi019",
+      "sha": "4362d068a9d5fd9097301ebfcfc2d99c2b83c18af1fcfd07cb8b033f96d01970",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi021",
+      "group": "SCFD/fi019",
+      "sha": "49ebbd2ca52cd70377d4eedea099404b97dbd1565722a3ce9c32869ee801855c",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi022",
+      "group": "SCFD/fi019",
+      "sha": "1fdeae8e37072dd8a8bc7630baad10e1657d6501dd231f8bbb7db83dd42a6780",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi023",
+      "group": "SCFD/fi019",
+      "sha": "dd3318bb9bfb99ed24694f082f7d00fabf2d3a2764cda59478e99a06ebb86600",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi024",
+      "group": "SCFD/fi019",
+      "sha": "d8013813e8c6bc3009911af25c9a9866bdf812bc33090a057622d5a54d99286f",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi025",
+      "group": "SCFD/fi019",
+      "sha": "cbec1959bc8e13ed2cb51504d203e003005480e6ae6e000a4dd91cd6180cb10b",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi051",
+      "group": "SCFD/fi051",
+      "sha": "fa69c75c6694e1ede433e59fcfef60aa5e5526fd6e4468b7df4cd0801e0fc5bd",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi052",
+      "group": "SCFD/fi051",
+      "sha": "1f638e072089027953fbec28d4a3240cb86a233e846de68b0477bd7db3493d06",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi053",
+      "group": "SCFD/fi051",
+      "sha": "c2483cf975c13222b915e37ed0e790da141c80104d10ca852b719ab6382646af",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi054",
+      "group": "SCFD/fi051",
+      "sha": "96bf00942f4b0f69806814239d29c226d56fcda6edcb0ca4276d7443962176e4",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi055",
+      "group": "SCFD/fi051",
+      "sha": "c6cc19b32da5bebd3c9fe7832d9390c652fb10caf115ece53199eb07865da39f",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi056",
+      "group": "SCFD/fi051",
+      "sha": "e8102911deb3cbc17779a1de06458e5e6bde7d3018f208f9329d75325fa0db77",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi057",
+      "group": "SCFD/fi051",
+      "sha": "aca4e04262ef6cee23e02d2b443d3a0a0248f7326cc7e82233fb68b7711d3a02",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi058",
+      "group": "SCFD/fi051",
+      "sha": "a7e8e19d326ee995c6f655270563787dca5780b3d94cd9ef86b1b0b03f355959",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi059",
+      "group": "SCFD/fi059",
+      "sha": "7f7524752db40069f8e6cad8c7c5628922225c0b74bc99789406f49e9f50d1dd",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi060",
+      "group": "SCFD/fi059",
+      "sha": "11b4f3b261dad2fa2d1b7c4339b41b3c5ea46d5c29d7cf09a7baf4fbbec7c8a3",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi061",
+      "group": "SCFD/fi059",
+      "sha": "789c06fb0dd61478af464b0ec586c633c10652f79065b3a8e46eb824838b169d",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi062",
+      "group": "SCFD/fi059",
+      "sha": "3e96dcf5169f8bb00058787be81eb60c0ac00e0680a71b887f47b2361790b6cf",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi063",
+      "group": "SCFD/fi059",
+      "sha": "3e32856a89420b59c77fac0842f2ab390c1e2e0724c44bffe751ed9c2a741f92",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi064",
+      "group": "SCFD/fi059",
+      "sha": "36e1efb7d8bb9af3216e07109517abc67b8497ae2be293e541697a972b8f2d0f",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi068",
+      "group": "SCFD/fi068",
+      "sha": "dab83041e47e084f34ef2fbd7ac971f3fe781686cd2245d85c6fe0025f9b5e77",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi069",
+      "group": "SCFD/fi068",
+      "sha": "9bdb33131af1d403879513afd9c63cec1cf1b3aa1e0ff0e705ea8a88825bbcbb",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi070",
+      "group": "SCFD/fi068",
+      "sha": "342b6fdd2c9d95ca85c3e74eca12d665ab0768b9104952a564d17aa89e2def70",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi071",
+      "group": "SCFD/fi068",
+      "sha": "b4a3367753adbd82be15178ec59e4b039ed02ed370a8d5861277a18c800e2cc8",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi072",
+      "group": "SCFD/fi068",
+      "sha": "46bebf4f52fefca67c33575cb2ea0949a716daa3f2868dc84ac536b0a955dd7e",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi082",
+      "group": "SCFD/fi082",
+      "sha": "808ceda116b348ca2775db37d7a967145ef49706e2332eaad812f78cefcd8ca3",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi083",
+      "group": "SCFD/fi082",
+      "sha": "49378ea476ebed6b05525c3150a993ded6e041fe1b290df4f2dd2bdfce73d921",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi089",
+      "group": "SCFD/fi089",
+      "sha": "3940ec1d2b0223cc1cdb823fd432c4c8600ad2e6af71311178a98e175d167e72",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi099",
+      "group": "SCFD/fi099",
+      "sha": "214c4897a4dd0c1c7e715264f808be3fbdede579031c898548ad3b2fa48d011f",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi100",
+      "group": "SCFD/fi099",
+      "sha": "3906bc9b89727a7be206b1a323854e7a59e457118b02e204b95ccb58ef190bba",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi101",
+      "group": "SCFD/fi099",
+      "sha": "6a69c1d1a6629b68a5ee44c81960a42b8818907b330e1d2ec3c8282ca5f37ff4",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi102",
+      "group": "SCFD/fi099",
+      "sha": "098c2149ac0c064b6e84adf6d82343281b0688eb7c04063650fd4dcf1b51dafa",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi103",
+      "group": "SCFD/fi099",
+      "sha": "ece06a9c29b18532f10ec2f5531451c0461856e11b18aa9970259e218cbddca4",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi104",
+      "group": "SCFD/fi099",
+      "sha": "f53334e17cfdd5e74888f8752306793bf92ec57f2102d57a8e76e09f5199431e",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi110",
+      "group": "SCFD/fi110",
+      "sha": "287c0d474e116963edef5eb057d46ea21b718ab1ef708e33a185fae7aedbe333",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi115",
+      "group": "SCFD/fi115",
+      "sha": "eabf36684ffc01f4214adcd6235b3fc4ab279f7fa2ca53db446bf1334c4a751f",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi116",
+      "group": "SCFD/fi115",
+      "sha": "53c1e283be1123908b6bc420dd2ca3ee23774bf3677bd8cfe390024124936e41",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi117",
+      "group": "SCFD/fi115",
+      "sha": "2bcace4a49ecc68c625aea2d5cfc806c74ac13850b6e2b207fb07547027ceca3",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi118",
+      "group": "SCFD/fi115",
+      "sha": "280d6562a20faa2c04b422b227a2757bd1ff68eae5fbe1b4681f15164b74e90b",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi119",
+      "group": "SCFD/fi115",
+      "sha": "8dc1e72813ec39328b418c61902f1bc28f5f49d021dbaf990ec294d4a00ab986",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi120",
+      "group": "SCFD/fi115",
+      "sha": "a178f48a7ad21e32dce03de26bf8ac5f30c933b5852d1a0e652ac15f3d6e1832",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi121",
+      "group": "SCFD/fi115",
+      "sha": "39f4624f0a5a274dabec90eec837eb9299414dd69ea96539ac697c0100e9d5a0",
+      "label": 1
+    },
+    {
+      "id": "SCFD/fi148",
+      "group": "SCFD/fi148",
+      "sha": "f60d1ede3100981e49e2423c33ff0aabdd2327a8f690791cd58a0affd8d286fc",
+      "label": 1
+    },
+    {
+      "id": "SCFD/nofi004",
+      "group": "SCFD/fi082",
+      "sha": "bad3d1707897050614b7c8f540bfe34fa99f820c2edd64c9cabc52d541b94c36",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi005",
+      "group": "SCFD/fi082",
+      "sha": "3a814d8a82f59b46fbafe80ae7a6fd423003f75d3d952a00e8f5b6a4363f06ad",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi009",
+      "group": "SCFD/fi089",
+      "sha": "5c15e317593ad12647d64232208c4656a333e16f1ef7cae06349498a9986cc47",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi016",
+      "group": "SCFD/fi015",
+      "sha": "80e9a95fd961e7bd633eb6fc5725e5b0c5538f7442e67278b873224fee90c8d7",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi017",
+      "group": "SCFD/fi015",
+      "sha": "b4cf8504a962939a763f04d26c65ef74cf9e9a06c76f4d427ecf99992f50e714",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi019",
+      "group": "SCFD/fi099",
+      "sha": "c5651a694a23fd752afa5e767206b44eeb6b67cc8a94aecd57d8b01e3f8c174d",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi020",
+      "group": "SCFD/fi099",
+      "sha": "e05de8814c50c8a9efb4d7870b32bf7e3701250782be181e7a5add03871a163a",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi021",
+      "group": "SCFD/fi099",
+      "sha": "7b2f1ff007324aadcd7a91e1d5dfb1de41da7e839aac88914dd1e47c97b18898",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi034",
+      "group": "SCFD/fi110",
+      "sha": "9cb49614c401351ba2f1379a9efa1f2488c60789541922c01dc2bc74201969be",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi035",
+      "group": "SCFD/fi110",
+      "sha": "8586aaaa09e4500a30a263ca98837373ef505f41a94850de97feb2fdb1f8a746",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi037",
+      "group": "SCFD/fi051",
+      "sha": "7a8b23a1e050a4115437e43a2b6336bb40395cf42dcc17049cfa15d803322e17",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi038",
+      "group": "SCFD/fi051",
+      "sha": "15fdd077da07d09d8a5a411a39b921258d671238b813f97d118ee8753fb6d1b2",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi039",
+      "group": "SCFD/fi051",
+      "sha": "1553af7945cfc59247af4977205cf83c5ad055ae8f8818816cad811780d6cd80",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi040",
+      "group": "SCFD/fi051",
+      "sha": "18563fd134af0ffc7a92676a3f599f7f14ed56eb462af52e2e64c6844000b7b0",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi041",
+      "group": "SCFD/fi051",
+      "sha": "4629973f44e0f92fed101001584a20c59617c5a637cd586cc2aa94e26b23ebb5",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi042",
+      "group": "SCFD/fi051",
+      "sha": "4cd4edc39da927690a6a8713eada413ea2fb106b607414c1ae3d1edcb73521cd",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi045",
+      "group": "SCFD/fi019",
+      "sha": "17ca8fc70cca7e3710825a61357e2ee57bd829b9196ae67bb7536950efc1d519",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi046",
+      "group": "SCFD/fi019",
+      "sha": "039a873402ea807478bcd9972ed1b6f3497819826af15031bd49f9dbc669d562",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi047",
+      "group": "SCFD/fi019",
+      "sha": "7801bc0999b278d35bf8660de4cb9cde240b4eaf1ae49a6fc3b4242a2184e586",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi048",
+      "group": "SCFD/fi019",
+      "sha": "3bf109a557d9112578cc82b62cb8d8b051dafc0083d5a28a9e4254b9c7260565",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi050",
+      "group": "SCFD/fi115",
+      "sha": "b1d0642abd72f34d213a47429ca510b82736d46b318b84f81b434569bf446883",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi051",
+      "group": "SCFD/fi115",
+      "sha": "96e57b6a61a799bc60036165e95abf18b60ca26462ec0cd3dd39778687f66354",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi052",
+      "group": "SCFD/fi115",
+      "sha": "2e729b987d7c82005d5c85c250c57dd3c4e166755839790a9af98ad0a5e425c7",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi118",
+      "group": "SCFD/fi148",
+      "sha": "2424ddac6c4342173c6f10ceb0e597cd7644767252647e6d05c3a1fc5fc3ff85",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi119",
+      "group": "SCFD/fi148",
+      "sha": "edca85e1e5ca0556b124a4b3cfe95baa2839e0cce5199c86d3482b6d125a4e54",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi120",
+      "group": "SCFD/fi148",
+      "sha": "5fb43410edd4560d0028e4446da61f71427f215aa44335c039683ab8a36c03b6",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi121",
+      "group": "SCFD/fi148",
+      "sha": "84935bf5227db671afdbf11f5089b09f955277ceed5b467d56c78d874525b8fd",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi122",
+      "group": "SCFD/fi148",
+      "sha": "76359b32a9b97d406ce3c2ef88bb982dc03d9e08fc0e08cca0e0cfc99bcd91c8",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi123",
+      "group": "SCFD/fi148",
+      "sha": "65910551af968368d17cf5d626372716203aaef41c906c52360ec825baeb9c7f",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi124",
+      "group": "SCFD/fi148",
+      "sha": "572d828b8f71e5e3732a4ef75e1321c36bcc975eab975dc05a73a6f0589d40f6",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi125",
+      "group": "SCFD/fi148",
+      "sha": "15da6dfe7aa3e539830e876d7767f25d3bf85f22f856cf935428d481ceaf9e1b",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi126",
+      "group": "SCFD/fi148",
+      "sha": "6da976cc5988fe4d164f474e408aa5bc4eff1a079f31ef8f24baf3b850f4dabb",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi127",
+      "group": "SCFD/fi148",
+      "sha": "5e8fe54d97ee963250342ca3bf617f2e5ea211c9b7d72ece5df50161aa1291b5",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi128",
+      "group": "SCFD/fi148",
+      "sha": "2f907a3370d65221a8a8acd8861c252e4dcf2e7ff6ddc239b03661e6dcc258de",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi129",
+      "group": "SCFD/fi148",
+      "sha": "920c6119bf06396904c4efdec7f5c21fda9c4e11a3ba30203e5c896c1a7f238d",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi130",
+      "group": "SCFD/fi148",
+      "sha": "92a754570a89032c20dc2eb608535c7f355c59f7e0ecfed169b4b9f604f6570f",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi131",
+      "group": "SCFD/fi148",
+      "sha": "eb282fc2e384ab80db34191aba9b5c8c7a528d3e08d0032d64a8bbf67621c683",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi132",
+      "group": "SCFD/fi148",
+      "sha": "c2174be3da9959d74e6ae90b1141b6ed2e0577cf904237af525f7c9871dde25a",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi133",
+      "group": "SCFD/fi148",
+      "sha": "f3fdc4cfb9a0911182b62e46dc6c99b3303ff09e81924c72a8d0a407300d9ed5",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi134",
+      "group": "SCFD/fi148",
+      "sha": "880155846cd9f910cc7219d0d46ec76a6fb3244d05a93564ef3c6ed14662715f",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi135",
+      "group": "SCFD/fi148",
+      "sha": "a0bf59dd42647a9f72c0885f66c603604f5ee1637116bb0bf4a43a67139c7196",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi136",
+      "group": "SCFD/fi148",
+      "sha": "6824f982282e63ebb726f84448676978d1d4be8243d8b77d62b29f22a5870ab1",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi148",
+      "group": "SCFD/fi059",
+      "sha": "ea821f492f99ccb3d28010cb8cc2895417c0bb814a47398c963e7d29e6e1b957",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi149",
+      "group": "SCFD/fi059",
+      "sha": "ff8a493e619a2e09e115ef1bc742550ff774b76f019c31434bf8c0dbd7038616",
+      "label": 0
+    },
+    {
+      "id": "SCFD/nofi150",
+      "group": "SCFD/fi005",
+      "sha": "53b4ed6229d2208fa2c0fb783665446ac04555d10cf0df84bbd8c40c541e16ff",
+      "label": 0
+    }
+  ],
+  "indoor_development": {
+    "base": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 15,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 19.14,
+      "alarm_seconds_labeled_pct": 25.31,
+      "intervals_with_completed_alarm": 8,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "earlier_candidate": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 5,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 26,
+      "normal_alarm_seconds": 161.833,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 14,
+      "matches_iou50": 3,
+      "labeled_seconds_covered_pct": 40.53,
+      "alarm_seconds_labeled_pct": 20.93,
+      "intervals_with_completed_alarm": 17,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 52.6191112716763
+    },
+    "multi_source": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 22,
+      "normal_alarm_seconds": 115.2,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 12,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 34.24,
+      "alarm_seconds_labeled_pct": 22.9,
+      "intervals_with_completed_alarm": 14,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 37.456647398843934
+    }
+  },
+  "other_source_development": {
+    "AIRTLab": {
+      "base": {
+        "tp": 15,
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.9270833333333333
+      },
+      "earlier_candidate": {
+        "tp": 16,
+        "tn": 2,
+        "fp": 10,
+        "fn": 0,
+        "accuracy": 0.6428571428571429,
+        "balanced_accuracy": 0.5833333333333334
+      },
+      "multi_source": {
+        "tp": 15,
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.9270833333333333
+      }
+    },
+    "SCFD": {
+      "base": {
+        "tp": 10,
+        "tn": 7,
+        "fp": 9,
+        "fn": 1,
+        "accuracy": 0.6296296296296297,
+        "balanced_accuracy": 0.6732954545454546
+      },
+      "earlier_candidate": {
+        "tp": 10,
+        "tn": 4,
+        "fp": 12,
+        "fn": 1,
+        "accuracy": 0.5185185185185185,
+        "balanced_accuracy": 0.5795454545454546
+      },
+      "multi_source": {
+        "tp": 10,
+        "tn": 6,
+        "fp": 10,
+        "fn": 1,
+        "accuracy": 0.5925925925925926,
+        "balanced_accuracy": 0.6420454545454546
+      }
+    }
+  },
+  "airtlab_camera_pairs": {
+    "base": {
+      "paired_scenes": 14,
+      "both_views_correct": 12,
+      "disagreeing_views": 2
+    },
+    "earlier_candidate": {
+      "paired_scenes": 14,
+      "both_views_correct": 8,
+      "disagreeing_views": 2
+    },
+    "multi_source": {
+      "paired_scenes": 14,
+      "both_views_correct": 12,
+      "disagreeing_views": 2
+    }
+  },
+  "checks": {
+    "more_indoor_events": true,
+    "preserves_indoor_violence_videos": true,
+    "preserves_false_alarm_seconds": false,
+    "no_more_external_normal_alarms": false,
+    "preserves_external_violence": true
+  },
+  "passed": false
+}
