@@ -75,6 +75,13 @@ export const api = {
       body: JSON.stringify({ acknowledged_by: by }),
     }).then(j),
 
+  reviewAlert: (id, verdict) =>
+    F("/api/alerts/" + id + "/review", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ verdict }),
+    }).then(j),
+
   // Raporlar
   summary: () => F("/api/reports/summary").then(j),
   report: (hours = 24) => F(`/api/reports?hours=${hours}`).then(j),
@@ -91,9 +98,10 @@ export const api = {
 };
 
 // Canlı akış WebSocket URL'i — backend adresi ayarlıysa onu kullan
-export const streamUrl = (cameraId) => {
+export const streamUrl = (cameraId, mode = "standard") => {
   const base = backendBase();
-  if (base) return base.replace(/^http/, "ws") + `/ws/stream/${cameraId}`;
+  const path = `/ws/stream/${cameraId}?mode=${encodeURIComponent(mode)}`;
+  if (base) return base.replace(/^http/, "ws") + path;
   const proto = location.protocol === "https:" ? "wss" : "ws";
-  return `${proto}://${location.host}/ws/stream/${cameraId}`;
+  return `${proto}://${location.host}${path}`;
 };

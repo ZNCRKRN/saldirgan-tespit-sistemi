@@ -78,3 +78,18 @@ class Alert(Base):
     )
 
     event: Mapped["Event"] = relationship(back_populates="alert")
+    review: Mapped["AlertReview | None"] = relationship(
+        back_populates="alert", cascade="all, delete-orphan", uselist=False
+    )
+
+
+class AlertReview(Base):
+    """Latest operator classification of an alert."""
+
+    __tablename__ = "alert_reviews"
+
+    alert_id: Mapped[int] = mapped_column(ForeignKey("alerts.id", ondelete="CASCADE"), primary_key=True)
+    verdict: Mapped[str] = mapped_column(String(24), nullable=False)
+    reviewed_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+
+    alert: Mapped["Alert"] = relationship(back_populates="review")

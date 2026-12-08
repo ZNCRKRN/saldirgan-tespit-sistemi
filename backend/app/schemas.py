@@ -1,5 +1,6 @@
 """Pydantic şemaları (API istek/yanıt gövdeleri)."""
 from datetime import datetime
+from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -46,6 +47,18 @@ class EventOut(BaseModel):
 
 
 # ── Uyarı (Alert) ──────────────────────────────────────────────────
+ReviewVerdict = Literal["false_alarm", "confirmed_violence", "unsure"]
+
+
+class AlertReviewInput(BaseModel):
+    verdict: ReviewVerdict
+
+
+class AlertReviewOut(AlertReviewInput):
+    model_config = ConfigDict(from_attributes=True)
+    reviewed_at: datetime
+
+
 class AlertOut(BaseModel):
     model_config = ConfigDict(from_attributes=True)
     id: int
@@ -56,6 +69,7 @@ class AlertOut(BaseModel):
     acknowledged_by: str | None
     created_at: datetime
     event: EventOut | None = None
+    review: AlertReviewOut | None = None
 
 
 class AlertAck(BaseModel):

@@ -1,5 +1,5 @@
 """Olay (Event) ve Uyarı (Alert) endpoint'leri."""
-from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from sqlalchemy.orm import Session, joinedload
 
 from .. import crud, models, schemas
@@ -30,6 +30,20 @@ def list_alerts(
     db: Session = Depends(get_db),
 ):
     return crud.recent_alerts(db, limit=limit, only_unack=only_unack)
+
+
+@router.get("/alerts/reviews", response_model=list[schemas.AlertOut])
+def export_alert_reviews(response: Response, db: Session = Depends(get_db)):
+    response.headers["Content-Disposition"] = 'attachment; filename="uyari-incelemeleri.json"'
+    return crud.reviewed_alerts(db)
+
+
+@router.put("/alerts/{alert_id}/review", response_model=schemas.AlertReviewOut)
+def review_alert(alert_id: int, payload: schemas.AlertReviewInput, db: Session = Depends(get_db)):
+    result = crud.save_alert_review(db, alert_id, payload.verdict)
+    if result is None:
+        raise HTTPException(404, "Uyarı bulunamadı")
+    return result
 
 
 @router.post("/alerts/{alert_id}/ack", response_model=schemas.AlertOut)

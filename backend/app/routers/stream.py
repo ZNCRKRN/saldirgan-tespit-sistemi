@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import asyncio
 import base64
+import math
 import time
 import uuid
 from pathlib import Path
@@ -20,11 +21,13 @@ from sqlalchemy.orm import Session
 from .. import crud
 from ..config import settings
 from ..database import SessionLocal, get_db
+from ..ml import indoor_video
 from ..ml.demo_source import DemoScene
 from ..ml import indoor_video
 from ..ml.pipeline import get_pipeline
 
 router = APIRouter(tags=["stream"])
+INDOOR_WEIGHTS = "ubi_r3d18.pt"
 
 
 def _encode_jpeg(frame) -> str:
@@ -69,20 +72,63 @@ def _open_capture(source: str):
     return cv2.VideoCapture(idx)  # son çare: varsayılan backend
 
 
+class TimedFilePlayback:
+    """Read a local camera recording once at its source rate."""
+
+    def __init__(self, cap):
+        self.cap = cap
+        self.fps = cap.get(cv2.CAP_PROP_FPS)
+        if not math.isfinite(self.fps) or self.fps <= 0:
+            raise ValueError("Kayıt kare hızı okunamadı.")
+        self.started = time.monotonic()
+        self.index = -1
+
+    def read(self):
+        remaining = self.started + (self.index + 1) / self.fps - time.monotonic()
+        if remaining > 0:
+            time.sleep(remaining)
+        target = max(self.index + 1, int((time.monotonic() - self.started) * self.fps))
+        ok, frame = False, None
+        while self.index < target:
+            if not self.cap.grab():
+                break
+            self.index += 1
+            if self.index == target:
+                ok, frame = self.cap.retrieve()
+        return ok, frame, self.index / self.fps
+
+
 @router.websocket("/ws/stream/{camera_id}")
-async def stream(websocket: WebSocket, camera_id: int):
+async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard", "indoor"] = "standard"):
     await websocket.accept()
     pipeline = get_pipeline()
     db: Session = SessionLocal()
 
     cap = None
     demo = None
+    indoor = None
+    playback = None
+    indoor_alarm_active = False
     try:
         from ..models import Camera
 
         cam = db.get(Camera, camera_id)
         source = cam.source if cam else "demo"
         zone = (getattr(cam, "zone", "") or "").strip() or None
+
+        if mode == "indoor":
+            if cam is None or source == "demo":
+                await websocket.send_json({"error": "R3D-18 için bir kamera veya video kaynağı seçin."})
+                await websocket.close()
+                return
+            model_path = settings.model_dir / INDOOR_WEIGHTS
+            if not model_path.is_file():
+                await websocket.send_json({"error": "R3D-18 model dosyası bulunamadı."})
+                await websocket.close()
+                return
+            from ..ml.indoor_live import IndoorLiveScorer
+
+            indoor = await asyncio.to_thread(IndoorLiveScorer, model_path)
 
         demo = DemoScene() if source == "demo" else None
         # Açılış (webcam'de yeniden denemeli) olay döngüsünü kilitlemesin
@@ -92,13 +138,28 @@ async def stream(websocket: WebSocket, camera_id: int):
             await websocket.close()
             return
 
+        if indoor is not None and Path(source).is_file():
+            playback = TimedFilePlayback(cap)
+
         frame_interval = 1.0 / max(settings.target_fps, 1)
         snapshot_cooldown = 0.0  # aynı olayı saniyede bir kez kaydet
 
         while True:
             tick = time.time()
 
-            if demo is not None:
+            if indoor is not None:
+                if playback is not None:
+                    ok, frame, timestamp = await asyncio.to_thread(playback.read)
+                else:
+                    ok, frame = await asyncio.to_thread(cap.read)
+                    timestamp = time.monotonic()
+                if not ok:
+                    if playback is None:
+                        await websocket.send_json({"error": "Kamera akışından kare alınamadı."})
+                    await websocket.close()
+                    return
+                result = await asyncio.to_thread(indoor.update, frame, timestamp)
+            elif demo is not None:
                 # Demo sahnesi sentetik olduğundan gerçek (görüntü-tabanlı)
                 # şiddet modeli yerine kişi-bazlı sezgisel sınıflandırıcı çalışır.
                 frame, persons = demo.next()
@@ -134,11 +195,26 @@ async def stream(websocket: WebSocket, camera_id: int):
                         scene_score=scene, stream_id=str(camera_id),
                     )
 
-            annotated = pipeline.annotate(frame, result, stream_id=str(camera_id))
+            annotated = pipeline.annotate(
+                frame,
+                result,
+                stream_id=str(camera_id) if indoor is None else None,
+                scene_only=indoor is not None,
+            )
 
             # Saldırgan/şüpheli ise kalıcı kayıt + uyarı
             alert_payload = None
-            if result.persons and any(p.label != "normal" for p in result.persons):
+            alert = None
+            if indoor is not None:
+                if result.has_attacker and not indoor_alarm_active:
+                    snap_path = None
+                    if settings.save_snapshots:
+                        fname = f"{uuid.uuid4().hex}.jpg"
+                        _save_snapshot(settings.snapshot_dir / fname, annotated)
+                        snap_path = f"/snapshots/{fname}"
+                    alert = crud.record_scene_alarm(db, result.scene_threat, camera_id, snap_path)
+                indoor_alarm_active = result.has_attacker
+            elif result.persons and any(p.label != "normal" for p in result.persons):
                 snap_path = None
                 if (
                     settings.save_snapshots
@@ -154,19 +230,21 @@ async def stream(websocket: WebSocket, camera_id: int):
                 alert = crud.record_frame_result(
                     db, result, camera_id=camera_id, snapshot_path=snap_path
                 )
-                if alert is not None:
-                    alert_payload = {
-                        "id": alert.id,
-                        "severity": alert.severity,
-                        "message": alert.message,
-                        "created_at": alert.created_at.isoformat(),
-                    }
+            if alert is not None:
+                alert_payload = {
+                    "id": alert.id,
+                    "severity": alert.severity,
+                    "message": alert.message,
+                    "created_at": alert.created_at.isoformat(),
+                }
 
             await websocket.send_json(
                 {
                     "image": _encode_jpeg(annotated),
                     "result": result.to_dict(),
                     "alert": alert_payload,
+                    "mode": mode,
+                    "threshold": indoor.threshold if indoor is not None else settings.threat_threshold,
                 }
             )
 
@@ -183,7 +261,8 @@ async def stream(websocket: WebSocket, camera_id: int):
     finally:
         if cap is not None:
             cap.release()
-        pipeline.reset_stream(str(camera_id))
+        if mode == "standard":
+            pipeline.reset_stream(str(camera_id))
         db.close()
 
 
@@ -203,7 +282,7 @@ async def analyze_video(
 
     dest = settings.upload_dir / f"{uuid.uuid4().hex}_{Path(file.filename).name}"
     if mode == "indoor":
-        model_path = settings.model_dir / "ubi_r3d18.pt"
+        model_path = settings.model_dir / INDOOR_WEIGHTS
         if not model_path.is_file():
             raise HTTPException(503, "Kapalı alan modeli yüklü değil.")
         try:

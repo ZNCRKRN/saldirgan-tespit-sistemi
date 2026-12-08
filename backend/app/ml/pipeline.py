@@ -369,8 +369,10 @@ class DetectionPipeline:
             result.model_name = self.clip.name if self.clip else ""
         return result
 
-    def annotate(self, frame: np.ndarray, result: FrameResult,
-                 stream_id: str | None = None) -> np.ndarray:
+    def annotate(
+        self, frame: np.ndarray, result: FrameResult, stream_id: str | None = None,
+        *, scene_only: bool = False,
+    ) -> np.ndarray:
         """Tespit sonuçlarını kare üzerine çiz (kutu + iskelet + etiket).
 
         `stream_id` verilir ve `settings.show_foreground` açıksa, form 2.3'teki
@@ -396,6 +398,10 @@ class DetectionPipeline:
             score = max(0.0, min(1.0, result.scene_threat))
             if result.warming:
                 text, color = "MODEL ISINIYOR...", (160, 160, 160)
+            elif scene_only:
+                lbl = "attacker" if result.has_attacker else "normal"
+                label = "ALARM" if result.has_attacker else "ALARM YOK"
+                text, color = f"R3D-18: {label} %{score * 100:.0f}", _COLORS[lbl]
             else:
                 lbl = self._scene_label(score)
                 names = {"normal": "NORMAL", "suspicious": "SUPHELI",

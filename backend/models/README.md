@@ -1,10 +1,12 @@
 # Eğitilmiş Modelinizi Buraya Koyun
 
-## Kayıtlı kapalı alan videosu için R3D-18
+## Kapalı alan kamerası için R3D-18
 
 Video Analizi ekranında **Kapalı alan · Sabit kamera (R3D-18)** seçildiğinde uygulama `backend/models/ubi_r3d18.pt` dosyasını kullanır. İlk eğitim sürümü için bu dosya Kaggle çıktısındaki `ilk_model/best.pt` dosyasının yeniden adlandırılmış kopyasıdır. SHA-256 değeri `45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f`. Ağırlıklar Git dışında saklanır. [Kaydedilen eğitim sürümü](https://www.kaggle.com/code/talhazincirkran/kapali-alan-siddet-algilama-ilk-egitim/output?scriptVersionId=373946030)
 
-Bu seçenek videoyu 1,6 saniyelik pencerelerde tarar. Her pencereden 16 kare örnekler. 0,8 saniyelik taramaya doğrulama deneyindeki başlangıç ve bitiş pencereleri de dahildir. Skor kayıtlı eşiğe ulaştığında uygulama kesişen veya bitişik alarm pencerelerini birleştirir. Listelenen zaman aralığına tıklayınca oynatıcı ilgili saniyeye gider. Aralıklar inceleme için işaretlenen görüntüleri gösterir. Canlı kamera ve standart analiz kendi modellerini kullanır.
+Bu seçenek videoyu 1,6 saniyelik pencerelerde tarar. Her pencereden 16 kare örnekler. 0,8 saniyelik taramaya doğrulama deneyindeki başlangıç ve bitiş pencereleri de dahildir. Skor kayıtlı eşiğe ulaştığında uygulama kesişen veya bitişik alarm pencerelerini birleştirir. Listelenen zaman aralığına tıklayınca oynatıcı ilgili saniyeye gider. Aralıklar inceleme için işaretlenen görüntüleri gösterir.
+
+Kamera kaynağı seçildikten sonra Canlı İzleme ekranında **Kapalı alan · R3D-18** modu da kullanılabilir. Canlı mod 1,6 saniyelik zaman damgalı kare pencerelerini yaklaşık 0,8 saniyede bir değerlendirir. Uyarı sahne düzeyindedir ve skor alarm eşiğinin üstünde kaldığı sürece aynı akışta yeniden kaydedilmez.
 
 Sistem başlangıçta bu klasörde aşağıdaki dosyaları arar ve bulduğunda
 otomatik olarak gerçek modeli kullanır. Hiçbiri yoksa sezgisel (heuristic)
