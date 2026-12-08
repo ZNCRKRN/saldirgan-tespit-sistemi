@@ -1,0 +1,42 @@
+{
+  "taranan": 2553,
+  "yetersiz_ornek": [],
+  "yontem": "7 örnek kare; aynı yönde en az üç sıralı yakın pHash; UBI bu taramanın dışında.",
+  "ciftler": [
+    {
+      "a": "RLVS/NonViolence/NV_103.mp4",
+      "b": "RLVS/NonViolence/NV_188.mp4",
+      "durum": "gorsel_inceleme_adayi"
+    },
+    {
+      "a": "RLVS/NonViolence/NV_262.mp4",
+      "b": "RLVS/NonViolence/NV_263.mp4",
+      "durum": "gorsel_inceleme_adayi"
+    },
+    {
+      "a": "RLVS/NonViolence/NV_289.mp4",
+      "b": "RLVS/NonViolence/NV_290.mp4",
+      "durum": "gorsel_inceleme_adayi"
+    },
+    {
+      "a": "RLVS/NonViolence/NV_374.mp4",
+      "b": "RLVS/NonViolence/NV_375.mp4",
+      "durum": "gorsel_inceleme_adayi"
+    },
+    {
+      "a": "RLVS/NonViolence/NV_374.mp4",
+      "b": "RLVS/NonViolence/NV_377.mp4",
+      "durum": "gorsel_inceleme_adayi"
+    },
+    {
+      "a": "RLVS/NonViolence/NV_725.mp4",
+      "b": "RLVS/NonViolence/NV_728.mp4",
+      "durum": "gorsel_inceleme_adayi"
+    },
+    {
+      "a": "RLVS/NonViolence/NV_754.mp4",
+      "b": "RLVS/NonViolence/NV_755.mp4",
+      "durum": "gorsel_inceleme_adayi"
+    }
+  ]
+}

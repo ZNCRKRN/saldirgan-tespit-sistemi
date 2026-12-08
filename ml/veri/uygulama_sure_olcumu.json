@@ -1,0 +1,122 @@
+{
+  "method": "Local FastAPI TestClient. Upload measures the installed upload endpoint and response without external network or browser. WebSocket replays a file at the application's own rate. This is connect-to-alarm latency, not physical onset-to-alarm latency.",
+  "desktop": "Windows-10-10.0.26300-SP0",
+  "torch": "2.3.1+cu121",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "upload": [
+    {
+      "filename": "F_170_0_0_1_0.mp4",
+      "source_fps": 30.0,
+      "source_frames": 480,
+      "source_duration_s": 16.0,
+      "runs": [
+        {
+          "seconds": 5.073379099998419,
+          "windows": 19,
+          "high": 9,
+          "first_window": {
+            "start_s": 4.8,
+            "end_s": 6.4
+          }
+        },
+        {
+          "seconds": 0.6438271000006353,
+          "windows": 19,
+          "high": 9,
+          "first_window": {
+            "start_s": 4.8,
+            "end_s": 6.4
+          }
+        },
+        {
+          "seconds": 0.7203200000003562,
+          "windows": 19,
+          "high": 9,
+          "first_window": {
+            "start_s": 4.8,
+            "end_s": 6.4
+          }
+        },
+        {
+          "seconds": 0.6950319000025047,
+          "windows": 19,
+          "high": 9,
+          "first_window": {
+            "start_s": 4.8,
+            "end_s": 6.4
+          }
+        }
+      ],
+      "warm_median_s": 0.6950319000025047
+    },
+    {
+      "filename": "N_178_0_0_1_0.mp4",
+      "source_fps": 30.0,
+      "source_frames": 960,
+      "source_duration_s": 32.0,
+      "runs": [
+        {
+          "seconds": 1.2497324000032677,
+          "windows": 49,
+          "high": 0,
+          "first_window": null
+        },
+        {
+          "seconds": 1.3099156000025687,
+          "windows": 49,
+          "high": 0,
+          "first_window": null
+        },
+        {
+          "seconds": 1.2356658999997308,
+          "windows": 49,
+          "high": 0,
+          "first_window": null
+        },
+        {
+          "seconds": 1.2923676000027626,
+          "windows": 49,
+          "high": 0,
+          "first_window": null
+        }
+      ],
+      "warm_median_s": 1.2923676000027626
+    }
+  ],
+  "live": {
+    "filename": "violent-cam1-3.mp4",
+    "source_fps": 30.0,
+    "source_frames": 149,
+    "source_duration_s": 4.966666666666667,
+    "model": "ResNet50+BiLSTM+Attention (PyTorch) [CUDA]",
+    "person_detector": "Keypoint R-CNN (torchvision) [CUDA]",
+    "target_fps": 12,
+    "runs": [
+      {
+        "first_frame_s": 0.7822441999996954,
+        "first_critical": {
+          "source_frame_number": 70,
+          "from_connect_s": 8.037621399998898,
+          "from_first_frame_s": 7.255377499997849
+        }
+      },
+      {
+        "first_frame_s": 0.14806250000037835,
+        "first_critical": {
+          "source_frame_number": 70,
+          "from_connect_s": 7.022489800001495,
+          "from_first_frame_s": 6.874427499999001
+        }
+      },
+      {
+        "first_frame_s": 0.14918279999983497,
+        "first_critical": {
+          "source_frame_number": 70,
+          "from_connect_s": 6.964671499998076,
+          "from_first_frame_s": 6.815488899999764
+        }
+      }
+    ],
+    "median_connect_to_alert_s": 7.022489800001495
+  }
+}

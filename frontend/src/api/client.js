@@ -80,10 +80,12 @@ export const api = {
   report: (hours = 24) => F(`/api/reports?hours=${hours}`).then(j),
 
   // Video analizi
-  analyzeVideo: (file, cameraId) => {
+  analyzeVideo: (file, cameraId, mode = "standard") => {
     const fd = new FormData();
     fd.append("file", file);
-    const url = cameraId ? `/api/analyze?camera_id=${cameraId}` : "/api/analyze";
+    const params = new URLSearchParams({ mode });
+    if (cameraId != null) params.set("camera_id", cameraId);
+    const url = `/api/analyze?${params}`;
     return F(url, { method: "POST", body: fd }).then(j);
   },
 };

@@ -1,0 +1,1443 @@
+{
+  "base_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "decoding": "16 frames per 1.6 s window, threshold 0.82",
+  "training": {
+    "new_videos": 63,
+    "replay": 192,
+    "hard_examples": 12,
+    "hard_also_in_replay": 3,
+    "hard_source": "egitim",
+    "counts": {
+      "normal": 1,
+      "violence": 11
+    }
+  },
+  "validation_protocol": "up to 12 evenly spaced windows on 413 validation and 227 historical videos; dense UBI is a 59-video subset of validation",
+  "methods": {
+    "gradient": {
+      "weights_sha256": "7a7b521c5336b309cd04dbadb90649e98d1b61a92279b174c724980f0cdc9955",
+      "train_hard_correct": 0,
+      "train_cases": [
+        {
+          "id": "AIRTLab/non-violent-cam1-32",
+          "label": 0,
+          "before_score": 0.8631938099861145,
+          "after_score": 0.8573054671287537,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "AIRTLab/violent-cam1-3",
+          "label": 1,
+          "before_score": 0.6940587759017944,
+          "after_score": 0.7139431238174438,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "AIRTLab/violent-cam1-9",
+          "label": 1,
+          "before_score": 0.7591431736946106,
+          "after_score": 0.7844568490982056,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "AIRTLab/violent-cam2-1",
+          "label": 1,
+          "before_score": 0.686165452003479,
+          "after_score": 0.6944647431373596,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_144_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.6596612930297852,
+          "after_score": 0.7433153390884399,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_151_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.4656694233417511,
+          "after_score": 0.5375686883926392,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_166_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.252088725566864,
+          "after_score": 0.33928048610687256,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_186_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.7775252461433411,
+          "after_score": 0.8080958127975464,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_197_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.7321863174438477,
+          "after_score": 0.8117270469665527,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_45_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.7435529232025146,
+          "after_score": 0.7793118953704834,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_78_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.6423161625862122,
+          "after_score": 0.7212813496589661,
+          "before_correct": false,
+          "after_correct": false
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_88_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.4657559394836426,
+          "after_score": 0.5856786966323853,
+          "before_correct": false,
+          "after_correct": false
+        }
+      ],
+      "validation": {
+        "original": {
+          "n": 413,
+          "tp": 173,
+          "fp": 17,
+          "fn": 6,
+          "tn": 217,
+          "accuracy": 0.9443099273607748,
+          "precision": 0.9105263157894737,
+          "recall": 0.9664804469273743,
+          "f1": 0.9376693766937669
+        },
+        "candidate": {
+          "n": 413,
+          "tp": 173,
+          "fp": 17,
+          "fn": 6,
+          "tn": 217,
+          "accuracy": 0.9443099273607748,
+          "precision": 0.9105263157894737,
+          "recall": 0.9664804469273743,
+          "f1": 0.9376693766937669
+        },
+        "changed": [],
+        "sources": {
+          "once": {
+            "AIRTLab": {
+              "n": 28,
+              "tp": 15,
+              "fp": 1,
+              "fn": 1,
+              "tn": 11,
+              "accuracy": 0.9285714285714286,
+              "precision": 0.9375,
+              "recall": 0.9375,
+              "f1": 0.9375
+            },
+            "RLVS": {
+              "n": 253,
+              "tp": 132,
+              "fp": 7,
+              "fn": 2,
+              "tn": 112,
+              "accuracy": 0.9644268774703557,
+              "precision": 0.9496402877697842,
+              "recall": 0.9850746268656716,
+              "f1": 0.967032967032967
+            },
+            "SCFD": {
+              "n": 27,
+              "tp": 10,
+              "fp": 9,
+              "fn": 1,
+              "tn": 7,
+              "accuracy": 0.6296296296296297,
+              "precision": 0.5263157894736842,
+              "recall": 0.9090909090909091,
+              "f1": 0.6666666666666666
+            },
+            "UBI": {
+              "n": 105,
+              "tp": 16,
+              "fp": 0,
+              "fn": 2,
+              "tn": 87,
+              "accuracy": 0.9809523809523809,
+              "precision": 1.0,
+              "recall": 0.8888888888888888,
+              "f1": 0.9411764705882353
+            }
+          },
+          "sonra": {
+            "AIRTLab": {
+              "n": 28,
+              "tp": 15,
+              "fp": 1,
+              "fn": 1,
+              "tn": 11,
+              "accuracy": 0.9285714285714286,
+              "precision": 0.9375,
+              "recall": 0.9375,
+              "f1": 0.9375
+            },
+            "RLVS": {
+              "n": 253,
+              "tp": 132,
+              "fp": 7,
+              "fn": 2,
+              "tn": 112,
+              "accuracy": 0.9644268774703557,
+              "precision": 0.9496402877697842,
+              "recall": 0.9850746268656716,
+              "f1": 0.967032967032967
+            },
+            "SCFD": {
+              "n": 27,
+              "tp": 10,
+              "fp": 9,
+              "fn": 1,
+              "tn": 7,
+              "accuracy": 0.6296296296296297,
+              "precision": 0.5263157894736842,
+              "recall": 0.9090909090909091,
+              "f1": 0.6666666666666666
+            },
+            "UBI": {
+              "n": 105,
+              "tp": 16,
+              "fp": 0,
+              "fn": 2,
+              "tn": 87,
+              "accuracy": 0.9809523809523809,
+              "precision": 1.0,
+              "recall": 0.8888888888888888,
+              "f1": 0.9411764705882353
+            }
+          }
+        }
+      },
+      "historical": {
+        "original": {
+          "n": 227,
+          "tp": 101,
+          "fp": 34,
+          "fn": 24,
+          "tn": 68,
+          "accuracy": 0.7444933920704846,
+          "precision": 0.7481481481481481,
+          "recall": 0.808,
+          "f1": 0.7769230769230769
+        },
+        "candidate": {
+          "n": 227,
+          "tp": 102,
+          "fp": 34,
+          "fn": 23,
+          "tn": 68,
+          "accuracy": 0.748898678414097,
+          "precision": 0.75,
+          "recall": 0.816,
+          "f1": 0.7816091954022989
+        },
+        "changed": [
+          {
+            "id": "AIRTLab/violent-cam2-46",
+            "label": 1,
+            "original": 0.8147247433662415,
+            "candidate": 0.8256664276123047
+          }
+        ],
+        "sources": {
+          "once": {
+            "AIRTLab": {
+              "n": 120,
+              "tp": 53,
+              "fp": 15,
+              "fn": 7,
+              "tn": 45,
+              "accuracy": 0.8166666666666667,
+              "precision": 0.7794117647058824,
+              "recall": 0.8833333333333333,
+              "f1": 0.828125
+            },
+            "SCFD": {
+              "n": 107,
+              "tp": 48,
+              "fp": 19,
+              "fn": 17,
+              "tn": 23,
+              "accuracy": 0.6635514018691588,
+              "precision": 0.7164179104477612,
+              "recall": 0.7384615384615385,
+              "f1": 0.7272727272727273
+            }
+          },
+          "sonra": {
+            "AIRTLab": {
+              "n": 120,
+              "tp": 54,
+              "fp": 15,
+              "fn": 6,
+              "tn": 45,
+              "accuracy": 0.825,
+              "precision": 0.782608695652174,
+              "recall": 0.9,
+              "f1": 0.8372093023255814
+            },
+            "SCFD": {
+              "n": 107,
+              "tp": 48,
+              "fp": 19,
+              "fn": 17,
+              "tn": 23,
+              "accuracy": 0.6635514018691588,
+              "precision": 0.7164179104477612,
+              "recall": 0.7384615384615385,
+              "f1": 0.7272727272727273
+            }
+          }
+        }
+      },
+      "ubi_indoor": {
+        "once": {
+          "video": {
+            "n": 59,
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "tn": 52,
+            "accuracy": 0.9830508474576272,
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1": 0.9230769230769231
+          },
+          "event_hits": 5,
+          "alarm_windows": 191,
+          "interval_hits": 8,
+          "annotated_intervals": 28,
+          "normal_alarm_ranges": 15
+        },
+        "sonra": {
+          "video": {
+            "n": 59,
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "tn": 52,
+            "accuracy": 0.9830508474576272,
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1": 0.9230769230769231
+          },
+          "event_hits": 5,
+          "alarm_windows": 200,
+          "interval_hits": 9,
+          "annotated_intervals": 28,
+          "normal_alarm_ranges": 16
+        }
+      },
+      "ubi_changes": [
+        {
+          "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+          "label": 1,
+          "original": {
+            "alarm_ranges": 1,
+            "interval_hits": 1
+          },
+          "candidate": {
+            "alarm_ranges": 2,
+            "interval_hits": 2
+          }
+        },
+        {
+          "id": "UBI_FIGHTS/normal/N_253_0_0_1_0.mp4",
+          "label": 0,
+          "original": {
+            "alarm_ranges": 15,
+            "interval_hits": 0
+          },
+          "candidate": {
+            "alarm_ranges": 16,
+            "interval_hits": 0
+          }
+        }
+      ]
+    },
+    "ridge": {
+      "weights_sha256": "503240be6cfc9b745f5c7221fbcf3e57d0516e3df5d9b6a43de2f7c04b398430",
+      "train_hard_correct": 12,
+      "train_cases": [
+        {
+          "id": "AIRTLab/non-violent-cam1-32",
+          "label": 0,
+          "before_score": 0.8631938099861145,
+          "after_score": 0.7832408547401428,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "AIRTLab/violent-cam1-3",
+          "label": 1,
+          "before_score": 0.6940587759017944,
+          "after_score": 0.8384398221969604,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "AIRTLab/violent-cam1-9",
+          "label": 1,
+          "before_score": 0.7591431736946106,
+          "after_score": 0.8710749745368958,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "AIRTLab/violent-cam2-1",
+          "label": 1,
+          "before_score": 0.686165452003479,
+          "after_score": 0.8273501396179199,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_144_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.6596612930297852,
+          "after_score": 0.8734444975852966,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_151_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.4656694233417511,
+          "after_score": 0.851408839225769,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_166_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.252088725566864,
+          "after_score": 0.8443009853363037,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_186_0_0_1_0.mp4",
+          "label": 1,
+          "before_score": 0.7775252461433411,
+          "after_score": 0.8680709600448608,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_197_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.7321863174438477,
+          "after_score": 0.8801068067550659,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_45_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.7435529232025146,
+          "after_score": 0.8697364330291748,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_78_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.6423161625862122,
+          "after_score": 0.8750123977661133,
+          "before_correct": false,
+          "after_correct": true
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_88_0_0_0_0.mp4",
+          "label": 1,
+          "before_score": 0.4657559394836426,
+          "after_score": 0.8590807318687439,
+          "before_correct": false,
+          "after_correct": true
+        }
+      ],
+      "validation": {
+        "original": {
+          "n": 413,
+          "tp": 173,
+          "fp": 17,
+          "fn": 6,
+          "tn": 217,
+          "accuracy": 0.9443099273607748,
+          "precision": 0.9105263157894737,
+          "recall": 0.9664804469273743,
+          "f1": 0.9376693766937669
+        },
+        "candidate": {
+          "n": 413,
+          "tp": 174,
+          "fp": 18,
+          "fn": 5,
+          "tn": 216,
+          "accuracy": 0.9443099273607748,
+          "precision": 0.90625,
+          "recall": 0.9720670391061452,
+          "f1": 0.9380053908355795
+        },
+        "changed": [
+          {
+            "id": "SCFD/nofi139",
+            "label": 0,
+            "original": 0.6874170899391174,
+            "candidate": 0.8430283665657043
+          },
+          {
+            "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+            "label": 1,
+            "original": 0.6616648435592651,
+            "candidate": 0.8328116536140442
+          }
+        ],
+        "sources": {
+          "once": {
+            "AIRTLab": {
+              "n": 28,
+              "tp": 15,
+              "fp": 1,
+              "fn": 1,
+              "tn": 11,
+              "accuracy": 0.9285714285714286,
+              "precision": 0.9375,
+              "recall": 0.9375,
+              "f1": 0.9375
+            },
+            "RLVS": {
+              "n": 253,
+              "tp": 132,
+              "fp": 7,
+              "fn": 2,
+              "tn": 112,
+              "accuracy": 0.9644268774703557,
+              "precision": 0.9496402877697842,
+              "recall": 0.9850746268656716,
+              "f1": 0.967032967032967
+            },
+            "SCFD": {
+              "n": 27,
+              "tp": 10,
+              "fp": 9,
+              "fn": 1,
+              "tn": 7,
+              "accuracy": 0.6296296296296297,
+              "precision": 0.5263157894736842,
+              "recall": 0.9090909090909091,
+              "f1": 0.6666666666666666
+            },
+            "UBI": {
+              "n": 105,
+              "tp": 16,
+              "fp": 0,
+              "fn": 2,
+              "tn": 87,
+              "accuracy": 0.9809523809523809,
+              "precision": 1.0,
+              "recall": 0.8888888888888888,
+              "f1": 0.9411764705882353
+            }
+          },
+          "sonra": {
+            "AIRTLab": {
+              "n": 28,
+              "tp": 15,
+              "fp": 1,
+              "fn": 1,
+              "tn": 11,
+              "accuracy": 0.9285714285714286,
+              "precision": 0.9375,
+              "recall": 0.9375,
+              "f1": 0.9375
+            },
+            "RLVS": {
+              "n": 253,
+              "tp": 132,
+              "fp": 7,
+              "fn": 2,
+              "tn": 112,
+              "accuracy": 0.9644268774703557,
+              "precision": 0.9496402877697842,
+              "recall": 0.9850746268656716,
+              "f1": 0.967032967032967
+            },
+            "SCFD": {
+              "n": 27,
+              "tp": 10,
+              "fp": 10,
+              "fn": 1,
+              "tn": 6,
+              "accuracy": 0.5925925925925926,
+              "precision": 0.5,
+              "recall": 0.9090909090909091,
+              "f1": 0.6451612903225806
+            },
+            "UBI": {
+              "n": 105,
+              "tp": 17,
+              "fp": 0,
+              "fn": 1,
+              "tn": 87,
+              "accuracy": 0.9904761904761905,
+              "precision": 1.0,
+              "recall": 0.9444444444444444,
+              "f1": 0.9714285714285714
+            }
+          }
+        }
+      },
+      "historical": {
+        "original": {
+          "n": 227,
+          "tp": 101,
+          "fp": 34,
+          "fn": 24,
+          "tn": 68,
+          "accuracy": 0.7444933920704846,
+          "precision": 0.7481481481481481,
+          "recall": 0.808,
+          "f1": 0.7769230769230769
+        },
+        "candidate": {
+          "n": 227,
+          "tp": 104,
+          "fp": 35,
+          "fn": 21,
+          "tn": 67,
+          "accuracy": 0.7533039647577092,
+          "precision": 0.7482014388489209,
+          "recall": 0.832,
+          "f1": 0.7878787878787878
+        },
+        "changed": [
+          {
+            "id": "AIRTLab/violent-cam1-41",
+            "label": 1,
+            "original": 0.7769063711166382,
+            "candidate": 0.8412302136421204
+          },
+          {
+            "id": "AIRTLab/violent-cam2-46",
+            "label": 1,
+            "original": 0.8147247433662415,
+            "candidate": 0.8716568946838379
+          },
+          {
+            "id": "SCFD/fi095",
+            "label": 1,
+            "original": 0.7980533242225647,
+            "candidate": 0.8323878049850464
+          },
+          {
+            "id": "SCFD/fi122",
+            "label": 1,
+            "original": 0.7310490012168884,
+            "candidate": 0.8371767401695251
+          },
+          {
+            "id": "SCFD/fi131",
+            "label": 1,
+            "original": 0.8319784998893738,
+            "candidate": 0.8038010597229004
+          },
+          {
+            "id": "SCFD/nofi060",
+            "label": 0,
+            "original": 0.7824481725692749,
+            "candidate": 0.8426727056503296
+          }
+        ],
+        "sources": {
+          "once": {
+            "AIRTLab": {
+              "n": 120,
+              "tp": 53,
+              "fp": 15,
+              "fn": 7,
+              "tn": 45,
+              "accuracy": 0.8166666666666667,
+              "precision": 0.7794117647058824,
+              "recall": 0.8833333333333333,
+              "f1": 0.828125
+            },
+            "SCFD": {
+              "n": 107,
+              "tp": 48,
+              "fp": 19,
+              "fn": 17,
+              "tn": 23,
+              "accuracy": 0.6635514018691588,
+              "precision": 0.7164179104477612,
+              "recall": 0.7384615384615385,
+              "f1": 0.7272727272727273
+            }
+          },
+          "sonra": {
+            "AIRTLab": {
+              "n": 120,
+              "tp": 55,
+              "fp": 15,
+              "fn": 5,
+              "tn": 45,
+              "accuracy": 0.8333333333333334,
+              "precision": 0.7857142857142857,
+              "recall": 0.9166666666666666,
+              "f1": 0.8461538461538461
+            },
+            "SCFD": {
+              "n": 107,
+              "tp": 49,
+              "fp": 20,
+              "fn": 16,
+              "tn": 22,
+              "accuracy": 0.6635514018691588,
+              "precision": 0.7101449275362319,
+              "recall": 0.7538461538461538,
+              "f1": 0.7313432835820896
+            }
+          }
+        }
+      },
+      "ubi_indoor": {
+        "once": {
+          "video": {
+            "n": 59,
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "tn": 52,
+            "accuracy": 0.9830508474576272,
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1": 0.9230769230769231
+          },
+          "event_hits": 5,
+          "alarm_windows": 191,
+          "interval_hits": 8,
+          "annotated_intervals": 28,
+          "normal_alarm_ranges": 15
+        },
+        "sonra": {
+          "video": {
+            "n": 59,
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "tn": 52,
+            "accuracy": 0.9830508474576272,
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1": 0.9230769230769231
+          },
+          "event_hits": 5,
+          "alarm_windows": 270,
+          "interval_hits": 11,
+          "annotated_intervals": 28,
+          "normal_alarm_ranges": 19
+        }
+      },
+      "ubi_changes": [
+        {
+          "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+          "label": 1,
+          "original": {
+            "alarm_ranges": 21,
+            "interval_hits": 3
+          },
+          "candidate": {
+            "alarm_ranges": 16,
+            "interval_hits": 5
+          }
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+          "label": 1,
+          "original": {
+            "alarm_ranges": 1,
+            "interval_hits": 1
+          },
+          "candidate": {
+            "alarm_ranges": 4,
+            "interval_hits": 2
+          }
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+          "label": 1,
+          "original": {
+            "alarm_ranges": 5,
+            "interval_hits": 2
+          },
+          "candidate": {
+            "alarm_ranges": 7,
+            "interval_hits": 2
+          }
+        },
+        {
+          "id": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+          "label": 1,
+          "original": {
+            "alarm_ranges": 3,
+            "interval_hits": 1
+          },
+          "candidate": {
+            "alarm_ranges": 2,
+            "interval_hits": 1
+          }
+        },
+        {
+          "id": "UBI_FIGHTS/normal/N_253_0_0_1_0.mp4",
+          "label": 0,
+          "original": {
+            "alarm_ranges": 15,
+            "interval_hits": 0
+          },
+          "candidate": {
+            "alarm_ranges": 19,
+            "interval_hits": 0
+          }
+        }
+      ]
+    }
+  },
+  "external": {
+    "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA1/",
+    "attribution": "EC Funded CAVIAR project / IST 2001 37540",
+    "license": "CC BY-SA (see project page)",
+    "provenance": [
+      {
+        "file": "EnterExitCrossingPaths1cor.mpg",
+        "scene": "EnterExitCrossingPaths1",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/EnterExitCrossingPaths1cor/EnterExitCrossingPaths1cor.mpg",
+        "sha": "f8363a5492e57787647c0e9e525b749a864e3bcbaee48a7353060525428a1367",
+        "bytes": 2257192
+      },
+      {
+        "file": "EnterExitCrossingPaths1front.mpg",
+        "scene": "EnterExitCrossingPaths1",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/EnterExitCrossingPaths1front/EnterExitCrossingPaths1front.mpg",
+        "sha": "4ad6b51f756cf5c05df6017137bdb11a31bc320dd53de75aaa06a9dccf8ea7c9",
+        "bytes": 2260632
+      },
+      {
+        "file": "EnterExitCrossingPaths2cor.mpg",
+        "scene": "EnterExitCrossingPaths2",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/EnterExitCrossingPaths2cor/EnterExitCrossingPaths2cor.mpg",
+        "sha": "38748ca0c32cd602729f36c55830eb9667f7ecdbbc9b627e84099107319ab036",
+        "bytes": 2856243
+      },
+      {
+        "file": "EnterExitCrossingPaths2front.mpg",
+        "scene": "EnterExitCrossingPaths2",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/EnterExitCrossingPaths2front/EnterExitCrossingPaths2front.mpg",
+        "sha": "0040be1d2e36f29b2c2286c0ed9d62d70d997a16f7edd39e12bd35b6804fe311",
+        "bytes": 2844857
+      },
+      {
+        "file": "OneLeaveShop1cor.mpg",
+        "scene": "OneLeaveShop1",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShop1cor/OneLeaveShop1cor.mpg",
+        "sha": "283b4abe464feea871d06dee6fd7b2248dc6f967ce30cd89480d9603c00254a8",
+        "bytes": 1744340
+      },
+      {
+        "file": "OneLeaveShop1front.mpg",
+        "scene": "OneLeaveShop1",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShop1front/OneLeaveShop1front.mpg",
+        "sha": "3815e50633b7cb6a8615164f7201e1525f4a34ec22ee0a86e4b162ec329d2dda",
+        "bytes": 1746373
+      },
+      {
+        "file": "OneLeaveShop2cor.mpg",
+        "scene": "OneLeaveShop2",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShop2cor/OneLeaveShop2cor.mpg",
+        "sha": "00834361773343472f81282fa86a5c4f9965cbab379dabbe3c639f0c7b2e5397",
+        "bytes": 6488841
+      },
+      {
+        "file": "OneLeaveShop2front.mpg",
+        "scene": "OneLeaveShop2",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShop2front/OneLeaveShop2front.mpg",
+        "sha": "701439070a5bc375c32d195c2c57b1159ea21c8da3535c861ad48ab0a12e2035",
+        "bytes": 6485835
+      },
+      {
+        "file": "OneLeaveShopReenter1cor.mpg",
+        "scene": "OneLeaveShopReenter1",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShopReenter1cor/OneLeaveShopReenter1cor.mpg",
+        "sha": "14d55141103159aedfaf9f2be798396536cdc00a4e5113f99063276181edf937",
+        "bytes": 2301827
+      },
+      {
+        "file": "OneLeaveShopReenter1front.mpg",
+        "scene": "OneLeaveShopReenter1",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShopReenter1front/OneLeaveShopReenter1front.mpg",
+        "sha": "8bc287e61b9cb9b614bb4c2e812a2db3f9d85caeb9074fbed5d9447ee916af5d",
+        "bytes": 2301407
+      },
+      {
+        "file": "OneLeaveShopReenter2cor.mpg",
+        "scene": "OneLeaveShopReenter2",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShopReenter2cor/OneLeaveShopReenter2cor.mpg",
+        "sha": "162ea10eec2cf6910b6933663595f06a2bd435999b4d84cc005e5e68c05024bf",
+        "bytes": 3264555
+      },
+      {
+        "file": "OneLeaveShopReenter2front.mpg",
+        "scene": "OneLeaveShopReenter2",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneLeaveShopReenter2front/OneLeaveShopReenter2front.mpg",
+        "sha": "166de9b3df37d5bce8210083ed956bc81d69c7c3149621758bc315cd7ff26071",
+        "bytes": 3275292
+      },
+      {
+        "file": "OneShopOneWait1cor.mpg",
+        "scene": "OneShopOneWait1",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneShopOneWait1cor/OneShopOneWait1cor.mpg",
+        "sha": "ffa3caf85910d40938755c6417c7ee123f746e2a101909132bb690c143099ff0",
+        "bytes": 7966849
+      },
+      {
+        "file": "OneShopOneWait1front.mpg",
+        "scene": "OneShopOneWait1",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneShopOneWait1front/OneShopOneWait1front.mpg",
+        "sha": "834694ba2b44e7d3f746e6ffa99da93cc14b608ce3ae0a4101d9af01fb58c3b1",
+        "bytes": 7970654
+      },
+      {
+        "file": "OneShopOneWait2cor.mpg",
+        "scene": "OneShopOneWait2",
+        "view": "cor",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneShopOneWait2cor/OneShopOneWait2cor.mpg",
+        "sha": "5adeb464ec45aa7b20e742115a42dec3328e99630362103aa2bba562a8f69ef3",
+        "bytes": 8449585
+      },
+      {
+        "file": "OneShopOneWait2front.mpg",
+        "scene": "OneShopOneWait2",
+        "view": "front",
+        "source": "https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA2/OneShopOneWait2front/OneShopOneWait2front.mpg",
+        "sha": "f3857f8d0b39b7677de26def9d7ef4669a3bd99836b3805b6d872907942cbe75",
+        "bytes": 8463276
+      }
+    ],
+    "site": "Lisbon shopping centre",
+    "normal_only": true,
+    "duration_seconds": 485.67999999999995,
+    "summary": {
+      "base": {
+        "n": 16,
+        "false_videos": 0,
+        "clean": 16,
+        "scenes": 8,
+        "false_scenes": 0,
+        "normal_ranges": 0,
+        "by_view": {}
+      },
+      "gradient": {
+        "n": 16,
+        "false_videos": 0,
+        "clean": 16,
+        "scenes": 8,
+        "false_scenes": 0,
+        "normal_ranges": 0,
+        "by_view": {}
+      },
+      "ridge": {
+        "n": 16,
+        "false_videos": 0,
+        "clean": 16,
+        "scenes": 8,
+        "false_scenes": 0,
+        "normal_ranges": 0,
+        "by_view": {}
+      }
+    },
+    "per_video": [
+      {
+        "file": "EnterExitCrossingPaths1cor.mpg",
+        "scene": "EnterExitCrossingPaths1",
+        "view": "cor",
+        "base": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.3659
+        },
+        "gradient": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.3749
+        },
+        "ridge": {
+          "file": "EnterExitCrossingPaths1cor.mpg",
+          "scene": "EnterExitCrossingPaths1",
+          "view": "cor",
+          "peak": 0.2087,
+          "alarm_ranges": 0,
+          "windows": 27,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "EnterExitCrossingPaths1front.mpg",
+        "scene": "EnterExitCrossingPaths1",
+        "view": "front",
+        "base": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0023
+        },
+        "gradient": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0022
+        },
+        "ridge": {
+          "file": "EnterExitCrossingPaths1front.mpg",
+          "scene": "EnterExitCrossingPaths1",
+          "view": "front",
+          "peak": 0.0023,
+          "alarm_ranges": 0,
+          "windows": 27,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "EnterExitCrossingPaths2cor.mpg",
+        "scene": "EnterExitCrossingPaths2",
+        "view": "cor",
+        "base": {
+          "windows": 33,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.1067
+        },
+        "gradient": {
+          "windows": 33,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.1092
+        },
+        "ridge": {
+          "file": "EnterExitCrossingPaths2cor.mpg",
+          "scene": "EnterExitCrossingPaths2",
+          "view": "cor",
+          "peak": 0.0725,
+          "alarm_ranges": 0,
+          "windows": 33,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "EnterExitCrossingPaths2front.mpg",
+        "scene": "EnterExitCrossingPaths2",
+        "view": "front",
+        "base": {
+          "windows": 33,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0047
+        },
+        "gradient": {
+          "windows": 33,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0046
+        },
+        "ridge": {
+          "file": "EnterExitCrossingPaths2front.mpg",
+          "scene": "EnterExitCrossingPaths2",
+          "view": "front",
+          "peak": 0.0045,
+          "alarm_ranges": 0,
+          "windows": 33,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShop1cor.mpg",
+        "scene": "OneLeaveShop1",
+        "view": "cor",
+        "base": {
+          "windows": 20,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0178
+        },
+        "gradient": {
+          "windows": 20,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0186
+        },
+        "ridge": {
+          "file": "OneLeaveShop1cor.mpg",
+          "scene": "OneLeaveShop1",
+          "view": "cor",
+          "peak": 0.0101,
+          "alarm_ranges": 0,
+          "windows": 20,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShop1front.mpg",
+        "scene": "OneLeaveShop1",
+        "view": "front",
+        "base": {
+          "windows": 20,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0005
+        },
+        "gradient": {
+          "windows": 20,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0005
+        },
+        "ridge": {
+          "file": "OneLeaveShop1front.mpg",
+          "scene": "OneLeaveShop1",
+          "view": "front",
+          "peak": 0.0006,
+          "alarm_ranges": 0,
+          "windows": 20,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShop2cor.mpg",
+        "scene": "OneLeaveShop2",
+        "view": "cor",
+        "base": {
+          "windows": 65,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0098
+        },
+        "gradient": {
+          "windows": 65,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0102
+        },
+        "ridge": {
+          "file": "OneLeaveShop2cor.mpg",
+          "scene": "OneLeaveShop2",
+          "view": "cor",
+          "peak": 0.0051,
+          "alarm_ranges": 0,
+          "windows": 65,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShop2front.mpg",
+        "scene": "OneLeaveShop2",
+        "view": "front",
+        "base": {
+          "windows": 65,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0007
+        },
+        "gradient": {
+          "windows": 65,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0007
+        },
+        "ridge": {
+          "file": "OneLeaveShop2front.mpg",
+          "scene": "OneLeaveShop2",
+          "view": "front",
+          "peak": 0.0006,
+          "alarm_ranges": 0,
+          "windows": 65,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShopReenter1cor.mpg",
+        "scene": "OneLeaveShopReenter1",
+        "view": "cor",
+        "base": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.1012
+        },
+        "gradient": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0997
+        },
+        "ridge": {
+          "file": "OneLeaveShopReenter1cor.mpg",
+          "scene": "OneLeaveShopReenter1",
+          "view": "cor",
+          "peak": 0.049,
+          "alarm_ranges": 0,
+          "windows": 27,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShopReenter1front.mpg",
+        "scene": "OneLeaveShopReenter1",
+        "view": "front",
+        "base": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0011
+        },
+        "gradient": {
+          "windows": 27,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0011
+        },
+        "ridge": {
+          "file": "OneLeaveShopReenter1front.mpg",
+          "scene": "OneLeaveShopReenter1",
+          "view": "front",
+          "peak": 0.0012,
+          "alarm_ranges": 0,
+          "windows": 27,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShopReenter2cor.mpg",
+        "scene": "OneLeaveShopReenter2",
+        "view": "cor",
+        "base": {
+          "windows": 37,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.1504
+        },
+        "gradient": {
+          "windows": 37,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.1565
+        },
+        "ridge": {
+          "file": "OneLeaveShopReenter2cor.mpg",
+          "scene": "OneLeaveShopReenter2",
+          "view": "cor",
+          "peak": 0.0728,
+          "alarm_ranges": 0,
+          "windows": 37,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneLeaveShopReenter2front.mpg",
+        "scene": "OneLeaveShopReenter2",
+        "view": "front",
+        "base": {
+          "windows": 37,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0013
+        },
+        "gradient": {
+          "windows": 37,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0012
+        },
+        "ridge": {
+          "file": "OneLeaveShopReenter2front.mpg",
+          "scene": "OneLeaveShopReenter2",
+          "view": "front",
+          "peak": 0.0012,
+          "alarm_ranges": 0,
+          "windows": 37,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneShopOneWait1cor.mpg",
+        "scene": "OneShopOneWait1",
+        "view": "cor",
+        "base": {
+          "windows": 78,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.2982
+        },
+        "gradient": {
+          "windows": 78,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.2952
+        },
+        "ridge": {
+          "file": "OneShopOneWait1cor.mpg",
+          "scene": "OneShopOneWait1",
+          "view": "cor",
+          "peak": 0.1915,
+          "alarm_ranges": 0,
+          "windows": 78,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneShopOneWait1front.mpg",
+        "scene": "OneShopOneWait1",
+        "view": "front",
+        "base": {
+          "windows": 78,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0031
+        },
+        "gradient": {
+          "windows": 78,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0029
+        },
+        "ridge": {
+          "file": "OneShopOneWait1front.mpg",
+          "scene": "OneShopOneWait1",
+          "view": "front",
+          "peak": 0.003,
+          "alarm_ranges": 0,
+          "windows": 78,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneShopOneWait2cor.mpg",
+        "scene": "OneShopOneWait2",
+        "view": "cor",
+        "base": {
+          "windows": 83,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.2393
+        },
+        "gradient": {
+          "windows": 83,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.2451
+        },
+        "ridge": {
+          "file": "OneShopOneWait2cor.mpg",
+          "scene": "OneShopOneWait2",
+          "view": "cor",
+          "peak": 0.1745,
+          "alarm_ranges": 0,
+          "windows": 83,
+          "alarm_windows": 0
+        }
+      },
+      {
+        "file": "OneShopOneWait2front.mpg",
+        "scene": "OneShopOneWait2",
+        "view": "front",
+        "base": {
+          "windows": 83,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0185
+        },
+        "gradient": {
+          "windows": 83,
+          "alarm_windows": 0,
+          "alarm_ranges": 0,
+          "peak": 0.0185
+        },
+        "ridge": {
+          "file": "OneShopOneWait2front.mpg",
+          "scene": "OneShopOneWait2",
+          "view": "front",
+          "peak": 0.0209,
+          "alarm_ranges": 0,
+          "windows": 83,
+          "alarm_windows": 0
+        }
+      }
+    ]
+  },
+  "static_frame": {
+    "original": {
+      "tp": 6,
+      "fp": 1,
+      "normal_ranges": 15,
+      "event_videos": 5,
+      "interval_hits": 8,
+      "alarm_windows": 191
+    },
+    "filtered": {
+      "tp": 6,
+      "fp": 1,
+      "normal_ranges": 15,
+      "event_videos": 5,
+      "interval_hits": 7,
+      "alarm_windows": 176
+    }
+  },
+  "decision": {
+    "application_weights": "base",
+    "threshold": 0.82,
+    "reason": "Both candidates increased covered UBI intervals and false alarm ranges on normal footage. Neither improved event coverage without increasing false alarms.",
+    "methods": {
+      "gradient": "A: gradient update to the final classifier",
+      "ridge": "B: regularized linear correction to the final classifier"
+    }
+  }
+}
