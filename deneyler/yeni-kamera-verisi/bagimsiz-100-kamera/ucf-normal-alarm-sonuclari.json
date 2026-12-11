@@ -1,0 +1,2841 @@
+{
+  "status": "source_clock_normal_subset",
+  "method": "Fixed 12 FPS paired causal application replay. Up to 24 middle seconds of publisher-labelled normal records. Results are provisional until visual alarm and camera reviews.",
+  "deployment_commit": "6e5a540b149ec2d91d44e9d13b0550623a17725a",
+  "weights": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "source_manifest": "ucf-kaynak-denetimi.json",
+  "source_clock_fps": 12,
+  "source_records_screened": 70,
+  "summary": {
+    "standard": {
+      "clips": 70,
+      "camera_seconds": 1556.0,
+      "clips_with_alarm": 36,
+      "alarm_onsets": 106,
+      "alarm_onsets_per_sample_hour": 245.24421593830334
+    },
+    "indoor": {
+      "clips": 70,
+      "camera_seconds": 1556.0,
+      "clips_with_alarm": 22,
+      "alarm_onsets": 41,
+      "alarm_onsets_per_sample_hour": 94.8586118251928
+    }
+  },
+  "rows": [
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_929_x264.mp4",
+      "path": "Normal_Videos_929_x264.mp4",
+      "sha256": "3d84c6c3cc0557dad5443d4fc185c59168a449a6f45858eec89eb336c3fd4777",
+      "fps": 30.0,
+      "frames": [
+        102,
+        822
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          12.416666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            12.416666666666666,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_901_x264.mp4",
+      "path": "Normal_Videos_901_x264.mp4",
+      "sha256": "72b3d12bcb9663d0ff9668549b03b3885939e7d502bcc351ed1d2d89364ee61c",
+      "fps": 30.0,
+      "frames": [
+        225,
+        945
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            16.083333333333332
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_912_x264.mp4",
+      "path": "Normal_Videos_912_x264.mp4",
+      "sha256": "20dfc08ffb127c44fa0027abe1a480aa796b7582479bdf4e70790f88dc35122a",
+      "fps": 30.0,
+      "frames": [
+        13,
+        733
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          3.25,
+          5.666666666666667,
+          8.0,
+          18.416666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ],
+          [
+            5.666666666666667,
+            7.25
+          ],
+          [
+            8.0,
+            9.666666666666666
+          ],
+          [
+            18.416666666666668,
+            21.666666666666668
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_168_x264.mp4",
+      "path": "Normal_Videos_168_x264.mp4",
+      "sha256": "62627d6438e243ca96d8587c67078e86ccf2506eaf4b366b550c89e40680a801",
+      "fps": 30.0,
+      "frames": [
+        510,
+        1230
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          8.666666666666666,
+          14.166666666666666,
+          14.666666666666666,
+          15.666666666666666,
+          17.0,
+          18.0,
+          18.5,
+          19.666666666666668,
+          20.666666666666668,
+          22.166666666666668,
+          23.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            8.333333333333334
+          ],
+          [
+            8.666666666666666,
+            9.0
+          ],
+          [
+            14.166666666666666,
+            14.333333333333334
+          ],
+          [
+            14.666666666666666,
+            14.833333333333334
+          ],
+          [
+            15.666666666666666,
+            15.833333333333334
+          ],
+          [
+            17.0,
+            17.166666666666668
+          ],
+          [
+            18.0,
+            18.166666666666668
+          ],
+          [
+            18.5,
+            18.666666666666668
+          ],
+          [
+            19.666666666666668,
+            19.833333333333332
+          ],
+          [
+            20.666666666666668,
+            21.0
+          ],
+          [
+            22.166666666666668,
+            22.5
+          ],
+          [
+            23.0,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_702_x264.mp4",
+      "path": "Normal_Videos_702_x264.mp4",
+      "sha256": "f334bc6e973def30deafcbca3a493afc3709c4ef2806ec0e9fb4323e3e36d561",
+      "fps": 30.0,
+      "frames": [
+        901,
+        1621
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_867_x264.mp4",
+      "path": "Normal_Videos_867_x264.mp4",
+      "sha256": "94565dfe8fabdcda03e260455f2f85c6d46d91e46362059ecd0ba501bc27bc8b",
+      "fps": 30.0,
+      "frames": [
+        0,
+        624
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          9.333333333333334,
+          9.666666666666666,
+          11.5,
+          13.5,
+          14.166666666666666,
+          19.166666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.8,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            9.166666666666666
+          ],
+          [
+            9.333333333333334,
+            9.5
+          ],
+          [
+            9.666666666666666,
+            10.333333333333334
+          ],
+          [
+            11.5,
+            13.333333333333334
+          ],
+          [
+            13.5,
+            14.0
+          ],
+          [
+            14.166666666666666,
+            19.0
+          ],
+          [
+            19.166666666666668,
+            20.75
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          8.0,
+          16.833333333333332,
+          18.416666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.8,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            4.0
+          ],
+          [
+            8.0,
+            16.083333333333332
+          ],
+          [
+            16.833333333333332,
+            17.666666666666668
+          ],
+          [
+            18.416666666666668,
+            20.8
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_704_x264.mp4",
+      "path": "Normal_Videos_704_x264.mp4",
+      "sha256": "38198d5854e7a60119721250ede87d3ef5ee47ac20ec3325494602c4b201022f",
+      "fps": 30.0,
+      "frames": [
+        487,
+        1207
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_780_x264.mp4",
+      "path": "Normal_Videos_780_x264.mp4",
+      "sha256": "7845de9759dcad9979f6fdb1a9d25ef2411a172419322f257bc89091c82488f5",
+      "fps": 30.0,
+      "frames": [
+        650,
+        1370
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_203_x264.mp4",
+      "path": "Normal_Videos_203_x264.mp4",
+      "sha256": "8e160f39416f3d8d7c111a5b95df2070def4244d4d15d29670ae12d513d93ada",
+      "fps": 30.0,
+      "frames": [
+        925,
+        1645
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          10.833333333333334,
+          12.0,
+          12.5,
+          12.833333333333334,
+          15.333333333333334,
+          18.0,
+          18.666666666666668,
+          19.0,
+          19.333333333333332,
+          20.666666666666668,
+          21.666666666666668,
+          23.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            10.166666666666666
+          ],
+          [
+            10.833333333333334,
+            11.5
+          ],
+          [
+            12.0,
+            12.166666666666666
+          ],
+          [
+            12.5,
+            12.666666666666666
+          ],
+          [
+            12.833333333333334,
+            13.0
+          ],
+          [
+            15.333333333333334,
+            16.666666666666668
+          ],
+          [
+            18.0,
+            18.166666666666668
+          ],
+          [
+            18.666666666666668,
+            18.833333333333332
+          ],
+          [
+            19.0,
+            19.166666666666668
+          ],
+          [
+            19.333333333333332,
+            20.5
+          ],
+          [
+            20.666666666666668,
+            21.5
+          ],
+          [
+            21.666666666666668,
+            22.166666666666668
+          ],
+          [
+            23.666666666666668,
+            23.833333333333332
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_129_x264.mp4",
+      "path": "Normal_Videos_129_x264.mp4",
+      "sha256": "d0700dd8b538ca372154a9b1d7701930c6301aa9f223be77da998188c06c5b81",
+      "fps": 30.0,
+      "frames": [
+        0,
+        467
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 15.566666666666666,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            7.416666666666667
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          4.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 15.566666666666666,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            3.25
+          ],
+          [
+            4.0,
+            15.566666666666666
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_894_x264.mp4",
+      "path": "Normal_Videos_894_x264.mp4",
+      "sha256": "3a2c91e7a775f25e4e408c9dc9a418b21dff79ea0213f224559895912531380b",
+      "fps": 30.0,
+      "frames": [
+        927,
+        1647
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_725_x264.mp4",
+      "path": "Normal_Videos_725_x264.mp4",
+      "sha256": "8c74f4505632042121e2a496cef900832e67d3c34f0eaacb12f9a74eb592b36b",
+      "fps": 30.0,
+      "frames": [
+        100,
+        820
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          5.666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.666666666666667,
+            7.25
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_931_x264.mp4",
+      "path": "Normal_Videos_931_x264.mp4",
+      "sha256": "2b13963b49fe8ea01e1f7eb713c3736ce96bb8278a209831a2553ee66c26b6ae",
+      "fps": 30.0,
+      "frames": [
+        522,
+        1242
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_452_x264.mp4",
+      "path": "Normal_Videos_452_x264.mp4",
+      "sha256": "0442f8e12b30bb59a8b87701f68cebef802635eaf17f10471dce855e39ae40c3",
+      "fps": 30.0,
+      "frames": [
+        0,
+        443
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 14.766666666666667,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            14.766666666666667
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          4.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 14.766666666666667,
+        "alarm_intervals_s": [
+          [
+            4.0,
+            4.833333333333333
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_289_x264.mp4",
+      "path": "Normal_Videos_289_x264.mp4",
+      "sha256": "ad129739026eb47202dbb2c0a6c65764bce753cff9cef960cdeda02d462a86fe",
+      "fps": 30.0,
+      "frames": [
+        71,
+        791
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_890_x264.mp4",
+      "path": "Normal_Videos_890_x264.mp4",
+      "sha256": "edcf54ba8ee29bfefa3afe2cb9e863f3c186a405dc51ef447ba6e3a4da115fb2",
+      "fps": 30.0,
+      "frames": [
+        1429,
+        2149
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          8.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            8.25,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_010_x264.mp4",
+      "path": "Normal_Videos_010_x264.mp4",
+      "sha256": "8e349dd5da09de38f09966f485c1c92c7e8de6bf4a23dedf0ce244c1c506b03e",
+      "fps": 30.0,
+      "frames": [
+        166,
+        886
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_878_x264.mp4",
+      "path": "Normal_Videos_878_x264.mp4",
+      "sha256": "703e418184a656dfa10ca668aaa6582b3988913d77cb721d4f132b39c78e9f7b",
+      "fps": 30.0,
+      "frames": [
+        0,
+        265
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 8.833333333333334,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 8.833333333333334,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            8.833333333333334
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_042_x264.mp4",
+      "path": "Normal_Videos_042_x264.mp4",
+      "sha256": "604e4769a6e0208088407ee294220f6fcc75d74fedbebdfcabee514e7cc5b36c",
+      "fps": 30.0,
+      "frames": [
+        1217,
+        1937
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_603_x264.mp4",
+      "path": "Normal_Videos_603_x264.mp4",
+      "sha256": "d04890007014b11f27dd6a8f5c39300d65a94bc05c5a5822dca9c065fb36d2c5",
+      "fps": 30.0,
+      "frames": [
+        1278,
+        1998
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            7.333333333333333
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_905_x264.mp4",
+      "path": "Normal_Videos_905_x264.mp4",
+      "sha256": "2689ee443dad9e8040c0306a9f63523e204857e74ef82e6e479aec9cacc6e329",
+      "fps": 30.0,
+      "frames": [
+        238,
+        958
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_891_x264.mp4",
+      "path": "Normal_Videos_891_x264.mp4",
+      "sha256": "386ffd849c01a0604427a63b4e1d21227a6e86722c06d5cd063b02de08e4b020",
+      "fps": 30.0,
+      "frames": [
+        540,
+        1260
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_196_x264.mp4",
+      "path": "Normal_Videos_196_x264.mp4",
+      "sha256": "4f9cafdbdaff4a935af19d55ea66f971afcf85050f56c99658227d976c4c14e4",
+      "fps": 30.0,
+      "frames": [
+        642,
+        1362
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          16.083333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            16.083333333333332,
+            18.416666666666668
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_933_x264.mp4",
+      "path": "Normal_Videos_933_x264.mp4",
+      "sha256": "9e6d124b36a65b840ff6f57884a3edf1aec0d8249f9b35cf226a77e1fbb4bb28",
+      "fps": 30.0,
+      "frames": [
+        525,
+        1245
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_875_x264.mp4",
+      "path": "Normal_Videos_875_x264.mp4",
+      "sha256": "d1a94d2c01bd3a830950e1a8b976ef792959d75228870f82a9b0c4f6e4460c2e",
+      "fps": 30.0,
+      "frames": [
+        922,
+        1642
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          7.833333333333333
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            7.833333333333333,
+            8.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_189_x264.mp4",
+      "path": "Normal_Videos_189_x264.mp4",
+      "sha256": "701602444956ab3ad4026f234b66865c9dbd54296e2d024328f81215636637a8",
+      "fps": 30.0,
+      "frames": [
+        8,
+        728
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          10.833333333333334,
+          14.333333333333334,
+          15.166666666666666,
+          21.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            10.833333333333334,
+            11.0
+          ],
+          [
+            14.333333333333334,
+            14.5
+          ],
+          [
+            15.166666666666666,
+            15.333333333333334
+          ],
+          [
+            21.0,
+            21.166666666666668
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_831_x264.mp4",
+      "path": "Normal_Videos_831_x264.mp4",
+      "sha256": "85cc3f4149e7185e7d18d5028d7fb13f23ffa80f8663faf0f3268926c0767809",
+      "fps": 30.0,
+      "frames": [
+        0,
+        448
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 14.933333333333334,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          10.416666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 14.933333333333334,
+        "alarm_intervals_s": [
+          [
+            10.416666666666666,
+            12.083333333333334
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_597_x264.mp4",
+      "path": "Normal_Videos_597_x264.mp4",
+      "sha256": "29f926b752ed9bdf2108def4542aabd43d18587fa600bb100ac0cea794f40e0a",
+      "fps": 30.0,
+      "frames": [
+        754,
+        1474
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_006_x264.mp4",
+      "path": "Normal_Videos_006_x264.mp4",
+      "sha256": "48cf416b3907268a40d633600b4b14a6c841e128282b221f9a9b2e286dec8100",
+      "fps": 30.0,
+      "frames": [
+        0,
+        450
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          9.333333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 15.0,
+        "alarm_intervals_s": [
+          [
+            9.333333333333334,
+            9.5
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 15.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_897_x264.mp4",
+      "path": "Normal_Videos_897_x264.mp4",
+      "sha256": "3d38fd008e8268f9b907271b1807b6fafdabe21c4dea0648843a4b8fd04d418f",
+      "fps": 30.0,
+      "frames": [
+        77,
+        797
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_911_x264.mp4",
+      "path": "Normal_Videos_911_x264.mp4",
+      "sha256": "a4b43e7339389e91b7fa5d9908e4e6a26d1cfaaec6d10b4aea1a8733c58df1de",
+      "fps": 30.0,
+      "frames": [
+        28,
+        748
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            6.416666666666667
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_914_x264.mp4",
+      "path": "Normal_Videos_914_x264.mp4",
+      "sha256": "e7a4881043c8e9deefe11c65ed8663a281c8366a5baa91f091d67b98eb638018",
+      "fps": 30.0,
+      "frames": [
+        80,
+        800
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_926_x264.mp4",
+      "path": "Normal_Videos_926_x264.mp4",
+      "sha256": "5bad252ee45941c563ded0e0686f3822fd7e35824704d5c9dc96eeb097dbd49e",
+      "fps": 30.0,
+      "frames": [
+        538,
+        1258
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_898_x264.mp4",
+      "path": "Normal_Videos_898_x264.mp4",
+      "sha256": "e4956ec98b8be6bfb1d8f4ff74213bdd07abf1e4e3b18f828f3b9c945ad9b3fd",
+      "fps": 30.0,
+      "frames": [
+        142,
+        862
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_360_x264.mp4",
+      "path": "Normal_Videos_360_x264.mp4",
+      "sha256": "526997e3ce3a58a2d75db0954ca62063fe7ff13b7c3cee49273f372714671c72",
+      "fps": 30.0,
+      "frames": [
+        132,
+        852
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_904_x264.mp4",
+      "path": "Normal_Videos_904_x264.mp4",
+      "sha256": "de3381183c2ecf643b40bc16354d747c3a64f10080761047711c0ba863c03abd",
+      "fps": 30.0,
+      "frames": [
+        94,
+        814
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_310_x264.mp4",
+      "path": "Normal_Videos_310_x264.mp4",
+      "sha256": "526171eef4de6e3640ad8b9f06c991d00ec868e82ce83a729e8ea8c38f20b18c",
+      "fps": 30.0,
+      "frames": [
+        899,
+        1619
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          4.0,
+          12.833333333333334,
+          22.416666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            4.0,
+            5.666666666666667
+          ],
+          [
+            12.833333333333334,
+            15.25
+          ],
+          [
+            22.416666666666668,
+            23.25
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_885_x264.mp4",
+      "path": "Normal_Videos_885_x264.mp4",
+      "sha256": "e50f86f15243fde66b353f0c2940db9b228b4105c96e0c152e379f0cd4217d81",
+      "fps": 30.0,
+      "frames": [
+        0,
+        474
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          7.5,
+          8.166666666666666,
+          9.0,
+          15.333333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 15.8,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            7.166666666666667
+          ],
+          [
+            7.5,
+            7.833333333333333
+          ],
+          [
+            8.166666666666666,
+            8.5
+          ],
+          [
+            9.0,
+            15.0
+          ],
+          [
+            15.333333333333334,
+            15.8
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          11.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 15.8,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            9.666666666666666
+          ],
+          [
+            11.25,
+            15.8
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_930_x264.mp4",
+      "path": "Normal_Videos_930_x264.mp4",
+      "sha256": "74cba984c5a89e0a3278aa7d97f1c13e5c8587bed46da6e0ee11ced3475cf689",
+      "fps": 30.0,
+      "frames": [
+        1233,
+        1953
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_866_x264.mp4",
+      "path": "Normal_Videos_866_x264.mp4",
+      "sha256": "a3dee81c0a2dc47f08b173fbad7a82e98971fed7590c8797f9db704972ca33e7",
+      "fps": 30.0,
+      "frames": [
+        239,
+        959
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          11.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            9.166666666666666
+          ],
+          [
+            11.0,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_895_x264.mp4",
+      "path": "Normal_Videos_895_x264.mp4",
+      "sha256": "8325a86dec53082bc1a31c9bc8632381d134a7e89663ca08312c10fb67746b62",
+      "fps": 30.0,
+      "frames": [
+        1155,
+        1875
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_939_x264.mp4",
+      "path": "Normal_Videos_939_x264.mp4",
+      "sha256": "04579a3c0e47272be9c22140c91c53a9283b5707ebc5c5c70e658a31a259f9d5",
+      "fps": 30.0,
+      "frames": [
+        40,
+        760
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_883_x264.mp4",
+      "path": "Normal_Videos_883_x264.mp4",
+      "sha256": "20ac022d8b7487cfedbc4b07ec9651eb59e920f929b2c1f1f6775a76e7fec416",
+      "fps": 30.0,
+      "frames": [
+        0,
+        326
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 10.866666666666667,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 10.866666666666667,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_937_x264.mp4",
+      "path": "Normal_Videos_937_x264.mp4",
+      "sha256": "9655db1270be2e0add48e627caeb2cc1767b7ca13c2ef84baf9e7898a9f7e8a9",
+      "fps": 30.0,
+      "frames": [
+        215,
+        935
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_888_x264.mp4",
+      "path": "Normal_Videos_888_x264.mp4",
+      "sha256": "08f84a28b489ad23dae887ede0a666c594d584885606a50e07301366c217baa3",
+      "fps": 30.0,
+      "frames": [
+        0,
+        574
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 19.133333333333333,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            19.133333333333333
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          17.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 19.133333333333333,
+        "alarm_intervals_s": [
+          [
+            17.666666666666668,
+            18.416666666666668
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_641_x264.mp4",
+      "path": "Normal_Videos_641_x264.mp4",
+      "sha256": "b9581d4fe5d9ed70a8b91dde49a87f70facd3747d1c14a7abd255e66dcae8b54",
+      "fps": 30.0,
+      "frames": [
+        1440,
+        2160
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          4.833333333333333,
+          11.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            4.833333333333333,
+            5.666666666666667
+          ],
+          [
+            11.25,
+            12.083333333333334
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_915_x264.mp4",
+      "path": "Normal_Videos_915_x264.mp4",
+      "sha256": "26e1ccbd10e535c3659f16b30d8452e91b2d28d7b23d13041f572cbe747035d9",
+      "fps": 30.0,
+      "frames": [
+        262,
+        982
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          13.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            13.5,
+            13.666666666666666
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_656_x264.mp4",
+      "path": "Normal_Videos_656_x264.mp4",
+      "sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8",
+      "fps": 30.0,
+      "frames": [
+        547,
+        1267
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          15.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            15.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            24.0
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_870_x264.mp4",
+      "path": "Normal_Videos_870_x264.mp4",
+      "sha256": "d394ef76fb4163f45367da39ee316a1d341c6a67f860fbec92e7ebb8b4c7f061",
+      "fps": 30.0,
+      "frames": [
+        0,
+        601
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          10.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.033333333333335,
+        "alarm_intervals_s": [
+          [
+            10.75,
+            12.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.033333333333335,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_019_x264.mp4",
+      "path": "Normal_Videos_019_x264.mp4",
+      "sha256": "aa41ce88fc47b98fef342f56039257d25fe5247376a750c8e5dda7194016fb6b",
+      "fps": 30.0,
+      "frames": [
+        1061,
+        1781
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          10.0,
+          10.333333333333334,
+          10.666666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            9.333333333333334
+          ],
+          [
+            10.0,
+            10.166666666666666
+          ],
+          [
+            10.333333333333334,
+            10.5
+          ],
+          [
+            10.666666666666666,
+            21.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_801_x264.mp4",
+      "path": "Normal_Videos_801_x264.mp4",
+      "sha256": "acfc54b9eb4868ef4fdd743155b9e201fb042f63d3fb0b36ce0043fda0944831",
+      "fps": 30.0,
+      "frames": [
+        1012,
+        1732
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          9.166666666666666,
+          9.5,
+          11.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            8.833333333333334
+          ],
+          [
+            9.166666666666666,
+            9.333333333333334
+          ],
+          [
+            9.5,
+            10.833333333333334
+          ],
+          [
+            11.0,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          3.25,
+          11.25,
+          23.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            10.416666666666666
+          ],
+          [
+            11.25,
+            12.833333333333334
+          ],
+          [
+            23.25,
+            24.0
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_900_x264.mp4",
+      "path": "Normal_Videos_900_x264.mp4",
+      "sha256": "b773a5868ccbc5f4db76508e3a9869578c9c9c8767ee8c18af7141fe9ae5772c",
+      "fps": 30.0,
+      "frames": [
+        367,
+        1087
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          6.333333333333333,
+          6.666666666666667,
+          7.333333333333333,
+          7.833333333333333,
+          8.5,
+          12.166666666666666,
+          13.0,
+          14.333333333333334,
+          17.333333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            6.166666666666667
+          ],
+          [
+            6.333333333333333,
+            6.5
+          ],
+          [
+            6.666666666666667,
+            7.166666666666667
+          ],
+          [
+            7.333333333333333,
+            7.5
+          ],
+          [
+            7.833333333333333,
+            8.166666666666666
+          ],
+          [
+            8.5,
+            9.0
+          ],
+          [
+            12.166666666666666,
+            12.5
+          ],
+          [
+            13.0,
+            14.0
+          ],
+          [
+            14.333333333333334,
+            17.0
+          ],
+          [
+            17.333333333333332,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_018_x264.mp4",
+      "path": "Normal_Videos_018_x264.mp4",
+      "sha256": "ab1dbb6434754dea897acd2b0bb4edca35c89cf2786882ef0f6dffdd1f7de9a1",
+      "fps": 30.0,
+      "frames": [
+        230,
+        950
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          11.166666666666666,
+          11.833333333333334,
+          13.666666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            10.666666666666666
+          ],
+          [
+            11.166666666666666,
+            11.666666666666666
+          ],
+          [
+            11.833333333333334,
+            13.333333333333334
+          ],
+          [
+            13.666666666666666,
+            14.083333333333334
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_100_x264.mp4",
+      "path": "Normal_Videos_100_x264.mp4",
+      "sha256": "b4191e009215168d16309986cb8b3f6d78b9cfb2f9a6016d8ea566584ded4391",
+      "fps": 30.0,
+      "frames": [
+        0,
+        627
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.9,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          15.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.9,
+        "alarm_intervals_s": [
+          [
+            15.25,
+            16.083333333333332
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_745_x264.mp4",
+      "path": "Normal_Videos_745_x264.mp4",
+      "sha256": "a9d0e325e988b2dba2b7eb62a20eb5c0ad217bf93a2f2c040148f15a51174bb5",
+      "fps": 30.0,
+      "frames": [
+        0,
+        305
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 10.166666666666666,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          9.666666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 10.166666666666666,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            8.833333333333334
+          ],
+          [
+            9.666666666666666,
+            10.166666666666666
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_606_x264.mp4",
+      "path": "Normal_Videos_606_x264.mp4",
+      "sha256": "9175645e216cd0ab4fe23578324053566a6ab8718f98a77b4bb87d5c232c1596",
+      "fps": 30.0,
+      "frames": [
+        256,
+        976
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          18.166666666666668,
+          18.5,
+          18.833333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            18.166666666666668,
+            18.333333333333332
+          ],
+          [
+            18.5,
+            18.666666666666668
+          ],
+          [
+            18.833333333333332,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          21.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            21.666666666666668,
+            22.416666666666668
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_056_x264.mp4",
+      "path": "Normal_Videos_056_x264.mp4",
+      "sha256": "b68acc1f0dc7b21d8bb4806596df7c6e01f83081374b621d55b9a567908733a1",
+      "fps": 30.0,
+      "frames": [
+        426,
+        1146
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_778_x264.mp4",
+      "path": "Normal_Videos_778_x264.mp4",
+      "sha256": "231662d5c209dbf88796862af0f542c3f8908844d1388d9aee10b1c610a1c434",
+      "fps": 30.0,
+      "frames": [
+        271,
+        991
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_401_x264.mp4",
+      "path": "Normal_Videos_401_x264.mp4",
+      "sha256": "2b818f9793187ea322e56297fb9dfa7e6c1a0af6d639c6879879ee59cf692cca",
+      "fps": 30.0,
+      "frames": [
+        453,
+        1173
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_003_x264.mp4",
+      "path": "Normal_Videos_003_x264.mp4",
+      "sha256": "a73f4559379f387f5b81cb6724304922e7d223b7254fbd685ff5bff0a5e25177",
+      "fps": 30.0,
+      "frames": [
+        1051,
+        1771
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_033_x264.mp4",
+      "path": "Normal_Videos_033_x264.mp4",
+      "sha256": "5f972277a17564ec31d11e24392887b1e9648ef7ce05b063d347f9b7188dff34",
+      "fps": 30.0,
+      "frames": [
+        480,
+        1200
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          8.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            8.25,
+            19.083333333333332
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          6.416666666666667,
+          10.416666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            6.416666666666667,
+            9.666666666666666
+          ],
+          [
+            10.416666666666666,
+            18.416666666666668
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_621_x264.mp4",
+      "path": "Normal_Videos_621_x264.mp4",
+      "sha256": "20e3834bbf548bd409e253522f2f92a5ed58c3bbd8e4675a73aa3cfce113e0d4",
+      "fps": 30.0,
+      "frames": [
+        2041,
+        2761
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          14.083333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            14.083333333333334,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_902_x264.mp4",
+      "path": "Normal_Videos_902_x264.mp4",
+      "sha256": "ed5c411a86f78f57b1f9237c22e558476acb7e8febd6fcbe473e5b85901b7b68",
+      "fps": 30.0,
+      "frames": [
+        332,
+        1052
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_048_x264.mp4",
+      "path": "Normal_Videos_048_x264.mp4",
+      "sha256": "0a935f6935292455e89863c42a11bc9c0f9476383656ee17dc325aacab65ad7c",
+      "fps": 30.0,
+      "frames": [
+        465,
+        1185
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          7.416666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            7.416666666666667,
+            21.583333333333332
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_251_x264.mp4",
+      "path": "Normal_Videos_251_x264.mp4",
+      "sha256": "362c2d6ef0046e34213a563c7ac7d6d0ba58036e5dd9f69cf53bce94a4d6b8ad",
+      "fps": 30.0,
+      "frames": [
+        0,
+        405
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          6.5,
+          9.0,
+          9.333333333333334,
+          9.666666666666666,
+          10.166666666666666,
+          12.5,
+          13.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 13.5,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            5.833333333333333
+          ],
+          [
+            6.5,
+            6.666666666666667
+          ],
+          [
+            9.0,
+            9.166666666666666
+          ],
+          [
+            9.333333333333334,
+            9.5
+          ],
+          [
+            9.666666666666666,
+            10.0
+          ],
+          [
+            10.166666666666666,
+            11.5
+          ],
+          [
+            12.5,
+            12.666666666666666
+          ],
+          [
+            13.0,
+            13.5
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 13.5,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_828_x264.mp4",
+      "path": "Normal_Videos_828_x264.mp4",
+      "sha256": "c0b79e890556d96415e2fac47b66e4cd58c75d96fe9b3e859224c9d068bab3a5",
+      "fps": 30.0,
+      "frames": [
+        105,
+        825
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_934_x264.mp4",
+      "path": "Normal_Videos_934_x264.mp4",
+      "sha256": "1e59d8998e4b060d139a481c8fc043c4854c97977755e8277bdc6b1798fd4dc9",
+      "fps": 30.0,
+      "frames": [
+        522,
+        1242
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          5.666666666666667,
+          7.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            3.25
+          ],
+          [
+            5.666666666666667,
+            6.416666666666667
+          ],
+          [
+            7.25,
+            21.666666666666668
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_041_x264.mp4",
+      "path": "Normal_Videos_041_x264.mp4",
+      "sha256": "c7f176acb31a5d37497d4579ba4d9e352138606caf3b2e1f7587987d06738abd",
+      "fps": 30.0,
+      "frames": [
+        274,
+        994
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          9.833333333333334,
+          11.166666666666666,
+          19.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            9.5
+          ],
+          [
+            9.833333333333334,
+            11.0
+          ],
+          [
+            11.166666666666666,
+            19.333333333333332
+          ],
+          [
+            19.5,
+            21.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          5.666666666666667,
+          9.666666666666666,
+          12.083333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.666666666666667,
+            6.416666666666667
+          ],
+          [
+            9.666666666666666,
+            10.416666666666666
+          ],
+          [
+            12.083333333333334,
+            12.833333333333334
+          ]
+        ]
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_868_x264.mp4",
+      "path": "Normal_Videos_868_x264.mp4",
+      "sha256": "b20309f628ad25d1cb9c0b8adf6b7aa65ccca9a56335823ddb4aee650f901fac",
+      "fps": 30.0,
+      "frames": [
+        840,
+        1560
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          7.5,
+          13.166666666666666,
+          13.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            5.833333333333333
+          ],
+          [
+            7.5,
+            8.333333333333334
+          ],
+          [
+            13.166666666666666,
+            13.333333333333334
+          ],
+          [
+            13.5,
+            13.666666666666666
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      }
+    },
+    {
+      "root": "new_camera",
+      "id": "Normal_Videos_876_x264.mp4",
+      "path": "Normal_Videos_876_x264.mp4",
+      "sha256": "e6d8739fabc93f0b96ebaab6a5df197be6c67ba4aae672241d15d3f0f89c14dc",
+      "fps": 30.0,
+      "frames": [
+        0,
+        351
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 11.7,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 11.7,
+        "alarm_intervals_s": []
+      }
+    }
+  ]
+}

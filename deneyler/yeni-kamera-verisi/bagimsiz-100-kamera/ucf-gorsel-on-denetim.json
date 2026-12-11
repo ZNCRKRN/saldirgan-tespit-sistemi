@@ -1,0 +1,188 @@
+{
+  "scope": "Model skoru kullanılmadan görsel ön inceleme. Altyazı zamanları aday üretir. Aralık önerileri nihai ölçümden önce sık kare incelemesi ve kaynak ayrımı gerektirir. Dış ortam, iç ortam ölçümlerine karıştırılmaz.",
+  "selected_candidates": 30,
+  "visual_candidates_reviewed": 20,
+  "records": [
+    {
+      "id": "Fighting005_x264.mp4",
+      "view": "indoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Sağdaki hareket tam görünmüyor. Açık fiziksel temas yeri henüz bulunmadı."
+    },
+    {
+      "id": "Fighting011_x264.mp4",
+      "view": "indoor",
+      "visual_status": "benzerlik_incelemesi",
+      "visual_candidate_windows_source_time_s": [
+        [
+          67.4,
+          76.8
+        ]
+      ],
+      "observation": "Duvar dibindeki temas belirgin, ancak eski görüntülere benzerlik sinyali var."
+    },
+    {
+      "id": "Fighting012_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "aralik_onerisi",
+      "visual_candidate_windows_source_time_s": [
+        [
+          5.7,
+          10.0
+        ]
+      ],
+      "observation": "Kapıdan görünen dış alanda karşı karşıya gelme ve düşüş. İlk temas kapı çerçevesine yakın; başlangıç ve bitiş hassaslaştırılmalı."
+    },
+    {
+      "id": "Fighting013_x264.mp4",
+      "view": "indoor_or_covered_entry",
+      "visual_status": "aralik_onerisi",
+      "visual_candidate_windows_source_time_s": [
+        [
+          3.6,
+          14.0
+        ]
+      ],
+      "observation": "Bina geçişinde tekrarlayan fiziksel temas. Sağ kenarda görüş sınırlı."
+    },
+    {
+      "id": "Fighting014_x264.mp4",
+      "view": "indoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Kalabalıkta ayırma hareketleri ve fiziksel temas birbirine karışıyor."
+    },
+    {
+      "id": "Fighting017_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Uzak sokak görüşünde aralığın ilk kısmı belirsiz; daha sonra görülen fiziksel temas ayrıca taranmalı."
+    },
+    {
+      "id": "Fighting020_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "aralik_onerisi",
+      "visual_candidate_windows_source_time_s": [
+        [
+          2.4,
+          11.2
+        ]
+      ],
+      "observation": "Kaldırımda karşılıklı fiziksel temas ve düşüş. Geniş zaman penceresi hareketin yeniden başladığı bölümü de içeriyor."
+    },
+    {
+      "id": "Fighting022_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Gece kalabalıkta asıl temas diğer kişiler tarafından örtülüyor."
+    },
+    {
+      "id": "Fighting025_x264.mp4",
+      "view": "open_courtyard",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Kalabalıkta son kısım yeniden yoğun kare taraması gerektiriyor."
+    },
+    {
+      "id": "Fighting027_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "aralik_onerisi",
+      "visual_candidate_windows_source_time_s": [
+        [
+          73.4,
+          80.2
+        ]
+      ],
+      "observation": "Sokakta yakın mesafede fiziksel arbede. Altyazının daha erken işaretlediği bölümde bu temas belirgin değil."
+    },
+    {
+      "id": "Fighting028_x264.mp4",
+      "view": "indoor",
+      "visual_status": "tekrar_dislandi",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Kasa yanı raf, koridor, görüş açısı, üstteki kamera zaman damgası ve aynı kişilerin hareket düzeni UBI F_163_0_0_1_0 ile örtüşüyor.",
+      "excluded_observed_duplicate_of": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+    },
+    {
+      "id": "Fighting030_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "aralik_onerisi",
+      "visual_candidate_windows_source_time_s": [
+        [
+          38.7,
+          52.0
+        ]
+      ],
+      "observation": "Yerdeki kişinin yeniden ayağa kalkmasının ardından fiziksel temas sürüyor; aynı kişiler kadraja tekrar giriyor."
+    },
+    {
+      "id": "Fighting031_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Kaldırımdaki fiziksel hareketin bir kısmı gölgede ve kadraj kenarında."
+    },
+    {
+      "id": "Fighting034_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Uzak otobüs görüntüsünde ilk altyazı aralığındaki fiziksel temas seçilmiyor."
+    },
+    {
+      "id": "Fighting035_x264.mp4",
+      "view": "vehicle",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Otobüs içi görüşün üst kısmı bulanık; fiziksel temas doğrulanmadı."
+    },
+    {
+      "id": "Fighting036_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "baslangic_kayit_disinda",
+      "visual_candidate_windows_source_time_s": [
+        [
+          0.0,
+          14.6
+        ]
+      ],
+      "observation": "Kayıt açıldığında grup arbedesi sürüyor. İlk alarm gecikmesini ölçmek için başlangıç görünmüyor."
+    },
+    {
+      "id": "Fighting039_x264.mp4",
+      "view": "covered_or_outdoor",
+      "visual_status": "aralik_onerisi",
+      "visual_candidate_windows_source_time_s": [
+        [
+          120.3,
+          124.1
+        ]
+      ],
+      "observation": "Kadrajın üst solunda fiziksel hareket ve yere düşme. Sonraki hareketin sınırı belirsiz."
+    },
+    {
+      "id": "Fighting040_x264.mp4",
+      "view": "outdoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Gece kadrajında araç görüşü örtüyor. Olay türü ve ilk temas ayrıca ayrılmalı."
+    },
+    {
+      "id": "Fighting046_x264.mp4",
+      "view": "indoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Oyuncu salonunda kalabalık ve birden fazla hareket dalgası var. Kesin olay sınırı için yoğun tarama gerekli."
+    },
+    {
+      "id": "Fighting051_x264.mp4",
+      "view": "indoor",
+      "visual_status": "bekliyor",
+      "visual_candidate_windows_source_time_s": [],
+      "observation": "Bilgisayar salonunda birkaç aday hareket var. Kısa yeniden inceleme gerekli."
+    }
+  ]
+}

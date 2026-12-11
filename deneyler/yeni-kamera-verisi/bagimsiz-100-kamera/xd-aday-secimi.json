@@ -1,0 +1,543 @@
+{
+  "official_annotations": "https://roc-ng.github.io/XD-Violence/images/annotations.txt",
+  "video_mirror": "https://huggingface.co/datasets/jherng/xd-violence/resolve/main/data/video/test_videos/",
+  "scope": "Publisher tag B1 only, web video identifiers, one source per YouTube ID, before visual venue and overlap review.",
+  "records": [
+    {
+      "source_id": "v=KUeUxbsBO6s__#1_label_B1-0-0",
+      "source_group": "KUeUxbsBO6s",
+      "publisher_intervals_frames": [
+        [
+          1042,
+          2000
+        ]
+      ],
+      "id": "xd-01.mp4"
+    },
+    {
+      "source_id": "v=tivXK3PGByk__#1_label_B1-0-0",
+      "source_group": "tivXK3PGByk",
+      "publisher_intervals_frames": [
+        [
+          1037,
+          1800
+        ],
+        [
+          2300,
+          2750
+        ]
+      ],
+      "id": "xd-02.mp4"
+    },
+    {
+      "source_id": "v=yrpZJ8Vr3aA__#1_label_B1-0-0",
+      "source_group": "yrpZJ8Vr3aA",
+      "publisher_intervals_frames": [
+        [
+          120,
+          1270
+        ],
+        [
+          2180,
+          2352
+        ]
+      ],
+      "id": "xd-03.mp4"
+    },
+    {
+      "source_id": "v=0yHBkMBE8r4__#1_label_B1-0-0",
+      "source_group": "0yHBkMBE8r4",
+      "publisher_intervals_frames": [
+        [
+          498,
+          720
+        ],
+        [
+          3260,
+          3570
+        ]
+      ],
+      "id": "xd-04.mp4"
+    },
+    {
+      "source_id": "v=ovQ1VTJ_IUI__#1_label_B1-0-0",
+      "source_group": "ovQ1VTJ_IUI",
+      "publisher_intervals_frames": [
+        [
+          140,
+          370
+        ],
+        [
+          660,
+          861
+        ]
+      ],
+      "id": "xd-05.mp4"
+    },
+    {
+      "source_id": "v=96N4XAJ7FKM__#1_label_B1-0-0",
+      "source_group": "96N4XAJ7FKM",
+      "publisher_intervals_frames": [
+        [
+          922,
+          1936
+        ],
+        [
+          2831,
+          3281
+        ]
+      ],
+      "id": "xd-06.mp4"
+    },
+    {
+      "source_id": "v=3e3C-LQWF2s__#1_label_B1-0-0",
+      "source_group": "3e3C-LQWF2s",
+      "publisher_intervals_frames": [
+        [
+          141,
+          1000
+        ],
+        [
+          1503,
+          1665
+        ],
+        [
+          1860,
+          2200
+        ],
+        [
+          3170,
+          3300
+        ],
+        [
+          3882,
+          3960
+        ],
+        [
+          4085,
+          4420
+        ]
+      ],
+      "id": "xd-07.mp4"
+    },
+    {
+      "source_id": "v=rXWOpZ7W2fA__#1_label_B1-0-0",
+      "source_group": "rXWOpZ7W2fA",
+      "publisher_intervals_frames": [
+        [
+          1500,
+          1570
+        ],
+        [
+          1665,
+          1800
+        ],
+        [
+          1957,
+          2137
+        ]
+      ],
+      "id": "xd-08.mp4"
+    },
+    {
+      "source_id": "v=xbPWQKZspfU__#1_label_B1-0-0",
+      "source_group": "xbPWQKZspfU",
+      "publisher_intervals_frames": [
+        [
+          356,
+          1200
+        ],
+        [
+          2709,
+          3544
+        ],
+        [
+          3927,
+          4782
+        ]
+      ],
+      "id": "xd-09.mp4"
+    },
+    {
+      "source_id": "v=wG-2t0M8CPc__#1_label_B1-0-0",
+      "source_group": "wG-2t0M8CPc",
+      "publisher_intervals_frames": [
+        [
+          781,
+          1255
+        ],
+        [
+          1325,
+          1700
+        ]
+      ],
+      "id": "xd-10.mp4"
+    },
+    {
+      "source_id": "v=Qc3pAEeK16A__#1_label_B1-0-0",
+      "source_group": "Qc3pAEeK16A",
+      "publisher_intervals_frames": [
+        [
+          980,
+          1218
+        ]
+      ],
+      "id": "xd-11.mp4"
+    },
+    {
+      "source_id": "v=pMtu7fOHdII__#1_label_B1-0-0",
+      "source_group": "pMtu7fOHdII",
+      "publisher_intervals_frames": [
+        [
+          650,
+          850
+        ]
+      ],
+      "id": "xd-12.mp4"
+    },
+    {
+      "source_id": "v=BQjKQbYgUBA__#1_label_B1-0-0",
+      "source_group": "BQjKQbYgUBA",
+      "publisher_intervals_frames": [
+        [
+          932,
+          1020
+        ],
+        [
+          1234,
+          1297
+        ],
+        [
+          1977,
+          2373
+        ],
+        [
+          3195,
+          3422
+        ]
+      ],
+      "id": "xd-13.mp4"
+    },
+    {
+      "source_id": "v=X6Tbn8_X-Os__#1_label_B1-0-0",
+      "source_group": "X6Tbn8_X-Os",
+      "publisher_intervals_frames": [
+        [
+          200,
+          914
+        ],
+        [
+          1790,
+          3450
+        ]
+      ],
+      "id": "xd-14.mp4"
+    },
+    {
+      "source_id": "v=pL2HjXvWuPc__#1_label_B1-0-0",
+      "source_group": "pL2HjXvWuPc",
+      "publisher_intervals_frames": [
+        [
+          1090,
+          3392
+        ]
+      ],
+      "id": "xd-15.mp4"
+    },
+    {
+      "source_id": "v=PuZy1PQIgrA__#1_label_B1-0-0",
+      "source_group": "PuZy1PQIgrA",
+      "publisher_intervals_frames": [
+        [
+          528,
+          1120
+        ],
+        [
+          2042,
+          2590
+        ]
+      ],
+      "id": "xd-16.mp4"
+    },
+    {
+      "source_id": "v=6nfo9c7a5pE__#1_label_B1-0-0",
+      "source_group": "6nfo9c7a5pE",
+      "publisher_intervals_frames": [
+        [
+          295,
+          700
+        ]
+      ],
+      "id": "xd-17.mp4"
+    },
+    {
+      "source_id": "v=9Ydg5IeZpFI__#1_label_B1-0-0",
+      "source_group": "9Ydg5IeZpFI",
+      "publisher_intervals_frames": [
+        [
+          1131,
+          1710
+        ],
+        [
+          2231,
+          2475
+        ],
+        [
+          2799,
+          3291
+        ],
+        [
+          3830,
+          4489
+        ]
+      ],
+      "id": "xd-18.mp4"
+    },
+    {
+      "source_id": "v=zQbnQBCTSiA__#1_label_B1-0-0",
+      "source_group": "zQbnQBCTSiA",
+      "publisher_intervals_frames": [
+        [
+          663,
+          1530
+        ],
+        [
+          2020,
+          2553
+        ],
+        [
+          3319,
+          3710
+        ],
+        [
+          4157,
+          4478
+        ],
+        [
+          4597,
+          4930
+        ]
+      ],
+      "id": "xd-19.mp4"
+    },
+    {
+      "source_id": "v=osjdmjNJUdg__#1_label_B1-0-0",
+      "source_group": "osjdmjNJUdg",
+      "publisher_intervals_frames": [
+        [
+          191,
+          856
+        ],
+        [
+          1380,
+          1985
+        ]
+      ],
+      "id": "xd-20.mp4"
+    },
+    {
+      "source_id": "v=HUL83wCQATc__#1_label_B1-0-0",
+      "source_group": "HUL83wCQATc",
+      "publisher_intervals_frames": [
+        [
+          145,
+          402
+        ],
+        [
+          1000,
+          1403
+        ]
+      ],
+      "id": "xd-21.mp4"
+    },
+    {
+      "source_id": "v=Z12t5h2mBJc__#1_label_B1-0-0",
+      "source_group": "Z12t5h2mBJc",
+      "publisher_intervals_frames": [
+        [
+          1089,
+          1275
+        ],
+        [
+          1442,
+          1710
+        ],
+        [
+          2535,
+          2950
+        ],
+        [
+          2975,
+          3600
+        ],
+        [
+          3965,
+          4300
+        ],
+        [
+          4488,
+          4664
+        ]
+      ],
+      "id": "xd-22.mp4"
+    },
+    {
+      "source_id": "v=251___mEwZA__#1_label_B1-0-0",
+      "source_group": "251___mEwZA",
+      "publisher_intervals_frames": [
+        [
+          183,
+          1359
+        ],
+        [
+          1453,
+          2487
+        ],
+        [
+          3749,
+          4540
+        ]
+      ],
+      "id": "xd-23.mp4"
+    },
+    {
+      "source_id": "v=afhttnv46Y4__#1_label_B1-0-0",
+      "source_group": "afhttnv46Y4",
+      "publisher_intervals_frames": [
+        [
+          304,
+          860
+        ],
+        [
+          1435,
+          2020
+        ]
+      ],
+      "id": "xd-24.mp4"
+    },
+    {
+      "source_id": "v=sbEHU4GskX4__#1_label_B1-0-0",
+      "source_group": "sbEHU4GskX4",
+      "publisher_intervals_frames": [
+        [
+          608,
+          2030
+        ]
+      ],
+      "id": "xd-25.mp4"
+    },
+    {
+      "source_id": "v=3y2OOc6WTrg__#1_label_B1-0-0",
+      "source_group": "3y2OOc6WTrg",
+      "publisher_intervals_frames": [
+        [
+          400,
+          790
+        ],
+        [
+          1345,
+          1700
+        ],
+        [
+          2684,
+          3273
+        ]
+      ],
+      "id": "xd-26.mp4"
+    },
+    {
+      "source_id": "v=OE9t3XImErk__#1_label_B1-0-0",
+      "source_group": "OE9t3XImErk",
+      "publisher_intervals_frames": [
+        [
+          193,
+          290
+        ]
+      ],
+      "id": "xd-27.mp4"
+    },
+    {
+      "source_id": "v=TsuuRo6PEXM__#1_label_B1-0-0",
+      "source_group": "TsuuRo6PEXM",
+      "publisher_intervals_frames": [
+        [
+          307,
+          1218
+        ],
+        [
+          2306,
+          3200
+        ]
+      ],
+      "id": "xd-28.mp4"
+    },
+    {
+      "source_id": "v=oipd63DGadU__#1_label_B1-0-0",
+      "source_group": "oipd63DGadU",
+      "publisher_intervals_frames": [
+        [
+          990,
+          1040
+        ]
+      ],
+      "id": "xd-29.mp4"
+    },
+    {
+      "source_id": "v=0W8LohxH9nI__#1_label_B1-0-0",
+      "source_group": "0W8LohxH9nI",
+      "publisher_intervals_frames": [
+        [
+          933,
+          1250
+        ]
+      ],
+      "id": "xd-30.mp4"
+    },
+    {
+      "source_id": "v=MqrNCb2N5to__#1_label_B1-0-0",
+      "source_group": "MqrNCb2N5to",
+      "publisher_intervals_frames": [
+        [
+          247,
+          425
+        ],
+        [
+          1495,
+          1666
+        ],
+        [
+          1852,
+          1950
+        ],
+        [
+          2219,
+          2450
+        ]
+      ],
+      "id": "xd-31.mp4"
+    },
+    {
+      "source_id": "v=6KQFxxHmVMc__#1_label_B1-0-0",
+      "source_group": "6KQFxxHmVMc",
+      "publisher_intervals_frames": [
+        [
+          144,
+          590
+        ],
+        [
+          1991,
+          2100
+        ],
+        [
+          2220,
+          2340
+        ],
+        [
+          2479,
+          2640
+        ]
+      ],
+      "id": "xd-32.mp4"
+    }
+  ]
+}

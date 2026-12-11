@@ -1,0 +1,56 @@
+{
+  "method": "Actual WebSocket, 1x replay, event-start-to-first-alarm measured only during each annotated event.",
+  "manifest_sha256": "5dac807bb6f536b0ad75d7b40a730e1ed725e189970c1e150a225b98b5327428",
+  "rows": {
+    "standard": [
+      {
+        "id": "2018-03-13.17-35-00.17-40-00.school.G330.r13.avi",
+        "label": 0,
+        "sha256": "3a65bfa3b31da4441f811c677797f25e366996fe85591f981dd5e69acc21ee57",
+        "mode": "standard",
+        "exposure_s": 60.0,
+        "alarm_onsets_s": [],
+        "event_delays_s": [],
+        "processed_frames": 414,
+        "processed_fps": 6.868189513464335
+      }
+    ],
+    "indoor": [
+      {
+        "id": "2018-03-13.17-35-00.17-40-00.school.G330.r13.avi",
+        "label": 0,
+        "sha256": "3a65bfa3b31da4441f811c677797f25e366996fe85591f981dd5e69acc21ee57",
+        "mode": "indoor",
+        "exposure_s": 60.0,
+        "alarm_onsets_s": [],
+        "event_delays_s": [],
+        "processed_frames": 623,
+        "processed_fps": 10.336044034552026
+      }
+    ]
+  },
+  "model_sha256": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "summary": {
+    "standard": {
+      "normal_seconds": 60.0,
+      "normal_alarms": 0,
+      "normal_alarms_per_hour": 0.0,
+      "events": 0,
+      "detected_during_event": 0,
+      "median_first_alarm_delay_s": null,
+      "p95_first_alarm_delay_s": null
+    },
+    "indoor": {
+      "normal_seconds": 60.0,
+      "normal_alarms": 0,
+      "normal_alarms_per_hour": 0.0,
+      "events": 0,
+      "detected_during_event": 0,
+      "median_first_alarm_delay_s": null,
+      "p95_first_alarm_delay_s": null
+    }
+  }
+}

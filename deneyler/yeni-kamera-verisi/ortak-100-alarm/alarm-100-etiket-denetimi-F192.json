@@ -1,0 +1,408 @@
+{
+  "visual_review": {
+    "F_131_1_2_0_0": "Kesitin yaklaşık 1,2–3,0. saniyelerinde bankın arkasında kol tutma ve itişme görülüyor. Dar dikey kadraj ve araya giren kişiler eylemi kısmen örtüyor. Kavga ile ayırma hareketinin ayrımı için olay etiketine tekrar bakılmalı.",
+    "F_203_1_0_0_0": "Kesitin yaklaşık 3–5. saniyelerinde sağ tarafta fiziksel arbede, 9–11. saniyelerinde açık alana kayan fiziksel temas ve düşme görülüyor.",
+    "F_192_1_0_0_0": "Önceki kesitte kişiler arası fiziksel temas görünmüyor. Kaynak videonun yaklaşık 36,2–43,6. saniyelerinde araç yanında belirgin arbede var. Düzeltilmiş kesitte iki mod da olay sürerken alarm verdi.",
+    "F_30_1_0_0_0": "Etiket kesitin 8. saniyesinde başlıyor. Yakın kamera açısında ilk iki saniye içinde kişiler arası fiziksel temas zaten görülüyor. R3D‑18'in 1,67 sn alarmı bu nedenle yeniden incelenmeli. Bu kaydın düzeltilmiş zamanları henüz puana eklenmedi.",
+    "F_121_1_0_0_0": "Kayıtta fiziksel olay var. İki modun alarmı da yayımlayıcı tarafından işaretlenen 8. saniyelik başlangıçtan önce. Görüntüdeki başlangıç sınırı ayrı inceleme gerektiriyor."
+  },
+  "archived_live_results": {
+    "F_121_1_0_0_0": {
+      "id": "UBI_FIGHTS/fight/F_121_1_0_0_0.mp4",
+      "sha256": "567a4da9871fe715e78bc1f693dd722c54d0895b9fd880ad03049fc0ffa24287",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    "F_30_1_0_0_0": {
+      "id": "UBI_FIGHTS/fight/F_30_1_0_0_0.mp4",
+      "sha256": "8c518580c1ad45469ae398599563544f556fff4e4df3ad7c781f570ba8fd5b5a",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          23.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.833333333333333
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          5.666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    "F_192_1_0_0_0": {
+      "id": "UBI_FIGHTS/fight/F_192_1_0_0_0.mp4",
+      "sha256": "9cb22fec02a2dbf6bf0c7c655890de6bcf8ba786572fe1bb346a3d87e55aaf28",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          14.933333333333334
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 20.933333333333334
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 20.933333333333334
+      }
+    },
+    "F_131_1_2_0_0": {
+      "id": "UBI_FIGHTS/fight/F_131_1_2_0_0.mp4",
+      "sha256": "ae2df0c05c9d15ce7aca72cc85c9dc28b1169a4a457d7c63b86ffa687acc7f70",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          0.0,
+          3.033333333333333
+        ],
+        [
+          8.0,
+          9.8
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 15.8
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.6666666666666667,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 2,
+        "duration_s": 15.8
+      }
+    },
+    "F_203_1_0_0_0": {
+      "id": "UBI_FIGHTS/fight/F_203_1_0_0_0.mp4",
+      "sha256": "b3d7a76447a7f47b49c5ee7c5035ccc193478a9c38b8381607d0d3e29c7709c4",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          2.933333333333333,
+          5.733333333333333
+        ],
+        [
+          8.0,
+          11.333333333333334
+        ],
+        [
+          14.7,
+          15.8
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 3,
+        "duration_s": 17.333333333333332
+      },
+      "indoor": {
+        "onsets": [
+          4.0,
+          5.666666666666667,
+          10.416666666666666
+        ],
+        "event_delays_s": [
+          1.0666666666666669,
+          2.416666666666666,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 3,
+        "duration_s": 17.333333333333332
+      }
+    }
+  },
+  "exact_exported_clip_upload_retest": {
+    "F_131_1_2_0_0-test-kesiti.mp4": {
+      "standard": {
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (3 pencere)",
+        "model": null,
+        "threshold": 0.8,
+        "max_threat_score": 0.955,
+        "attacker_frames": 3,
+        "first_alert_window": null,
+        "intervals": null,
+        "windows": [
+          {
+            "window": 1,
+            "raw_score": 0.944,
+            "score": 0.944,
+            "label": "attacker",
+            "person_count": 11
+          },
+          {
+            "window": 2,
+            "raw_score": 0.955,
+            "score": 0.955,
+            "label": "attacker",
+            "person_count": 9
+          },
+          {
+            "window": 3,
+            "raw_score": 0.954,
+            "score": 0.954,
+            "label": "attacker",
+            "person_count": 10
+          }
+        ]
+      },
+      "indoor": {
+        "verdict": "Şiddet şüphesi tespit edildi",
+        "model": "R3D-18",
+        "threshold": 0.82,
+        "max_threat_score": 0.9982,
+        "attacker_frames": 27,
+        "first_alert_window": {
+          "start_s": 0.0,
+          "end_s": 1.6
+        },
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 15.8,
+            "peak_score": 0.9982
+          }
+        ],
+        "windows": null
+      }
+    },
+    "F_203_1_0_0_0-test-kesiti.mp4": {
+      "standard": {
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (4 pencere)",
+        "model": null,
+        "threshold": 0.8,
+        "max_threat_score": 0.951,
+        "attacker_frames": 4,
+        "first_alert_window": null,
+        "intervals": null,
+        "windows": [
+          {
+            "window": 1,
+            "raw_score": 0.946,
+            "score": 0.946,
+            "label": "attacker",
+            "person_count": 2
+          },
+          {
+            "window": 2,
+            "raw_score": 0.933,
+            "score": 0.933,
+            "label": "attacker",
+            "person_count": 6
+          },
+          {
+            "window": 3,
+            "raw_score": 0.951,
+            "score": 0.951,
+            "label": "attacker",
+            "person_count": 4
+          },
+          {
+            "window": 4,
+            "raw_score": 0.932,
+            "score": 0.932,
+            "label": "attacker",
+            "person_count": 4
+          }
+        ]
+      },
+      "indoor": {
+        "verdict": "Şiddet şüphesi tespit edildi",
+        "model": "R3D-18",
+        "threshold": 0.82,
+        "max_threat_score": 0.9211,
+        "attacker_frames": 10,
+        "first_alert_window": {
+          "start_s": 2.4,
+          "end_s": 4.0
+        },
+        "intervals": [
+          {
+            "start_s": 2.4,
+            "end_s": 10.4,
+            "peak_score": 0.9211
+          }
+        ],
+        "windows": null
+      }
+    }
+  },
+  "f192_corrected_sample": {
+    "id": "UBI_FIGHTS/fight/F_192_1_0_0_0.mp4",
+    "source_sha256": "9cb22fec02a2dbf6bf0c7c655890de6bcf8ba786572fe1bb346a3d87e55aaf28",
+    "source_fps": 30.0,
+    "original_test_frames": [
+      32,
+      660
+    ],
+    "original_event_bounds": [
+      [
+        8.0,
+        14.933333333333334
+      ]
+    ],
+    "original": {
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 20.933333333333334
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 20.933333333333334
+      }
+    },
+    "manually_reviewed_source_frames": [
+      1086,
+      1308
+    ],
+    "corrected_test_frames": [
+      846,
+      1440
+    ],
+    "corrected_event_bounds": [
+      [
+        8.0,
+        15.4
+      ]
+    ],
+    "corrected": {
+      "standard": {
+        "onsets": [
+          6.333333333333333,
+          11.166666666666666,
+          12.666666666666666,
+          13.833333333333334
+        ],
+        "event_delays_s": [
+          3.166666666666666
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 19.8
+      },
+      "indoor": {
+        "onsets": [
+          8.0
+        ],
+        "event_delays_s": [
+          0.0
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 19.8
+      }
+    },
+    "method": "Same 12 FPS source-clock decisions as 100-run. Manual interval selected from visible physical contact before scoring."
+  },
+  "corrected_f192_only_100_run": {
+    "standard": {
+      "timed_positive_clips_before": 15,
+      "timed_positive_clips_after": 16,
+      "positive_clips": 23
+    },
+    "indoor": {
+      "timed_positive_clips_before": 15,
+      "timed_positive_clips_after": 16,
+      "positive_clips": 23
+    }
+  },
+  "scope": "F192 had an incorrect event interval for the visible content. Only its replacement is reflected in the audited score sensitivity. Original 100-run results and UBI CSV labels remain stored separately."
+}

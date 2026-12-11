@@ -1,0 +1,2461 @@
+{
+  "status": "frozen_before_model_replay",
+  "purpose": "Eş koşullarda 30 görünür fiziksel olay ve 70 arşiv-normal sabit kapalı alan klibi. Yaklaşık beş saniyelik RWF parçalarıdır. Olay öncesi bağlam kısıtlı olduğu için gerçek alarm gecikmesi bu gruptan hesaplanmaz.",
+  "selection_method": "Daha önce ölçülmüş 120 kaynak grubu dışarıda. Mevcut tarihsel dijital parmak izi kontrolü, UCF ve önceki 100 kayıtla ek görsel benzerlik taraması, kapalı alan ve olay incelemesi kullanıldı. Son seçim dosya grubu karmasına göre deterministik ve model skoru görülmeden yapıldı.",
+  "limitation": "Kamera donanım kimlikleri ve tüm kamera ilişkileri arşivde yok. Arşiv grup kimlikleri ayrı kaynak kaydını temsil eder. Özellikle sınırları kesilmiş olaylarda işaretli zamanlar görünür çekirdek aralıktır.",
+  "reference_recordings_screened": 200,
+  "frozen_positive": 30,
+  "frozen_normal": 70,
+  "records": [
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1105.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1105.avi",
+      "priority": 0,
+      "id": "P007",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P007"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/JJG0bHPur50_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/JJG0bHPur50",
+      "label": 1,
+      "sha256": "8ce4c03a41a19431d5fe869d8185a268a7d5ced232ccdc39c2ee7d0d1c85dfc0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/JJG0bHPur50_1.avi",
+      "priority": 2,
+      "id": "P034",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P034"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/MzcX84QCuE8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/MzcX84QCuE8",
+      "label": 1,
+      "sha256": "a54dfad6e418b173d7f4664fcb5e2fd293b375539b4822eb7a9d5d8641046c44",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/MzcX84QCuE8_0.avi",
+      "priority": 2,
+      "id": "P110",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.95,
+          4.2
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P110"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/oqCIUYdq_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/oqCIUYdq",
+      "label": 1,
+      "sha256": "0ebc2aa1d54cab33a7b76e6d413f74c0711363d97a9e1c5df62b2ba658b05209",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/oqCIUYdq_0.avi",
+      "priority": 2,
+      "id": "P118",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P118"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/as4zD6d86q0_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/as4zD6d86q0",
+      "label": 1,
+      "sha256": "5cadadef816afc855e0773e64bfdc19373521b5116fbd137ada75d1c47bde46d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/as4zD6d86q0_2.avi",
+      "priority": 2,
+      "id": "P092",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.05,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P092"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/NxtwlqSnLbY_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/NxtwlqSnLbY",
+      "label": 1,
+      "sha256": "d2e19d828f76ef03b47ebe28c8784b62376370e2ad50107d19fc77aa0cd63e25",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/NxtwlqSnLbY_1.avi",
+      "priority": 2,
+      "id": "P108",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.2,
+          3.0
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P108"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/dt8YUGoOSgQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/dt8YUGoOSgQ",
+      "label": 1,
+      "sha256": "7d9e4c56fe66b8db8a39ada00d10fb274a307370ef6cb6c282edf953cdfefba4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/dt8YUGoOSgQ_0.avi",
+      "priority": 2,
+      "id": "P124",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.2,
+          4.2
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P124"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/3OKArbzg1uc_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/3OKArbzg1uc",
+      "label": 1,
+      "sha256": "caee8607357cf0a9db0cb324e36d5fffefd6cabf815b9a5ec622548020eb0fc1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/3OKArbzg1uc_3.avi",
+      "priority": 0,
+      "id": "P002",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P002"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/tuQyUHkOpdk_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/tuQyUHkOpdk",
+      "label": 1,
+      "sha256": "f13b19d4a6ffb1558106c008547dd4a35b48d6df9e91de13d7d86ace4824bdc5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/tuQyUHkOpdk_0.avi",
+      "priority": 1,
+      "id": "P025",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.55,
+          3.79
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P025"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/umOs1WLBkuo_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/umOs1WLBkuo",
+      "label": 1,
+      "sha256": "e7124782c2e2b67f184aa39663a5c2c586b015261c72da2f8a1c82360aa92ec3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/umOs1WLBkuo_1.avi",
+      "priority": 2,
+      "id": "P041",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P041"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/rfthfd_538.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/rfthfd",
+      "label": 1,
+      "sha256": "91e393ddf493289e0c651bd6af40f8c0567fea9908f080026cb3497b3e33dd00",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/rfthfd_538.avi",
+      "priority": 2,
+      "id": "P112",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          2.9
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P112"
+    },
+    {
+      "path": "indirilen/rwf/Fight/fbtEhNq5a6E_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/fbtEhNq5a6E",
+      "label": 1,
+      "sha256": "cd35d96277ee1d7e8b5c74f96c3d9bef26f4fdf0ff286af00f49429fbf2b63a7",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/fbtEhNq5a6E_0.avi",
+      "priority": 2,
+      "id": "P057",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.9,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P057"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/8pKKdS7rhXo_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/8pKKdS7rhXo",
+      "label": 1,
+      "sha256": "ec9a5c417b9af111bd3af4d51d6c639a96002eed17dc49900192414a0a181dde",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/8pKKdS7rhXo_2.avi",
+      "priority": 0,
+      "id": "P010",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.95,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P010"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/7R1m3V8C30g_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/7R1m3V8C30g",
+      "label": 1,
+      "sha256": "211cfc02d19f3783bf1249f8f93822d87989dfcb16890612baf76b75b4497285",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/7R1m3V8C30g_0.avi",
+      "priority": 0,
+      "id": "P004",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P004"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/dOM7frJMFbc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/dOM7frJMFbc",
+      "label": 1,
+      "sha256": "74a8e11c95b26d1b2bc1dbebbd643e2c1914e3d6b1100cb9e42c15c219019b33",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/dOM7frJMFbc_1.avi",
+      "priority": 2,
+      "id": "P139",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P139"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/0H2s9UJcNJ0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/0H2s9UJcNJ0",
+      "label": 1,
+      "sha256": "8e0f0960ea8535201f6c31df2a0f28039e026ae4c7bb52918a2be7f6f316cb88",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/0H2s9UJcNJ0_0.avi",
+      "priority": 2,
+      "id": "P127",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.6,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P127"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/vQKHxtrdEHM_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/vQKHxtrdEHM",
+      "label": 1,
+      "sha256": "86f6b38a76c3f6616e6c790f2a34abfe2f293a7c0ab3e536388bee36949d60b3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/vQKHxtrdEHM_5.avi",
+      "priority": 2,
+      "id": "P091",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          1.97
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P091"
+    },
+    {
+      "path": "indirilen/rwf/Fight/FXC43fACfPc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/FXC43fACfPc",
+      "label": 1,
+      "sha256": "d36a5edd0872a6563cf326f49e75dc6be0cdcf42d2bfc252ba37a5856e20fde9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/FXC43fACfPc_1.avi",
+      "priority": 2,
+      "id": "P052",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.0,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P052"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/GuLMP_IOrR0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/GuLMP_IOrR0",
+      "label": 1,
+      "sha256": "7966965af31099b0ee68377a3e44d3e7b404c154aa95a768c0810093260217f9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/GuLMP_IOrR0_0.avi",
+      "priority": 2,
+      "id": "P088",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.0,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P088"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/1dsLuL5Lvbc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/1dsLuL5Lvbc",
+      "label": 1,
+      "sha256": "9147f2e8f649b7438a91f29935f382e2f6cbd1b7bf9beb53588c23428d21528e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/1dsLuL5Lvbc_1.avi",
+      "priority": 2,
+      "id": "P061",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.3,
+          2.4
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P061"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/uGGFPY75IYQ_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/uGGFPY75IYQ",
+      "label": 1,
+      "sha256": "c801ff7e7fbc6741af0e416b4cdd5f66def20ac85e59d9bfd48e7c3f0e124947",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/uGGFPY75IYQ_1.avi",
+      "priority": 2,
+      "id": "P148",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P148"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "196aef99b4c12adaafb9c29706af5de953ad2e6ca4846007c767f66498a1e9e9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_4.avi",
+      "priority": 0,
+      "id": "P009",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.3,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P009"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g6jdqkcdgqk_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "label": 1,
+      "sha256": "253c8824c74313748562219faabdf88a0bea81b0ad10b742196798d0984f778c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g6jdqkcdgqk_1.avi",
+      "priority": 2,
+      "id": "P054",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P054"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/OTVE3eLAuUM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/OTVE3eLAuUM",
+      "label": 1,
+      "sha256": "bb36957919bceb3dc8313bc40cc79c044b1894e79c2bd40214eff849a30c49a0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/OTVE3eLAuUM_0.avi",
+      "priority": 2,
+      "id": "P145",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.7,
+          3.8
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P145"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Qtcwz_K2Gvo_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Qtcwz_K2Gvo",
+      "label": 1,
+      "sha256": "04522a9c041329e05661313c834f5c71fc9c598e237de74cc9196ab7e9add53b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Qtcwz_K2Gvo_0.avi",
+      "priority": 1,
+      "id": "P026",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.2,
+          3.0
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P026"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/RYFG_777.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/RYFG",
+      "label": 1,
+      "sha256": "ec4e98a89d58be19a4bee6d9a28e16f3a4c0ca603c125bb4647521a909126ac8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/RYFG_777.avi",
+      "priority": 2,
+      "id": "P031",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.2,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P031"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/RTCFGASH_573.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/RTCFGASH",
+      "label": 1,
+      "sha256": "6b2d4e4263815a838430d908056ac6665e3af132da17fb8a8a4cf64a66c37230",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/RTCFGASH_573.avi",
+      "priority": 2,
+      "id": "P122",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.3,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P122"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/lUjx4FXvv34_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/lUjx4FXvv34",
+      "label": 1,
+      "sha256": "df15657d1083be07940e2c26b0b550493e5b7f0a60fdad010f97b2ab6e3024e4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/lUjx4FXvv34_0.avi",
+      "priority": 2,
+      "id": "P038",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.3,
+          3.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P038"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "cfddf41ad271ea5b96cc85616b3c76cff9a79b3f55a070d550ee3ce2de72cb22",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_0.avi",
+      "priority": 0,
+      "id": "P006",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.4,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P006"
+    },
+    {
+      "path": "indirilen/rwf/Fight/OvDMIkTb4XU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "label": 1,
+      "sha256": "b49ea1ce0ddc25e252c5f63bedd0abfcef220ebbf2a5e0f8bed9253bce255009",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/OvDMIkTb4XU_0.avi",
+      "priority": 1,
+      "id": "P012",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P012"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/FKl98mfo_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/FKl98mfo",
+      "label": 0,
+      "sha256": "dc78114d29a2920de00fdc26006676437ae1f7e10ac30235feba9ee9718af466",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/FKl98mfo_0.avi",
+      "priority": 2,
+      "id": "N133",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N133"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/cw8fPfUL_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/cw8fPfUL",
+      "label": 0,
+      "sha256": "36a0155e4bea4dfcb22a695e9e296cc795bea4dcca2680d2ca82ac3e8d9431ab",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/cw8fPfUL_0.avi",
+      "priority": 0,
+      "id": "N004",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N004"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/DThokDTW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/DThokDTW",
+      "label": 0,
+      "sha256": "3e0b175a3734355a0ea4ce4739107b6faddf57809accd06442544be6974fc118",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/DThokDTW_0.avi",
+      "priority": 2,
+      "id": "N253",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N253"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/1Ytq2moWGdw_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/1Ytq2moWGdw",
+      "label": 0,
+      "sha256": "8faf6ba063c6142d4814ae2b8a8c7f680e6d270bbfed19043d77cdd0e26fa1f2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/1Ytq2moWGdw_0.avi",
+      "priority": 2,
+      "id": "N183",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N183"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/GodUly2k_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/GodUly2k",
+      "label": 0,
+      "sha256": "dcc7249bbd3b1de42c159fd10006650331f25113260e2603fac6b98a9fe4a732",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/GodUly2k_0.avi",
+      "priority": 2,
+      "id": "N091",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N091"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/dRlBBYvf_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/dRlBBYvf",
+      "label": 0,
+      "sha256": "5115bc3596a3359a77ec3f48799654a0270b694347b12a5e7b9b2e33eb812d71",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/dRlBBYvf_0.avi",
+      "priority": 1,
+      "id": "N036",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N036"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/310cmTrl_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/310cmTrl",
+      "label": 0,
+      "sha256": "71a0aa9adb821d7fecde4178d6fac057f5d1d8a72e5e8fb1e21b823ce01d00f8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/310cmTrl_0.avi",
+      "priority": 2,
+      "id": "N237",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N237"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/PqB7UvdW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/PqB7UvdW",
+      "label": 0,
+      "sha256": "ca2af11ab5acb64c444c67131615018df747a4fe25301d8ad3b549b111a5e757",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/PqB7UvdW_0.avi",
+      "priority": 2,
+      "id": "N277",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N277"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/pLb6Zimq_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/pLb6Zimq",
+      "label": 0,
+      "sha256": "91533d6eb7d145de8279af098d7a3a5dfb863b99102d9f7718c1d852444ee2dd",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/pLb6Zimq_0.avi",
+      "priority": 2,
+      "id": "N220",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N220"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/UuMYxOYm_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/UuMYxOYm",
+      "label": 0,
+      "sha256": "8bc25e63145c716354d88edf9f89bf6e353d35bd451c4a3a3743bfb3083c7390",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/UuMYxOYm_0.avi",
+      "priority": 2,
+      "id": "N199",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N199"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/DrKgJwIv_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/DrKgJwIv",
+      "label": 0,
+      "sha256": "1386199faaae899ba345b2216da482dea4a4265bddaa87424ac20b89ed990793",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/DrKgJwIv_0.avi",
+      "priority": 2,
+      "id": "N184",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N184"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/6YmBBzyX_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/6YmBBzyX",
+      "label": 0,
+      "sha256": "3748a9dd252145c948934bd0409c6fb86a6dd150ce4dea60eb6932e3a6c01683",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/6YmBBzyX_0.avi",
+      "priority": 0,
+      "id": "N018",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N018"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/az7WDDFT_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/az7WDDFT",
+      "label": 0,
+      "sha256": "2395486166d64bed23306b25baa5249530b34804dfb1935e65f938ef55c0f970",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/az7WDDFT_0.avi",
+      "priority": 2,
+      "id": "N134",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N134"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/Qqfn1urQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/Qqfn1urQ",
+      "label": 0,
+      "sha256": "300fcf3485ef5f8ed93ea37ef0065c529748014e6f275a7f89f9039d755b2103",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/Qqfn1urQ_0.avi",
+      "priority": 2,
+      "id": "N150",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N150"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/aoFX2ZCB_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/aoFX2ZCB",
+      "label": 0,
+      "sha256": "db06dbd1966012f6f74fe53f4d2aa4a399086903a6d7cbac7ac4adb291ed3fdf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/aoFX2ZCB_0.avi",
+      "priority": 2,
+      "id": "N118",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N118"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/d_93UNyiVM4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/d_93UNyiVM4",
+      "label": 0,
+      "sha256": "abb831ad1179f47c71fb26feb72e90d9626f035fbcabeb9aa58c169d7c6e57c9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/d_93UNyiVM4_0.avi",
+      "priority": 2,
+      "id": "N226",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N226"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/xQSbcaZp_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/xQSbcaZp",
+      "label": 0,
+      "sha256": "7820791fe6f4e796be850642b1bff1a871e65a162177539329e1e4a055e031f9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/xQSbcaZp_0.avi",
+      "priority": 2,
+      "id": "N298",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N298"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/GXvqyqYi_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/GXvqyqYi",
+      "label": 0,
+      "sha256": "170bcd18776b4ea46c0983989706cdc3774d56daf98575d89685931f9bab9753",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/GXvqyqYi_0.avi",
+      "priority": 2,
+      "id": "N206",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N206"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/u-VcErKk6Qs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/u-VcErKk6Qs",
+      "label": 0,
+      "sha256": "2af3ad275a5e11bb7e74f401fbf930da8edc35d6d35b2c330b3dd6371c2c4ac6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/u-VcErKk6Qs_0.avi",
+      "priority": 0,
+      "id": "N012",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N012"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/ykI6keNQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/ykI6keNQ",
+      "label": 0,
+      "sha256": "351ebd349ff3d203a35f1e8591c7a33084e37a6b3921cdfbe04122a274470d4f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/ykI6keNQ_0.avi",
+      "priority": 2,
+      "id": "N286",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N286"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/6MSwCc0a_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/6MSwCc0a",
+      "label": 0,
+      "sha256": "b152bd5a004f86cd37080e6ff44770351d604d982301f0ef3b044ae120a93b52",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/6MSwCc0a_0.avi",
+      "priority": 2,
+      "id": "N266",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N266"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/9CeKXVvD_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/9CeKXVvD",
+      "label": 0,
+      "sha256": "9e1004962298f2014d36945e0328b12da9d0febd85c4baedbd877b44a843a1d5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/9CeKXVvD_0.avi",
+      "priority": 1,
+      "id": "N060",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N060"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/hWBjrqFS_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/hWBjrqFS",
+      "label": 0,
+      "sha256": "4fca4964552cc09a5005e78e747f6d82cfb290d66a2e49921b5835ab1d10c322",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/hWBjrqFS_0.avi",
+      "priority": 2,
+      "id": "N281",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N281"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/WPK4WLlc_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/WPK4WLlc",
+      "label": 0,
+      "sha256": "b9516b884cb064cc2e61de1157aefb5e07af79435c2949fce6545b336a5fac40",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/WPK4WLlc_0.avi",
+      "priority": 1,
+      "id": "N037",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N037"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/BEoVUtDm_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/BEoVUtDm",
+      "label": 0,
+      "sha256": "d48d9c36740afda1e85119641a0b3e4c3af6b8db6cf52f3754c682f72efab334",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/BEoVUtDm_0.avi",
+      "priority": 2,
+      "id": "N216",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N216"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/zZHTBiER_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/zZHTBiER",
+      "label": 0,
+      "sha256": "2748328b782c72e568276238deaca092b1e69121d8bca2f538430097911b83f6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/zZHTBiER_0.avi",
+      "priority": 2,
+      "id": "N126",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N126"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/c1PJngmt_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/c1PJngmt",
+      "label": 0,
+      "sha256": "114204145dea43221c8e5f07c3480f5306343973653f40d5a3f2b70ef8f49fa0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/c1PJngmt_0.avi",
+      "priority": 2,
+      "id": "N135",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N135"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/hbTlgnTw_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/hbTlgnTw",
+      "label": 0,
+      "sha256": "9dab07f16f5584fb9829c5ebed42924e9c3b5ba5480ffceac4875d0cd6304791",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/hbTlgnTw_0.avi",
+      "priority": 0,
+      "id": "N033",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N033"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/80ySNph9_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/80ySNph9",
+      "label": 0,
+      "sha256": "9b85d2c10fbce693fe969757e1b4d215456d79f05673deccb7e96509070bb3b5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/80ySNph9_0.avi",
+      "priority": 2,
+      "id": "N164",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N164"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/Zy04T0RF_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/Zy04T0RF",
+      "label": 0,
+      "sha256": "d31ddf3b4ce582be1dcc9e311cafea8c46c25119b1450a001d1424e1196154af",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/Zy04T0RF_0.avi",
+      "priority": 0,
+      "id": "N017",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N017"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/OdxnpEnn_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/OdxnpEnn",
+      "label": 0,
+      "sha256": "a5bb675cfe6545b596d7fd26c54029c2bf2c18e08a4ba24523a3fbca73d6d6c4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/OdxnpEnn_0.avi",
+      "priority": 0,
+      "id": "N032",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N032"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/RfqBhe5z_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/RfqBhe5z",
+      "label": 0,
+      "sha256": "9ec2869aa3560c9dfc9c3c4d9da417b3b2590b3abda82e68e23710211a8b8659",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/RfqBhe5z_0.avi",
+      "priority": 0,
+      "id": "N021",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N021"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/OakN3f1N_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/OakN3f1N",
+      "label": 0,
+      "sha256": "9ccaf8b6ffa999ab858208fe44bfe78ff06254e57d7572a06eb1d020726072a7",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/OakN3f1N_0.avi",
+      "priority": 0,
+      "id": "N014",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N014"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/b9I5dDvH_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/b9I5dDvH",
+      "label": 0,
+      "sha256": "dec73fa8ed85c2281edca70bbd08e2b6ce7ea11a7d580505eede8f4178daea7c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/b9I5dDvH_0.avi",
+      "priority": 0,
+      "id": "N005",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N005"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/gzozjcrr_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/gzozjcrr",
+      "label": 0,
+      "sha256": "4d41e56af9ae7517b3e9fb340a42c4b4c04ddd308dc894ff01c946b1f4605543",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/gzozjcrr_0.avi",
+      "priority": 0,
+      "id": "N026",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N026"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/v1Sb6NhU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v1Sb6NhU",
+      "label": 0,
+      "sha256": "ac437e5c21ecd3567d0d682aa7994a86badd92fe2d3a36a6b94c8969d03c8774",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/v1Sb6NhU_0.avi",
+      "priority": 0,
+      "id": "N025",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N025"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/8PuNOqvh_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/8PuNOqvh",
+      "label": 0,
+      "sha256": "880dca77eee57739ca43ad39bf363ae2f6f2d3c57082b248412385484f9e92bd",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/8PuNOqvh_0.avi",
+      "priority": 2,
+      "id": "N289",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N289"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/3HCpeji1_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/3HCpeji1",
+      "label": 0,
+      "sha256": "1b58e7fde96762672b2ce6c5a61d91c7b1d4c1a36f053cc1fdaa60b478416293",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/3HCpeji1_0.avi",
+      "priority": 2,
+      "id": "N115",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N115"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/uWQG2hQT_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/uWQG2hQT",
+      "label": 0,
+      "sha256": "a3ba31936fbfa758c4240bb30f2e3c7ae9fd46ab549c90328da5b5bd126abcf4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/uWQG2hQT_0.avi",
+      "priority": 2,
+      "id": "N102",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N102"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/1QixA5m2_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/1QixA5m2",
+      "label": 0,
+      "sha256": "b25477311cfc41d96a8045852fe1c394cf0178eb69b12b5a023dbb3152dbf857",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/1QixA5m2_0.avi",
+      "priority": 2,
+      "id": "N163",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N163"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/v4dhdnsxiX4_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 0,
+      "sha256": "ae1b084dee36f007992344194154011658167b9cfa3a9facae3b08ea5af27ed2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/v4dhdnsxiX4_1.avi",
+      "priority": 0,
+      "id": "N015",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N015"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/wMcODEtzJIA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/wMcODEtzJIA",
+      "label": 0,
+      "sha256": "2ba226bc358cf7a9d43e1f990c0bbe20a68da2b6b43b1fa9182d92c9079e1da5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/wMcODEtzJIA_0.avi",
+      "priority": 1,
+      "id": "N054",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N054"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/AbD9xwut_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/AbD9xwut",
+      "label": 0,
+      "sha256": "5f1e64965626194110e5e3ad39a482e572abe94dbcecaaddf805d52dab69c08e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/AbD9xwut_0.avi",
+      "priority": 0,
+      "id": "N009",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N009"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/E9SvEiNt_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/E9SvEiNt",
+      "label": 0,
+      "sha256": "eda491abd97d141f965cc801dee52a6a7571192d78db5d528565c69b996d337d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/E9SvEiNt_0.avi",
+      "priority": 1,
+      "id": "N045",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N045"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/5RayT2Vy0EA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/5RayT2Vy0EA",
+      "label": 0,
+      "sha256": "0b5fc79b4e193d52330dd6b15d8657012feac33b313b72c3fbb08ce69173957b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/5RayT2Vy0EA_0.avi",
+      "priority": 2,
+      "id": "N274",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N274"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/utRmPckr_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/utRmPckr",
+      "label": 0,
+      "sha256": "96b6b6725b33ba09a22ab5e808ad12ab83d10f725638e8f6ee556e1ef807ed75",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/utRmPckr_0.avi",
+      "priority": 1,
+      "id": "N051",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N051"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/CKzrrb7E_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/CKzrrb7E",
+      "label": 0,
+      "sha256": "20ab901806855e24fe028944f1e0a4299239032245fbe6099293645331a72fcd",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/CKzrrb7E_0.avi",
+      "priority": 2,
+      "id": "N242",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N242"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/hgMpDK55_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/hgMpDK55",
+      "label": 0,
+      "sha256": "7d8ca39ee310777766df801389390c931e781840cea823a19e380558dce41edf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/hgMpDK55_0.avi",
+      "priority": 2,
+      "id": "N227",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N227"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/uyeWsodv_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/uyeWsodv",
+      "label": 0,
+      "sha256": "d6a17ffc6dab4a642ccae3267d8e86027c4dfa4711632ef70149d27900756f5e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/uyeWsodv_0.avi",
+      "priority": 2,
+      "id": "N238",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N238"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/0TFi8D8IBg4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/0TFi8D8IBg4",
+      "label": 0,
+      "sha256": "a3b4bb03951bbbc864fede23f3308615b4600365f6550e2832dbfa7073f743f3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/0TFi8D8IBg4_0.avi",
+      "priority": 2,
+      "id": "N072",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N072"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/p9d6QmKh_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/p9d6QmKh",
+      "label": 0,
+      "sha256": "a240f4d2474919821c605288c3178b41ff686b9554d8c1b6f120a9f59a0def42",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/p9d6QmKh_0.avi",
+      "priority": 2,
+      "id": "N240",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N240"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/5ieZt2nc_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/5ieZt2nc",
+      "label": 0,
+      "sha256": "103fd3d8f91da03c65dba3ed6588e25e63d6d4c78da5f0a1f4c33c352dd30f75",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/5ieZt2nc_0.avi",
+      "priority": 2,
+      "id": "N154",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N154"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Wq0BuA8GM84_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Wq0BuA8GM84",
+      "label": 0,
+      "sha256": "20317c23d72a20b6871e9cd1832c5c8d8d1f388b6de8ff5a0bf5618a85f414a1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Wq0BuA8GM84_1.avi",
+      "priority": 2,
+      "id": "N132",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N132"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/EckGCByW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/EckGCByW",
+      "label": 0,
+      "sha256": "5c314a179a6cdfd9be977734504e7f6272ab819d367a940a5ac1a853f6fa8986",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/EckGCByW_0.avi",
+      "priority": 2,
+      "id": "N215",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N215"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/E0rUpvbX_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/E0rUpvbX",
+      "label": 0,
+      "sha256": "5b1255a6246dde606b90534bbdc21829d30760f268aa75922c43de0fc8704c0e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/E0rUpvbX_0.avi",
+      "priority": 0,
+      "id": "N030",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N030"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/3GUaHts0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/3GUaHts0",
+      "label": 0,
+      "sha256": "d5ad2a4bf24bfc36c942df142c7d445a8b3ad6076f28e6601d9a2bd8a47734d6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/3GUaHts0_0.avi",
+      "priority": 2,
+      "id": "N255",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N255"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/HUuRelBW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/HUuRelBW",
+      "label": 0,
+      "sha256": "771590b272b1485a2d02c6af05dc0f4c34961e1f79ca7ce51a67eb53c480f796",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/HUuRelBW_0.avi",
+      "priority": 2,
+      "id": "N113",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N113"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/32wXo9Dt_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/32wXo9Dt",
+      "label": 0,
+      "sha256": "9b54e3e5a3de90ffe84c91c0b4c83615c0f4018b30978623438b06b7b5b79530",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/32wXo9Dt_0.avi",
+      "priority": 1,
+      "id": "N040",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N040"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/yWnLtCrM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/yWnLtCrM",
+      "label": 0,
+      "sha256": "c16fd1348d0139d70c10b82a67fd25856bebaa06ddc420466ee4b0a82ecc3445",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/yWnLtCrM_0.avi",
+      "priority": 1,
+      "id": "N047",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N047"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/JWFfsHEG_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/JWFfsHEG",
+      "label": 0,
+      "sha256": "17a2ace2fe0037270432807bfb83a5542d1fc3236877f698f09cd15d7ca75d73",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/JWFfsHEG_0.avi",
+      "priority": 2,
+      "id": "N234",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N234"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/gR4OsEPl894_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/gR4OsEPl894",
+      "label": 0,
+      "sha256": "5f1190e1a703dda219eb385c1209c1f38e358448ac2f0adf5f70558dd3f9b84e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/gR4OsEPl894_2.avi",
+      "priority": 2,
+      "id": "N239",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N239"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/JwfajujK_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/JwfajujK",
+      "label": 0,
+      "sha256": "cbf78bdbc43c3ccde4da0a06f7a55d3cb185d0cafe3c0cc3e42aba3bac56d894",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/JwfajujK_0.avi",
+      "priority": 2,
+      "id": "N203",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N203"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/ZCUy99AN_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ZCUy99AN",
+      "label": 0,
+      "sha256": "1fe0659892865e619a787024f78f63efa910039f89d77d5eee69dc15f238c4f9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/ZCUy99AN_0.avi",
+      "priority": 0,
+      "id": "N016",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N016"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/7KXPekwe_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/7KXPekwe",
+      "label": 0,
+      "sha256": "6d65b075a947b1fbc5552395655c7faabfd6c79f02a5fab92c235795f3bf8880",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/7KXPekwe_0.avi",
+      "priority": 2,
+      "id": "N259",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N259"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/ngv36FBY_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ngv36FBY",
+      "label": 0,
+      "sha256": "39b52acfdb3b3b069c3cbdb70685e29e4649d25a23d57154584678b5cc993321",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/ngv36FBY_0.avi",
+      "priority": 2,
+      "id": "N250",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N250"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/wKMXI2vp_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/wKMXI2vp",
+      "label": 0,
+      "sha256": "61995a12373478afae61e1c5ba94338f4d30c8ccef047645bc20f59c48d87e37",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/wKMXI2vp_0.avi",
+      "priority": 2,
+      "id": "N151",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N151"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/rSumd9HEmrA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/rSumd9HEmrA",
+      "label": 0,
+      "sha256": "273d00fe4e3f10ac03b16aa84f25602927e5ce696deb5c21f106b31990915b1a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/rSumd9HEmrA_0.avi",
+      "priority": 2,
+      "id": "N249",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N249"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/BOnEkkm1_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/BOnEkkm1",
+      "label": 0,
+      "sha256": "50252d5d974a1ab20c3f4a9bf3264abf4b0e9f222abc517e108b2611bafa3005",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/BOnEkkm1_0.avi",
+      "priority": 0,
+      "id": "N029",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N029"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/GhZRf4GIw0w_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/GhZRf4GIw0w",
+      "label": 0,
+      "sha256": "02b9c1c352b42faba9947624a5bbc01911271615dd5faca2f0b4c7c4d6e16a30",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/GhZRf4GIw0w_0.avi",
+      "priority": 2,
+      "id": "N106",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N106"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/g3QdfSDk_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/g3QdfSDk",
+      "label": 0,
+      "sha256": "555c1d57606c43881e424542d63bae0716bc4e610c5d48c0869525aabaefb455",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/g3QdfSDk_0.avi",
+      "priority": 2,
+      "id": "N243",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N243"
+    }
+  ]
+}

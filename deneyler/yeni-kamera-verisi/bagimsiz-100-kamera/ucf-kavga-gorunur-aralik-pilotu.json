@@ -1,0 +1,274 @@
+{
+  "scope": "Small diagnostic subset, visual event cores only. This is a pilot, not the final 100-clip benchmark. Partial visibility during the event prevents true onset delay comparison.",
+  "deployment_commit": "6e5a540b149ec2d91d44e9d13b0550623a17725a",
+  "source_clock_fps": 12,
+  "weights": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "records": [
+    {
+      "id": "Fighting027_x264.mp4",
+      "path": "Fighting027_x264.mp4",
+      "root": "new_camera",
+      "sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+      "fps": 30.0,
+      "frames": [
+        2021,
+        2670
+      ],
+      "events": [
+        [
+          6.0,
+          16.633333333333333
+        ]
+      ],
+      "view": "outdoor",
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 21.633333333333333,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            21.633333333333333
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 21.633333333333333,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            21.633333333333333
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      }
+    },
+    {
+      "id": "Fighting012_x264.mp4",
+      "path": "Fighting012_x264.mp4",
+      "root": "new_camera",
+      "sha256": "2397e64a94951971c265b88b33462ddee6a5a2319eb50222ace16aed962a0657",
+      "fps": 30.0,
+      "frames": [
+        0,
+        330
+      ],
+      "events": [
+        [
+          5.3,
+          6.0
+        ]
+      ],
+      "view": "outdoor",
+      "standard": {
+        "onsets": [
+          5.75,
+          7.333333333333333,
+          9.0
+        ],
+        "event_delays_s": [
+          0.4500000000000002
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 11.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            6.0
+          ],
+          [
+            7.333333333333333,
+            7.666666666666667
+          ],
+          [
+            9.0,
+            9.333333333333334
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      },
+      "indoor": {
+        "onsets": [
+          3.25,
+          4.833333333333333
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 11.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ],
+          [
+            4.833333333333333,
+            8.0
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      }
+    },
+    {
+      "id": "Fighting017_x264.mp4",
+      "path": "Fighting017_x264.mp4",
+      "root": "new_camera",
+      "sha256": "a0b8f3a58b5da1ac8e4b882489fe25a46873b722850d65be413e26c6226c84b5",
+      "fps": 30.0,
+      "frames": [
+        657,
+        1200
+      ],
+      "events": [
+        [
+          6.0,
+          13.1
+        ]
+      ],
+      "view": "outdoor",
+      "standard": {
+        "onsets": [
+          5.75,
+          6.333333333333333,
+          16.5,
+          18.0
+        ],
+        "event_delays_s": [
+          0.33333333333333304
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 18.1,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            6.166666666666667
+          ],
+          [
+            6.333333333333333,
+            14.666666666666666
+          ],
+          [
+            16.5,
+            16.666666666666668
+          ],
+          [
+            18.0,
+            18.1
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 18.1,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            18.1
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      }
+    },
+    {
+      "id": "Fighting046_x264.mp4",
+      "path": "Fighting046_x264.mp4",
+      "root": "new_camera",
+      "sha256": "ae273c91054cc77108f97c8501da1b347f9a8837ac7b620f912e3f3113554f69",
+      "fps": 30.0,
+      "frames": [
+        225,
+        795
+      ],
+      "events": [
+        [
+          6.0,
+          14.0
+        ]
+      ],
+      "view": "indoor",
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 19.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            19.0
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      },
+      "indoor": {
+        "onsets": [
+          5.666666666666667,
+          17.666666666666668
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 19.0,
+        "alarm_intervals_s": [
+          [
+            5.666666666666667,
+            16.083333333333332
+          ],
+          [
+            17.666666666666668,
+            19.0
+          ]
+        ],
+        "alarm_overlaps_visible_event": true
+      }
+    }
+  ],
+  "summary": {
+    "standard": {
+      "videos": 4,
+      "new_alarm_in_visible_interval": 2,
+      "active_alarm_overlap": 4
+    },
+    "indoor": {
+      "videos": 4,
+      "new_alarm_in_visible_interval": 0,
+      "active_alarm_overlap": 4
+    }
+  }
+}

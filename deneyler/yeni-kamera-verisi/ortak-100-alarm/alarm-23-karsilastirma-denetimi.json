@@ -1,0 +1,2240 @@
+{
+  "deployment_commit": "6e5a540b149ec2d91d44e9d13b0550623a17725a",
+  "source_clock_fps": 12,
+  "method": "Existing application gates, same source-clock replay. An alarm interval ends on the first falling edge or at clip end. F192 source interval localized in prior reviewed retest.",
+  "weights": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "source_results": [
+    "alarm-100-sonuclar.json",
+    "alarm-100-etiket-denetimi-F192.json",
+    "../canli-uzun-ortak-test-sonuclari-2026-12-10.json"
+  ],
+  "visual_review_scope": "Örnek karelerle ilk tarama. Kesin zaman etiketi olarak yalnızca daha önce doğrulanan F_192 düzeltmesi kullanıldı. Belirsiz vakalar arşivden çıkarılmadı.",
+  "visual_review_counts": {
+    "fiziksel_olay_gorunuyor": 10,
+    "zaman_incelemesi": 6,
+    "baglam_belirsiz": 6,
+    "duzeltildi": 1
+  },
+  "metric_definitions": {
+    "new_alarm": "Olay aralığında alarmın kapalıdan açığa geçmesi.",
+    "overlap": "Alarmın olay aralığıyla pozitif süre kesişmesi. Erken başlayan veya uzun kalan bir alarm da örtüşebilir.",
+    "external_normal_real_time_pilot": "Ayrı 270 saniyelik MEVA deneyi. 77 kayıt ile birleştirilmedi."
+  },
+  "summary": {
+    "standard": {
+      "positive_source_clock": {
+        "positive_clips": 23,
+        "labelled_events": 36,
+        "clips_with_alarm_anywhere": 22,
+        "clips_with_new_alarm_in_event": 16,
+        "events_with_new_alarm": 16,
+        "median_new_alarm_delay_s": 4.15,
+        "clips_with_alarm_overlap": 21,
+        "events_with_alarm_overlap": 24,
+        "events_with_alarm_already_active": 13
+      },
+      "normal_source_clock": {
+        "normal_clips": 77,
+        "normal_seconds": 1488.0,
+        "clips_with_alarm": 42,
+        "alarm_onsets": 114,
+        "alarm_onsets_per_hour_of_this_sample": 275.80645161290323
+      },
+      "external_normal_real_time_pilot": {
+        "camera_seconds": 270.0,
+        "alarm_onsets": 0,
+        "clips_with_alarm": 0,
+        "median_fps": 7.741925422731245
+      }
+    },
+    "indoor": {
+      "positive_source_clock": {
+        "positive_clips": 23,
+        "labelled_events": 36,
+        "clips_with_alarm_anywhere": 21,
+        "clips_with_new_alarm_in_event": 16,
+        "events_with_new_alarm": 17,
+        "median_new_alarm_delay_s": 1.6666666666666667,
+        "clips_with_alarm_overlap": 20,
+        "events_with_alarm_overlap": 30,
+        "events_with_alarm_already_active": 17
+      },
+      "normal_source_clock": {
+        "normal_clips": 77,
+        "normal_seconds": 1488.0,
+        "clips_with_alarm": 0,
+        "alarm_onsets": 0,
+        "alarm_onsets_per_hour_of_this_sample": 0.0
+      },
+      "external_normal_real_time_pilot": {
+        "camera_seconds": 270.0,
+        "alarm_onsets": 5,
+        "clips_with_alarm": 1,
+        "median_fps": 10.271610657087987
+      }
+    }
+  },
+  "f30_early_physical_segment_diagnostic": {
+    "clip_interval_s": [
+      1.4,
+      3.55
+    ],
+    "included_in_main_metrics": false,
+    "measurement": {
+      "standard": {
+        "overlap_s": 0,
+        "active_from_before_start": false,
+        "new_onset_delay_s": null
+      },
+      "indoor": {
+        "overlap_s": 1.883333333333333,
+        "active_from_before_start": false,
+        "new_onset_delay_s": 0.26666666666666683
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "UBI_FIGHTS/fight/F_103_1_2_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "020b68bb4ea3ef04630564010697e3779114b506e037eea4f0ac9ecb6cdd0bfd",
+      "source_fps": 30.0,
+      "source_frames": [
+        118,
+        903
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          2.2666666666666666,
+          3.8
+        ],
+        [
+          5.4,
+          6.966666666666667
+        ],
+        [
+          8.0,
+          20.166666666666668
+        ],
+        [
+          24.333333333333332,
+          26.166666666666668
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          0.34999999999999964,
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 3,
+        "duration_s": 26.166666666666668,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            26.166666666666668
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 1.2166666666666668,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.34999999999999964
+          },
+          {
+            "overlap_s": 12.166666666666668,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 1.8333333333333357,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          5.666666666666667
+        ],
+        "event_delays_s": [
+          null,
+          0.2666666666666666,
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 4,
+        "duration_s": 26.166666666666668,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            4.833333333333333
+          ],
+          [
+            5.666666666666667,
+            26.166666666666668
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 1.5333333333333332,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 1.2999999999999998,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.2666666666666666
+          },
+          {
+            "overlap_s": 12.166666666666668,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 1.8333333333333357,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Dikey sokak görüntüsünde temas seçiliyor. Tek tek sınırlar doğrulanmadı."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_106_1_2_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "2acc7d223a456691c738b9029a741a61986c59f627d6d1df6b9849e5ab56f0d0",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        480
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          1.0333333333333334,
+          1.9
+        ],
+        [
+          4.333333333333333,
+          13.7
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          8.25
+        ],
+        "event_delays_s": [
+          null,
+          3.916666666666667
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            8.25,
+            13.25
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 5.0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 3.916666666666667
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.6333333333333333,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 2,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            16.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0.23333333333333317,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.6333333333333333
+          },
+          {
+            "overlap_s": 9.366666666666667,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Sokakta yakın fiziksel temas görülüyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_121_1_0_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "567a4da9871fe715e78bc1f693dd722c54d0895b9fd880ad03049fc0ffa24287",
+      "source_fps": 30.0,
+      "source_frames": [
+        11949,
+        12789
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            14.083333333333334
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 6.083333333333334,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            28.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 20.0,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "zaman_incelemesi",
+        "note": "Kullanıcı fiziksel olayı doğruladı. Kalabalık ve uzak kadraj ilk temas sınırını belirsiz bırakıyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_131_1_2_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "ae2df0c05c9d15ce7aca72cc85c9dc28b1169a4a457d7c63b86ffa687acc7f70",
+      "source_fps": 30.0,
+      "source_frames": [
+        666,
+        1140
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          0.0,
+          3.033333333333333
+        ],
+        [
+          8.0,
+          9.8
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 15.8,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            15.8
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 1.8000000000000007,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.6666666666666667,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 2,
+        "duration_s": 15.8,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            15.8
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 1.3666666666666665,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 1.6666666666666667
+          },
+          {
+            "overlap_s": 1.8000000000000007,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "baglam_belirsiz",
+        "note": "Bankın arkasında itişme ve kol tutma görülüyor. Ayırma ile kavga ayrımı net değil."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_135_1_2_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "2bd2c466ed654234c4799b0780d4f483c1014b1bd10eb4206c0b5ac3dc1042e0",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        480
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          1.3666666666666667,
+          11.966666666666667
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          15.5
+        ],
+        "event_delays_s": [
+          4.383333333333333
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            15.333333333333334
+          ],
+          [
+            15.5,
+            16.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 6.216666666666667,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 4.383333333333333
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.30000000000000004
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            16.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 10.3,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.30000000000000004
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Gece otopark görüntüsünde fiziksel olay belirgin."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "source_fps": 30.0,
+      "source_frames": [
+        6960,
+        7680
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          15.166666666666666,
+          18.333333333333332,
+          21.5,
+          22.833333333333332
+        ],
+        "event_delays_s": [
+          7.166666666666666
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            15.166666666666666,
+            18.0
+          ],
+          [
+            18.333333333333332,
+            20.0
+          ],
+          [
+            21.5,
+            22.166666666666668
+          ],
+          [
+            22.833333333333332,
+            23.833333333333332
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 6.16666666666667,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 7.166666666666666
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "baglam_belirsiz",
+        "note": "Devrilmiş eşyalar var. Hareketin bir bölümü kadraj dışında ve örnek karelerde fiziksel temas belirgin değil."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "e213b2c524001e58b6e0fce9ac00404eca852f8b7331c713393a86b4f5db9359",
+      "source_fps": 30.0,
+      "source_frames": [
+        689,
+        1529
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.166666666666667,
+          7.833333333333333,
+          8.5,
+          9.166666666666666,
+          11.0,
+          12.833333333333334,
+          13.666666666666666,
+          14.833333333333334,
+          15.833333333333334,
+          18.166666666666668,
+          19.0,
+          20.166666666666668,
+          20.666666666666668,
+          22.166666666666668,
+          22.5,
+          23.333333333333332,
+          23.666666666666668,
+          26.5,
+          27.666666666666668
+        ],
+        "event_delays_s": [
+          0.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            6.166666666666667,
+            6.333333333333333
+          ],
+          [
+            7.833333333333333,
+            8.0
+          ],
+          [
+            8.5,
+            8.666666666666666
+          ],
+          [
+            9.166666666666666,
+            10.166666666666666
+          ],
+          [
+            11.0,
+            12.0
+          ],
+          [
+            12.833333333333334,
+            13.0
+          ],
+          [
+            13.666666666666666,
+            14.666666666666666
+          ],
+          [
+            14.833333333333334,
+            15.0
+          ],
+          [
+            15.833333333333334,
+            18.0
+          ],
+          [
+            18.166666666666668,
+            18.833333333333332
+          ],
+          [
+            19.0,
+            20.0
+          ],
+          [
+            20.166666666666668,
+            20.5
+          ],
+          [
+            20.666666666666668,
+            21.833333333333332
+          ],
+          [
+            22.166666666666668,
+            22.333333333333332
+          ],
+          [
+            22.5,
+            22.666666666666668
+          ],
+          [
+            23.333333333333332,
+            23.5
+          ],
+          [
+            23.666666666666668,
+            26.333333333333332
+          ],
+          [
+            26.5,
+            27.5
+          ],
+          [
+            27.666666666666668,
+            28.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 13.333333333333321,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.5
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          10.416666666666666
+        ],
+        "event_delays_s": [
+          2.416666666666666
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            10.416666666666666,
+            11.25
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0.8333333333333339,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 2.416666666666666
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "zaman_incelemesi",
+        "note": "İlk karelerden itibaren boğuşma görülüyor. Etiketli bölümün ayrı bir olay olup olmadığı incelenmeli."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "source_fps": 30.0,
+      "source_frames": [
+        2640,
+        3480
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          0.0,
+          1.0666666666666667
+        ],
+        [
+          8.0,
+          23.366666666666667
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          14.666666666666666
+        ],
+        "event_delays_s": [
+          null,
+          6.666666666666666
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            14.5
+          ],
+          [
+            14.666666666666666,
+            28.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 15.200000000000001,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 6.666666666666666
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "baglam_belirsiz",
+        "note": "Tezgâh çevresinde hareket ve tartışma görülüyor. Fiziksel temas örnek karelerde belirgin değil."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "0d2484b1a730a8d1da08cbd5347a7c91ed95480e3d0541d3941d772ff597ddc9",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        480
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          1.8666666666666667,
+          15.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          3.8833333333333333
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            16.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 9.65,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 3.8833333333333333
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          5.666666666666667,
+          15.25
+        ],
+        "event_delays_s": [
+          0.5499999999999998
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            3.25
+          ],
+          [
+            5.666666666666667,
+            12.833333333333334
+          ],
+          [
+            15.25,
+            16.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 8.15,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.5499999999999998
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "zaman_incelemesi",
+        "note": "Fiziksel olay görülüyor. Belirgin temas yaklaşık 6–11 saniyede seçiliyor, arşiv etiketi daha önce başlıyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_192_1_0_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "9cb22fec02a2dbf6bf0c7c655890de6bcf8ba786572fe1bb346a3d87e55aaf28",
+      "source_fps": 30.0,
+      "source_frames": [
+        846,
+        1440
+      ],
+      "accepted_temporal_fix": true,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          15.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.333333333333333,
+          11.166666666666666,
+          12.666666666666666,
+          13.833333333333334
+        ],
+        "event_delays_s": [
+          3.166666666666666
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 19.8,
+        "alarm_intervals_s": [
+          [
+            6.333333333333333,
+            7.5
+          ],
+          [
+            11.166666666666666,
+            11.333333333333334
+          ],
+          [
+            12.666666666666666,
+            13.166666666666666
+          ],
+          [
+            13.833333333333334,
+            14.333333333333334
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 1.1666666666666679,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 3.166666666666666
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          8.0
+        ],
+        "event_delays_s": [
+          0.0
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 19.8,
+        "alarm_intervals_s": [
+          [
+            8.0,
+            17.666666666666668
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 7.4,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.0
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "duzeltildi",
+        "note": "Eski kesitte olay görünmüyor. Düzeltilmiş kaynak kesitinde olayın aralığı 36,2–43,6 sn."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "source_fps": 30.0,
+      "source_frames": [
+        1483,
+        2323
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.5,
+          7.0,
+          7.333333333333333,
+          8.5,
+          15.666666666666666
+        ],
+        "event_delays_s": [
+          0.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            6.5,
+            6.833333333333333
+          ],
+          [
+            7.0,
+            7.166666666666667
+          ],
+          [
+            7.333333333333333,
+            8.333333333333334
+          ],
+          [
+            8.5,
+            10.166666666666666
+          ],
+          [
+            15.666666666666666,
+            15.833333333333334
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 2.166666666666668,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 0.5
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          6.416666666666667,
+          15.25
+        ],
+        "event_delays_s": [
+          7.25
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            3.25
+          ],
+          [
+            6.416666666666667,
+            11.25
+          ],
+          [
+            15.25,
+            17.666666666666668
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 5.666666666666668,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 7.25
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "baglam_belirsiz",
+        "note": "Tezgâh çevresindeki hareketi öndeki kişi ve eşyalar örtüyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "3611b8554d7e250492db18d35307dc3d8da8ea1e764d8cfee3eef9a2d72f1515",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        793
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          6.433333333333334,
+          25.533333333333335
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 26.433333333333334,
+        "alarm_intervals_s": [],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          5.666666666666667,
+          12.083333333333334,
+          15.25,
+          20.833333333333332
+        ],
+        "event_delays_s": [
+          5.65
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 26.433333333333334,
+        "alarm_intervals_s": [
+          [
+            5.666666666666667,
+            10.416666666666666
+          ],
+          [
+            12.083333333333334,
+            14.416666666666666
+          ],
+          [
+            15.25,
+            19.25
+          ],
+          [
+            20.833333333333332,
+            26.433333333333334
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 15.016666666666667,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 5.65
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Duvar yanında fiziksel müdahale ve düşüş görülüyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_203_1_0_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "b3d7a76447a7f47b49c5ee7c5035ccc193478a9c38b8381607d0d3e29c7709c4",
+      "source_fps": 30.0,
+      "source_frames": [
+        486,
+        1006
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          2.933333333333333,
+          5.733333333333333
+        ],
+        [
+          8.0,
+          11.333333333333334
+        ],
+        [
+          14.7,
+          15.8
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 3,
+        "duration_s": 17.333333333333332,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            17.333333333333332
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 3.333333333333334,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 1.1000000000000014,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          4.0,
+          5.666666666666667,
+          10.416666666666666
+        ],
+        "event_delays_s": [
+          1.0666666666666669,
+          2.416666666666666,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 3,
+        "duration_s": 17.333333333333332,
+        "alarm_intervals_s": [
+          [
+            4.0,
+            4.833333333333333
+          ],
+          [
+            5.666666666666667,
+            8.833333333333334
+          ],
+          [
+            10.416666666666666,
+            11.25
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0.8999999999999995,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 1.0666666666666669
+          },
+          {
+            "overlap_s": 1.6666666666666679,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 2.416666666666666
+          },
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Sağ tarafta fiziksel arbede ve sonrasında açık alanda temas ve düşüş görülüyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_210_1_0_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "cc12339290435a89eb4f341574f19a17fd220ce0203e7e1d0372e4dbebf322aa",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        480
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          0.5333333333333333,
+          16.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          13.5,
+          15.5
+        ],
+        "event_delays_s": [
+          12.966666666666667
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            13.5,
+            13.666666666666666
+          ],
+          [
+            15.5,
+            15.666666666666666
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0.33333333333333215,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 12.966666666666667
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          8.833333333333334
+        ],
+        "event_delays_s": [
+          1.8833333333333333
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 16.0,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            3.25
+          ],
+          [
+            8.833333333333334,
+            15.25
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 7.25,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 1.8833333333333333
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Park halindeki otomobilin yanında fiziksel arbede görülüyor. Açı ve uzaklık görüşü kısıtlıyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_25_1_2_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "c6158e62aaed87aeab9898846d1881eb0a1cd6b9c9d47b80d8b435e7feb8d94d",
+      "source_fps": 30.0,
+      "source_frames": [
+        829,
+        1669
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          6.666666666666667,
+          7.066666666666666
+        ],
+        [
+          7.1,
+          7.966666666666667
+        ],
+        [
+          8.0,
+          22.166666666666668
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          12.5,
+          15.166666666666666,
+          15.833333333333334,
+          19.916666666666668,
+          24.833333333333332,
+          25.166666666666668
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          4.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 3,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            12.5,
+            13.666666666666666
+          ],
+          [
+            15.166666666666666,
+            15.333333333333334
+          ],
+          [
+            15.833333333333334,
+            16.0
+          ],
+          [
+            19.916666666666668,
+            22.666666666666668
+          ],
+          [
+            24.833333333333332,
+            25.0
+          ],
+          [
+            25.166666666666668,
+            28.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 3.75,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 4.5
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 3,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            28.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0.39999999999999947,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 0.8666666666666671,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 14.166666666666668,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "baglam_belirsiz",
+        "note": "Fiziksel tutma var. Kayıt temas sürerken başlıyor ve eylemin bağlamı örnek karelerden kesinleşmiyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_30_1_0_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "8c518580c1ad45469ae398599563544f556fff4e4df3ad7c781f570ba8fd5b5a",
+      "source_fps": 30.0,
+      "source_frames": [
+        738,
+        1578
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          23.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.833333333333333
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            6.833333333333333,
+            7.166666666666667
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          5.666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            4.0
+          ],
+          [
+            5.666666666666667,
+            8.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "zaman_incelemesi",
+        "note": "İlk fiziksel temas 8. saniyede başlayan arşiv etiketinden önce görünür. İkinci kamera açısına geçiş var."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_86_1_2_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "a90398900928d9944d9a8ee7481806bb215bc25e476fac5489caa5c3fbf80565",
+      "source_fps": 30.0,
+      "source_frames": [
+        720,
+        1440
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          15.5,
+          16.166666666666668,
+          18.0
+        ],
+        "event_delays_s": [
+          7.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            15.333333333333334
+          ],
+          [
+            15.5,
+            16.0
+          ],
+          [
+            16.166666666666668,
+            17.833333333333332
+          ],
+          [
+            18.0,
+            23.25
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 14.749999999999998,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 7.5
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            24.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 16.0,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "zaman_incelemesi",
+        "note": "Sahada arşivdeki 8. saniye sınırından önce karşılıklı fiziksel hareket görülüyor."
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_9_1_2_0_0.mp4",
+      "dataset": "UBI-Fights",
+      "source_sha256": "6c068cf0525ac80637547b34d5b99b00c6729584e38cec0f54b5106f39b620b7",
+      "source_fps": 30.0,
+      "source_frames": [
+        1878,
+        2580
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          0.0,
+          0.8333333333333334
+        ],
+        [
+          1.4,
+          1.7
+        ],
+        [
+          1.7333333333333334,
+          2.7666666666666666
+        ],
+        [
+          8.0,
+          17.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 23.4,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            23.4
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 9.399999999999999,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          20.083333333333332,
+          21.666666666666668
+        ],
+        "event_delays_s": [
+          null,
+          0.26666666666666683,
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 3,
+        "duration_s": 23.4,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            17.666666666666668
+          ],
+          [
+            20.083333333333332,
+            20.833333333333332
+          ],
+          [
+            21.666666666666668,
+            23.4
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0,
+            "active_from_before_start": false,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 0.033333333333333215,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 0.26666666666666683
+          },
+          {
+            "overlap_s": 1.0333333333333332,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          },
+          {
+            "overlap_s": 9.399999999999999,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "baglam_belirsiz",
+        "note": "Bir kişi yerde, diğerleri ayakta. Örnek karelerde çatışma ve olay sonrası hareket ayrımı belirsiz."
+      }
+    },
+    {
+      "id": "Fighting003_x264.mp4",
+      "dataset": "UCF-Crime",
+      "source_sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+      "source_fps": 30.0,
+      "source_frames": [
+        1580,
+        2420
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            28.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 20.0,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          15.25
+        ],
+        "event_delays_s": [
+          7.25
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            14.416666666666666
+          ],
+          [
+            15.25,
+            23.25
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 14.416666666666666,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 7.25
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Yürüyen merdiven yakınında fiziksel temas görülüyor. Kalabalık eylemi zaman zaman örtüyor."
+      }
+    },
+    {
+      "id": "Fighting018_x264.mp4",
+      "dataset": "UCF-Crime",
+      "source_sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        600
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          2.6666666666666665,
+          14.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          11.583333333333334
+        ],
+        "event_delays_s": [
+          8.916666666666668
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 20.0,
+        "alarm_intervals_s": [
+          [
+            11.583333333333334,
+            12.416666666666666
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 0.8333333333333321,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 8.916666666666668
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          8.0,
+          13.666666666666666,
+          15.25
+        ],
+        "event_delays_s": [
+          5.333333333333334
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 20.0,
+        "alarm_intervals_s": [
+          [
+            8.0,
+            12.833333333333334
+          ],
+          [
+            13.666666666666666,
+            14.416666666666666
+          ],
+          [
+            15.25,
+            16.833333333333332
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 5.166666666666668,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 5.333333333333334
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Geçitte fiziksel temas ve düşüş görülüyor. Kesitin başında yazılı video girişi var."
+      }
+    },
+    {
+      "id": "Fighting033_x264.mp4",
+      "dataset": "UCF-Crime",
+      "source_sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+      "source_fps": 30.0,
+      "source_frames": [
+        330,
+        1020
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          17.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          11.0,
+          13.333333333333334,
+          22.416666666666668
+        ],
+        "event_delays_s": [
+          3.0
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 23.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            10.5
+          ],
+          [
+            11.0,
+            13.166666666666666
+          ],
+          [
+            13.333333333333334,
+            17.416666666666668
+          ],
+          [
+            22.416666666666668,
+            23.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 8.333333333333332,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 3.0
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          9.666666666666666
+        ],
+        "event_delays_s": [
+          1.666666666666666
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 23.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            7.25
+          ],
+          [
+            9.666666666666666,
+            23.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 7.333333333333334,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 1.666666666666666
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Geçitte fiziksel temas ve birden fazla düşüş görülüyor."
+      }
+    },
+    {
+      "id": "Fighting042_x264.mp4",
+      "dataset": "UCF-Crime",
+      "source_sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+      "source_fps": 30.0,
+      "source_frames": [
+        50,
+        890
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          7.333333333333333,
+          10.0,
+          11.0,
+          16.333333333333332,
+          18.666666666666668,
+          20.666666666666668,
+          23.333333333333332,
+          23.666666666666668,
+          24.333333333333332,
+          25.166666666666668,
+          25.666666666666668
+        ],
+        "event_delays_s": [
+          2.0
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            7.333333333333333,
+            7.5
+          ],
+          [
+            10.0,
+            10.166666666666666
+          ],
+          [
+            11.0,
+            11.166666666666666
+          ],
+          [
+            16.333333333333332,
+            16.5
+          ],
+          [
+            18.666666666666668,
+            19.166666666666668
+          ],
+          [
+            20.666666666666668,
+            20.833333333333332
+          ],
+          [
+            23.333333333333332,
+            23.5
+          ],
+          [
+            23.666666666666668,
+            23.833333333333332
+          ],
+          [
+            24.333333333333332,
+            24.5
+          ],
+          [
+            25.166666666666668,
+            25.333333333333332
+          ],
+          [
+            25.666666666666668,
+            26.833333333333332
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 2.999999999999993,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 2.0
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          12.833333333333334,
+          20.833333333333332
+        ],
+        "event_delays_s": [
+          4.833333333333334
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0,
+        "alarm_intervals_s": [
+          [
+            12.833333333333334,
+            18.416666666666668
+          ],
+          [
+            20.833333333333332,
+            28.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 12.750000000000002,
+            "active_from_before_start": false,
+            "new_onset_delay_s": 4.833333333333334
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "fiziksel_olay_gorunuyor",
+        "note": "Giriş kapısı çevresinde fiziksel müdahale görülüyor. Kapı çerçevesi eylemi kısmen örtüyor."
+      }
+    },
+    {
+      "id": "Fighting047_x264.mp4",
+      "dataset": "UCF-Crime",
+      "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        800
+      ],
+      "accepted_temporal_fix": false,
+      "dataset_intervals_s": [
+        [
+          6.666666666666667,
+          26.666666666666668
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          13.5,
+          16.5
+        ],
+        "event_delays_s": [
+          6.833333333333333
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 26.666666666666668,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            13.166666666666666
+          ],
+          [
+            13.5,
+            16.333333333333332
+          ],
+          [
+            16.5,
+            24.0
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 16.833333333333332,
+            "active_from_before_start": true,
+            "new_onset_delay_s": 6.833333333333333
+          }
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 26.666666666666668,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            26.416666666666668
+          ]
+        ],
+        "event_measurements": [
+          {
+            "overlap_s": 19.75,
+            "active_from_before_start": true,
+            "new_onset_delay_s": null
+          }
+        ]
+      },
+      "visual_review": {
+        "status": "zaman_incelemesi",
+        "note": "Atölye içinde ilk arşiv aralığından önce fiziksel temas görülüyor."
+      }
+    }
+  ]
+}

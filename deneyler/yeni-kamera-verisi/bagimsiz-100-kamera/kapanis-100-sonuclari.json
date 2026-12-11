@@ -1,0 +1,3116 @@
+{
+  "status": "complete",
+  "deployment_commit": "6e5a540b149ec2d91d44e9d13b0550623a17725a",
+  "manifest_sha256": "4c257cfe16c37dc88d4daf133b098d8b52a83baecd3ed9c48ea1ad73cc76b75b",
+  "weights": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "replay": "Both modes scanned causally at 12 FPS on the same 5 s clips. Test clock uses source time and keeps normal application startup. It omits network and encoder latency.",
+  "metric_scope": "Clip metrics use any active alert; contact overlap and true normal clips are reported separately. Approximate visible contact bounds of already-cut clips do not measure camera event-start delay.",
+  "summary": {
+    "standard": {
+      "positive": 30,
+      "normal": 70,
+      "tp_clips": 0,
+      "fp_clips": 0,
+      "tn_clips": 70,
+      "fn_clips": 30,
+      "positive_clips_overlapping_visible_fights": 0,
+      "positive_clips_with_new_onset_during_visible_fight": 0,
+      "normal_alarm_onsets": 0,
+      "normal_seconds": 350.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "accuracy": 0.7,
+      "balanced_accuracy": 0.5,
+      "precision": null,
+      "f1": 0.0
+    },
+    "indoor": {
+      "positive": 30,
+      "normal": 70,
+      "tp_clips": 29,
+      "fp_clips": 11,
+      "tn_clips": 59,
+      "fn_clips": 1,
+      "positive_clips_overlapping_visible_fights": 27,
+      "positive_clips_with_new_onset_during_visible_fight": 26,
+      "normal_alarm_onsets": 12,
+      "normal_seconds": 350.0,
+      "recall": 0.9666666666666667,
+      "specificity": 0.8428571428571429,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.9047619047619048,
+      "precision": 0.725,
+      "f1": 0.8285714285714286
+    }
+  },
+  "rows": [
+    {
+      "id": "N239",
+      "label": 0,
+      "source_group": "RWF-2000/gR4OsEPl894",
+      "sha256": "5f1190e1a703dda219eb385c1209c1f38e358448ac2f0adf5f70558dd3f9b84e",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P108",
+      "label": 1,
+      "source_group": "RWF-2000/NxtwlqSnLbY",
+      "sha256": "d2e19d828f76ef03b47ebe28c8784b62376370e2ad50107d19fc77aa0cd63e25",
+      "visible_contact_s": [
+        [
+          0.2,
+          3.0
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N154",
+      "label": 0,
+      "source_group": "RWF-2000/5ieZt2nc",
+      "sha256": "103fd3d8f91da03c65dba3ed6588e25e63d6d4c78da5f0a1f4c33c352dd30f75",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N133",
+      "label": 0,
+      "source_group": "RWF-2000/FKl98mfo",
+      "sha256": "dc78114d29a2920de00fdc26006676437ae1f7e10ac30235feba9ee9718af466",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P031",
+      "label": 1,
+      "source_group": "RWF-2000/RYFG",
+      "sha256": "ec4e98a89d58be19a4bee6d9a28e16f3a4c0ca603c125bb4647521a909126ac8",
+      "visible_contact_s": [
+        [
+          0.2,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.4666666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N243",
+      "label": 0,
+      "source_group": "RWF-2000/g3QdfSDk",
+      "sha256": "555c1d57606c43881e424542d63bae0716bc4e610c5d48c0869525aabaefb455",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N016",
+      "label": 0,
+      "source_group": "RWF-2000/ZCUy99AN",
+      "sha256": "1fe0659892865e619a787024f78f63efa910039f89d77d5eee69dc15f238c4f9",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N004",
+      "label": 0,
+      "source_group": "RWF-2000/cw8fPfUL",
+      "sha256": "36a0155e4bea4dfcb22a695e9e296cc795bea4dcca2680d2ca82ac3e8d9431ab",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N025",
+      "label": 0,
+      "source_group": "RWF-2000/v1Sb6NhU",
+      "sha256": "ac437e5c21ecd3567d0d682aa7994a86badd92fe2d3a36a6b94c8969d03c8774",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N240",
+      "label": 0,
+      "source_group": "RWF-2000/p9d6QmKh",
+      "sha256": "a240f4d2474919821c605288c3178b41ff686b9554d8c1b6f120a9f59a0def42",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N126",
+      "label": 0,
+      "source_group": "RWF-2000/zZHTBiER",
+      "sha256": "2748328b782c72e568276238deaca092b1e69121d8bca2f538430097911b83f6",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N184",
+      "label": 0,
+      "source_group": "RWF-2000/DrKgJwIv",
+      "sha256": "1386199faaae899ba345b2216da482dea4a4265bddaa87424ac20b89ed990793",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N242",
+      "label": 0,
+      "source_group": "RWF-2000/CKzrrb7E",
+      "sha256": "20ab901806855e24fe028944f1e0a4299239032245fbe6099293645331a72fcd",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N102",
+      "label": 0,
+      "source_group": "RWF-2000/uWQG2hQT",
+      "sha256": "a3ba31936fbfa758c4240bb30f2e3c7ae9fd46ab549c90328da5b5bd126abcf4",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N249",
+      "label": 0,
+      "source_group": "RWF-2000/rSumd9HEmrA",
+      "sha256": "273d00fe4e3f10ac03b16aa84f25602927e5ce696deb5c21f106b31990915b1a",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N018",
+      "label": 0,
+      "source_group": "RWF-2000/6YmBBzyX",
+      "sha256": "3748a9dd252145c948934bd0409c6fb86a6dd150ce4dea60eb6932e3a6c01683",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N250",
+      "label": 0,
+      "source_group": "RWF-2000/ngv36FBY",
+      "sha256": "39b52acfdb3b3b069c3cbdb70685e29e4649d25a23d57154584678b5cc993321",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P034",
+      "label": 1,
+      "source_group": "RWF-2000/JJG0bHPur50",
+      "sha256": "8ce4c03a41a19431d5fe869d8185a268a7d5ced232ccdc39c2ee7d0d1c85dfc0",
+      "visible_contact_s": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.16666666666666674
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "P122",
+      "label": 1,
+      "source_group": "RWF-2000/RTCFGASH",
+      "sha256": "6b2d4e4263815a838430d908056ac6665e3af132da17fb8a8a4cf64a66c37230",
+      "visible_contact_s": [
+        [
+          0.3,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.3666666666666667
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N036",
+      "label": 0,
+      "source_group": "RWF-2000/dRlBBYvf",
+      "sha256": "5115bc3596a3359a77ec3f48799654a0270b694347b12a5e7b9b2e33eb812d71",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P038",
+      "label": 1,
+      "source_group": "RWF-2000/lUjx4FXvv34",
+      "sha256": "df15657d1083be07940e2c26b0b550493e5b7f0a60fdad010f97b2ab6e3024e4",
+      "visible_contact_s": [
+        [
+          1.3,
+          3.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [
+          1.95
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N298",
+      "label": 0,
+      "source_group": "RWF-2000/xQSbcaZp",
+      "sha256": "7820791fe6f4e796be850642b1bff1a871e65a162177539329e1e4a055e031f9",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P057",
+      "label": 1,
+      "source_group": "RWF-2000/fbtEhNq5a6E",
+      "sha256": "cd35d96277ee1d7e8b5c74f96c3d9bef26f4fdf0ff286af00f49429fbf2b63a7",
+      "visible_contact_s": [
+        [
+          2.9,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          4.0
+        ],
+        "event_delays_s": [
+          1.1
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            3.25
+          ],
+          [
+            4.0,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N051",
+      "label": 0,
+      "source_group": "RWF-2000/utRmPckr",
+      "sha256": "96b6b6725b33ba09a22ab5e808ad12ab83d10f725638e8f6ee556e1ef807ed75",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P041",
+      "label": 1,
+      "source_group": "RWF-2000/umOs1WLBkuo",
+      "sha256": "e7124782c2e2b67f184aa39663a5c2c586b015261c72da2f8a1c82360aa92ec3",
+      "visible_contact_s": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N203",
+      "label": 0,
+      "source_group": "RWF-2000/JwfajujK",
+      "sha256": "cbf78bdbc43c3ccde4da0a06f7a55d3cb185d0cafe3c0cc3e42aba3bac56d894",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N255",
+      "label": 0,
+      "source_group": "RWF-2000/3GUaHts0",
+      "sha256": "d5ad2a4bf24bfc36c942df142c7d445a8b3ad6076f28e6601d9a2bd8a47734d6",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N030",
+      "label": 0,
+      "source_group": "RWF-2000/E0rUpvbX",
+      "sha256": "5b1255a6246dde606b90534bbdc21829d30760f268aa75922c43de0fc8704c0e",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P010",
+      "label": 1,
+      "source_group": "RWF-2000/8pKKdS7rhXo",
+      "sha256": "ec9a5c417b9af111bd3af4d51d6c639a96002eed17dc49900192414a0a181dde",
+      "visible_contact_s": [
+        [
+          1.95,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665
+        ],
+        "event_delays_s": [
+          0.46666666666666656
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            4.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N113",
+      "label": 0,
+      "source_group": "RWF-2000/HUuRelBW",
+      "sha256": "771590b272b1485a2d02c6af05dc0f4c34961e1f79ca7ce51a67eb53c480f796",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P118",
+      "label": 1,
+      "source_group": "RWF-2000/oqCIUYdq",
+      "sha256": "0ebc2aa1d54cab33a7b76e6d413f74c0711363d97a9e1c5df62b2ba658b05209",
+      "visible_contact_s": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N072",
+      "label": 0,
+      "source_group": "RWF-2000/0TFi8D8IBg4",
+      "sha256": "a3b4bb03951bbbc864fede23f3308615b4600365f6550e2832dbfa7073f743f3",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N286",
+      "label": 0,
+      "source_group": "RWF-2000/ykI6keNQ",
+      "sha256": "351ebd349ff3d203a35f1e8591c7a33084e37a6b3921cdfbe04122a274470d4f",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N259",
+      "label": 0,
+      "source_group": "RWF-2000/7KXPekwe",
+      "sha256": "6d65b075a947b1fbc5552395655c7faabfd6c79f02a5fab92c235795f3bf8880",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N238",
+      "label": 0,
+      "source_group": "RWF-2000/uyeWsodv",
+      "sha256": "d6a17ffc6dab4a642ccae3267d8e86027c4dfa4711632ef70149d27900756f5e",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P026",
+      "label": 1,
+      "source_group": "RWF-2000/Qtcwz_K2Gvo",
+      "sha256": "04522a9c041329e05661313c834f5c71fc9c598e237de74cc9196ab7e9add53b",
+      "visible_contact_s": [
+        [
+          0.2,
+          3.0
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.4666666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "P112",
+      "label": 1,
+      "source_group": "RWF-2000/rfthfd",
+      "sha256": "91e393ddf493289e0c651bd6af40f8c0567fea9908f080026cb3497b3e33dd00",
+      "visible_contact_s": [
+        [
+          0.15,
+          2.9
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N226",
+      "label": 0,
+      "source_group": "RWF-2000/d_93UNyiVM4",
+      "sha256": "abb831ad1179f47c71fb26feb72e90d9626f035fbcabeb9aa58c169d7c6e57c9",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P139",
+      "label": 1,
+      "source_group": "RWF-2000/dOM7frJMFbc",
+      "sha256": "74a8e11c95b26d1b2bc1dbebbd643e2c1914e3d6b1100cb9e42c15c219019b33",
+      "visible_contact_s": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N037",
+      "label": 0,
+      "source_group": "RWF-2000/WPK4WLlc",
+      "sha256": "b9516b884cb064cc2e61de1157aefb5e07af79435c2949fce6545b336a5fac40",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N091",
+      "label": 0,
+      "source_group": "RWF-2000/GodUly2k",
+      "sha256": "dcc7249bbd3b1de42c159fd10006650331f25113260e2603fac6b98a9fe4a732",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N281",
+      "label": 0,
+      "source_group": "RWF-2000/hWBjrqFS",
+      "sha256": "4fca4964552cc09a5005e78e747f6d82cfb290d66a2e49921b5835ab1d10c322",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N115",
+      "label": 0,
+      "source_group": "RWF-2000/3HCpeji1",
+      "sha256": "1b58e7fde96762672b2ce6c5a61d91c7b1d4c1a36f053cc1fdaa60b478416293",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N045",
+      "label": 0,
+      "source_group": "RWF-2000/E9SvEiNt",
+      "sha256": "eda491abd97d141f965cc801dee52a6a7571192d78db5d528565c69b996d337d",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P004",
+      "label": 1,
+      "source_group": "RWF-2000/7R1m3V8C30g",
+      "sha256": "211cfc02d19f3783bf1249f8f93822d87989dfcb16890612baf76b75b4497285",
+      "visible_contact_s": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665
+        ],
+        "event_delays_s": [
+          0.9166666666666665
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            4.833333333333333
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N029",
+      "label": 0,
+      "source_group": "RWF-2000/BOnEkkm1",
+      "sha256": "50252d5d974a1ab20c3f4a9bf3264abf4b0e9f222abc517e108b2611bafa3005",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P145",
+      "label": 1,
+      "source_group": "RWF-2000/OTVE3eLAuUM",
+      "sha256": "bb36957919bceb3dc8313bc40cc79c044b1894e79c2bd40214eff849a30c49a0",
+      "visible_contact_s": [
+        [
+          0.7,
+          3.8
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.9666666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "P148",
+      "label": 1,
+      "source_group": "RWF-2000/uGGFPY75IYQ",
+      "sha256": "c801ff7e7fbc6741af0e416b4cdd5f66def20ac85e59d9bfd48e7c3f0e124947",
+      "visible_contact_s": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "P007",
+      "label": 1,
+      "source_group": "RWF-2000/TYRFDVD",
+      "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+      "visible_contact_s": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N033",
+      "label": 0,
+      "source_group": "RWF-2000/hbTlgnTw",
+      "sha256": "9dab07f16f5584fb9829c5ebed42924e9c3b5ba5480ffceac4875d0cd6304791",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N009",
+      "label": 0,
+      "source_group": "RWF-2000/AbD9xwut",
+      "sha256": "5f1e64965626194110e5e3ad39a482e572abe94dbcecaaddf805d52dab69c08e",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N163",
+      "label": 0,
+      "source_group": "RWF-2000/1QixA5m2",
+      "sha256": "b25477311cfc41d96a8045852fe1c394cf0178eb69b12b5a023dbb3152dbf857",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N274",
+      "label": 0,
+      "source_group": "RWF-2000/5RayT2Vy0EA",
+      "sha256": "0b5fc79b4e193d52330dd6b15d8657012feac33b313b72c3fbb08ce69173957b",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P061",
+      "label": 1,
+      "source_group": "RWF-2000/1dsLuL5Lvbc",
+      "sha256": "9147f2e8f649b7438a91f29935f382e2f6cbd1b7bf9beb53588c23428d21528e",
+      "visible_contact_s": [
+        [
+          0.3,
+          2.4
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.3666666666666667
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N135",
+      "label": 0,
+      "source_group": "RWF-2000/c1PJngmt",
+      "sha256": "114204145dea43221c8e5f07c3480f5306343973653f40d5a3f2b70ef8f49fa0",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N199",
+      "label": 0,
+      "source_group": "RWF-2000/UuMYxOYm",
+      "sha256": "8bc25e63145c716354d88edf9f89bf6e353d35bd451c4a3a3743bfb3083c7390",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N118",
+      "label": 0,
+      "source_group": "RWF-2000/aoFX2ZCB",
+      "sha256": "db06dbd1966012f6f74fe53f4d2aa4a399086903a6d7cbac7ac4adb291ed3fdf",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N227",
+      "label": 0,
+      "source_group": "RWF-2000/hgMpDK55",
+      "sha256": "7d8ca39ee310777766df801389390c931e781840cea823a19e380558dce41edf",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P092",
+      "label": 1,
+      "source_group": "RWF-2000/as4zD6d86q0",
+      "sha256": "5cadadef816afc855e0773e64bfdc19373521b5116fbd137ada75d1c47bde46d",
+      "visible_contact_s": [
+        [
+          1.05,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.6166666666666667
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "P052",
+      "label": 1,
+      "source_group": "RWF-2000/FXC43fACfPc",
+      "sha256": "d36a5edd0872a6563cf326f49e75dc6be0cdcf42d2bfc252ba37a5856e20fde9",
+      "visible_contact_s": [
+        [
+          2.0,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          4.0
+        ],
+        "event_delays_s": [
+          2.0
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            3.25
+          ],
+          [
+            4.0,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "P009",
+      "label": 1,
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "sha256": "196aef99b4c12adaafb9c29706af5de953ad2e6ca4846007c767f66498a1e9e9",
+      "visible_contact_s": [
+        [
+          0.3,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.3666666666666667
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N134",
+      "label": 0,
+      "source_group": "RWF-2000/az7WDDFT",
+      "sha256": "2395486166d64bed23306b25baa5249530b34804dfb1935e65f938ef55c0f970",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P002",
+      "label": 1,
+      "source_group": "RWF-2000/3OKArbzg1uc",
+      "sha256": "caee8607357cf0a9db0cb324e36d5fffefd6cabf815b9a5ec622548020eb0fc1",
+      "visible_contact_s": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N047",
+      "label": 0,
+      "source_group": "RWF-2000/yWnLtCrM",
+      "sha256": "c16fd1348d0139d70c10b82a67fd25856bebaa06ddc420466ee4b0a82ecc3445",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P127",
+      "label": 1,
+      "source_group": "RWF-2000/0H2s9UJcNJ0",
+      "sha256": "8e0f0960ea8535201f6c31df2a0f28039e026ae4c7bb52918a2be7f6f316cb88",
+      "visible_contact_s": [
+        [
+          0.6,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.0666666666666669
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N021",
+      "label": 0,
+      "source_group": "RWF-2000/RfqBhe5z",
+      "sha256": "9ec2869aa3560c9dfc9c3c4d9da417b3b2590b3abda82e68e23710211a8b8659",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N012",
+      "label": 0,
+      "source_group": "RWF-2000/u-VcErKk6Qs",
+      "sha256": "2af3ad275a5e11bb7e74f401fbf930da8edc35d6d35b2c330b3dd6371c2c4ac6",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          4.833333333333333
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            4.833333333333333,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N132",
+      "label": 0,
+      "source_group": "RWF-2000/Wq0BuA8GM84",
+      "sha256": "20317c23d72a20b6871e9cd1832c5c8d8d1f388b6de8ff5a0bf5618a85f414a1",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          4.833333333333333
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            2.4166666666666665
+          ],
+          [
+            4.833333333333333,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N015",
+      "label": 0,
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "sha256": "ae1b084dee36f007992344194154011658167b9cfa3a9facae3b08ea5af27ed2",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N060",
+      "label": 0,
+      "source_group": "RWF-2000/9CeKXVvD",
+      "sha256": "9e1004962298f2014d36945e0328b12da9d0febd85c4baedbd877b44a843a1d5",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N026",
+      "label": 0,
+      "source_group": "RWF-2000/gzozjcrr",
+      "sha256": "4d41e56af9ae7517b3e9fb340a42c4b4c04ddd308dc894ff01c946b1f4605543",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N151",
+      "label": 0,
+      "source_group": "RWF-2000/wKMXI2vp",
+      "sha256": "61995a12373478afae61e1c5ba94338f4d30c8ccef047645bc20f59c48d87e37",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N277",
+      "label": 0,
+      "source_group": "RWF-2000/PqB7UvdW",
+      "sha256": "ca2af11ab5acb64c444c67131615018df747a4fe25301d8ad3b549b111a5e757",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P054",
+      "label": 1,
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "sha256": "253c8824c74313748562219faabdf88a0bea81b0ad10b742196798d0984f778c",
+      "visible_contact_s": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.16666666666666674
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "P012",
+      "label": 1,
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "sha256": "b49ea1ce0ddc25e252c5f63bedd0abfcef220ebbf2a5e0f8bed9253bce255009",
+      "visible_contact_s": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N289",
+      "label": 0,
+      "source_group": "RWF-2000/8PuNOqvh",
+      "sha256": "880dca77eee57739ca43ad39bf363ae2f6f2d3c57082b248412385484f9e92bd",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P124",
+      "label": 1,
+      "source_group": "RWF-2000/dt8YUGoOSgQ",
+      "sha256": "7d9e4c56fe66b8db8a39ada00d10fb274a307370ef6cb6c282edf953cdfefba4",
+      "visible_contact_s": [
+        [
+          1.2,
+          4.2
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.4666666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N164",
+      "label": 0,
+      "source_group": "RWF-2000/80ySNph9",
+      "sha256": "9b85d2c10fbce693fe969757e1b4d215456d79f05673deccb7e96509070bb3b5",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N216",
+      "label": 0,
+      "source_group": "RWF-2000/BEoVUtDm",
+      "sha256": "d48d9c36740afda1e85119641a0b3e4c3af6b8db6cf52f3754c682f72efab334",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P006",
+      "label": 1,
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "sha256": "cfddf41ad271ea5b96cc85616b3c76cff9a79b3f55a070d550ee3ce2de72cb22",
+      "visible_contact_s": [
+        [
+          2.4,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          4.833333333333333
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            4.833333333333333,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P091",
+      "label": 1,
+      "source_group": "RWF-2000/vQKHxtrdEHM",
+      "sha256": "86f6b38a76c3f6616e6c790f2a34abfe2f293a7c0ab3e536388bee36949d60b3",
+      "visible_contact_s": [
+        [
+          0.15,
+          1.97
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.5166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N237",
+      "label": 0,
+      "source_group": "RWF-2000/310cmTrl",
+      "sha256": "71a0aa9adb821d7fecde4178d6fac057f5d1d8a72e5e8fb1e21b823ce01d00f8",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N253",
+      "label": 0,
+      "source_group": "RWF-2000/DThokDTW",
+      "sha256": "3e0b175a3734355a0ea4ce4739107b6faddf57809accd06442544be6974fc118",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N014",
+      "label": 0,
+      "source_group": "RWF-2000/OakN3f1N",
+      "sha256": "9ccaf8b6ffa999ab858208fe44bfe78ff06254e57d7572a06eb1d020726072a7",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N234",
+      "label": 0,
+      "source_group": "RWF-2000/JWFfsHEG",
+      "sha256": "17a2ace2fe0037270432807bfb83a5542d1fc3236877f698f09cd15d7ca75d73",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N054",
+      "label": 0,
+      "source_group": "RWF-2000/wMcODEtzJIA",
+      "sha256": "2ba226bc358cf7a9d43e1f990c0bbe20a68da2b6b43b1fa9182d92c9079e1da5",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N017",
+      "label": 0,
+      "source_group": "RWF-2000/Zy04T0RF",
+      "sha256": "d31ddf3b4ce582be1dcc9e311cafea8c46c25119b1450a001d1424e1196154af",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N040",
+      "label": 0,
+      "source_group": "RWF-2000/32wXo9Dt",
+      "sha256": "9b54e3e5a3de90ffe84c91c0b4c83615c0f4018b30978623438b06b7b5b79530",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N032",
+      "label": 0,
+      "source_group": "RWF-2000/OdxnpEnn",
+      "sha256": "a5bb675cfe6545b596d7fd26c54029c2bf2c18e08a4ba24523a3fbca73d6d6c4",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N215",
+      "label": 0,
+      "source_group": "RWF-2000/EckGCByW",
+      "sha256": "5c314a179a6cdfd9be977734504e7f6272ab819d367a940a5ac1a853f6fa8986",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P110",
+      "label": 1,
+      "source_group": "RWF-2000/MzcX84QCuE8",
+      "sha256": "a54dfad6e418b173d7f4664fcb5e2fd293b375539b4822eb7a9d5d8641046c44",
+      "visible_contact_s": [
+        [
+          0.95,
+          4.2
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.7166666666666668
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N206",
+      "label": 0,
+      "source_group": "RWF-2000/GXvqyqYi",
+      "sha256": "170bcd18776b4ea46c0983989706cdc3774d56daf98575d89685931f9bab9753",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N106",
+      "label": 0,
+      "source_group": "RWF-2000/GhZRf4GIw0w",
+      "sha256": "02b9c1c352b42faba9947624a5bbc01911271615dd5faca2f0b4c7c4d6e16a30",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P025",
+      "label": 1,
+      "source_group": "RWF-2000/tuQyUHkOpdk",
+      "sha256": "f13b19d4a6ffb1558106c008547dd4a35b48d6df9e91de13d7d86ace4824bdc5",
+      "visible_contact_s": [
+        [
+          1.55,
+          3.79
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          4.0
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            4.0,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N266",
+      "label": 0,
+      "source_group": "RWF-2000/6MSwCc0a",
+      "sha256": "b152bd5a004f86cd37080e6ff44770351d604d982301f0ef3b044ae120a93b52",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N005",
+      "label": 0,
+      "source_group": "RWF-2000/b9I5dDvH",
+      "sha256": "dec73fa8ed85c2281edca70bbd08e2b6ce7ea11a7d580505eede8f4178daea7c",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "P088",
+      "label": 1,
+      "source_group": "RWF-2000/GuLMP_IOrR0",
+      "sha256": "7966965af31099b0ee68377a3e44d3e7b404c154aa95a768c0810093260217f9",
+      "visible_contact_s": [
+        [
+          2.0,
+          4.7
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            5.0
+          ]
+        ],
+        "overlap_with_visible_contact": true
+      }
+    },
+    {
+      "id": "N220",
+      "label": 0,
+      "source_group": "RWF-2000/pLb6Zimq",
+      "sha256": "91533d6eb7d145de8279af098d7a3a5dfb863b99102d9f7718c1d852444ee2dd",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N150",
+      "label": 0,
+      "source_group": "RWF-2000/Qqfn1urQ",
+      "sha256": "300fcf3485ef5f8ed93ea37ef0065c529748014e6f275a7f89f9039d755b2103",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    },
+    {
+      "id": "N183",
+      "label": 0,
+      "source_group": "RWF-2000/1Ytq2moWGdw",
+      "sha256": "8faf6ba063c6142d4814ae2b8a8c7f680e6d270bbfed19043d77cdd0e26fa1f2",
+      "visible_contact_s": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 5.0,
+        "alarm_intervals_s": [],
+        "overlap_with_visible_contact": false
+      }
+    }
+  ]
+}

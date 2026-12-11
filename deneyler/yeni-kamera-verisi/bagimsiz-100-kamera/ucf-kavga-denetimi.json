@@ -1,0 +1,797 @@
+{
+  "preserved_selection": "ucf-aday-secimi.json",
+  "method": "Seçim ve görsel inceleme model skorundan önce yapıldı. Olası tekrarlar ve kesinleştirilemeyen olay zamanları ölçüm dışında. Görülebilir aralık, olayın gerçek başlangıcını veya sonunu garantilemez.",
+  "counts": {
+    "possible_reuse": 18,
+    "pending_temporal_review": 6,
+    "visible_segment_confirmed": 4,
+    "visual_duplicate": 2
+  },
+  "records": [
+    {
+      "id": "Fighting013_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_188_0_0_1_1.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              8
+            ],
+            [
+              5.5,
+              5.5,
+              2
+            ],
+            [
+              9.0,
+              8.8,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting022_x264.mp4",
+      "verdict": "pending_temporal_review",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting027_x264.mp4",
+      "verdict": "visible_segment_confirmed",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": {
+        "source_interval_s": [
+          73.38,
+          84.0
+        ],
+        "note": "Yol kenarında aynı grup içinde fiziksel arbede. Görüşteki aralık.",
+        "replay": {
+          "id": "Fighting027_x264.mp4",
+          "path": "Fighting027_x264.mp4",
+          "root": "new_camera",
+          "sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+          "fps": 30.0,
+          "frames": [
+            2021,
+            2670
+          ],
+          "events": [
+            [
+              6.0,
+              16.633333333333333
+            ]
+          ],
+          "view": "outdoor"
+        }
+      }
+    },
+    {
+      "id": "Fighting020_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_145_1_1_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              4
+            ],
+            [
+              5.5,
+              5.5,
+              4
+            ],
+            [
+              6.5,
+              6.6,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting012_x264.mp4",
+      "verdict": "visible_segment_confirmed",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": {
+        "source_interval_s": [
+          5.29,
+          6.0
+        ],
+        "note": "Kapı dışındaki görünür fiziksel temas. Daha sonraki bölüm kısmen kadraj dışında.",
+        "replay": {
+          "id": "Fighting012_x264.mp4",
+          "path": "Fighting012_x264.mp4",
+          "root": "new_camera",
+          "sha256": "2397e64a94951971c265b88b33462ddee6a5a2319eb50222ace16aed962a0657",
+          "fps": 30.0,
+          "frames": [
+            0,
+            330
+          ],
+          "events": [
+            [
+              5.3,
+              6.0
+            ]
+          ],
+          "view": "outdoor"
+        }
+      }
+    },
+    {
+      "id": "Fighting034_x264.mp4",
+      "verdict": "pending_temporal_review",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting028_x264.mp4",
+      "verdict": "visual_duplicate",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting040_x264.mp4",
+      "verdict": "pending_temporal_review",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting011_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [
+        {
+          "reference_sha256": "11b4f3b261dad2fa2d1b7c4339b41b3c5ea46d5c29d7cf09a7baf4fbbec7c8a3",
+          "source_frames": [
+            2220,
+            2250
+          ]
+        },
+        {
+          "reference_sha256": "36e1efb7d8bb9af3216e07109517abc67b8497ae2be293e541697a972b8f2d0f",
+          "source_frames": [
+            2565,
+            2910
+          ]
+        },
+        {
+          "reference_sha256": "3e32856a89420b59c77fac0842f2ab390c1e2e0724c44bffe751ed9c2a741f92",
+          "source_frames": [
+            2625,
+            2655
+          ]
+        },
+        {
+          "reference_sha256": "3e96dcf5169f8bb00058787be81eb60c0ac00e0680a71b887f47b2361790b6cf",
+          "source_frames": [
+            2505,
+            2535
+          ]
+        },
+        {
+          "reference_sha256": "789c06fb0dd61478af464b0ec586c633c10652f79065b3a8e46eb824838b169d",
+          "source_frames": [
+            1095,
+            2385
+          ]
+        },
+        {
+          "reference_sha256": "7f7524752db40069f8e6cad8c7c5628922225c0b74bc99789406f49e9f50d1dd",
+          "source_frames": [
+            2055,
+            2100
+          ]
+        }
+      ],
+      "cropped_matches": [
+        {
+          "reference": "F_166_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              21.467,
+              0.0,
+              8
+            ],
+            [
+              23.0,
+              4.233,
+              8
+            ],
+            [
+              27.6,
+              8.467,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting007_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_153_1_1_0_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              1.5,
+              1.733,
+              8
+            ],
+            [
+              3.5,
+              3.467,
+              2
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting014_x264.mp4",
+      "verdict": "pending_temporal_review",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting030_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_172_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              1.5,
+              1.1,
+              8
+            ],
+            [
+              2.5,
+              2.2,
+              6
+            ],
+            [
+              4.0,
+              4.4,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting017_x264.mp4",
+      "verdict": "visible_segment_confirmed",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": {
+        "source_interval_s": [
+          27.9,
+          35.0
+        ],
+        "note": "Yakın fiziksel temas ve yere inme, yol kenarı kamerası. Bu zamandan önce temas kısmen örtülü.",
+        "replay": {
+          "id": "Fighting017_x264.mp4",
+          "path": "Fighting017_x264.mp4",
+          "root": "new_camera",
+          "sha256": "a0b8f3a58b5da1ac8e4b882489fe25a46873b722850d65be413e26c6226c84b5",
+          "fps": 30.0,
+          "frames": [
+            657,
+            1200
+          ],
+          "events": [
+            [
+              6.0,
+              13.1
+            ]
+          ],
+          "view": "outdoor"
+        }
+      }
+    },
+    {
+      "id": "Fighting019_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_173_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              13.5,
+              0.0,
+              2
+            ],
+            [
+              14.5,
+              1.1,
+              2
+            ],
+            [
+              26.5,
+              11.0,
+              2
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting039_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_191_1_1_1_1.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              2.533,
+              2.733,
+              0
+            ],
+            [
+              7.6,
+              8.2,
+              2
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting043_x264.mp4",
+      "verdict": "pending_temporal_review",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting036_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_183_1_1_1_1.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              6
+            ],
+            [
+              3.5,
+              3.467,
+              4
+            ],
+            [
+              5.0,
+              5.2,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting044_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [
+        {
+          "reference_sha256": "b1d0642abd72f34d213a47429ca510b82736d46b318b84f81b434569bf446883",
+          "source_frames": [
+            2115,
+            2175
+          ]
+        }
+      ],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting031_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_159_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              4
+            ],
+            [
+              0.833,
+              9.0,
+              8
+            ],
+            [
+              15.0,
+              18.0,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting045_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_147_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.533,
+              0.0,
+              0
+            ],
+            [
+              1.6,
+              1.1,
+              4
+            ],
+            [
+              3.2,
+              3.3,
+              6
+            ]
+          ]
+        },
+        {
+          "reference": "F_194_1_0_0_0.mp4",
+          "matched_times_and_distance": [
+            [
+              82.667,
+              0.0,
+              2
+            ],
+            [
+              83.733,
+              1.233,
+              2
+            ],
+            [
+              85.333,
+              2.467,
+              2
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting051_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_185_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              2
+            ],
+            [
+              1.2,
+              3.233,
+              2
+            ],
+            [
+              10.8,
+              9.7,
+              2
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting006_x264.mp4",
+      "verdict": "visual_duplicate",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_170_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              8.5,
+              0.0,
+              6
+            ],
+            [
+              9.5,
+              1.1,
+              0
+            ],
+            [
+              11.0,
+              2.2,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting025_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_108_0_0_0_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              8
+            ],
+            [
+              1.0,
+              1.1,
+              6
+            ],
+            [
+              18.0,
+              15.4,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting048_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_152_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              1.267,
+              3.5,
+              8
+            ],
+            [
+              5.067,
+              7.0,
+              4
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting005_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_144_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              1.0,
+              1.1,
+              0
+            ],
+            [
+              9.0,
+              6.6,
+              6
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting015_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_165_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              4
+            ],
+            [
+              0.933,
+              5.0,
+              6
+            ],
+            [
+              12.133,
+              10.0,
+              6
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting035_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_182_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              2.0,
+              0.0,
+              6
+            ],
+            [
+              3.0,
+              1.1,
+              8
+            ],
+            [
+              6.0,
+              4.4,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting021_x264.mp4",
+      "verdict": "pending_temporal_review",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": null
+    },
+    {
+      "id": "Fighting046_x264.mp4",
+      "verdict": "visible_segment_confirmed",
+      "historical_matches": [],
+      "cropped_matches": [],
+      "visually_matched_id": null,
+      "verified_segment": {
+        "source_interval_s": [
+          13.5,
+          21.5
+        ],
+        "note": "Bilgisayar salonunda ilk belirgin fiziksel temas. Sonraki hareketin kadrajın solunda kalması nedeniyle muhafazakâr bitiş.",
+        "replay": {
+          "id": "Fighting046_x264.mp4",
+          "path": "Fighting046_x264.mp4",
+          "root": "new_camera",
+          "sha256": "ae273c91054cc77108f97c8501da1b347f9a8837ac7b620f912e3f3113554f69",
+          "fps": 30.0,
+          "frames": [
+            225,
+            795
+          ],
+          "events": [
+            [
+              6.0,
+              14.0
+            ]
+          ],
+          "view": "indoor"
+        }
+      }
+    },
+    {
+      "id": "Fighting009_x264.mp4",
+      "verdict": "possible_reuse",
+      "historical_matches": [],
+      "cropped_matches": [
+        {
+          "reference": "F_187_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              2
+            ],
+            [
+              1.0,
+              1.1,
+              4
+            ],
+            [
+              3.0,
+              4.4,
+              8
+            ]
+          ]
+        }
+      ],
+      "visually_matched_id": null,
+      "verified_segment": null
+    }
+  ]
+}

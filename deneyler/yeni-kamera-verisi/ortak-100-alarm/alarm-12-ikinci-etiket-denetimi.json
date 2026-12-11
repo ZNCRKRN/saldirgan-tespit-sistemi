@@ -1,0 +1,427 @@
+{
+  "source": "alarm-23-karsilastirma-denetimi.json",
+  "deployment_commit": "6e5a540b149ec2d91d44e9d13b0550623a17725a",
+  "method": "Önceki 12 tereddütlü kesit yarım saniye aralıklı karelerle olay öncesi ve sonrası bağlam katılarak yeniden tarandı. Zaman çizelgesi model skorlarından bağımsız görsel bulgulara dayanıyor. Ölçülen aralıklar görünür fiziksel olayı tarif ediyor.",
+  "scope": "Saat, orijinal test kesitinin başına göredir. Görsel sınırlar yaklaşık ve muhafazakârdır. Başlangıcı kesit dışındaki üç kayıt gecikme hesabına, bağlamı çözülemeyen altı kayıt kesin etikete girmedi. Bu ikinci denetim önceki 100'lü deneyin puanlarını veya yayımlayıcı etiketlerini değiştirmiyor.",
+  "counts": {
+    "aralik_incelendi": 3,
+    "baslangic_kesit_disinda": 3,
+    "ayri_inceleme": 6
+  },
+  "records": [
+    {
+      "id": "UBI_FIGHTS/fight/F_30_1_0_0_0.mp4",
+      "source_sha256": "8c518580c1ad45469ae398599563544f556fff4e4df3ad7c781f570ba8fd5b5a",
+      "source_fps": 30.0,
+      "source_frames": [
+        738,
+        1578
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          8.0,
+          23.4
+        ]
+      ],
+      "visual_decision": "aralik_incelendi",
+      "visually_supported_subinterval_s": [
+        1.4,
+        14.5
+      ],
+      "plausible_first_contact_bounds_s": [
+        1.0,
+        1.5
+      ],
+      "observation": "Peronda yakın açı fiziksel temasın 8. saniyeden önce başladığını gösteriyor. İkinci açı aynı arbedeyi sürdürüyor. Son karelerdeki kısmi görüş nedeniyle 14,5 s yalnızca güvenli üst sınırdır.",
+      "diagnostic_replay": {
+        "standard": {
+          "onsets_in_visible_window_s": [
+            6.833
+          ],
+          "overlap_s": 0.333,
+          "observed_from_start": true
+        },
+        "indoor": {
+          "onsets_in_visible_window_s": [
+            1.667,
+            5.667
+          ],
+          "overlap_s": 4.667,
+          "observed_from_start": true
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "source_sha256": "0d2484b1a730a8d1da08cbd5347a7c91ed95480e3d0541d3941d772ff597ddc9",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        480
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          1.8666666666666667,
+          15.4
+        ]
+      ],
+      "visual_decision": "aralik_incelendi",
+      "visually_supported_subinterval_s": [
+        6.5,
+        15.0
+      ],
+      "plausible_first_contact_bounds_s": [
+        5.5,
+        6.5
+      ],
+      "observation": "Bekleme alanında yaklaşmadan sonra düşüş ve fiziksel müdahale 6,5 s civarında açık. Görüntü sonuna yakın müdahale sürüyor. 15 s gözlem sınırıdır.",
+      "diagnostic_replay": {
+        "standard": {
+          "onsets_in_visible_window_s": [],
+          "overlap_s": 8.5,
+          "observed_from_start": true
+        },
+        "indoor": {
+          "onsets_in_visible_window_s": [],
+          "overlap_s": 6.333,
+          "observed_from_start": true
+        }
+      }
+    },
+    {
+      "id": "Fighting047_x264.mp4",
+      "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+      "source_fps": 30.0,
+      "source_frames": [
+        0,
+        800
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          6.666666666666667,
+          26.666666666666668
+        ]
+      ],
+      "visual_decision": "aralik_incelendi",
+      "visually_supported_subinterval_s": [
+        3.0,
+        9.5
+      ],
+      "plausible_first_contact_bounds_s": [
+        2.5,
+        3.0
+      ],
+      "observation": "Atölyedeki ilk açık fiziksel temas 3 s civarında, arşiv başlangıcından önce. İlk düşüşten sonraki kısmen kapalı bölüm aynı aralığa dahil edilmedi.",
+      "diagnostic_replay": {
+        "standard": {
+          "onsets_in_visible_window_s": [
+            5.75
+          ],
+          "overlap_s": 3.75,
+          "observed_from_start": true
+        },
+        "indoor": {
+          "onsets_in_visible_window_s": [
+            3.25
+          ],
+          "overlap_s": 6.25,
+          "observed_from_start": true
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_121_1_0_0_0.mp4",
+      "source_sha256": "567a4da9871fe715e78bc1f693dd722c54d0895b9fd880ad03049fc0ffa24287",
+      "source_fps": 30.0,
+      "source_frames": [
+        11949,
+        12789
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "visual_decision": "baslangic_kesit_disinda",
+      "visually_supported_subinterval_s": [
+        0.0,
+        2.0
+      ],
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Testten dört saniye önce de yakın fiziksel temas ve yerdeki kişi görülüyor. Uzak görüntüde sonraki hareketin ilk olayla sürekliliği belirsiz.",
+      "diagnostic_replay": {
+        "standard": {
+          "onsets_in_visible_window_s": [],
+          "overlap_s": 0,
+          "observed_from_start": false
+        },
+        "indoor": {
+          "onsets_in_visible_window_s": [
+            1.667
+          ],
+          "overlap_s": 0.333,
+          "observed_from_start": false
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "source_sha256": "e213b2c524001e58b6e0fce9ac00404eca852f8b7331c713393a86b4f5db9359",
+      "source_fps": 30.0,
+      "source_frames": [
+        689,
+        1529
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "visual_decision": "baslangic_kesit_disinda",
+      "visually_supported_subinterval_s": [
+        0.0,
+        25.5
+      ],
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Market içi boğuşma testin başında ve testten dört saniye önce sürüyor. Bu kesitte olay başlangıcına göre gecikme hesaplanamaz.",
+      "diagnostic_replay": {
+        "standard": {
+          "onsets_in_visible_window_s": [
+            6.167,
+            7.833,
+            8.5,
+            9.167,
+            11.0,
+            12.833,
+            13.667,
+            14.833,
+            15.833,
+            18.167,
+            19.0,
+            20.167,
+            20.667,
+            22.167,
+            22.5,
+            23.333,
+            23.667
+          ],
+          "overlap_s": 11.5,
+          "observed_from_start": false
+        },
+        "indoor": {
+          "onsets_in_visible_window_s": [
+            10.417
+          ],
+          "overlap_s": 0.833,
+          "observed_from_start": false
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_86_1_2_0_0.mp4",
+      "source_sha256": "a90398900928d9944d9a8ee7481806bb215bc25e476fac5489caa5c3fbf80565",
+      "source_fps": 30.0,
+      "source_frames": [
+        720,
+        1440
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "visual_decision": "baslangic_kesit_disinda",
+      "visually_supported_subinterval_s": [
+        0.0,
+        9.0
+      ],
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Sahadaki fiziksel temas kesit başlangıcından yaklaşık iki saniye önce belirginleşiyor. Görünür fiziksel temas kesite de taşıyor.",
+      "diagnostic_replay": {
+        "standard": {
+          "onsets_in_visible_window_s": [
+            5.75
+          ],
+          "overlap_s": 3.25,
+          "observed_from_start": false
+        },
+        "indoor": {
+          "onsets_in_visible_window_s": [
+            1.667
+          ],
+          "overlap_s": 7.333,
+          "observed_from_start": false
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_131_1_2_0_0.mp4",
+      "source_sha256": "ae2df0c05c9d15ce7aca72cc85c9dc28b1169a4a457d7c63b86ffa687acc7f70",
+      "source_fps": 30.0,
+      "source_frames": [
+        666,
+        1140
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          0.0,
+          3.033333333333333
+        ],
+        [
+          8.0,
+          9.8
+        ]
+      ],
+      "visual_decision": "ayri_inceleme",
+      "visually_supported_subinterval_s": null,
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Dar kadrajda tutma ve kalabalık müdahalesi görülüyor. Doğrudan saldırı ile ayırma hareketi kesin ayrılmadı.",
+      "diagnostic_replay": {
+        "standard": null,
+        "indoor": null
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "source_sha256": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "source_fps": 30.0,
+      "source_frames": [
+        6960,
+        7680
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "visual_decision": "ayri_inceleme",
+      "visually_supported_subinterval_s": null,
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Devrilmiş eşyalar ve görüş dışında kalan kişiler var. Kesitte görünür fiziksel saldırı doğrulanmadı.",
+      "diagnostic_replay": {
+        "standard": null,
+        "indoor": null
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "source_sha256": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "source_fps": 30.0,
+      "source_frames": [
+        2640,
+        3480
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          0.0,
+          1.0666666666666667
+        ],
+        [
+          8.0,
+          23.366666666666667
+        ]
+      ],
+      "visual_decision": "ayri_inceleme",
+      "visually_supported_subinterval_s": null,
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Tezgâh etrafında kollar öne uzanıyor ve kalabalık görüşü örtüyor. Test aralığındaki fiziksel saldırı doğrulanmadı.",
+      "diagnostic_replay": {
+        "standard": null,
+        "indoor": null
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "source_sha256": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "source_fps": 30.0,
+      "source_frames": [
+        1483,
+        2323
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "visual_decision": "ayri_inceleme",
+      "visually_supported_subinterval_s": null,
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Önceki saniyelerde kuvvetli tutma ve itişme seçiliyor. Etiketli aralıkta temas tezgâh ve ön plandaki kişiyle kısmen örtülüyor.",
+      "diagnostic_replay": {
+        "standard": null,
+        "indoor": null
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_25_1_2_0_0.mp4",
+      "source_sha256": "c6158e62aaed87aeab9898846d1881eb0a1cd6b9c9d47b80d8b435e7feb8d94d",
+      "source_fps": 30.0,
+      "source_frames": [
+        829,
+        1669
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          6.666666666666667,
+          7.066666666666666
+        ],
+        [
+          7.1,
+          7.966666666666667
+        ],
+        [
+          8.0,
+          22.166666666666668
+        ]
+      ],
+      "visual_decision": "ayri_inceleme",
+      "visually_supported_subinterval_s": null,
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Kişi tutuluyor. Görüntü olay başlamışken açılıyor ve tutmanın saldırı mı müdahale mi olduğu ayırt edilemiyor.",
+      "diagnostic_replay": {
+        "standard": null,
+        "indoor": null
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_9_1_2_0_0.mp4",
+      "source_sha256": "6c068cf0525ac80637547b34d5b99b00c6729584e38cec0f54b5106f39b620b7",
+      "source_fps": 30.0,
+      "source_frames": [
+        1878,
+        2580
+      ],
+      "previous_publisher_intervals_s": [
+        [
+          0.0,
+          0.8333333333333334
+        ],
+        [
+          1.4,
+          1.7
+        ],
+        [
+          1.7333333333333334,
+          2.7666666666666666
+        ],
+        [
+          8.0,
+          17.4
+        ]
+      ],
+      "visual_decision": "ayri_inceleme",
+      "visually_supported_subinterval_s": null,
+      "plausible_first_contact_bounds_s": null,
+      "observation": "Kesitten önce hızlı fiziksel temas ve düşüş yönünde hareket var. Kesitte çoğunlukla ayakta kalan kişilerin hareketi ve yerdeki kişi görülüyor. Zamanı belirsiz.",
+      "diagnostic_replay": {
+        "standard": null,
+        "indoor": null
+      }
+    }
+  ]
+}

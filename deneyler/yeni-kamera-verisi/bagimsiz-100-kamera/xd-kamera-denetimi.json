@@ -1,0 +1,235 @@
+{
+  "source": "xd-aday-dosyalar.json",
+  "scope": "Ar?ivde Fighting etiketli 32 kay?t, ilk uygun olay aral??? ?evresindeki d?rt ?rnek kareyle g?zden ge?irildi. G?rsel t?r taramas? sabit i? ortam testine uyumu ?l?er. Kay?tlar alarm performans ?l??m?ne dahil edilmedi.",
+  "counts": {
+    "sports_recording": 29,
+    "appears_scripted": 2,
+    "handheld_exterior": 1
+  },
+  "records": [
+    {
+      "id": "xd-01.mp4",
+      "source_group": "KUeUxbsBO6s",
+      "sha256": "5baaf38f1727cfc6db31690e75c2c9cd0fceb043677ad320697a2e1c58a42e20",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-02.mp4",
+      "source_group": "tivXK3PGByk",
+      "sha256": "96a82b287445e9b3aa6920764be9fb5d5ef32631de6e9efc87c95e2a1340a1a4",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-03.mp4",
+      "source_group": "yrpZJ8Vr3aA",
+      "sha256": "8f382539de3e636ac5fcd97416511ec9eab512115b442e928fdf0fd440d2a2d1",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-04.mp4",
+      "source_group": "0yHBkMBE8r4",
+      "sha256": "415f28dc080b082ead31b35dadd7d4524da7f879169a780e5ed8c5e7369e0e94",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-05.mp4",
+      "source_group": "ovQ1VTJ_IUI",
+      "sha256": "457ad178163ff2e4659666af7ea8948c741cc8c78f16bdf90611e2faba7bcdff",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-06.mp4",
+      "source_group": "96N4XAJ7FKM",
+      "sha256": "05a65676ade8904d656fccaf80284c91b4c82d77155ef9a49cdc9e787f44dc3c",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-07.mp4",
+      "source_group": "3e3C-LQWF2s",
+      "sha256": "2c23d400a88110a92bfbd80f3737e800174df0092145c9de77258c9550173fc2",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-08.mp4",
+      "source_group": "rXWOpZ7W2fA",
+      "sha256": "ceab12c88d1689a80b72f23151d3f765a31da1fd866fec701877f9206b67e2c5",
+      "visual_group": "appears_scripted",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-09.mp4",
+      "source_group": "xbPWQKZspfU",
+      "sha256": "29966ba09ac763b56fdef705d0994c91ab052cd6b0739d26d5269b6f87316923",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-10.mp4",
+      "source_group": "wG-2t0M8CPc",
+      "sha256": "503c18b94506071ffdad058cf61461ebf764f6b7ba4b51484ad8e9873ac2611f",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-11.mp4",
+      "source_group": "Qc3pAEeK16A",
+      "sha256": "92493eb14b7711d5a28b20b5173adba50109d54d073ccff87bf49c21f564ed35",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-12.mp4",
+      "source_group": "pMtu7fOHdII",
+      "sha256": "bd7aaff9b210d54059693aca2ebe8df38cc7c1b7aa8c6dca848475087cb6c5f0",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-13.mp4",
+      "source_group": "BQjKQbYgUBA",
+      "sha256": "9e3a70588cc1b4696ddc058be56f90509f252921ce5682f13371074743680640",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-14.mp4",
+      "source_group": "X6Tbn8_X-Os",
+      "sha256": "43677ca91745b948bf008caf0aa76921256cbc32cc68dda2ef8324b8f260dc8a",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-15.mp4",
+      "source_group": "pL2HjXvWuPc",
+      "sha256": "cee93f0ecdcb029380dfe76ced3fdaa24a036c79550e96db7896139ad7c112e9",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-16.mp4",
+      "source_group": "PuZy1PQIgrA",
+      "sha256": "973ff46e8bcc8ac57e9dce88c5a11a40988c2c3a9ca863faab9dfed05a7f2c73",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-17.mp4",
+      "source_group": "6nfo9c7a5pE",
+      "sha256": "bdb1c143349c6066c1dba7122461688d2842c3a12b483a5b23637a7fbbfbd67a",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-18.mp4",
+      "source_group": "9Ydg5IeZpFI",
+      "sha256": "e43e23aa9e3c7360abbeea40aad84f698b846963dbd38bb540ea574ef6773f9c",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-19.mp4",
+      "source_group": "zQbnQBCTSiA",
+      "sha256": "ff21cdfe2fa02e85774553417ead01941b346bd04477f335ab36a95674770440",
+      "visual_group": "appears_scripted",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-20.mp4",
+      "source_group": "osjdmjNJUdg",
+      "sha256": "da023df291ef54c9b037b47be8eabf7fe4155fdac9455ccd978f4f5b95045662",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-21.mp4",
+      "source_group": "HUL83wCQATc",
+      "sha256": "a15d742c831618db01fd358bc8fe7c517b063070b1807cc65e9f5abedfc6a372",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-22.mp4",
+      "source_group": "Z12t5h2mBJc",
+      "sha256": "2e84a23d9d6909ed4ee6387d5f8abc06009342b3d4d1689592f382146a4db977",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-23.mp4",
+      "source_group": "251___mEwZA",
+      "sha256": "aa414f8d5768a7aaa225d39393388ad3d27f3c87f16a9c277486234c5ad1d71b",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-24.mp4",
+      "source_group": "afhttnv46Y4",
+      "sha256": "c9e63f99cdec95014911f0039948e2378629bc092b9591248c7847b46384e4a2",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-25.mp4",
+      "source_group": "sbEHU4GskX4",
+      "sha256": "ac0c7b57dde7b5f2b82c135ae35d8d80355114bb70dc85fc90afe258c7a56d3f",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-26.mp4",
+      "source_group": "3y2OOc6WTrg",
+      "sha256": "f7bb545ffd3e4e0c1476487a7d5d12f0c805250270e216eda41c1fd6195152bf",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-27.mp4",
+      "source_group": "OE9t3XImErk",
+      "sha256": "ab3bf74944b6de50c41bd4601833087ed1d3187b643d1b2612658a4a920a7c13",
+      "visual_group": "handheld_exterior",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-28.mp4",
+      "source_group": "TsuuRo6PEXM",
+      "sha256": "860efd9274ee99f1405a79dfbc6c8600006e4fbe7bd100380fedac1d02eb7def",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-29.mp4",
+      "source_group": "oipd63DGadU",
+      "sha256": "43ba344c8b31bc3554d8f702a9c738f46c42918535e4ce5e0123eeb32f338a6c",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-30.mp4",
+      "source_group": "0W8LohxH9nI",
+      "sha256": "3c896ead427378f2eeb266e661ae9d9e61808434887274bf2af9dcb8ebd155da",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-31.mp4",
+      "source_group": "MqrNCb2N5to",
+      "sha256": "883accd516eaa76f61303237bdf6cb483689b7741152467723371bb2381a1ba7",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    },
+    {
+      "id": "xd-32.mp4",
+      "source_group": "6KQFxxHmVMc",
+      "sha256": "4a5ac8d94b787036fd063d2747c9aac14f0c8c0578f7c58dc5e1ace8330cd874",
+      "visual_group": "sports_recording",
+      "include_in_fixed_indoor": false
+    }
+  ]
+}

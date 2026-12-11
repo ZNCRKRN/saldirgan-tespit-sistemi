@@ -1,0 +1,554 @@
+{
+  "scope": "Second perceptual screen, using cropped matte borders, temporal ordering and available UBI fight sources, earlier UCF files and the downloaded fighting candidates. A non-match does not prove camera or video independence.",
+  "old_source_count": 230,
+  "records": [
+    {
+      "id": "Fighting013_x264.mp4",
+      "samples": 96,
+      "matches": [
+        {
+          "reference": "F_188_0_0_1_1.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              8
+            ],
+            [
+              5.5,
+              5.5,
+              2
+            ],
+            [
+              9.0,
+              8.8,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting022_x264.mp4",
+      "samples": 291,
+      "matches": []
+    },
+    {
+      "id": "Fighting027_x264.mp4",
+      "samples": 257,
+      "matches": []
+    },
+    {
+      "id": "Fighting020_x264.mp4",
+      "samples": 148,
+      "matches": [
+        {
+          "reference": "F_145_1_1_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              4
+            ],
+            [
+              5.5,
+              5.5,
+              4
+            ],
+            [
+              6.5,
+              6.6,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting012_x264.mp4",
+      "samples": 78,
+      "matches": []
+    },
+    {
+      "id": "Fighting034_x264.mp4",
+      "samples": 369,
+      "matches": []
+    },
+    {
+      "id": "Fighting028_x264.mp4",
+      "samples": 162,
+      "matches": []
+    },
+    {
+      "id": "Fighting040_x264.mp4",
+      "samples": 156,
+      "matches": []
+    },
+    {
+      "id": "Fighting011_x264.mp4",
+      "samples": 359,
+      "matches": [
+        {
+          "reference": "F_166_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              21.467,
+              0.0,
+              8
+            ],
+            [
+              23.0,
+              4.233,
+              8
+            ],
+            [
+              27.6,
+              8.467,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting007_x264.mp4",
+      "samples": 252,
+      "matches": [
+        {
+          "reference": "F_153_1_1_0_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              1.5,
+              1.733,
+              8
+            ],
+            [
+              3.5,
+              3.467,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting014_x264.mp4",
+      "samples": 314,
+      "matches": []
+    },
+    {
+      "id": "Fighting030_x264.mp4",
+      "samples": 143,
+      "matches": [
+        {
+          "reference": "F_172_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              1.5,
+              1.1,
+              8
+            ],
+            [
+              2.5,
+              2.2,
+              6
+            ],
+            [
+              4.0,
+              4.4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting017_x264.mp4",
+      "samples": 136,
+      "matches": []
+    },
+    {
+      "id": "Fighting019_x264.mp4",
+      "samples": 207,
+      "matches": [
+        {
+          "reference": "F_173_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              13.5,
+              0.0,
+              2
+            ],
+            [
+              14.5,
+              1.1,
+              2
+            ],
+            [
+              26.5,
+              11.0,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting039_x264.mp4",
+      "samples": 360,
+      "matches": [
+        {
+          "reference": "F_191_1_1_1_1.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              2.533,
+              2.733,
+              0
+            ],
+            [
+              7.6,
+              8.2,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting043_x264.mp4",
+      "samples": 210,
+      "matches": []
+    },
+    {
+      "id": "Fighting036_x264.mp4",
+      "samples": 252,
+      "matches": [
+        {
+          "reference": "F_183_1_1_1_1.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              6
+            ],
+            [
+              3.5,
+              3.467,
+              4
+            ],
+            [
+              5.0,
+              5.2,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting044_x264.mp4",
+      "samples": 370,
+      "matches": []
+    },
+    {
+      "id": "Fighting031_x264.mp4",
+      "samples": 361,
+      "matches": [
+        {
+          "reference": "F_159_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              4
+            ],
+            [
+              0.833,
+              9.0,
+              8
+            ],
+            [
+              15.0,
+              18.0,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting045_x264.mp4",
+      "samples": 369,
+      "matches": [
+        {
+          "reference": "F_147_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.533,
+              0.0,
+              0
+            ],
+            [
+              1.6,
+              1.1,
+              4
+            ],
+            [
+              3.2,
+              3.3,
+              6
+            ]
+          ]
+        },
+        {
+          "reference": "F_194_1_0_0_0.mp4",
+          "matched_times_and_distance": [
+            [
+              82.667,
+              0.0,
+              2
+            ],
+            [
+              83.733,
+              1.233,
+              2
+            ],
+            [
+              85.333,
+              2.467,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting051_x264.mp4",
+      "samples": 368,
+      "matches": [
+        {
+          "reference": "F_185_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              2
+            ],
+            [
+              1.2,
+              3.233,
+              2
+            ],
+            [
+              10.8,
+              9.7,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting006_x264.mp4",
+      "samples": 63,
+      "matches": [
+        {
+          "reference": "F_170_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              8.5,
+              0.0,
+              6
+            ],
+            [
+              9.5,
+              1.1,
+              0
+            ],
+            [
+              11.0,
+              2.2,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting025_x264.mp4",
+      "samples": 319,
+      "matches": [
+        {
+          "reference": "F_108_0_0_0_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              8
+            ],
+            [
+              1.0,
+              1.1,
+              6
+            ],
+            [
+              18.0,
+              15.4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting048_x264.mp4",
+      "samples": 363,
+      "matches": [
+        {
+          "reference": "F_152_1_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              1.267,
+              3.5,
+              8
+            ],
+            [
+              5.067,
+              7.0,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting005_x264.mp4",
+      "samples": 119,
+      "matches": [
+        {
+          "reference": "F_144_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              0
+            ],
+            [
+              1.0,
+              1.1,
+              0
+            ],
+            [
+              9.0,
+              6.6,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting015_x264.mp4",
+      "samples": 355,
+      "matches": [
+        {
+          "reference": "F_165_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              4
+            ],
+            [
+              0.933,
+              5.0,
+              6
+            ],
+            [
+              12.133,
+              10.0,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting035_x264.mp4",
+      "samples": 65,
+      "matches": [
+        {
+          "reference": "F_182_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              2.0,
+              0.0,
+              6
+            ],
+            [
+              3.0,
+              1.1,
+              8
+            ],
+            [
+              6.0,
+              4.4,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting021_x264.mp4",
+      "samples": 238,
+      "matches": []
+    },
+    {
+      "id": "Fighting046_x264.mp4",
+      "samples": 200,
+      "matches": []
+    },
+    {
+      "id": "Fighting009_x264.mp4",
+      "samples": 143,
+      "matches": [
+        {
+          "reference": "F_187_0_0_1_0.mp4",
+          "matched_times_and_distance": [
+            [
+              0.0,
+              0.0,
+              2
+            ],
+            [
+              1.0,
+              1.1,
+              4
+            ],
+            [
+              3.0,
+              4.4,
+              8
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

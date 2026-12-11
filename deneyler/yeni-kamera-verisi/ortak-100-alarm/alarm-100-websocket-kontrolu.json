@@ -1,0 +1,26 @@
+{
+  "method": "Independent method spot-check, selected as a diagnostic normal recording with a standard alarm in the source-clock benchmark.",
+  "record": "UBI_FIGHTS/normal/N_438_0_0_1_0.mp4",
+  "results": {
+    "standard": {
+      "replay_seconds": 20.0,
+      "processed_fps": 9.224933807750308,
+      "alarm_onsets_seconds": [
+        7.7376693000042,
+        16.476424799999222,
+        18.561551200000395,
+        19.379347800000687,
+        19.750629900001513
+      ],
+      "peak_score": 0.953,
+      "emitted_alert_messages": 105
+    },
+    "indoor": {
+      "replay_seconds": 20.0,
+      "processed_fps": 10.453319660724345,
+      "alarm_onsets_seconds": [],
+      "peak_score": 0.044,
+      "emitted_alert_messages": 0
+    }
+  }
+}

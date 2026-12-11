@@ -1,0 +1,2489 @@
+{
+  "source_selection": "ucf-aday-secimi.json",
+  "scope": "A record is provisionally screened against historical SHA-256 and visual fingerprints. Fighting sources are sampled throughout the source. A normal source is sampled through the fixed middle replay span. Candidate labels and camera grouping are verified separately.",
+  "historic_visual_reference_count": 3575,
+  "historic_exact_reference_count": 3590,
+  "available_candidates": 100,
+  "records": [
+    {
+      "id": "Fighting013_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting013_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 12413136,
+      "archive_crc32": 4141987780,
+      "uca_event_candidates": [
+        {
+          "start_s": 0.0,
+          "end_s": 3.1,
+          "description": "A short-sleeved man appeared at the door opposite two men in suits doing fighting postures"
+        },
+        {
+          "start_s": 12.1,
+          "end_s": 16.0,
+          "description": "The man in suit grabbed the stool and fought back"
+        },
+        {
+          "start_s": 25.1,
+          "end_s": 26.1,
+          "description": "A man came in outside the door and punched a big man"
+        }
+      ],
+      "sha256": "06ff40df1a80df258e2bab82a516173c7e2d54e8944dce90e6daa86a0610f3a3",
+      "fps": 30.0,
+      "source_frames": 1434,
+      "proposed_frames": [
+        0,
+        840
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        1434
+      ],
+      "fingerprint_frames": 96,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting022_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting022_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 36052528,
+      "archive_crc32": 1252550211,
+      "uca_event_candidates": [
+        {
+          "start_s": 72.5,
+          "end_s": 91.6,
+          "description": "The man in black short-sleeved trousers punched and knocked him down like the man in purple shirt"
+        },
+        {
+          "start_s": 92.9,
+          "end_s": 98.9,
+          "description": "The black short-sleeved man kicked him again"
+        },
+        {
+          "start_s": 104.9,
+          "end_s": 111.2,
+          "description": "Several men in black stepped forward and kicked the three people who fell to the ground."
+        }
+      ],
+      "sha256": "cc6d19723bcb981e4ef0abd1219559f8f42f8fc57da8319eae32b9463edd9996",
+      "fps": 30.0,
+      "source_frames": 4353,
+      "proposed_frames": [
+        1995,
+        2835
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        4353
+      ],
+      "fingerprint_frames": 291,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting027_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting027_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 33464183,
+      "archive_crc32": 1965884357,
+      "uca_event_candidates": [
+        {
+          "start_s": 62.6,
+          "end_s": 76.3,
+          "description": "A man in white and a man in black come from below like two men punching each other"
+        },
+        {
+          "start_s": 75.6,
+          "end_s": 76.3,
+          "description": "A man in black got up after being knocked down and rejoined the fight."
+        },
+        {
+          "start_s": 75.9,
+          "end_s": 84.5,
+          "description": "Nine people rushed out from below to beat each other, and some people were holding wooden sticks to attack."
+        }
+      ],
+      "sha256": "a4c9d3b0207c6028a55a4d651c1b6b3351a8b0c3d6fe6acf8ebf56342c103519",
+      "fps": 30.0,
+      "source_frames": 3851,
+      "proposed_frames": [
+        1698,
+        2538
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        3851
+      ],
+      "fingerprint_frames": 257,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting020_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting020_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 18413539,
+      "archive_crc32": 2828882403,
+      "uca_event_candidates": [
+        {
+          "start_s": 1.3,
+          "end_s": 2.3,
+          "description": "The woman in beige skirt on the left punches the woman in purple skirt"
+        }
+      ],
+      "sha256": "85c13d7baa85f3a4c78703f575deb45092b82b6433f6edf73cd4b6438bceab03",
+      "fps": 30.0,
+      "source_frames": 2207,
+      "proposed_frames": [
+        0,
+        840
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        2207
+      ],
+      "fingerprint_frames": 148,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting012_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting012_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 9506976,
+      "archive_crc32": 2344384708,
+      "uca_event_candidates": [
+        {
+          "start_s": 0.0,
+          "end_s": 11.9,
+          "description": "Two men went out to fight, and one man was knocked to the ground"
+        }
+      ],
+      "sha256": "2397e64a94951971c265b88b33462ddee6a5a2319eb50222ace16aed962a0657",
+      "fps": 30.0,
+      "source_frames": 1169,
+      "proposed_frames": [
+        0,
+        840
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        1169
+      ],
+      "fingerprint_frames": 78,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting034_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting034_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 46091937,
+      "archive_crc32": 3990382455,
+      "uca_event_candidates": [
+        {
+          "start_s": 55.4,
+          "end_s": 57.8,
+          "description": "The driver got out of the car and punched one of the men."
+        },
+        {
+          "start_s": 100.9,
+          "end_s": 115.3,
+          "description": "Many people came to watch the fight"
+        }
+      ],
+      "sha256": "aeaf8149e078f0c6d606eb6b38981e4c01d87dd84601ca148678cb9162145f05",
+      "fps": 30.0,
+      "source_frames": 6266,
+      "proposed_frames": [
+        1482,
+        2322
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        6266
+      ],
+      "fingerprint_frames": 418,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting028_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting028_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 22494921,
+      "archive_crc32": 638126477,
+      "uca_event_candidates": [
+        {
+          "start_s": 42.8,
+          "end_s": 49.3,
+          "description": "A man in gray came to help fight"
+        },
+        {
+          "start_s": 60.0,
+          "end_s": 73.0,
+          "description": "The last four people continue to fight"
+        }
+      ],
+      "sha256": "698a0d4a33eddc02e7d63e62c4c7ecf63d80de2ab36617f2f43bdc7afa23a90a",
+      "fps": 30.0,
+      "source_frames": 2423,
+      "proposed_frames": [
+        1104,
+        1944
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        2423
+      ],
+      "fingerprint_frames": 162,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting040_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting040_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 14026415,
+      "archive_crc32": 3366965553,
+      "uca_event_candidates": [
+        {
+          "start_s": 33.6,
+          "end_s": 62.0,
+          "description": "One person shot and another person grabbed his arm. The two struggled back to the wall."
+        }
+      ],
+      "sha256": "53aa9ac0d298f3630ecfff95493ce559aa05f8de035f95eafc2d4523c10c3c32",
+      "fps": 30.0,
+      "source_frames": 2329,
+      "proposed_frames": [
+        828,
+        1668
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        2329
+      ],
+      "fingerprint_frames": 156,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting011_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting011_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 69021009,
+      "archive_crc32": 758358472,
+      "uca_event_candidates": [
+        {
+          "start_s": 62.9,
+          "end_s": 72.5,
+          "description": "The man in white striped clothes stands and punches the man in black clothes"
+        },
+        {
+          "start_s": 88.0,
+          "end_s": 96.5,
+          "description": "A shirtless man continues to hit a man in a white striped shirt"
+        }
+      ],
+      "sha256": "33be541d323fd68d6d440734f5ad9f28071d0b6582ac6d9699a82a689249af35",
+      "fps": 30.0,
+      "source_frames": 8240,
+      "proposed_frames": [
+        1707,
+        2547
+      ],
+      "provenance": "possible_reuse",
+      "fingerprint_span": [
+        0,
+        8240
+      ],
+      "fingerprint_frames": 550,
+      "historical_visual_matches": [
+        {
+          "reference_sha256": "11b4f3b261dad2fa2d1b7c4339b41b3c5ea46d5c29d7cf09a7baf4fbbec7c8a3",
+          "source_frames": [
+            2220,
+            2250
+          ]
+        },
+        {
+          "reference_sha256": "36e1efb7d8bb9af3216e07109517abc67b8497ae2be293e541697a972b8f2d0f",
+          "source_frames": [
+            2565,
+            2910
+          ]
+        },
+        {
+          "reference_sha256": "3e32856a89420b59c77fac0842f2ab390c1e2e0724c44bffe751ed9c2a741f92",
+          "source_frames": [
+            2625,
+            2655
+          ]
+        },
+        {
+          "reference_sha256": "3e96dcf5169f8bb00058787be81eb60c0ac00e0680a71b887f47b2361790b6cf",
+          "source_frames": [
+            2505,
+            2535
+          ]
+        },
+        {
+          "reference_sha256": "789c06fb0dd61478af464b0ec586c633c10652f79065b3a8e46eb824838b169d",
+          "source_frames": [
+            1095,
+            2385
+          ]
+        },
+        {
+          "reference_sha256": "7f7524752db40069f8e6cad8c7c5628922225c0b74bc99789406f49e9f50d1dd",
+          "source_frames": [
+            2055,
+            2100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting007_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting007_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 31344116,
+      "archive_crc32": 3424182539,
+      "uca_event_candidates": [
+        {
+          "start_s": 31.5,
+          "end_s": 32.9,
+          "description": "The man in black punches"
+        }
+      ],
+      "sha256": "737f2d727b1d35f4ff78c6d873b45f18f3db7a18b52711fb2dc289f70827eab0",
+      "fps": 30.0,
+      "source_frames": 3794,
+      "proposed_frames": [
+        765,
+        1605
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        3794
+      ],
+      "fingerprint_frames": 252,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting014_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting014_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 38691052,
+      "archive_crc32": 2483080452,
+      "uca_event_candidates": [
+        {
+          "start_s": 79.6,
+          "end_s": 100.1,
+          "description": "The woman on the right tried to fight with the woman on the left and then left."
+        }
+      ],
+      "sha256": "dc4ce40ee5d05b68748ab819602e358f685f5436f4bbbc68d1b91d7b80c6e4e0",
+      "fps": 30.0,
+      "source_frames": 4704,
+      "proposed_frames": [
+        2208,
+        3048
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        4704
+      ],
+      "fingerprint_frames": 314,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting030_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting030_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 17024220,
+      "archive_crc32": 2621995225,
+      "uca_event_candidates": [
+        {
+          "start_s": 38.9,
+          "end_s": 45.6,
+          "description": "A man fell to the ground and got up to fight with another man"
+        }
+      ],
+      "sha256": "6e2ea8d8ace7124e314563fb5928c0ead38fc21a2fd6f1760718d073bb425e64",
+      "fps": 30.0,
+      "source_frames": 2241,
+      "proposed_frames": [
+        987,
+        1827
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        2241
+      ],
+      "fingerprint_frames": 143,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting017_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting017_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 18930560,
+      "archive_crc32": 2401409839,
+      "uca_event_candidates": [
+        {
+          "start_s": 16.8,
+          "end_s": 18.2,
+          "description": "The man in yellow punches the man in blue"
+        },
+        {
+          "start_s": 55.2,
+          "end_s": 57.4,
+          "description": "The man in beige clothes was knocked down by a punch from the man in blue clothes"
+        }
+      ],
+      "sha256": "a0b8f3a58b5da1ac8e4b882489fe25a46873b722850d65be413e26c6226c84b5",
+      "fps": 30.0,
+      "source_frames": 2078,
+      "proposed_frames": [
+        324,
+        1164
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        2078
+      ],
+      "fingerprint_frames": 136,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting019_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting019_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 26035495,
+      "archive_crc32": 1059154983,
+      "uca_event_candidates": [
+        {
+          "start_s": 20.3,
+          "end_s": 23.7,
+          "description": "The man in yellow punched and kicked him"
+        },
+        {
+          "start_s": 23.7,
+          "end_s": 29.6,
+          "description": "The man in black on the left stood up and punched the man in black."
+        },
+        {
+          "start_s": 29.6,
+          "end_s": 38.9,
+          "description": "The man in yellow threw the man in gray down and the man in black punched the man in gray."
+        }
+      ],
+      "sha256": "617eb17eb6395a74abc1a8d3e58e4906b3ba47459931cd8c474d630daba8f2a0",
+      "fps": 30.0,
+      "source_frames": 3213,
+      "proposed_frames": [
+        429,
+        1269
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        3213
+      ],
+      "fingerprint_frames": 203,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting039_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting039_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 59682298,
+      "archive_crc32": 3574723645,
+      "uca_event_candidates": [
+        {
+          "start_s": 118.7,
+          "end_s": 127.8,
+          "description": "Several people had a fight in the upper left corner and fell to the ground."
+        }
+      ],
+      "sha256": "0d778edf90f4301ee04fd5278216732769a44ecb9ab2cbeaa6bcf2150bc2b018",
+      "fps": 30.0,
+      "source_frames": 6822,
+      "proposed_frames": [
+        3381,
+        4221
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        6822
+      ],
+      "fingerprint_frames": 455,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting043_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting043_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 27088160,
+      "archive_crc32": 718420159,
+      "uca_event_candidates": [
+        {
+          "start_s": 17.6,
+          "end_s": 26.3,
+          "description": "A man hits the driver"
+        },
+        {
+          "start_s": 52.4,
+          "end_s": 55.2,
+          "description": "The man in white punched the window a few more times"
+        },
+        {
+          "start_s": 81.7,
+          "end_s": 91.0,
+          "description": "A person holding a brick tried to hit the man in blue, but was blocked by the woman in pink top."
+        }
+      ],
+      "sha256": "723372b37279da9baab052f654cce8450c792efe22d8a2af8b6462ab542e3d67",
+      "fps": 30.0,
+      "source_frames": 3143,
+      "proposed_frames": [
+        348,
+        1188
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        3143
+      ],
+      "fingerprint_frames": 210,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting036_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting036_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 31597724,
+      "archive_crc32": 3093630651,
+      "uca_event_candidates": [
+        {
+          "start_s": 0.0,
+          "end_s": 11.5,
+          "description": "Two men and five men fighting in the street"
+        },
+        {
+          "start_s": 23.5,
+          "end_s": 26.7,
+          "description": "The man stood up and was kicked to the ground again"
+        },
+        {
+          "start_s": 42.6,
+          "end_s": 56.7,
+          "description": "Several men continued to punch and kick the two men."
+        },
+        {
+          "start_s": 37.5,
+          "end_s": 42.6,
+          "description": "Several men came out from behind the background board and continued to punch and kick the two men before leaving."
+        },
+        {
+          "start_s": 115.1,
+          "end_s": 124.8,
+          "description": "Several men walked over to another fallen man and continued to punch and kick him"
+        },
+        {
+          "start_s": 57.5,
+          "end_s": 64.0,
+          "description": "The two men walked away, and one man turned around and kicked him again"
+        },
+        {
+          "start_s": 68.3,
+          "end_s": 93.5,
+          "description": "A man came back and kicked two men. More and more people came over to kick."
+        }
+      ],
+      "sha256": "10da7fe0107bc07ac654c659bdcf1c60d05ae4b4ae9069bd509b9a6f7b1e8c43",
+      "fps": 30.0,
+      "source_frames": 3779,
+      "proposed_frames": [
+        0,
+        840
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        3779
+      ],
+      "fingerprint_frames": 252,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting044_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting044_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 53829387,
+      "archive_crc32": 2032349087,
+      "uca_event_candidates": [
+        {
+          "start_s": 76.3,
+          "end_s": 86.7,
+          "description": "The man kicked another person down and the latter stood up and surrounded him with others"
+        },
+        {
+          "start_s": 106.3,
+          "end_s": 130.4,
+          "description": "The man who had fallen to the ground stood up, and everyone started fighting again. Three people fell to the ground, and a woman was pulled away."
+        },
+        {
+          "start_s": 166.7,
+          "end_s": 207.7,
+          "description": "After the two continued to fight, four people surrounded and beat them to the top of the screen and dispersed."
+        }
+      ],
+      "sha256": "40185a76b6c790ba3234e819c5bf238e7775d2f4b36ec4b41e49cea901517775",
+      "fps": 30.0,
+      "source_frames": 6286,
+      "proposed_frames": [
+        2109,
+        2949
+      ],
+      "provenance": "possible_reuse",
+      "fingerprint_span": [
+        0,
+        6286
+      ],
+      "fingerprint_frames": 420,
+      "historical_visual_matches": [
+        {
+          "reference_sha256": "b1d0642abd72f34d213a47429ca510b82736d46b318b84f81b434569bf446883",
+          "source_frames": [
+            2115,
+            2175
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fighting031_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting031_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 77928450,
+      "archive_crc32": 4239821541,
+      "uca_event_candidates": [
+        {
+          "start_s": 63.1,
+          "end_s": 66.2,
+          "description": "The man in the hat grabbed the man in yellow’s bag to prevent him from leaving"
+        },
+        {
+          "start_s": 66.8,
+          "end_s": 94.2,
+          "description": "The two men argued after the man in yellow punched"
+        }
+      ],
+      "sha256": "06e99c9b628c2a77d742a99e78202322524088a33aaaa5c673d6e0932a7ac3e1",
+      "fps": 30.0,
+      "source_frames": 9001,
+      "proposed_frames": [
+        1713,
+        2553
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        9001
+      ],
+      "fingerprint_frames": 601,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting045_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting045_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 51054642,
+      "archive_crc32": 3406364938,
+      "uca_event_candidates": [],
+      "sha256": "ed8a96d212cfcecdf219e088a1f87d47d441eee142ed322a67d4e3b43223591e",
+      "fps": 30.0,
+      "source_frames": 5915,
+      "proposed_frames": [
+        2597,
+        3317
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        5915
+      ],
+      "fingerprint_frames": 393,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting051_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting051_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 54988600,
+      "archive_crc32": 40683895,
+      "uca_event_candidates": [],
+      "sha256": "10d47fc4786c5d3ad01c85357c65c3e47c64d012d06c29eec5f6d8b2f9a85d14",
+      "fps": 30.0,
+      "source_frames": 6608,
+      "proposed_frames": [
+        2944,
+        3664
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        6608
+      ],
+      "fingerprint_frames": 441,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting006_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting006_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 9147032,
+      "archive_crc32": 2347568554,
+      "uca_event_candidates": [],
+      "sha256": "4b2a2e7791dce5c173a6fe164da0cab0f32942f40a0bc478ca57c91d0b002d8a",
+      "fps": 30.0,
+      "source_frames": 944,
+      "proposed_frames": [
+        112,
+        832
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        944
+      ],
+      "fingerprint_frames": 63,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting025_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting025_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 42990902,
+      "archive_crc32": 2292963542,
+      "uca_event_candidates": [],
+      "sha256": "c978b8b7c9f56783788591216042baa3c35f9434178ad52b529ae5407bc7acff",
+      "fps": 30.0,
+      "source_frames": 4781,
+      "proposed_frames": [
+        2030,
+        2750
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        4781
+      ],
+      "fingerprint_frames": 319,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting048_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting048_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 52126697,
+      "archive_crc32": 3809134424,
+      "uca_event_candidates": [],
+      "sha256": "f7d0321bdc7e137ce0c826a369d38725b39983d5372b73d3586f6724fc365e19",
+      "fps": 30.0,
+      "source_frames": 6888,
+      "proposed_frames": [
+        3084,
+        3804
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        6888
+      ],
+      "fingerprint_frames": 460,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting005_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting005_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 8534771,
+      "archive_crc32": 1004494489,
+      "uca_event_candidates": [],
+      "sha256": "9261752fd68985c307b893f4c01a8984018ad03df94757745d789d66b794f6d7",
+      "fps": 30.0,
+      "source_frames": 1784,
+      "proposed_frames": [
+        532,
+        1252
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        1784
+      ],
+      "fingerprint_frames": 119,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting015_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting015_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 88233589,
+      "archive_crc32": 1977298682,
+      "uca_event_candidates": [],
+      "sha256": "99bd9ca0bdd6e398cc48df8f676a6259e7add2d42f659ce39019d3b580dce9e6",
+      "fps": 30.0,
+      "source_frames": 9925,
+      "proposed_frames": [
+        4602,
+        5322
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        9925
+      ],
+      "fingerprint_frames": 662,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting035_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting035_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 6793254,
+      "archive_crc32": 839435661,
+      "uca_event_candidates": [],
+      "sha256": "b19b6baeae5df44c1056396a6cc2b98e51c6d4672b2c4cc1e7904be6e3bd9225",
+      "fps": 30.0,
+      "source_frames": 961,
+      "proposed_frames": [
+        120,
+        840
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        961
+      ],
+      "fingerprint_frames": 61,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting021_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting021_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 30379660,
+      "archive_crc32": 4125926149,
+      "uca_event_candidates": [],
+      "sha256": "7d70cbe620a2706df47ab8cf4503ddede7bed17409da1f6d9baf470f310db4d5",
+      "fps": 30.0,
+      "source_frames": 3567,
+      "proposed_frames": [
+        1423,
+        2143
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        3567
+      ],
+      "fingerprint_frames": 238,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting046_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting046_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 24558635,
+      "archive_crc32": 4278535226,
+      "uca_event_candidates": [],
+      "sha256": "ae273c91054cc77108f97c8501da1b347f9a8837ac7b620f912e3f3113554f69",
+      "fps": 30.0,
+      "source_frames": 2995,
+      "proposed_frames": [
+        1137,
+        1857
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        2995
+      ],
+      "fingerprint_frames": 200,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Fighting009_x264.mp4",
+      "member": "UCF_Crimes/Videos/Fighting/Fighting009_x264.mp4",
+      "archive_class": "fighting",
+      "archive_bytes": 17860208,
+      "archive_crc32": 2672320306,
+      "uca_event_candidates": [],
+      "sha256": "6a6c304c7412062617c61345b1fa493bc9c92414b45e691b010d693f44f7488a",
+      "fps": 30.0,
+      "source_frames": 2132,
+      "proposed_frames": [
+        706,
+        1426
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        2132
+      ],
+      "fingerprint_frames": 143,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_929_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_929_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 3559854,
+      "archive_crc32": 174001152,
+      "uca_event_candidates": [],
+      "sha256": "3d84c6c3cc0557dad5443d4fc185c59168a449a6f45858eec89eb336c3fd4777",
+      "fps": 30.0,
+      "source_frames": 924,
+      "proposed_frames": [
+        102,
+        822
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        102,
+        822
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_901_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_901_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 9509272,
+      "archive_crc32": 2769220323,
+      "uca_event_candidates": [],
+      "sha256": "72b3d12bcb9663d0ff9668549b03b3885939e7d502bcc351ed1d2d89364ee61c",
+      "fps": 30.0,
+      "source_frames": 1170,
+      "proposed_frames": [
+        225,
+        945
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        225,
+        945
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_912_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_912_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 6497668,
+      "archive_crc32": 1255115943,
+      "uca_event_candidates": [],
+      "sha256": "20dfc08ffb127c44fa0027abe1a480aa796b7582479bdf4e70790f88dc35122a",
+      "fps": 30.0,
+      "source_frames": 746,
+      "proposed_frames": [
+        13,
+        733
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        13,
+        733
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_937_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_937_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 9998888,
+      "archive_crc32": 114529966,
+      "uca_event_candidates": [],
+      "sha256": "9655db1270be2e0add48e627caeb2cc1767b7ca13c2ef84baf9e7898a9f7e8a9",
+      "fps": 30.0,
+      "source_frames": 1150,
+      "proposed_frames": [
+        215,
+        935
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        215,
+        935
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_168_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_168_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 12972321,
+      "archive_crc32": 1796519066,
+      "uca_event_candidates": [],
+      "sha256": "62627d6438e243ca96d8587c67078e86ccf2506eaf4b366b550c89e40680a801",
+      "fps": 30.0,
+      "source_frames": 1740,
+      "proposed_frames": [
+        510,
+        1230
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        510,
+        1230
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_018_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_018_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7662531,
+      "archive_crc32": 837771422,
+      "uca_event_candidates": [],
+      "sha256": "ab1dbb6434754dea897acd2b0bb4edca35c89cf2786882ef0f6dffdd1f7de9a1",
+      "fps": 30.0,
+      "source_frames": 1181,
+      "proposed_frames": [
+        230,
+        950
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        230,
+        950
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_702_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_702_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 20978788,
+      "archive_crc32": 1058762305,
+      "uca_event_candidates": [],
+      "sha256": "f334bc6e973def30deafcbca3a493afc3709c4ef2806ec0e9fb4323e3e36d561",
+      "fps": 30.0,
+      "source_frames": 2523,
+      "proposed_frames": [
+        901,
+        1621
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        901,
+        1621
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_904_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_904_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 5179003,
+      "archive_crc32": 1107622213,
+      "uca_event_candidates": [],
+      "sha256": "de3381183c2ecf643b40bc16354d747c3a64f10080761047711c0ba863c03abd",
+      "fps": 30.0,
+      "source_frames": 908,
+      "proposed_frames": [
+        94,
+        814
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        94,
+        814
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_867_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_867_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 4579456,
+      "archive_crc32": 1046928092,
+      "uca_event_candidates": [],
+      "sha256": "94565dfe8fabdcda03e260455f2f85c6d46d91e46362059ecd0ba501bc27bc8b",
+      "fps": 30.0,
+      "source_frames": 624,
+      "proposed_frames": [
+        0,
+        624
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        624
+      ],
+      "fingerprint_frames": 42,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_801_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_801_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 24551459,
+      "archive_crc32": 1223828237,
+      "uca_event_candidates": [],
+      "sha256": "acfc54b9eb4868ef4fdd743155b9e201fb042f63d3fb0b36ce0043fda0944831",
+      "fps": 30.0,
+      "source_frames": 2744,
+      "proposed_frames": [
+        1012,
+        1732
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1012,
+        1732
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_704_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_704_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 11191850,
+      "archive_crc32": 2201768537,
+      "uca_event_candidates": [],
+      "sha256": "38198d5854e7a60119721250ede87d3ef5ee47ac20ec3325494602c4b201022f",
+      "fps": 30.0,
+      "source_frames": 1694,
+      "proposed_frames": [
+        487,
+        1207
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        487,
+        1207
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_310_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_310_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 21904576,
+      "archive_crc32": 4201655903,
+      "uca_event_candidates": [],
+      "sha256": "526171eef4de6e3640ad8b9f06c991d00ec868e82ce83a729e8ea8c38f20b18c",
+      "fps": 30.0,
+      "source_frames": 2518,
+      "proposed_frames": [
+        899,
+        1619
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        899,
+        1619
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_780_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_780_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 15786591,
+      "archive_crc32": 3104546986,
+      "uca_event_candidates": [],
+      "sha256": "7845de9759dcad9979f6fdb1a9d25ef2411a172419322f257bc89091c82488f5",
+      "fps": 30.0,
+      "source_frames": 2021,
+      "proposed_frames": [
+        650,
+        1370
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        650,
+        1370
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_888_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_888_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 2380479,
+      "archive_crc32": 4093635509,
+      "uca_event_candidates": [],
+      "sha256": "08f84a28b489ad23dae887ede0a666c594d584885606a50e07301366c217baa3",
+      "fps": 30.0,
+      "source_frames": 574,
+      "proposed_frames": [
+        0,
+        574
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        574
+      ],
+      "fingerprint_frames": 39,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_203_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_203_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 20125486,
+      "archive_crc32": 2700057926,
+      "uca_event_candidates": [],
+      "sha256": "8e160f39416f3d8d7c111a5b95df2070def4244d4d15d29670ae12d513d93ada",
+      "fps": 30.0,
+      "source_frames": 2571,
+      "proposed_frames": [
+        925,
+        1645
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        925,
+        1645
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_606_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_606_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 8522117,
+      "archive_crc32": 1273940475,
+      "uca_event_candidates": [],
+      "sha256": "9175645e216cd0ab4fe23578324053566a6ab8718f98a77b4bb87d5c232c1596",
+      "fps": 30.0,
+      "source_frames": 1233,
+      "proposed_frames": [
+        256,
+        976
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        256,
+        976
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_129_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_129_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 3736953,
+      "archive_crc32": 1272577491,
+      "uca_event_candidates": [],
+      "sha256": "d0700dd8b538ca372154a9b1d7701930c6301aa9f223be77da998188c06c5b81",
+      "fps": 30.0,
+      "source_frames": 467,
+      "proposed_frames": [
+        0,
+        467
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        467
+      ],
+      "fingerprint_frames": 32,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_641_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_641_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 21361021,
+      "archive_crc32": 3799610239,
+      "uca_event_candidates": [],
+      "sha256": "b9581d4fe5d9ed70a8b91dde49a87f70facd3747d1c14a7abd255e66dcae8b54",
+      "fps": 30.0,
+      "source_frames": 3600,
+      "proposed_frames": [
+        1440,
+        2160
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1440,
+        2160
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_894_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_894_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 21833751,
+      "archive_crc32": 3034938362,
+      "uca_event_candidates": [],
+      "sha256": "3a2c91e7a775f25e4e408c9dc9a418b21dff79ea0213f224559895912531380b",
+      "fps": 30.0,
+      "source_frames": 2575,
+      "proposed_frames": [
+        927,
+        1647
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        927,
+        1647
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_056_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_056_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 13075096,
+      "archive_crc32": 925566805,
+      "uca_event_candidates": [],
+      "sha256": "b68acc1f0dc7b21d8bb4806596df7c6e01f83081374b621d55b9a567908733a1",
+      "fps": 30.0,
+      "source_frames": 1572,
+      "proposed_frames": [
+        426,
+        1146
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        426,
+        1146
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_725_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_725_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7121043,
+      "archive_crc32": 2790548362,
+      "uca_event_candidates": [],
+      "sha256": "8c74f4505632042121e2a496cef900832e67d3c34f0eaacb12f9a74eb592b36b",
+      "fps": 30.0,
+      "source_frames": 920,
+      "proposed_frames": [
+        100,
+        820
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        100,
+        820
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_885_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_885_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 2439900,
+      "archive_crc32": 3684668458,
+      "uca_event_candidates": [],
+      "sha256": "e50f86f15243fde66b353f0c2940db9b228b4105c96e0c152e379f0cd4217d81",
+      "fps": 30.0,
+      "source_frames": 474,
+      "proposed_frames": [
+        0,
+        474
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        474
+      ],
+      "fingerprint_frames": 32,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_931_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_931_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 14601569,
+      "archive_crc32": 1035792930,
+      "uca_event_candidates": [],
+      "sha256": "2b13963b49fe8ea01e1f7eb713c3736ce96bb8278a209831a2553ee66c26b6ae",
+      "fps": 30.0,
+      "source_frames": 1765,
+      "proposed_frames": [
+        522,
+        1242
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        522,
+        1242
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_915_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_915_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 10344592,
+      "archive_crc32": 916586081,
+      "uca_event_candidates": [],
+      "sha256": "26e1ccbd10e535c3659f16b30d8452e91b2d28d7b23d13041f572cbe747035d9",
+      "fps": 30.0,
+      "source_frames": 1245,
+      "proposed_frames": [
+        262,
+        982
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        262,
+        982
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_452_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_452_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 3650977,
+      "archive_crc32": 3873100692,
+      "uca_event_candidates": [],
+      "sha256": "0442f8e12b30bb59a8b87701f68cebef802635eaf17f10471dce855e39ae40c3",
+      "fps": 30.0,
+      "source_frames": 443,
+      "proposed_frames": [
+        0,
+        443
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        443
+      ],
+      "fingerprint_frames": 30,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_003_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_003_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 15321902,
+      "archive_crc32": 174371660,
+      "uca_event_candidates": [],
+      "sha256": "a73f4559379f387f5b81cb6724304922e7d223b7254fbd685ff5bff0a5e25177",
+      "fps": 30.0,
+      "source_frames": 2822,
+      "proposed_frames": [
+        1051,
+        1771
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1051,
+        1771
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_289_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_289_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7181133,
+      "archive_crc32": 3272302694,
+      "uca_event_candidates": [],
+      "sha256": "ad129739026eb47202dbb2c0a6c65764bce753cff9cef960cdeda02d462a86fe",
+      "fps": 30.0,
+      "source_frames": 863,
+      "proposed_frames": [
+        71,
+        791
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        71,
+        791
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_656_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_656_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 11775783,
+      "archive_crc32": 3278122748,
+      "uca_event_candidates": [],
+      "sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8",
+      "fps": 30.0,
+      "source_frames": 1815,
+      "proposed_frames": [
+        547,
+        1267
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        547,
+        1267
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_890_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_890_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 29380389,
+      "archive_crc32": 3177599050,
+      "uca_event_candidates": [],
+      "sha256": "edcf54ba8ee29bfefa3afe2cb9e863f3c186a405dc51ef447ba6e3a4da115fb2",
+      "fps": 30.0,
+      "source_frames": 3579,
+      "proposed_frames": [
+        1429,
+        2149
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1429,
+        2149
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_778_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_778_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 8623785,
+      "archive_crc32": 3617624618,
+      "uca_event_candidates": [],
+      "sha256": "231662d5c209dbf88796862af0f542c3f8908844d1388d9aee10b1c610a1c434",
+      "fps": 30.0,
+      "source_frames": 1262,
+      "proposed_frames": [
+        271,
+        991
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        271,
+        991
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_010_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_010_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 4008708,
+      "archive_crc32": 2682096887,
+      "uca_event_candidates": [],
+      "sha256": "8e349dd5da09de38f09966f485c1c92c7e8de6bf4a23dedf0ce244c1c506b03e",
+      "fps": 30.0,
+      "source_frames": 1053,
+      "proposed_frames": [
+        166,
+        886
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        166,
+        886
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_930_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_930_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 15068621,
+      "archive_crc32": 1453424888,
+      "uca_event_candidates": [],
+      "sha256": "74cba984c5a89e0a3278aa7d97f1c13e5c8587bed46da6e0ee11ced3475cf689",
+      "fps": 30.0,
+      "source_frames": 3187,
+      "proposed_frames": [
+        1233,
+        1953
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1233,
+        1953
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_878_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_878_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 2226166,
+      "archive_crc32": 4058275624,
+      "uca_event_candidates": [],
+      "sha256": "703e418184a656dfa10ca668aaa6582b3988913d77cb721d4f132b39c78e9f7b",
+      "fps": 30.0,
+      "source_frames": 265,
+      "proposed_frames": [
+        0,
+        265
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        265
+      ],
+      "fingerprint_frames": 18,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_870_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_870_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 4772144,
+      "archive_crc32": 689516732,
+      "uca_event_candidates": [],
+      "sha256": "d394ef76fb4163f45367da39ee316a1d341c6a67f860fbec92e7ebb8b4c7f061",
+      "fps": 30.0,
+      "source_frames": 601,
+      "proposed_frames": [
+        0,
+        601
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        601
+      ],
+      "fingerprint_frames": 41,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_042_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_042_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 21006990,
+      "archive_crc32": 263639875,
+      "uca_event_candidates": [],
+      "sha256": "604e4769a6e0208088407ee294220f6fcc75d74fedbebdfcabee514e7cc5b36c",
+      "fps": 30.0,
+      "source_frames": 3154,
+      "proposed_frames": [
+        1217,
+        1937
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1217,
+        1937
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_033_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_033_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 13832601,
+      "archive_crc32": 1400244775,
+      "uca_event_candidates": [],
+      "sha256": "5f972277a17564ec31d11e24392887b1e9648ef7ce05b063d347f9b7188dff34",
+      "fps": 30.0,
+      "source_frames": 1680,
+      "proposed_frames": [
+        480,
+        1200
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        480,
+        1200
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_603_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_603_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 27878386,
+      "archive_crc32": 1282477601,
+      "uca_event_candidates": [],
+      "sha256": "d04890007014b11f27dd6a8f5c39300d65a94bc05c5a5822dca9c065fb36d2c5",
+      "fps": 30.0,
+      "source_frames": 3277,
+      "proposed_frames": [
+        1278,
+        1998
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1278,
+        1998
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_900_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_900_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 12175753,
+      "archive_crc32": 4203193946,
+      "uca_event_candidates": [],
+      "sha256": "b773a5868ccbc5f4db76508e3a9869578c9c9c8767ee8c18af7141fe9ae5772c",
+      "fps": 30.0,
+      "source_frames": 1455,
+      "proposed_frames": [
+        367,
+        1087
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        367,
+        1087
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_905_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_905_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7725041,
+      "archive_crc32": 352832827,
+      "uca_event_candidates": [],
+      "sha256": "2689ee443dad9e8040c0306a9f63523e204857e74ef82e6e479aec9cacc6e329",
+      "fps": 30.0,
+      "source_frames": 1196,
+      "proposed_frames": [
+        238,
+        958
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        238,
+        958
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_401_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_401_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 9789621,
+      "archive_crc32": 281480719,
+      "uca_event_candidates": [],
+      "sha256": "2b818f9793187ea322e56297fb9dfa7e6c1a0af6d639c6879879ee59cf692cca",
+      "fps": 30.0,
+      "source_frames": 1626,
+      "proposed_frames": [
+        453,
+        1173
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        453,
+        1173
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_891_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_891_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 14335311,
+      "archive_crc32": 7878081,
+      "uca_event_candidates": [],
+      "sha256": "386ffd849c01a0604427a63b4e1d21227a6e86722c06d5cd063b02de08e4b020",
+      "fps": 30.0,
+      "source_frames": 1800,
+      "proposed_frames": [
+        540,
+        1260
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        540,
+        1260
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_866_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_866_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 9284640,
+      "archive_crc32": 333969350,
+      "uca_event_candidates": [],
+      "sha256": "a3dee81c0a2dc47f08b173fbad7a82e98971fed7590c8797f9db704972ca33e7",
+      "fps": 30.0,
+      "source_frames": 1198,
+      "proposed_frames": [
+        239,
+        959
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        239,
+        959
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_196_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_196_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 16986384,
+      "archive_crc32": 2516403962,
+      "uca_event_candidates": [],
+      "sha256": "4f9cafdbdaff4a935af19d55ea66f971afcf85050f56c99658227d976c4c14e4",
+      "fps": 30.0,
+      "source_frames": 2004,
+      "proposed_frames": [
+        642,
+        1362
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        642,
+        1362
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_019_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_019_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 9603088,
+      "archive_crc32": 3671566086,
+      "uca_event_candidates": [],
+      "sha256": "aa41ce88fc47b98fef342f56039257d25fe5247376a750c8e5dda7194016fb6b",
+      "fps": 30.0,
+      "source_frames": 2843,
+      "proposed_frames": [
+        1061,
+        1781
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1061,
+        1781
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_933_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_933_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 12040326,
+      "archive_crc32": 3861529296,
+      "uca_event_candidates": [],
+      "sha256": "9e6d124b36a65b840ff6f57884a3edf1aec0d8249f9b35cf226a77e1fbb4bb28",
+      "fps": 30.0,
+      "source_frames": 1771,
+      "proposed_frames": [
+        525,
+        1245
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        525,
+        1245
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_048_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_048_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 9426636,
+      "archive_crc32": 2500421952,
+      "uca_event_candidates": [],
+      "sha256": "0a935f6935292455e89863c42a11bc9c0f9476383656ee17dc325aacab65ad7c",
+      "fps": 30.0,
+      "source_frames": 1650,
+      "proposed_frames": [
+        465,
+        1185
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        465,
+        1185
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_875_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_875_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 23321879,
+      "archive_crc32": 280521295,
+      "uca_event_candidates": [],
+      "sha256": "d1a94d2c01bd3a830950e1a8b976ef792959d75228870f82a9b0c4f6e4460c2e",
+      "fps": 30.0,
+      "source_frames": 2565,
+      "proposed_frames": [
+        922,
+        1642
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        922,
+        1642
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_621_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_621_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 27720236,
+      "archive_crc32": 4083506576,
+      "uca_event_candidates": [],
+      "sha256": "20e3834bbf548bd409e253522f2f92a5ed58c3bbd8e4675a73aa3cfce113e0d4",
+      "fps": 30.0,
+      "source_frames": 4802,
+      "proposed_frames": [
+        2041,
+        2761
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        2041,
+        2761
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_189_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_189_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7048030,
+      "archive_crc32": 1947232760,
+      "uca_event_candidates": [],
+      "sha256": "701602444956ab3ad4026f234b66865c9dbd54296e2d024328f81215636637a8",
+      "fps": 30.0,
+      "source_frames": 737,
+      "proposed_frames": [
+        8,
+        728
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        8,
+        728
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_902_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_902_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 12500148,
+      "archive_crc32": 844027681,
+      "uca_event_candidates": [],
+      "sha256": "ed5c411a86f78f57b1f9237c22e558476acb7e8febd6fcbe473e5b85901b7b68",
+      "fps": 30.0,
+      "source_frames": 1384,
+      "proposed_frames": [
+        332,
+        1052
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        332,
+        1052
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_831_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_831_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 3456936,
+      "archive_crc32": 3288219140,
+      "uca_event_candidates": [],
+      "sha256": "85cc3f4149e7185e7d18d5028d7fb13f23ffa80f8663faf0f3268926c0767809",
+      "fps": 30.0,
+      "source_frames": 448,
+      "proposed_frames": [
+        0,
+        448
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        448
+      ],
+      "fingerprint_frames": 30,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_895_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_895_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 21098463,
+      "archive_crc32": 1603878150,
+      "uca_event_candidates": [],
+      "sha256": "8325a86dec53082bc1a31c9bc8632381d134a7e89663ca08312c10fb67746b62",
+      "fps": 30.0,
+      "source_frames": 3030,
+      "proposed_frames": [
+        1155,
+        1875
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        1155,
+        1875
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_597_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_597_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 12944268,
+      "archive_crc32": 2554661099,
+      "uca_event_candidates": [],
+      "sha256": "29f926b752ed9bdf2108def4542aabd43d18587fa600bb100ac0cea794f40e0a",
+      "fps": 30.0,
+      "source_frames": 2229,
+      "proposed_frames": [
+        754,
+        1474
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        754,
+        1474
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_100_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_100_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 5832425,
+      "archive_crc32": 3674177816,
+      "uca_event_candidates": [],
+      "sha256": "b4191e009215168d16309986cb8b3f6d78b9cfb2f9a6016d8ea566584ded4391",
+      "fps": 30.0,
+      "source_frames": 627,
+      "proposed_frames": [
+        0,
+        627
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        627
+      ],
+      "fingerprint_frames": 42,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_006_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_006_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 3357558,
+      "archive_crc32": 1437911630,
+      "uca_event_candidates": [],
+      "sha256": "48cf416b3907268a40d633600b4b14a6c841e128282b221f9a9b2e286dec8100",
+      "fps": 30.0,
+      "source_frames": 450,
+      "proposed_frames": [
+        0,
+        450
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        450
+      ],
+      "fingerprint_frames": 30,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_251_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_251_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 2744553,
+      "archive_crc32": 2039985201,
+      "uca_event_candidates": [],
+      "sha256": "362c2d6ef0046e34213a563c7ac7d6d0ba58036e5dd9f69cf53bce94a4d6b8ad",
+      "fps": 30.0,
+      "source_frames": 405,
+      "proposed_frames": [
+        0,
+        405
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        405
+      ],
+      "fingerprint_frames": 27,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_897_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_897_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 5757108,
+      "archive_crc32": 760544180,
+      "uca_event_candidates": [],
+      "sha256": "3d38fd008e8268f9b907271b1807b6fafdabe21c4dea0648843a4b8fd04d418f",
+      "fps": 30.0,
+      "source_frames": 875,
+      "proposed_frames": [
+        77,
+        797
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        77,
+        797
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_828_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_828_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7684429,
+      "archive_crc32": 2213478058,
+      "uca_event_candidates": [],
+      "sha256": "c0b79e890556d96415e2fac47b66e4cd58c75d96fe9b3e859224c9d068bab3a5",
+      "fps": 30.0,
+      "source_frames": 930,
+      "proposed_frames": [
+        105,
+        825
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        105,
+        825
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_911_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_911_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 6280603,
+      "archive_crc32": 1495269602,
+      "uca_event_candidates": [],
+      "sha256": "a4b43e7339389e91b7fa5d9908e4e6a26d1cfaaec6d10b4aea1a8733c58df1de",
+      "fps": 30.0,
+      "source_frames": 776,
+      "proposed_frames": [
+        28,
+        748
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        28,
+        748
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_934_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_934_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 14421759,
+      "archive_crc32": 3793509224,
+      "uca_event_candidates": [],
+      "sha256": "1e59d8998e4b060d139a481c8fc043c4854c97977755e8277bdc6b1798fd4dc9",
+      "fps": 30.0,
+      "source_frames": 1765,
+      "proposed_frames": [
+        522,
+        1242
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        522,
+        1242
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_914_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_914_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7205089,
+      "archive_crc32": 3519366010,
+      "uca_event_candidates": [],
+      "sha256": "e7a4881043c8e9deefe11c65ed8663a281c8366a5baa91f091d67b98eb638018",
+      "fps": 30.0,
+      "source_frames": 880,
+      "proposed_frames": [
+        80,
+        800
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        80,
+        800
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_939_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_939_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 4792457,
+      "archive_crc32": 2588187047,
+      "uca_event_candidates": [],
+      "sha256": "04579a3c0e47272be9c22140c91c53a9283b5707ebc5c5c70e658a31a259f9d5",
+      "fps": 30.0,
+      "source_frames": 801,
+      "proposed_frames": [
+        40,
+        760
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        40,
+        760
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_926_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_926_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 10210838,
+      "archive_crc32": 1164635257,
+      "uca_event_candidates": [],
+      "sha256": "5bad252ee45941c563ded0e0686f3822fd7e35824704d5c9dc96eeb097dbd49e",
+      "fps": 30.0,
+      "source_frames": 1796,
+      "proposed_frames": [
+        538,
+        1258
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        538,
+        1258
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_745_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_745_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 1914663,
+      "archive_crc32": 1853552932,
+      "uca_event_candidates": [],
+      "sha256": "a9d0e325e988b2dba2b7eb62a20eb5c0ad217bf93a2f2c040148f15a51174bb5",
+      "fps": 30.0,
+      "source_frames": 305,
+      "proposed_frames": [
+        0,
+        305
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        305
+      ],
+      "fingerprint_frames": 21,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_898_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_898_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7874903,
+      "archive_crc32": 1485808748,
+      "uca_event_candidates": [],
+      "sha256": "e4956ec98b8be6bfb1d8f4ff74213bdd07abf1e4e3b18f828f3b9c945ad9b3fd",
+      "fps": 30.0,
+      "source_frames": 1005,
+      "proposed_frames": [
+        142,
+        862
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        142,
+        862
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_041_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_041_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 7213885,
+      "archive_crc32": 3459174901,
+      "uca_event_candidates": [],
+      "sha256": "c7f176acb31a5d37497d4579ba4d9e352138606caf3b2e1f7587987d06738abd",
+      "fps": 30.0,
+      "source_frames": 1269,
+      "proposed_frames": [
+        274,
+        994
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        274,
+        994
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_360_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_360_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 8067853,
+      "archive_crc32": 2471573003,
+      "uca_event_candidates": [],
+      "sha256": "526997e3ce3a58a2d75db0954ca62063fe7ff13b7c3cee49273f372714671c72",
+      "fps": 30.0,
+      "source_frames": 984,
+      "proposed_frames": [
+        132,
+        852
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        132,
+        852
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_868_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_868_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 20556104,
+      "archive_crc32": 2835628279,
+      "uca_event_candidates": [],
+      "sha256": "b20309f628ad25d1cb9c0b8adf6b7aa65ccca9a56335823ddb4aee650f901fac",
+      "fps": 30.0,
+      "source_frames": 2401,
+      "proposed_frames": [
+        840,
+        1560
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        840,
+        1560
+      ],
+      "fingerprint_frames": 48,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_883_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_883_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 2681588,
+      "archive_crc32": 3726741147,
+      "uca_event_candidates": [],
+      "sha256": "20ac022d8b7487cfedbc4b07ec9651eb59e920f929b2c1f1f6775a76e7fec416",
+      "fps": 30.0,
+      "source_frames": 326,
+      "proposed_frames": [
+        0,
+        326
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        326
+      ],
+      "fingerprint_frames": 22,
+      "historical_visual_matches": []
+    },
+    {
+      "id": "Normal_Videos_876_x264.mp4",
+      "member": "UCF_Crimes/Videos/Testing_Normal_Videos_Anomaly/Normal_Videos_876_x264.mp4",
+      "archive_class": "normal",
+      "archive_bytes": 2664246,
+      "archive_crc32": 1783373170,
+      "uca_event_candidates": [],
+      "sha256": "e6d8739fabc93f0b96ebaab6a5df197be6c67ba4aae672241d15d3f0f89c14dc",
+      "fps": 30.0,
+      "source_frames": 351,
+      "proposed_frames": [
+        0,
+        351
+      ],
+      "provenance": "no_overlap_found",
+      "fingerprint_span": [
+        0,
+        351
+      ],
+      "fingerprint_frames": 24,
+      "historical_visual_matches": []
+    }
+  ]
+}

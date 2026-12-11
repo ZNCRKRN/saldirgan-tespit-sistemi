@@ -1,0 +1,88 @@
+{
+  "method": "Actual WebSocket, 1x replay, event-start-to-first-alarm measured only during each annotated event.",
+  "manifest_sha256": "dce3ae8e3cb3d8fcbd2a822ec12ef3092ecde5efe8a2cded19adfb14435e75e3",
+  "rows": {
+    "standard": [
+      {
+        "id": "P007",
+        "label": 1,
+        "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+        "mode": "standard",
+        "exposure_s": 5.0,
+        "scored_before_end": false,
+        "alarm_onsets_s": [],
+        "event_delays_s": [
+          null
+        ],
+        "processed_frames": 33,
+        "processed_fps": 6.27315504843767
+      },
+      {
+        "id": "N133",
+        "label": 0,
+        "sha256": "dc78114d29a2920de00fdc26006676437ae1f7e10ac30235feba9ee9718af466",
+        "mode": "standard",
+        "exposure_s": 5.0,
+        "scored_before_end": false,
+        "alarm_onsets_s": [],
+        "event_delays_s": [],
+        "processed_frames": 41,
+        "processed_fps": 7.947552985194165
+      }
+    ],
+    "indoor": [
+      {
+        "id": "P007",
+        "label": 1,
+        "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+        "mode": "indoor",
+        "exposure_s": 5.0,
+        "scored_before_end": true,
+        "alarm_onsets_s": [
+          1.8199150000000373
+        ],
+        "event_delays_s": [
+          1.6699150000000373
+        ],
+        "processed_frames": 50,
+        "processed_fps": 9.755547676348387
+      },
+      {
+        "id": "N133",
+        "label": 0,
+        "sha256": "dc78114d29a2920de00fdc26006676437ae1f7e10ac30235feba9ee9718af466",
+        "mode": "indoor",
+        "exposure_s": 5.0,
+        "scored_before_end": true,
+        "alarm_onsets_s": [],
+        "event_delays_s": [],
+        "processed_frames": 50,
+        "processed_fps": 9.769541500463271
+      }
+    ]
+  },
+  "model_sha256": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "summary": {
+    "standard": {
+      "normal_seconds": 5.0,
+      "normal_alarms": 0,
+      "normal_alarms_per_hour": 0.0,
+      "events": 1,
+      "detected_during_event": 0,
+      "median_first_alarm_delay_s": null,
+      "p95_first_alarm_delay_s": null
+    },
+    "indoor": {
+      "normal_seconds": 5.0,
+      "normal_alarms": 0,
+      "normal_alarms_per_hour": 0.0,
+      "events": 1,
+      "detected_during_event": 1,
+      "median_first_alarm_delay_s": 1.6699150000000373,
+      "p95_first_alarm_delay_s": null
+    }
+  }
+}

@@ -1,0 +1,3097 @@
+{
+  "commit": "6e5a540b149ec2d91d44e9d13b0550623a17725a",
+  "weights": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "target_fps": 12,
+  "method": "Both live model code paths on the same 12 FPS causal source timeline; processing is unpaced and there is no encoding, network or physical camera delay. The standard path uses the same score_scene and person gate with lazy computations; parity checked against per-frame processing.",
+  "selection_manifest_sha256": "32280fe377ab64dd2d719c89926d5ac64e108964fa09f3a5a25928c0391e2735",
+  "regression": [
+    {
+      "id": "UBI_FIGHTS/fight/F_103_1_2_0_0.mp4",
+      "alarm": true,
+      "matches_full_live_decision": true
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+      "alarm": false,
+      "matches_full_live_decision": true
+    }
+  ],
+  "rows": [
+    {
+      "id": "UBI_FIGHTS/fight/F_103_1_2_0_0.mp4",
+      "sha256": "020b68bb4ea3ef04630564010697e3779114b506e037eea4f0ac9ecb6cdd0bfd",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          2.2666666666666666,
+          3.8
+        ],
+        [
+          5.4,
+          6.966666666666667
+        ],
+        [
+          8.0,
+          20.166666666666668
+        ],
+        [
+          24.333333333333332,
+          26.166666666666668
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          0.34999999999999964,
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 3,
+        "duration_s": 26.166666666666668
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          5.666666666666667
+        ],
+        "event_delays_s": [
+          null,
+          0.2666666666666666,
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 4,
+        "duration_s": 26.166666666666668
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "sha256": "0d2484b1a730a8d1da08cbd5347a7c91ed95480e3d0541d3941d772ff597ddc9",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 1,
+      "events": [
+        [
+          1.8666666666666667,
+          15.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          3.8833333333333333
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          5.666666666666667,
+          15.25
+        ],
+        "event_delays_s": [
+          0.5499999999999998
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_106_1_2_0_0.mp4",
+      "sha256": "2acc7d223a456691c738b9029a741a61986c59f627d6d1df6b9849e5ab56f0d0",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          1.0333333333333334,
+          1.9
+        ],
+        [
+          4.333333333333333,
+          13.7
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          8.25
+        ],
+        "event_delays_s": [
+          null,
+          3.916666666666667
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.6333333333333333,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 2,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_135_1_2_0_0.mp4",
+      "sha256": "2bd2c466ed654234c4799b0780d4f483c1014b1bd10eb4206c0b5ac3dc1042e0",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          1.3666666666666667,
+          11.966666666666667
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          15.5
+        ],
+        "event_delays_s": [
+          4.383333333333333
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          0.30000000000000004
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+      "sha256": "3611b8554d7e250492db18d35307dc3d8da8ea1e764d8cfee3eef9a2d72f1515",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 1,
+      "events": [
+        [
+          6.433333333333334,
+          25.533333333333335
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 26.433333333333334
+      },
+      "indoor": {
+        "onsets": [
+          5.666666666666667,
+          12.083333333333334,
+          15.25,
+          20.833333333333332
+        ],
+        "event_delays_s": [
+          5.65
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 26.433333333333334
+      }
+    },
+    {
+      "id": "Fighting047_x264.mp4",
+      "sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "label": 1,
+      "events": [
+        [
+          6.666666666666667,
+          26.666666666666668
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          13.5,
+          16.5
+        ],
+        "event_delays_s": [
+          6.833333333333333
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 26.666666666666668
+      },
+      "indoor": {
+        "onsets": [
+          3.25
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 26.666666666666668
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha256": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 1,
+      "events": [
+        [
+          0.0,
+          1.0666666666666667
+        ],
+        [
+          8.0,
+          23.366666666666667
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          14.666666666666666
+        ],
+        "event_delays_s": [
+          null,
+          6.666666666666666
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_121_1_0_0_0.mp4",
+      "sha256": "567a4da9871fe715e78bc1f693dd722c54d0895b9fd880ad03049fc0ffa24287",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "Fighting033_x264.mp4",
+      "sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          17.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          11.0,
+          13.333333333333334,
+          22.416666666666668
+        ],
+        "event_delays_s": [
+          3.0
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 23.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          9.666666666666666
+        ],
+        "event_delays_s": [
+          1.666666666666666
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 23.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_9_1_2_0_0.mp4",
+      "sha256": "6c068cf0525ac80637547b34d5b99b00c6729584e38cec0f54b5106f39b620b7",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          0.0,
+          0.8333333333333334
+        ],
+        [
+          1.4,
+          1.7
+        ],
+        [
+          1.7333333333333334,
+          2.7666666666666666
+        ],
+        [
+          8.0,
+          17.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 23.4
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          20.083333333333332,
+          21.666666666666668
+        ],
+        "event_delays_s": [
+          null,
+          0.26666666666666683,
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 3,
+        "duration_s": 23.4
+      }
+    },
+    {
+      "id": "Fighting003_x264.mp4",
+      "sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          15.25
+        ],
+        "event_delays_s": [
+          7.25
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_30_1_0_0_0.mp4",
+      "sha256": "8c518580c1ad45469ae398599563544f556fff4e4df3ad7c781f570ba8fd5b5a",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          23.4
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.833333333333333
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          5.666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_192_1_0_0_0.mp4",
+      "sha256": "9cb22fec02a2dbf6bf0c7c655890de6bcf8ba786572fe1bb346a3d87e55aaf28",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          14.933333333333334
+        ]
+      ],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 20.933333333333334
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 20.933333333333334
+      }
+    },
+    {
+      "id": "Fighting018_x264.mp4",
+      "sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "label": 1,
+      "events": [
+        [
+          2.6666666666666665,
+          14.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          11.583333333333334
+        ],
+        "event_delays_s": [
+          8.916666666666668
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [
+          8.0,
+          13.666666666666666,
+          15.25
+        ],
+        "event_delays_s": [
+          5.333333333333334
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_86_1_2_0_0.mp4",
+      "sha256": "a90398900928d9944d9a8ee7481806bb215bc25e476fac5489caa5c3fbf80565",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75,
+          15.5,
+          16.166666666666668,
+          18.0
+        ],
+        "event_delays_s": [
+          7.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 24.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 24.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_131_1_2_0_0.mp4",
+      "sha256": "ae2df0c05c9d15ce7aca72cc85c9dc28b1169a4a457d7c63b86ffa687acc7f70",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          0.0,
+          3.033333333333333
+        ],
+        [
+          8.0,
+          9.8
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 15.8
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          1.6666666666666667,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 2,
+        "duration_s": 15.8
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_203_1_0_0_0.mp4",
+      "sha256": "b3d7a76447a7f47b49c5ee7c5035ccc193478a9c38b8381607d0d3e29c7709c4",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          2.933333333333333,
+          5.733333333333333
+        ],
+        [
+          8.0,
+          11.333333333333334
+        ],
+        [
+          14.7,
+          15.8
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          null
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 3,
+        "duration_s": 17.333333333333332
+      },
+      "indoor": {
+        "onsets": [
+          4.0,
+          5.666666666666667,
+          10.416666666666666
+        ],
+        "event_delays_s": [
+          1.0666666666666669,
+          2.416666666666666,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 3,
+        "duration_s": 17.333333333333332
+      }
+    },
+    {
+      "id": "Fighting042_x264.mp4",
+      "sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          7.333333333333333,
+          10.0,
+          11.0,
+          16.333333333333332,
+          18.666666666666668,
+          20.666666666666668,
+          23.333333333333332,
+          23.666666666666668,
+          24.333333333333332,
+          25.166666666666668,
+          25.666666666666668
+        ],
+        "event_delays_s": [
+          2.0
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          12.833333333333334,
+          20.833333333333332
+        ],
+        "event_delays_s": [
+          4.833333333333334
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_25_1_2_0_0.mp4",
+      "sha256": "c6158e62aaed87aeab9898846d1881eb0a1cd6b9c9d47b80d8b435e7feb8d94d",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          6.666666666666667,
+          7.066666666666666
+        ],
+        [
+          7.1,
+          7.966666666666667
+        ],
+        [
+          8.0,
+          22.166666666666668
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          12.5,
+          15.166666666666666,
+          15.833333333333334,
+          19.916666666666668,
+          24.833333333333332,
+          25.166666666666668
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          4.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 3,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [
+          null,
+          null,
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 3,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "sha256": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.5,
+          7.0,
+          7.333333333333333,
+          8.5,
+          15.666666666666666
+        ],
+        "event_delays_s": [
+          0.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          6.416666666666667,
+          15.25
+        ],
+        "event_delays_s": [
+          7.25
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_210_1_0_0_0.mp4",
+      "sha256": "cc12339290435a89eb4f341574f19a17fd220ce0203e7e1d0372e4dbebf322aa",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 1,
+      "events": [
+        [
+          0.5333333333333333,
+          16.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          13.5,
+          15.5
+        ],
+        "event_delays_s": [
+          12.966666666666667
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          8.833333333333334
+        ],
+        "event_delays_s": [
+          1.8833333333333333
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha256": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          15.166666666666666,
+          18.333333333333332,
+          21.5,
+          22.833333333333332
+        ],
+        "event_delays_s": [
+          7.166666666666666
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 24.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [
+          null
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 24.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "sha256": "e213b2c524001e58b6e0fce9ac00404eca852f8b7331c713393a86b4f5db9359",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 1,
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "standard": {
+        "onsets": [
+          6.166666666666667,
+          7.833333333333333,
+          8.5,
+          9.166666666666666,
+          11.0,
+          12.833333333333334,
+          13.666666666666666,
+          14.833333333333334,
+          15.833333333333334,
+          18.166666666666668,
+          19.0,
+          20.166666666666668,
+          20.666666666666668,
+          22.166666666666668,
+          22.5,
+          23.333333333333332,
+          23.666666666666668,
+          26.5,
+          27.666666666666668
+        ],
+        "event_delays_s": [
+          0.5
+        ],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 1,
+        "duration_s": 28.0
+      },
+      "indoor": {
+        "onsets": [
+          10.416666666666666
+        ],
+        "event_delays_s": [
+          2.416666666666666
+        ],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 1,
+        "duration_s": 28.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_372_0_0_1_0.mp4",
+      "sha256": "001a17cf6df7cc66fbced1faabd03ae21838224689fc22e68810dc8913ff95a5",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_78_1_0_1_0.mp4",
+      "sha256": "0114f68e1d70303c350c9ac23020b1bf4856302f406a7f59577780fac37b2a0c",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_65_0_0_1_0.mp4",
+      "sha256": "0529f8093d79d5562673a575e84eb0a13b3068499fdf905ffeed734014487ca2",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_438_0_0_1_0.mp4",
+      "sha256": "0745fecfafd33368345a9d7923dc1b18b503562cf7995af8f4126ba7d53684a5",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          6.166666666666667,
+          16.166666666666668,
+          19.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_105_0_0_1_0.mp4",
+      "sha256": "08659af185520e3cb61c6d1acfdf24aa7eb7b01b05085e06de74077ec3580b0d",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_483_0_0_1_0.mp4",
+      "sha256": "0a888676c308f47b359597bf8bd140037fb0fdc3336fc2f9575fa369b22e6f5f",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_508_0_0_1_0.mp4",
+      "sha256": "0c3204b2405201536ca1cae4f22967507bc409e6b7ec83774ba0a20a1889b407",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_623_1_0_1_0.mp4",
+      "sha256": "11fe470ea0719ff006525df0b1f7b532a89cb0c3f20952550b4b016ad3c178eb",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_335_0_0_1_0.mp4",
+      "sha256": "13357302c6b06a683146efd4de6a8061a0aa3d9bf291c449055673e276559009",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          10.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_350_0_0_1_0.mp4",
+      "sha256": "16635d87fce7161d2373e8ea44d5d3f72f675598edb77e76ca484e2664d07523",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_555_1_0_1_0.mp4",
+      "sha256": "17b1b0fae7a02e29506d62f67f1f37d8ad545a281801f359e69b878bcd2cedcf",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_27_1_0_1_0.mp4",
+      "sha256": "1f838a92d12d3eb09850fe1702cde3e808d7382dc06dfc56b38473b92dcb0956",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          9.166666666666666,
+          9.5,
+          11.166666666666666,
+          11.5,
+          18.833333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_445_0_0_1_0.mp4",
+      "sha256": "20f7a8004de9b28bb28ad4d9cc40cd901e8b00d8181225175f3c7a6509f0b179",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_253_0_0_1_0.mp4",
+      "sha256": "21ccf6b860e8fb7a297437e958133bf4a04057e705391ec98d284e14b886eee1",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          7.166666666666667,
+          7.5,
+          9.333333333333334,
+          10.5,
+          11.5,
+          12.666666666666666,
+          15.166666666666666,
+          16.0,
+          17.166666666666668,
+          19.333333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_203_0_0_1_0.mp4",
+      "sha256": "21fde77fecf78003fb6f869cdad0243288c3d7e8d7b86c4187f6ac8f35a574e5",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_324_0_0_1_0.mp4",
+      "sha256": "24cb472eeffd3512b5101d2cfe595b9738b13c4009d22d4e4af716cbde0bdebb",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_5_0_0_1_0.mp4",
+      "sha256": "26e0dc86d068afcd09fcf98c9fb6845be8ba6184a4b1fd98d776c4e75e1384b5",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          6.5,
+          8.333333333333334,
+          9.5,
+          10.833333333333334,
+          13.166666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_754_1_1_1_0.mp4",
+      "sha256": "286c40ba0cf137f5d477c2a477db0b9cfd9462c047b0f88c623f4639cb0c000b",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          6.666666666666667,
+          7.0,
+          7.5,
+          14.916666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_461_0_0_1_0.mp4",
+      "sha256": "2a3b1cdf377ac26ac1f0d0a26db0680869ff080ccb63f8d7917b9986898c5600",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_308_0_0_1_0.mp4",
+      "sha256": "2c95d9c39b9d9e7890f02afc28981d3cf9fa3489092b48e5f53b21f1a6553a8a",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          6.333333333333333
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_382_0_0_1_0.mp4",
+      "sha256": "3097f5e53b40125d4d21284dd4cacd7fe9c0b72f6588caf32cbc626cc4fcdab4",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          8.166666666666666,
+          8.833333333333334,
+          15.166666666666666,
+          15.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_204_0_0_1_0.mp4",
+      "sha256": "3207f0ed47a9b8007a956e9317c9adc573a3d184208403c1a1009286224ca295",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_73_0_0_1_0.mp4",
+      "sha256": "323434de83912e0578f3b8b7783a1239aba5349c936c139f17b7f56442aaa8c9",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          8.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_102_1_1_1_0.mp4",
+      "sha256": "35d07d474c1be5873d5e40eb5a6a30c146fc660653530b6893433353359b3c56",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_385_0_0_1_0.mp4",
+      "sha256": "3acb5a93d8f28a2debf54e2c15c65a78393987fee588f61846812a652aec996b",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_401_0_0_1_0.mp4",
+      "sha256": "3c07aa77c857ebb9942c74f941549bd80bce6693f45501185cbf5fb59436af4a",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_126_1_0_1_0.mp4",
+      "sha256": "3cc18d9fdbb714116ed18a69eb1484e50234379442b54e325ca82c47dbe4d1a9",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_117_0_0_1_0.mp4",
+      "sha256": "4141a665073b491a127467c55dccf4c3b64233575181f0bcbf22565afc5ec248",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          16.583333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_544_1_0_1_1.mp4",
+      "sha256": "4be670cb4c803f0e9a11d67dae7969d353c6b7408454d00e0e2e29be31b5321c",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          14.833333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_93_1_1_1_0.mp4",
+      "sha256": "4db621e29af022c313bed5461cdec59c1e11ce2a8518e500d88072bbcaa1c7b1",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_669_1_0_1_0.mp4",
+      "sha256": "53a76dd60b803323950e6989857948a4062a0ad1df20156a1a317da9f3f2b8d0",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          10.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_690_1_0_1_0.mp4",
+      "sha256": "5a351967f50bdd79583f7063a13a23a6c7fe8cf51457b4aca05132dc11d74a02",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_615_1_0_1_0.mp4",
+      "sha256": "5c72fb3fa25e334bb0b2e83880dde3f5d850a53cf8429bcf2400499877b19103",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_210_0_0_1_0.mp4",
+      "sha256": "5e6438263405aee2a6ae6de3717c322235cf662e7ec47e3d869e950925244af8",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_649_1_0_1_0.mp4",
+      "sha256": "5fe2bd2363474ea38c3a674fdccfd61dc2493a0ccea7704f1eb74bdae6d0e827",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_415_0_0_1_0.mp4",
+      "sha256": "61c6e1fb073c0c61a9c748b4599b9833c6d674c34d2495b99a5585bf06a90318",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          9.083333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_708_1_0_1_0.mp4",
+      "sha256": "61d6c4bed081e8b38bd6f8cdfef4cf7c5d21d04cc7e41924d0549fb5aca63a78",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_470_0_0_1_0.mp4",
+      "sha256": "68ac3dc6a0afb12010105180670b2715442ae47c8df1405ebd10cd2b6ec3a0a9",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          8.833333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_75_1_0_1_1.mp4",
+      "sha256": "6aa56f63321e141a8379002618fbce6e22d5d2f27a2cad3e5d66b093fef581cb",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          13.166666666666666,
+          16.0,
+          16.333333333333332,
+          18.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_144_1_0_1_0.mp4",
+      "sha256": "6d04ed9eab691722873982b9cdd7c8a5afa6e20c756c55845b0c6dcee39c5ea7",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_22_0_0_1_1.mp4",
+      "sha256": "711c221bb78483010c66d6ef89a8b1bbaf99adf8c62d4e2c3700afc4b52f10a3",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_129_1_0_1_0.mp4",
+      "sha256": "7220d47044e2d9bec8d4354828f9a194c8c556e9552342b22ce509d523747cf6",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_553_1_0_1_0.mp4",
+      "sha256": "726f19d271da4be3ea3294725cfac3befaadbb699ea97868ab129a9afc3c6c0e",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_289_0_0_1_0.mp4",
+      "sha256": "7862963af8222fea302b0c3b1b6288d255c42cde0725c798e62d545d496dee2c",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_189_0_0_1_0.mp4",
+      "sha256": "7e3d842c133ee2ced83e43afee0766da6b0c4dee7b00a530d190f1fe9be199cc",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_696_1_0_1_0.mp4",
+      "sha256": "80ec5026569abc3e1bd171d80aab4327334a6a839189687ddd54243c5ffc179d",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          14.083333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_428_0_0_1_0.mp4",
+      "sha256": "812ee49b6addba005c2da34a6176a3d7989d97a885c497ee7f4b8a7710fa2383",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_495_0_0_1_0.mp4",
+      "sha256": "81ce765efd81fc18f6a93ff64d284270030818478ae06300bfc1b9b41d6ccdca",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_699_1_0_1_0.mp4",
+      "sha256": "854ee4db4a504caadebfc2eb2d597fc4fdae1577a102c46a5272f8d767b16ba3",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          11.0,
+          16.666666666666668,
+          18.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_320_0_0_1_0.mp4",
+      "sha256": "8f475412972aba2d58bd6b3da3ed5836ce5d908988d22bb3754c0511cff24f9d",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_710_1_0_1_0.mp4",
+      "sha256": "9191b4e36cb834b82ae4b762b9501bc47f36911415e49bbc16a822dedb147126",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_251_0_0_1_0.mp4",
+      "sha256": "951cdabcb614d76b67c603a976232cd9c5f08e9d6ad34492ca283d1f57e4f4d7",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          7.0,
+          7.833333333333333,
+          8.5,
+          10.333333333333334,
+          11.333333333333334,
+          11.666666666666666,
+          12.333333333333334,
+          13.166666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_184_0_0_1_1.mp4",
+      "sha256": "962d81a2bb5e8a5f45b64ddcfe6ee21e2017b9521da185f9a684e806a90e86e7",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_732_1_0_1_0.mp4",
+      "sha256": "9cb1047b0e59c2029cfe4f43f0db2bebba17f1748cf62f3834b698da020031be",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_648_1_0_1_0.mp4",
+      "sha256": "a0e573c2d82de7ad00bfec10a31f9f714c3d81acfeff3493d609364fcd593ea0",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_185_0_0_1_1.mp4",
+      "sha256": "a81c88f092ee594694d0123bd8bf1fdc45100227dfb87ae8d868318b84ae854a",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_647_1_0_1_0.mp4",
+      "sha256": "b6e962ac0ac9373ea97a7096c773e52768779b6b30923f584cb0403fb61b96fa",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_434_0_0_1_0.mp4",
+      "sha256": "b9358f182aee8c5a1caa3ee5c4baa9d592694e47a7e5841bd5dcf7238f16acda",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_474_0_0_1_0.mp4",
+      "sha256": "bc59ac605fc454d0462c88b65b5cbe5a01680eb7e44a0bb92283da2475555af3",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_514_0_0_1_0.mp4",
+      "sha256": "bfe58137472a1fd07677256956bc7ebf0b9dd830234dfdbb66854c57e622d81a",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_343_0_0_1_0.mp4",
+      "sha256": "c84131b6198917121f1b22f6f1e6f0a27381702c43cec6896fa90000c2678509",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_378_0_0_1_0.mp4",
+      "sha256": "cec4adbf625c7eff6cc94b896f5af1088348685ef99f054a6c0549c66db52062",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          13.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_109_0_0_1_0.mp4",
+      "sha256": "d46875b9e529e779b6d5ce3c08c64199d6fb151315c9027e3163d0a3ed6a0bfc",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_407_0_0_1_0.mp4",
+      "sha256": "d698eb21ae0e458ea6cdadea471ecddcc68ffe11af34489731367b79da0589e3",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_306_0_0_1_0.mp4",
+      "sha256": "da01b02366f72d123f73501c2de6c6d08c98a8a97d075bcd94a16584a97829bc",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_473_0_0_1_0.mp4",
+      "sha256": "dca03e9ffcbe7adf5cd1fa935b77939cf90819d7cb7600bf19dd94a1a9ae0df7",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          6.583333333333333,
+          6.833333333333333,
+          18.5,
+          18.833333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_478_0_0_1_0.mp4",
+      "sha256": "e2ad1ba2dd9db197dd0c2be71cfbb6217557bbe3dee680ec74573ab2c8d1c66e",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_15_0_0_1_0.mp4",
+      "sha256": "e372f430f25db2c85d9ba4c54c907d561010853f85610fd32f4a54a79935f3a9",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          6.583333333333333,
+          8.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 16.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 16.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_387_0_0_1_0.mp4",
+      "sha256": "e3f7937689132330d509dc5e56467095ce676751f11efa8eb112741240a26020",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          12.416666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_278_0_0_1_0.mp4",
+      "sha256": "e59ac1bd00a43de72cbcaed868e43b889d05581563b632fd5836b1f51e7304fe",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_223_0_0_1_0.mp4",
+      "sha256": "e71d66aaf705a5c19bac898e983caf6b3b7c418004798537498732395c02d269",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_394_0_0_1_0.mp4",
+      "sha256": "ea546011f5c19109d75d13e2064b10456576457ff5eb32d4c73b00309c7fba36",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_368_0_0_1_0.mp4",
+      "sha256": "ee54def629a3da7c651c5294fada712ae3ebf0a7b5c014589c839a720f3ee0d2",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_277_0_0_1_0.mp4",
+      "sha256": "ee766ef09cf9aa9c82ae3a02169083635256b5a46e8e4c6b38283ed7370018e1",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_115_0_0_1_0.mp4",
+      "sha256": "f26dfefd42488f5733d38e398d0d9709a1dd8da8e89aaef8b98cb722c2523854",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_355_0_0_1_0.mp4",
+      "sha256": "f303bc93f992823b145dd92fe933a58afb8c9555c5f5c2100bed27ad1458dba4",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          6.0,
+          6.666666666666667,
+          7.166666666666667,
+          7.666666666666667,
+          8.666666666666666,
+          9.0,
+          9.666666666666666,
+          10.5,
+          11.5,
+          12.0,
+          13.0,
+          13.666666666666666,
+          15.0,
+          16.166666666666668,
+          18.166666666666668,
+          19.0,
+          19.333333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_167_0_0_1_0.mp4",
+      "sha256": "f354551cac76b96fea8d43ba8432b72153019b88b14bb69a1b42ca3813283bb2",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "label": 0,
+      "events": [],
+      "standard": {
+        "onsets": [
+          10.75,
+          11.833333333333334,
+          12.166666666666666,
+          12.5,
+          13.666666666666666,
+          14.0,
+          15.666666666666666,
+          17.333333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.0
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.0
+      }
+    }
+  ],
+  "summary": {
+    "standard": {
+      "total": 100,
+      "positive_clips": 23,
+      "normal_clips": 77,
+      "positive_clips_alarm_in_event": 15,
+      "positive_clips_alarm_anywhere": 21,
+      "normal_clips_with_alarm": 42,
+      "normal_alarm_onsets": 114,
+      "labelled_events": 36,
+      "events_with_alarm_in_event": 15,
+      "events_remaining_after_first_score": 29,
+      "normal_seconds": 1488.0,
+      "normal_alarm_onsets_per_hour": 275.80645161290323,
+      "median_first_alarm_delay_s": 4.383333333333333
+    },
+    "indoor": {
+      "total": 100,
+      "positive_clips": 23,
+      "normal_clips": 77,
+      "positive_clips_alarm_in_event": 15,
+      "positive_clips_alarm_anywhere": 20,
+      "normal_clips_with_alarm": 0,
+      "normal_alarm_onsets": 0,
+      "labelled_events": 36,
+      "events_with_alarm_in_event": 16,
+      "events_remaining_after_first_score": 34,
+      "normal_seconds": 1488.0,
+      "normal_alarm_onsets_per_hour": 0.0,
+      "median_first_alarm_delay_s": 1.775
+    }
+  },
+  "paired": {
+    "positive_clips": 23,
+    "normal_clips": 77,
+    "positive_clips_alarm_in_event": {
+      "both_yes": 10,
+      "standard_only": 5,
+      "indoor_only": 5,
+      "both_no": 3
+    },
+    "normal_clips_with_alarm": {
+      "both_yes": 0,
+      "standard_only": 42,
+      "indoor_only": 0,
+      "both_no": 35
+    }
+  },
+  "settings": {
+    "fixed_indoor": {
+      "positive_clips": 6,
+      "normal_clips": 53,
+      "positive_clips_alarm_in_event": {
+        "both_yes": 3,
+        "standard_only": 2,
+        "indoor_only": 1,
+        "both_no": 0
+      },
+      "normal_clips_with_alarm": {
+        "both_yes": 0,
+        "standard_only": 30,
+        "indoor_only": 0,
+        "both_no": 23
+      }
+    },
+    "other_view": {
+      "positive_clips": 12,
+      "normal_clips": 24,
+      "positive_clips_alarm_in_event": {
+        "both_yes": 4,
+        "standard_only": 2,
+        "indoor_only": 3,
+        "both_no": 3
+      },
+      "normal_clips_with_alarm": {
+        "both_yes": 0,
+        "standard_only": 12,
+        "indoor_only": 0,
+        "both_no": 12
+      }
+    },
+    "ucf_mixed": {
+      "positive_clips": 5,
+      "normal_clips": 0,
+      "positive_clips_alarm_in_event": {
+        "both_yes": 3,
+        "standard_only": 1,
+        "indoor_only": 1,
+        "both_no": 0
+      },
+      "normal_clips_with_alarm": {
+        "both_yes": 0,
+        "standard_only": 0,
+        "indoor_only": 0,
+        "both_no": 0
+      }
+    }
+  },
+  "common_detected_events": {
+    "count": 9,
+    "standard_median_delay_s": 3.0,
+    "indoor_median_delay_s": 1.8833333333333333
+  },
+  "negative_counts_at_clips": {
+    "standard": [
+      [
+        17,
+        "UBI_FIGHTS/normal/N_355_0_0_1_0.mp4"
+      ],
+      [
+        11,
+        "UBI_FIGHTS/normal/N_253_0_0_1_0.mp4"
+      ],
+      [
+        9,
+        "UBI_FIGHTS/normal/N_251_0_0_1_0.mp4"
+      ],
+      [
+        8,
+        "UBI_FIGHTS/normal/N_167_0_0_1_0.mp4"
+      ],
+      [
+        6,
+        "UBI_FIGHTS/normal/N_27_1_0_1_0.mp4"
+      ],
+      [
+        5,
+        "UBI_FIGHTS/normal/N_5_0_0_1_0.mp4"
+      ],
+      [
+        5,
+        "UBI_FIGHTS/normal/N_382_0_0_1_0.mp4"
+      ],
+      [
+        4,
+        "UBI_FIGHTS/normal/N_75_1_0_1_1.mp4"
+      ],
+      [
+        4,
+        "UBI_FIGHTS/normal/N_754_1_1_1_0.mp4"
+      ],
+      [
+        4,
+        "UBI_FIGHTS/normal/N_473_0_0_1_0.mp4"
+      ],
+      [
+        4,
+        "UBI_FIGHTS/normal/N_438_0_0_1_0.mp4"
+      ],
+      [
+        3,
+        "UBI_FIGHTS/normal/N_699_1_0_1_0.mp4"
+      ],
+      [
+        2,
+        "UBI_FIGHTS/normal/N_387_0_0_1_0.mp4"
+      ],
+      [
+        2,
+        "UBI_FIGHTS/normal/N_378_0_0_1_0.mp4"
+      ],
+      [
+        2,
+        "UBI_FIGHTS/normal/N_15_0_0_1_0.mp4"
+      ],
+      [
+        2,
+        "UBI_FIGHTS/normal/N_117_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_78_1_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_73_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_710_1_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_696_1_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_669_1_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_65_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_648_1_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_544_1_0_1_1.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_478_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_470_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_445_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_415_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_407_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_401_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_394_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_372_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_350_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_335_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_320_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_308_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_289_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_278_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_210_0_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_129_1_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_126_1_0_1_0.mp4"
+      ],
+      [
+        1,
+        "UBI_FIGHTS/normal/N_115_0_0_1_0.mp4"
+      ]
+    ],
+    "indoor": []
+  },
+  "unscored_short_events": {
+    "standard": 7,
+    "indoor": 2
+  }
+}

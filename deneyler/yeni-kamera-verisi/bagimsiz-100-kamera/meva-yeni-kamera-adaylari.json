@@ -1,0 +1,120 @@
+{
+  "status": "local_camera_identifiers_before_activity_review",
+  "scope": "Additional fixed-camera false-alarm candidates. Camera IDs excluded if previously attributed to examined MEVA footage. Camera site metadata is not a normal activity label. Replay ranges require visual confirmation.",
+  "status_counts": {
+    "local": 7,
+    "outside_download_bound": 5
+  },
+  "records": [
+    {
+      "id": "2018-03-11.11-35-00.11-40-00.school.G328.r13.avi",
+      "camera": "G328",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-35-00.11-40-00.school.G328.r13.avi",
+      "sha256": "39fd2183ab232b44b6c6758619dd04666ca793c0fe7ac5696f680bd32f4ba96d",
+      "fps": 30.0,
+      "source_frames": 9000,
+      "download_status": "local"
+    },
+    {
+      "id": "2018-03-12.10-05-01.10-10-01.school.G328.r13.avi",
+      "camera": "G328",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-05-01.10-10-01.school.G328.r13.avi",
+      "sha256": "5cac61c3bcabd65c0bf5dc944ef7e67857978f123eba39bd38a283ebfe79c0dd",
+      "fps": 30.0,
+      "source_frames": 9002,
+      "download_status": "local"
+    },
+    {
+      "id": "2018-03-12.10-45-00.10-50-00.school.G330.r13.avi",
+      "camera": "G330",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-45-00.10-50-00.school.G330.r13.avi",
+      "download_status": "outside_download_bound",
+      "archive_bytes": 203690968
+    },
+    {
+      "id": "2018-03-13.17-35-00.17-40-00.school.G330.r13.avi",
+      "camera": "G330",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-35-00.17-40-00.school.G330.r13.avi",
+      "sha256": "3a65bfa3b31da4441f811c677797f25e366996fe85591f981dd5e69acc21ee57",
+      "fps": 30.0,
+      "source_frames": 9008,
+      "download_status": "local"
+    },
+    {
+      "id": "2018-03-15.15-45-00.15-50-00.school.G336.r13.avi",
+      "camera": "G336",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-45-00.15-50-00.school.G336.r13.avi",
+      "download_status": "outside_download_bound",
+      "archive_bytes": 296909526
+    },
+    {
+      "id": "2018-03-13.17-20-03.17-25-03.school.G336.r13.avi",
+      "camera": "G336",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-20-03.17-25-03.school.G336.r13.avi",
+      "download_status": "outside_download_bound",
+      "archive_bytes": 236873166
+    },
+    {
+      "id": "2018-03-15.15-30-00.15-35-00.school.G424.r13.avi",
+      "camera": "G424",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-30-00.15-35-00.school.G424.r13.avi",
+      "sha256": "1cd6c7f3a92de5a2c8dff05cf876759ec5ffec884284171b09dc2d8375690662",
+      "fps": 30.0,
+      "source_frames": 9007,
+      "download_status": "local"
+    },
+    {
+      "id": "2018-03-15.15-15-00.15-20-00.school.G424.r13.avi",
+      "camera": "G424",
+      "site": "school",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-15-00.15-20-00.school.G424.r13.avi",
+      "sha256": "52687182481e1043882e32f9cf939b5cdd03d774f4d0ca22009aef09f1109ae8",
+      "fps": 30.0,
+      "source_frames": 9000,
+      "download_status": "local"
+    },
+    {
+      "id": "2018-03-07.11-00-04.11-05-04.hospital.G341.r13.avi",
+      "camera": "G341",
+      "site": "hospital",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-04.11-05-04.hospital.G341.r13.avi",
+      "download_status": "outside_download_bound",
+      "archive_bytes": 212406550
+    },
+    {
+      "id": "2018-03-11.14-20-08.14-25-08.hospital.G341.r13.avi",
+      "camera": "G341",
+      "site": "hospital",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/14/2018-03-11.14-20-08.14-25-08.hospital.G341.r13.avi",
+      "sha256": "11f09257204f23b34967cfdebb146e35dfb29ac1dac6e5660d914cc2b907578a",
+      "fps": 30.0,
+      "source_frames": 9000,
+      "download_status": "local"
+    },
+    {
+      "id": "2018-03-11.11-20-08.11-25-08.hospital.G436.r13.avi",
+      "camera": "G436",
+      "site": "hospital",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-20-08.11-25-08.hospital.G436.r13.avi",
+      "download_status": "outside_download_bound",
+      "archive_bytes": 179202130
+    },
+    {
+      "id": "2018-03-09.10-35-01.10-40-01.hospital.G436.r13.avi",
+      "camera": "G436",
+      "site": "hospital",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-35-01.10-40-01.hospital.G436.r13.avi",
+      "sha256": "5e973079b7cc4c5424fe0e35e9fe506f5c845b4f4d114e9ca15ec34aaeb0d240",
+      "fps": 30.0,
+      "source_frames": 9000,
+      "download_status": "local"
+    }
+  ]
+}

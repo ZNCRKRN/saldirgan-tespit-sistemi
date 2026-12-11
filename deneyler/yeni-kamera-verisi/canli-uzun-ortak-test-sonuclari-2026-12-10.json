@@ -1,0 +1,108 @@
+{
+  "commit": "6e5a540b149ec2d91d44e9d13b0550623a17725a",
+  "method": "Real-time 1x replay through each WebSocket handler, same 90-second excerpt from the center of each source, newest frame. Alarm onsets, not the raw per-frame notification count.",
+  "weights": {
+    "best_model.pth": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+    "ubi_r3d18.pt": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f"
+  },
+  "scope": "Three fixed-camera MEVA samples, each scored for 90 seconds by both modes. This is a normal-activity pilot; it measures no fight recall or field precision.",
+  "summary": {
+    "standard": {
+      "camera_seconds": 270.0,
+      "alarm_onsets": 0,
+      "clips_with_alarm": 0,
+      "median_fps": 7.741925422731245
+    },
+    "indoor": {
+      "camera_seconds": 270.0,
+      "alarm_onsets": 5,
+      "clips_with_alarm": 1,
+      "median_fps": 10.271610657087987
+    }
+  },
+  "camera_records": {
+    "G420": {
+      "source": "deneyler/yeni-kamera-verisi/meva-zor-normal/2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+      "sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+      "source_frames": [
+        3150,
+        5850
+      ],
+      "source_fps": 30.0,
+      "duration": 90.0,
+      "role": "development_camera",
+      "standard": {
+        "alarms": 0,
+        "peak_score": 0.211,
+        "processed_fps": 7.027809669277356,
+        "alarm_onsets_s": []
+      },
+      "indoor": {
+        "alarms": 5,
+        "peak_score": 0.982,
+        "processed_fps": 10.298339484298202,
+        "alarm_onsets_s": [
+          50.54148390000046,
+          52.29058000000077,
+          57.793565100000706,
+          82.5580900000059,
+          85.86015180000686
+        ],
+        "alarm_source_frames": [
+          4662,
+          4713,
+          4878,
+          5623,
+          5720
+        ],
+        "visual_review": "Normal entry and people walking on the stairs."
+      }
+    },
+    "G329": {
+      "source": "deneyler/yeni-kamera-verisi/meva-adaylar/2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi",
+      "sha256": "8f1441bc1a89e625f084e5829e286ab2d559bba50e7f6ad13ead47daabfdac34",
+      "source_frames": [
+        3180,
+        5880
+      ],
+      "source_fps": 30.0,
+      "duration": 90.0,
+      "role": "held_camera",
+      "standard": {
+        "alarms": 0,
+        "peak_score": 0.114,
+        "processed_fps": 7.741925422731245,
+        "alarm_onsets_s": []
+      },
+      "indoor": {
+        "alarms": 0,
+        "peak_score": 0.801,
+        "processed_fps": 10.041463513271761,
+        "alarm_onsets_s": []
+      }
+    },
+    "G419": {
+      "source": "deneyler/model-karsilastirma/meva-ornekler/2018-03-05.09-50-16.09-55-00.school.G419.r13.avi",
+      "sha256": "bd9caa146edeba18673d1b1edcf694593348122fc72fb83028fae9b717ee9e87",
+      "source_frames": [
+        2910,
+        5610
+      ],
+      "source_fps": 30.0,
+      "duration": 90.0,
+      "role": "new_camera",
+      "standard": {
+        "alarms": 0,
+        "peak_score": 0.003,
+        "processed_fps": 8.225177459755207,
+        "alarm_onsets_s": []
+      },
+      "indoor": {
+        "alarms": 0,
+        "peak_score": 0.041,
+        "processed_fps": 10.271610657087987,
+        "alarm_onsets_s": []
+      }
+    }
+  }
+}
