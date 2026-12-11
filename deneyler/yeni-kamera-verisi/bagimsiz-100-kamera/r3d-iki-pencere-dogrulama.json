@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "required_windows": 2,
+  "matching_onset_sequences": 274,
+  "per_cohort": {
+    "rwf_100": 100,
+    "archive_100": 100,
+    "ucf_70_normal": 70,
+    "meva": 4
+  },
+  "measurement_sha256": "21e74c27df4cd54aa9a85fda1a23b001e4fd43359b3dd5b3f78b4236ee4b96a8"
+}

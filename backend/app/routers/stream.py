@@ -128,7 +128,9 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
                 return
             from ..ml.indoor_live import IndoorLiveScorer
 
-            indoor = await asyncio.to_thread(IndoorLiveScorer, model_path)
+            indoor = await asyncio.to_thread(
+                IndoorLiveScorer, model_path, settings.r3d_live_consecutive_windows,
+            )
 
         demo = DemoScene() if source == "demo" else None
         # Açılış (webcam'de yeniden denemeli) olay döngüsünü kilitlemesin

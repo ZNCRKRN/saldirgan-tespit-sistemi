@@ -1,0 +1,62 @@
+{
+  "mode": "R3D-18",
+  "method": "Paired original-speed replay through the application's WebSocket. Two fixed examples from RWF: one true positive and one false-positive diagnostic. Processing times may differ from fixed-clock replay.",
+  "rows": {
+    "P007": {
+      "1": {
+        "id": "P007",
+        "label": 1,
+        "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+        "mode": "indoor",
+        "exposure_s": 5.0,
+        "alarm_onsets_s": [
+          1.9862976000003982
+        ],
+        "event_delays_s": [
+          1.8362976000003983
+        ],
+        "processed_frames": 48,
+        "processed_fps": 9.524522656758903
+      },
+      "2": {
+        "id": "P007",
+        "label": 1,
+        "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+        "mode": "indoor",
+        "exposure_s": 5.0,
+        "alarm_onsets_s": [
+          2.4503495000008115
+        ],
+        "event_delays_s": [
+          2.3003495000008116
+        ],
+        "processed_frames": 50,
+        "processed_fps": 9.927971352171873
+      }
+    },
+    "N126": {
+      "1": {
+        "id": "N126",
+        "label": 0,
+        "sha256": "2748328b782c72e568276238deaca092b1e69121d8bca2f538430097911b83f6",
+        "mode": "indoor",
+        "exposure_s": 5.0,
+        "alarm_onsets_s": [],
+        "event_delays_s": [],
+        "processed_frames": 50,
+        "processed_fps": 9.965874000029208
+      },
+      "2": {
+        "id": "N126",
+        "label": 0,
+        "sha256": "2748328b782c72e568276238deaca092b1e69121d8bca2f538430097911b83f6",
+        "mode": "indoor",
+        "exposure_s": 5.0,
+        "alarm_onsets_s": [],
+        "event_delays_s": [],
+        "processed_frames": 50,
+        "processed_fps": 9.964776751175537
+      }
+    }
+  }
+}
