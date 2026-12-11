@@ -1,0 +1,422 @@
+{
+  "source": "https://huggingface.co/datasets/dead4556/ASHEN-Dataset",
+  "revision": "c694ab09a61456d5f9e2c32969d47ef2f49d8eac",
+  "source_split": "native_test",
+  "normal_span_seconds": 30,
+  "requested_video_count": 100,
+  "seed": 22091211,
+  "exclusions": {
+    "historical_overlap": [
+      "anomaly/Fighting/Fighting004_x264.mp4",
+      "anomaly/Fighting/Fighting011_x264.mp4",
+      "anomaly/Fighting/Fighting015_x264.mp4",
+      "anomaly/Fighting/Fighting017_x264.mp4",
+      "anomaly/Fighting/Fighting018_x264.mp4",
+      "anomaly/Fighting/Fighting020_x264.mp4",
+      "anomaly/Fighting/Fighting021_x264.mp4",
+      "anomaly/Fighting/Fighting022_x264.mp4",
+      "anomaly/Fighting/Fighting023_x264.mp4",
+      "anomaly/Fighting/Fighting025_x264.mp4",
+      "anomaly/Fighting/Fighting029_x264.mp4",
+      "anomaly/Fighting/Fighting045_x264.mp4",
+      "anomaly/Fighting/Fighting067_x264.mp4",
+      "anomaly/Fighting/Fighting070_x264.mp4",
+      "anomaly/Fighting/Fighting078_x264.mp4",
+      "anomaly/Fighting/Fighting080_x264.mp4",
+      "anomaly/Fighting/Fighting082_x264.mp4",
+      "normal/train/Normal_Videos001_x264.mp4",
+      "normal/train/Normal_Videos008_x264.mp4",
+      "normal/train/Normal_Videos028_x264.mp4",
+      "normal/train/Normal_Videos030_x264.mp4",
+      "normal/train/Normal_Videos037_x264.mp4",
+      "normal/train/Normal_Videos039_x264.mp4",
+      "normal/train/Normal_Videos043_x264.mp4",
+      "normal/train/Normal_Videos044_x264.mp4",
+      "normal/train/Normal_Videos049_x264.mp4",
+      "normal/train/Normal_Videos054_x264.mp4",
+      "normal/train/Normal_Videos057_x264.mp4",
+      "normal/train/Normal_Videos058_x264.mp4",
+      "normal/train/Normal_Videos064_x264.mp4",
+      "normal/train/Normal_Videos065_x264.mp4",
+      "normal/train/Normal_Videos076_x264.mp4",
+      "normal/train/Normal_Videos078_x264.mp4",
+      "normal/train/Normal_Videos079_x264.mp4",
+      "normal/train/Normal_Videos084_x264.mp4",
+      "normal/train/Normal_Videos088_x264.mp4",
+      "normal/train/Normal_Videos092_x264.mp4",
+      "normal/train/Normal_Videos095_x264.mp4",
+      "normal/train/Normal_Videos097_x264.mp4",
+      "normal/train/Normal_Videos109_x264.mp4",
+      "normal/train/Normal_Videos120_x264.mp4",
+      "normal/train/Normal_Videos124_x264.mp4",
+      "normal/train/Normal_Videos131_x264.mp4",
+      "normal/train/Normal_Videos141_x264.mp4",
+      "normal/train/Normal_Videos142_x264.mp4",
+      "normal/train/Normal_Videos145_x264.mp4",
+      "normal/train/Normal_Videos151_x264.mp4",
+      "normal/train/Normal_Videos164_x264.mp4",
+      "normal/train/Normal_Videos169_x264.mp4",
+      "normal/train/Normal_Videos176_x264.mp4",
+      "normal/train/Normal_Videos190_x264.mp4",
+      "normal/train/Normal_Videos194_x264.mp4",
+      "normal/train/Normal_Videos195_x264.mp4",
+      "normal/train/Normal_Videos199_x264.mp4",
+      "normal/train/Normal_Videos220_x264.mp4",
+      "normal/train/Normal_Videos222_x264.mp4",
+      "normal/train/Normal_Videos229_x264.mp4",
+      "normal/train/Normal_Videos234_x264.mp4",
+      "normal/train/Normal_Videos236_x264.mp4",
+      "normal/train/Normal_Videos243_x264.mp4",
+      "normal/train/Normal_Videos244_x264.mp4",
+      "normal/train/Normal_Videos259_x264.mp4",
+      "normal/train/Normal_Videos270_x264.mp4",
+      "normal/train/Normal_Videos272_x264.mp4",
+      "normal/train/Normal_Videos276_x264.mp4",
+      "normal/train/Normal_Videos277_x264.mp4",
+      "normal/train/Normal_Videos282_x264.mp4",
+      "normal/train/Normal_Videos283_x264.mp4",
+      "normal/train/Normal_Videos297_x264.mp4",
+      "normal/train/Normal_Videos302_x264.mp4",
+      "normal/train/Normal_Videos303_x264.mp4",
+      "normal/train/Normal_Videos306_x264.mp4",
+      "normal/train/Normal_Videos321_x264.mp4",
+      "normal/train/Normal_Videos324_x264.mp4",
+      "normal/train/Normal_Videos326_x264.mp4",
+      "normal/train/Normal_Videos328_x264.mp4",
+      "normal/train/Normal_Videos337_x264.mp4",
+      "normal/train/Normal_Videos343_x264.mp4",
+      "normal/train/Normal_Videos344_x264.mp4",
+      "normal/train/Normal_Videos350_x264.mp4",
+      "normal/train/Normal_Videos361_x264.mp4",
+      "normal/train/Normal_Videos362_x264.mp4",
+      "normal/train/Normal_Videos371_x264.mp4",
+      "normal/train/Normal_Videos391_x264.mp4",
+      "normal/train/Normal_Videos396_x264.mp4",
+      "normal/train/Normal_Videos404_x264.mp4",
+      "normal/train/Normal_Videos405_x264.mp4",
+      "normal/train/Normal_Videos408_x264.mp4",
+      "normal/train/Normal_Videos409_x264.mp4",
+      "normal/train/Normal_Videos427_x264.mp4",
+      "normal/train/Normal_Videos433_x264.mp4",
+      "normal/train/Normal_Videos446_x264.mp4",
+      "normal/train/Normal_Videos451_x264.mp4",
+      "normal/train/Normal_Videos457_x264.mp4",
+      "normal/train/Normal_Videos459_x264.mp4",
+      "normal/train/Normal_Videos465_x264.mp4",
+      "normal/train/Normal_Videos476_x264.mp4",
+      "normal/train/Normal_Videos477_x264.mp4",
+      "normal/train/Normal_Videos483_x264.mp4",
+      "normal/train/Normal_Videos488_x264.mp4",
+      "normal/train/Normal_Videos495_x264.mp4",
+      "normal/train/Normal_Videos498_x264.mp4",
+      "normal/train/Normal_Videos505_x264.mp4",
+      "normal/train/Normal_Videos512_x264.mp4",
+      "normal/train/Normal_Videos515_x264.mp4",
+      "normal/train/Normal_Videos516_x264.mp4",
+      "normal/train/Normal_Videos522_x264.mp4",
+      "normal/train/Normal_Videos527_x264.mp4",
+      "normal/train/Normal_Videos533_x264.mp4",
+      "normal/train/Normal_Videos541_x264.mp4",
+      "normal/train/Normal_Videos542_x264.mp4",
+      "normal/train/Normal_Videos543_x264.mp4",
+      "normal/train/Normal_Videos552_x264.mp4",
+      "normal/train/Normal_Videos554_x264.mp4",
+      "normal/train/Normal_Videos557_x264.mp4",
+      "normal/train/Normal_Videos566_x264.mp4",
+      "normal/train/Normal_Videos582_x264.mp4",
+      "normal/train/Normal_Videos586_x264.mp4",
+      "normal/train/Normal_Videos589_x264.mp4",
+      "normal/train/Normal_Videos598_x264.mp4",
+      "normal/train/Normal_Videos599_x264.mp4",
+      "normal/train/Normal_Videos601_x264.mp4",
+      "normal/train/Normal_Videos614_x264.mp4",
+      "normal/train/Normal_Videos617_x264.mp4",
+      "normal/train/Normal_Videos619_x264.mp4",
+      "normal/train/Normal_Videos626_x264.mp4",
+      "normal/train/Normal_Videos627_x264.mp4",
+      "normal/train/Normal_Videos630_x264.mp4",
+      "normal/train/Normal_Videos638_x264.mp4",
+      "normal/train/Normal_Videos644_x264.mp4",
+      "normal/train/Normal_Videos645_x264.mp4",
+      "normal/train/Normal_Videos650_x264.mp4",
+      "normal/train/Normal_Videos653_x264.mp4",
+      "normal/train/Normal_Videos654_x264.mp4",
+      "normal/train/Normal_Videos655_x264.mp4",
+      "normal/train/Normal_Videos658_x264.mp4",
+      "normal/train/Normal_Videos668_x264.mp4",
+      "normal/train/Normal_Videos670_x264.mp4",
+      "normal/train/Normal_Videos671_x264.mp4",
+      "normal/train/Normal_Videos676_x264.mp4",
+      "normal/train/Normal_Videos687_x264.mp4",
+      "normal/train/Normal_Videos689_x264.mp4",
+      "normal/train/Normal_Videos694_x264.mp4",
+      "normal/train/Normal_Videos695_x264.mp4",
+      "normal/test/Normal_Videos_003_x264.mp4",
+      "normal/test/Normal_Videos_401_x264.mp4",
+      "normal/test/Normal_Videos_780_x264.mp4",
+      "normal/test/Normal_Videos_801_x264.mp4",
+      "normal/test/Normal_Videos_868_x264.mp4",
+      "normal/test/Normal_Videos_875_x264.mp4",
+      "normal/test/Normal_Videos_888_x264.mp4",
+      "normal/test/Normal_Videos_894_x264.mp4"
+    ],
+    "missing_or_unlabelled": [],
+    "download_or_metadata_error": [
+      {
+        "path": "normal/test/Normal_Videos_873_x264.mp4",
+        "reason": "ConnectionError"
+      },
+      {
+        "path": "normal/test/Normal_Videos_913_x264.mp4",
+        "reason": "ConnectionError"
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "Fighting088_x264",
+      "source_path": "anomaly/Fighting/Fighting088_x264.mp4",
+      "path": "videolar/Fighting088_x264.mp4",
+      "sha256": "d883577807ac58929620d85ed7fa212e878e6b203e30ebcd760da6f590a81082",
+      "fps": 29.97002997002997,
+      "source_frames": 2268,
+      "frames": [
+        476,
+        2262
+      ],
+      "label": 1,
+      "events": [
+        [
+          5.005,
+          54.58786666666667
+        ]
+      ],
+      "source_event_frames": [
+        [
+          626,
+          2112
+        ]
+      ]
+    },
+    {
+      "id": "Fighting090_x264",
+      "source_path": "anomaly/Fighting/Fighting090_x264.mp4",
+      "path": "videolar/Fighting090_x264.mp4",
+      "sha256": "0e0ee23e880fdd2ffe412e39ba1fd1b261b373e24395bcffd1822e802ffa40bc",
+      "fps": 29.97002997002997,
+      "source_frames": 1799,
+      "frames": [
+        36,
+        1799
+      ],
+      "label": 1,
+      "events": [
+        [
+          5.005,
+          58.825433333333336
+        ]
+      ],
+      "source_event_frames": [
+        [
+          186,
+          1799
+        ]
+      ]
+    },
+    {
+      "id": "Normal_Videos_944_x264",
+      "source_path": "normal/test/Normal_Videos_944_x264.mp4",
+      "path": "videolar/Normal_Videos_944_x264.mp4",
+      "sha256": "67cb58f568f10eec12b82b9739268578104fdc1e246d615504d6499a42ea2488",
+      "fps": 30.0,
+      "source_frames": 7170,
+      "frames": [
+        4317,
+        5217
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_877_x264",
+      "source_path": "normal/test/Normal_Videos_877_x264.mp4",
+      "path": "videolar/Normal_Videos_877_x264.mp4",
+      "sha256": "135444b75c78a97b7ab795800de43ada177a75e9de5d4a2461c55b1d793e3352",
+      "fps": 30.0,
+      "source_frames": 10025,
+      "frames": [
+        7994,
+        8894
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_224_x264",
+      "source_path": "normal/test/Normal_Videos_224_x264.mp4",
+      "path": "videolar/Normal_Videos_224_x264.mp4",
+      "sha256": "74217ff60f2887e9f76e4d80f35876bc942dc40f196c88d5cf94000f0e3248c3",
+      "fps": 30.0,
+      "source_frames": 6958,
+      "frames": [
+        5455,
+        6355
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_935_x264",
+      "source_path": "normal/test/Normal_Videos_935_x264.mp4",
+      "path": "videolar/Normal_Videos_935_x264.mp4",
+      "sha256": "27b2be27f75e6b0841838d9e60280775dd036f566a920627332b24b2cbb45a5b",
+      "fps": 30.0,
+      "source_frames": 107994,
+      "frames": [
+        60562,
+        61462
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_051_x264",
+      "source_path": "normal/test/Normal_Videos_051_x264.mp4",
+      "path": "videolar/Normal_Videos_051_x264.mp4",
+      "sha256": "9f154014e91b8d56d5afc2816e94bf8f85246fdc591f92f520faefebb3171a46",
+      "fps": 30.0,
+      "source_frames": 2358,
+      "frames": [
+        422,
+        1322
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_175_x264",
+      "source_path": "normal/test/Normal_Videos_175_x264.mp4",
+      "path": "videolar/Normal_Videos_175_x264.mp4",
+      "sha256": "b8b7b4e797be1d2d29bdc2cb8742efc4662fa3d0fb6b7f9db7503a9fa987030a",
+      "fps": 30.0,
+      "source_frames": 8847,
+      "frames": [
+        5138,
+        6038
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_025_x264",
+      "source_path": "normal/test/Normal_Videos_025_x264.mp4",
+      "path": "videolar/Normal_Videos_025_x264.mp4",
+      "sha256": "ad1534ba6b966b5c0ea3072b79a94f358adf98a5da7384b9e70e1c675ae8d7db",
+      "fps": 30.0,
+      "source_frames": 602,
+      "frames": [
+        0,
+        602
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_887_x264",
+      "source_path": "normal/test/Normal_Videos_887_x264.mp4",
+      "path": "videolar/Normal_Videos_887_x264.mp4",
+      "sha256": "07381ee89b8bb37c8b13a9c30398278dff4ee5e1e9b44754215d08cfe2c84344",
+      "fps": 30.0,
+      "source_frames": 7630,
+      "frames": [
+        1467,
+        2367
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_439_x264",
+      "source_path": "normal/test/Normal_Videos_439_x264.mp4",
+      "path": "videolar/Normal_Videos_439_x264.mp4",
+      "sha256": "f8919c6e94eac7a3ebf661f0631d107acbcbc72ceee9ecf9d1bab3ee6b5f2663",
+      "fps": 30.0,
+      "source_frames": 4226,
+      "frames": [
+        1452,
+        2352
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_722_x264",
+      "source_path": "normal/test/Normal_Videos_722_x264.mp4",
+      "path": "videolar/Normal_Videos_722_x264.mp4",
+      "sha256": "453b9cd0e67ea6b878a65f929e3a06bb84690b61d03553d3d6444c289270c670",
+      "fps": 30.0,
+      "source_frames": 8731,
+      "frames": [
+        3102,
+        4002
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_927_x264",
+      "source_path": "normal/test/Normal_Videos_927_x264.mp4",
+      "path": "videolar/Normal_Videos_927_x264.mp4",
+      "sha256": "580cc86b54021cca1db956158c49b11e1a1cbee5d57d2d78e642ee4e9d6b6263",
+      "fps": 30.0,
+      "source_frames": 1633,
+      "frames": [
+        676,
+        1576
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_909_x264",
+      "source_path": "normal/test/Normal_Videos_909_x264.mp4",
+      "path": "videolar/Normal_Videos_909_x264.mp4",
+      "sha256": "58083612c300ed705b987bac5ff8590c74b7903fc80190e982dde401246036f8",
+      "fps": 30.0,
+      "source_frames": 870,
+      "frames": [
+        0,
+        870
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    },
+    {
+      "id": "Normal_Videos_417_x264",
+      "source_path": "normal/test/Normal_Videos_417_x264.mp4",
+      "path": "videolar/Normal_Videos_417_x264.mp4",
+      "sha256": "d260dddeb12aa2f5a92bf4ba34fa44e4158b755e1ad196700d7b44ab227f6368",
+      "fps": 30.0,
+      "source_frames": 1077,
+      "frames": [
+        170,
+        1070
+      ],
+      "label": 0,
+      "events": [],
+      "source_event_frames": []
+    }
+  ]
+}

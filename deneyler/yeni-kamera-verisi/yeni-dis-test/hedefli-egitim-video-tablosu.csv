@@ -1,0 +1,101 @@
+﻿video;source_file;cohort;publisher_label;tested_start_s;tested_duration_s;labelled_event_source_s;standard_alarms_source_s;standard_missed_events;one_alarms_source_s;one_missed_events;strict_two_alarms_source_s;strict_two_missed_events;flex_two_alarms_source_s;flex_two_missed_events;tuned_one_alarms_source_s;tuned_one_missed_events;tuned_flex_two_alarms_source_s;tuned_flex_two_missed_events
+Fighting088_x264;deneyler/yeni-kamera-verisi/yeni-dis-test/videolar/Fighting088_x264.mp4;ashen_timed;Kavga;15.88;59.59;20.89-70.47;21.63-28.30 | 41.63-45.38 | 45.55-48.88 | 49.05-56.88 | 57.05-57.38 | 57.55-66.05 | 66.22-71.72;0;17.55-64.72 | 65.55-66.30 | 67.13-67.88;0;18.30-64.72;0;18.30-64.72 | 65.55-66.30 | 67.13-67.88;0;17.55-57.55 | 58.30-59.88;0;18.30-57.55 | 58.30-59.88;0
+Fighting090_x264;deneyler/yeni-kamera-verisi/yeni-dis-test/videolar/Fighting090_x264.mp4;ashen_timed;Kavga;1.2;58.83;6.21-60.03;8.37-9.70 | 10.53-10.70 | 11.53-11.87 | 12.37-12.70 | 13.20-13.70 | 15.03-15.37 | 16.70-20.03 | 20.37-21.53 | 21.70-21.87 | 22.37-22.53 | 22.87-23.37 | 23.70-24.03 | 24.20-24.37 | 24.87-25.70 | 43.03-43.20 | 43.37-43.70 | 44.20-44.37 | 44.53-44.70 | 45.03-45.20 | 45.37-45.70 | 46.03-46.53 | 47.03-47.53 | 48.03-48.37 | 48.53-48.87 | 49.20-49.53 | 49.70-49.87 | 50.03-50.20 | 51.03-51.20 | 52.37-52.53 | 52.70-52.87 | 53.03-53.53 | 54.53-55.70 | 56.03-56.87 | 58.20-58.37 | 59.20-59.37 | 59.53-59.87;0;5.20-9.20 | 10.03-11.62 | 12.45-60.03;0;6.03-9.20 | 10.87-11.62 | 13.28-60.03;0;6.03-9.20 | 10.03-11.62 | 12.45-60.03;0;14.87-36.45 | 37.20-38.87 | 39.62-40.45 | 41.20-42.03 | 42.87-46.87 | 48.45-52.45 | 54.87-60.03;0;15.62-36.45 | 37.20-38.87 | 43.62-46.87 | 49.20-52.45 | 55.62-60.03;0
+vKUjLaXO_0;deneyler/ortam-testi/indirilen/rwf/NonFight/vKUjLaXO_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+trtrhrt_1039;deneyler/ortam-testi/indirilen/rwf/Fight/trtrhrt_1039.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;3.25-5.00;0;4.00-5.00;0
+1Kbw1bUw_1;deneyler/ortam-testi/indirilen/rwf/Fight/1Kbw1bUw_1.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;2.42-3.25 | 4.83-5.00;0;;0
+qaAclucigpY_1;deneyler/ortam-testi/indirilen/rwf/Fight/qaAclucigpY_1.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+gJV3TuKF_0;deneyler/ortam-testi/indirilen/rwf/NonFight/gJV3TuKF_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+FpDZIe2z_0;deneyler/ortam-testi/indirilen/rwf/NonFight/FpDZIe2z_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-2.42 | 3.25-4.00;0;;0;;0;;0;;0
+2lrARl7utL4_2;deneyler/ortam-testi/indirilen/rwf/NonFight/2lrARl7utL4_2.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;;0;;0
+tf_X7GtOGyE_2;deneyler/ortam-testi/indirilen/rwf/NonFight/tf_X7GtOGyE_2.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-2.42;0;;0;;0;;0;;0
+MxkTo5F-nvU_2;deneyler/ortam-testi/indirilen/rwf/Fight/MxkTo5F-nvU_2.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-4.00;0;2.42-4.00;0
+NWqRgoGh_0;deneyler/ortam-testi/indirilen/rwf/NonFight/NWqRgoGh_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;3.25-4.83;0;4.00-4.83;0;4.00-4.83;0;3.25-4.00;0;;0
+tivF4CAg_0;deneyler/ortam-testi/indirilen/rwf/NonFight/tivF4CAg_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+zOqs7Oh9oDM_1;deneyler/ortam-testi/indirilen/rwf/Fight/zOqs7Oh9oDM_1.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;2.42-5.00;0;3.25-5.00;0;3.25-5.00;0;2.42-5.00;0;3.25-5.00;0
+6Rl7q_kXYbg_1;deneyler/ortam-testi/indirilen/rwf/Fight/6Rl7q_kXYbg_1.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;4.00-5.00;0;4.83-5.00;0;4.83-5.00;0;;0;;0
+UoS3KEYq_0;deneyler/ortam-testi/indirilen/rwf/NonFight/UoS3KEYq_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+8m3onRfr_0;deneyler/ortam-testi/indirilen/rwf/NonFight/8m3onRfr_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+RTHTRS_699;deneyler/ortam-testi/indirilen/rwf/Fight/RTHTRS_699.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-4.00 | 4.83-5.00;0;2.42-4.00;0
+mwuiYEBdkJs_1;deneyler/ortam-testi/indirilen/rwf/NonFight/mwuiYEBdkJs_1.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+rJbh1niy_0;deneyler/ortam-testi/indirilen/rwf/NonFight/rJbh1niy_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+Qj3oZsaqNGE_1;deneyler/ortam-testi/indirilen/rwf/Fight/Qj3oZsaqNGE_1.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;2.42-5.00;0;3.25-5.00;0
+XM0NI7ZmwWM_1;deneyler/ortam-testi/indirilen/rwf/Fight/XM0NI7ZmwWM_1.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;;0;;0;;0;;0;;0
+8tWVjrUW_0;deneyler/ortam-testi/indirilen/rwf/NonFight/8tWVjrUW_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+Bp3wCVsS_0;deneyler/ortam-testi/indirilen/rwf/NonFight/Bp3wCVsS_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+8s3rES1a_0;deneyler/ortam-testi/indirilen/rwf/NonFight/8s3rES1a_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+VVQBImyG_0;deneyler/ortam-testi/indirilen/rwf/NonFight/VVQBImyG_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+2qFnVnnZ_0;deneyler/ortam-testi/indirilen/rwf/NonFight/2qFnVnnZ_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+VIPpAkyG_0;deneyler/ortam-testi/indirilen/rwf/NonFight/VIPpAkyG_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+Ry5c1PbcIa0_0;deneyler/ortam-testi/indirilen/rwf/NonFight/Ry5c1PbcIa0_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+g-qjkePEXQA_1;deneyler/ortam-testi/indirilen/rwf/Fight/g-qjkePEXQA_1.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+NWIc3Yat_0;deneyler/ortam-testi/indirilen/rwf/NonFight/NWIc3Yat_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+zGBzk5SeJOw_0;deneyler/ortam-testi/indirilen/rwf/NonFight/zGBzk5SeJOw_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+r0mVR4J6_0;deneyler/ortam-testi/indirilen/rwf/NonFight/r0mVR4J6_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+cpFWuHXF_0;deneyler/ortam-testi/indirilen/rwf/NonFight/cpFWuHXF_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+I3rTHE3L_0;deneyler/ortam-testi/indirilen/rwf/NonFight/I3rTHE3L_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+l82NDOvk_0;deneyler/ortam-testi/indirilen/rwf/NonFight/l82NDOvk_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+vDeu44Su_0;deneyler/ortam-testi/indirilen/rwf/NonFight/vDeu44Su_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+bW2vHhYbzHM_0;deneyler/ortam-testi/indirilen/rwf/NonFight/bW2vHhYbzHM_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+Nlopikk0zhE_0;deneyler/ortam-testi/indirilen/rwf/NonFight/Nlopikk0zhE_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+66U2c3YMjOI_1;deneyler/ortam-testi/indirilen/rwf/NonFight/66U2c3YMjOI_1.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+LruY67tu_0;deneyler/ortam-testi/indirilen/rwf/NonFight/LruY67tu_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-2.42;0;;0;;0;;0;;0
+Fwhi4UNI_0;deneyler/ortam-testi/indirilen/rwf/NonFight/Fwhi4UNI_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+Assault006_x264_0;deneyler/ortam-testi/indirilen/rwf/NonFight/Assault006_x264_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+w6VytllR_0;deneyler/ortam-testi/indirilen/rwf/NonFight/w6VytllR_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+CrBTbDcb_0;deneyler/ortam-testi/indirilen/rwf/NonFight/CrBTbDcb_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+8SmT9rE9_0;deneyler/ortam-testi/indirilen/rwf/NonFight/8SmT9rE9_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;;0;;0
+jpYrguiW_0;deneyler/ortam-testi/indirilen/rwf/NonFight/jpYrguiW_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+xRbCHA5YTi8_0;deneyler/ortam-testi/indirilen/rwf/NonFight/xRbCHA5YTi8_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+K4qpMWJS_0;deneyler/ortam-testi/indirilen/rwf/NonFight/K4qpMWJS_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+eb4Oant1_0;deneyler/ortam-testi/indirilen/rwf/NonFight/eb4Oant1_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+kApoSGPK_0;deneyler/ortam-testi/indirilen/rwf/NonFight/kApoSGPK_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-3.25 | 4.83-5.00;0;2.42-3.25;0
+IvimSdBV_0;deneyler/ortam-testi/indirilen/rwf/NonFight/IvimSdBV_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+WPXtCPPS_0;deneyler/ortam-testi/indirilen/rwf/NonFight/WPXtCPPS_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+VTOPSZvF_0;deneyler/ortam-testi/indirilen/rwf/NonFight/VTOPSZvF_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+qFfqTQm0_0;deneyler/ortam-testi/indirilen/rwf/NonFight/qFfqTQm0_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+iE9hzgQD_0;deneyler/ortam-testi/indirilen/rwf/NonFight/iE9hzgQD_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+twBrsDhF_0;deneyler/ortam-testi/indirilen/rwf/NonFight/twBrsDhF_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+iJ5Q1tar_0;deneyler/ortam-testi/indirilen/rwf/NonFight/iJ5Q1tar_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+ASGGSDG_183;deneyler/ortam-testi/indirilen/rwf/Fight/ASGGSDG_183.avi;rwf_new_validation;Kavga;0.0;5.0;;;0;2.42-5.00;0;3.25-5.00;0;3.25-5.00;0;3.25-4.00;0;;0
+GYvqfFzN_0;deneyler/ortam-testi/indirilen/rwf/NonFight/GYvqfFzN_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+Cw0HuNI5_0;deneyler/ortam-testi/indirilen/rwf/NonFight/Cw0HuNI5_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+Xcd0v-KhKL4_0;deneyler/ortam-testi/indirilen/rwf/NonFight/Xcd0v-KhKL4_0.avi;rwf_new_validation;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-4.00 | 4.83-5.00;0;2.42-4.00 | 4.83-5.00;0
+2hQMRq06NJs_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/2hQMRq06NJs_0.avi;rwf_new_external;Kavga;0.0;5.0;;;0;;0;;0;;0;;0;;0
+QkqaGJ9x_3;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/QkqaGJ9x_3.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+f50PQz7mXds_1;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/f50PQz7mXds_1.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-2.42;0;;0;;0;;0;;0
+fJMvC8TV_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/fJMvC8TV_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+ytjGIK9m_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/ytjGIK9m_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+mbW7VkAf6Yk_1;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/mbW7VkAf6Yk_1.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+Jq8neqBlL2Y_5;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/Jq8neqBlL2Y_5.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-4.00;0;2.42-4.00;0;2.42-4.00;0;2.42-3.25;0;;0
+a7D2i0HTXGM_2;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/a7D2i0HTXGM_2.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+SmBrtaGJ_1;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/SmBrtaGJ_1.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+wxdRVAZk_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/wxdRVAZk_0.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;4.83-5.00;0;;0
+ksdkojifes_416;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/ksdkojifes_416.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-2.42 | 3.25-5.00;0;4.00-5.00;0
+gk0v57Xn_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/gk0v57Xn_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+UvLAudRA91Y_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/UvLAudRA91Y_0.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+fwEk96k8g_I_2;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/fwEk96k8g_I_2.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+vXvv1gqd_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/vXvv1gqd_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+fRYqXRRcqCs_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/fRYqXRRcqCs_0.avi;rwf_new_external;Kavga;0.0;5.0;;;0;4.83-5.00;0;;0;;0;;0;;0
+DC10fyQgNqo_2;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/DC10fyQgNqo_2.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;;0;;0
+xW8Esfp9_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/xW8Esfp9_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+C3cT1JGv_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/C3cT1JGv_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+gnBmOf7v_1;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/gnBmOf7v_1.avi;rwf_new_external;Kavga;0.0;5.0;;;0;;0;;0;;0;;0;;0
+jTbvVbkUaPM_4;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/jTbvVbkUaPM_4.avi;rwf_new_external;Kavga;0.0;5.0;;;0;3.25-5.00;0;4.00-5.00;0;4.00-5.00;0;;0;;0
+T56HlypCEyU_1;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/T56HlypCEyU_1.avi;rwf_new_external;Kavga;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;;0;;0
+1r91ACCe_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/1r91ACCe_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;3.25-4.00;0;;0;;0;;0;;0
+skycjZcE_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/skycjZcE_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+s2S2nIWk_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/s2S2nIWk_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;2.42-5.00;0;3.25-5.00;0;3.25-5.00;0;;0;;0
+tIvvuvuJFYc_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/Fight/tIvvuvuJFYc_0.avi;rwf_new_external;Kavga;0.0;5.0;;;0;;0;;0;;0;;0;;0
+1A3zEkCHBl8_2;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/1A3zEkCHBl8_2.avi;rwf_new_external;Normal;0.0;5.0;;;0;1.67-2.42 | 4.00-5.00;0;4.83-5.00;0;4.83-5.00;0;;0;;0
+i4OubIZo_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/i4OubIZo_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+gI4u3PwG_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/gI4u3PwG_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-5.00;0;2.42-5.00;0
+LqW9A21g_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/LqW9A21g_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+y4njAG00_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/y4njAG00_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+tzdvtHL7Akk_1;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/tzdvtHL7Akk_1.avi;rwf_new_external;Normal;0.0;5.0;;;0;1.67-2.42 | 4.00-5.00;0;4.83-5.00;0;4.83-5.00;0;;0;;0
+551_wlV44GU_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/551_wlV44GU_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;1.67-4.83;0;2.42-4.83;0
+RbpXgk5M1S0_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/RbpXgk5M1S0_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;2.42-3.25 | 4.00-4.83;0;;0
+9C_LQa7nnFg_1;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/9C_LQa7nnFg_1.avi;rwf_new_external;Normal;0.0;5.0;;;0;1.67-5.00;0;2.42-5.00;0;2.42-5.00;0;;0;;0
+YC51sSdT_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/YC51sSdT_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+MBxCX6pw_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/MBxCX6pw_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0
+AEGjLggu_0;deneyler/ortam-testi/ek-ortamlar/indirilen/rwf-train/NonFight/AEGjLggu_0.avi;rwf_new_external;Normal;0.0;5.0;;;0;;0;;0;;0;;0;;0

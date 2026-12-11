@@ -1,0 +1,5212 @@
+{
+  "checkpoint": "r3d18-hedefli-head.pt",
+  "sha256": "6332869ead3d4cf37ea1e4dc2ec64c1b65e4c0f243f00de9ca58375b4e35055f",
+  "reference_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "test_manifest_sha256": "ff8a9badf0c90687d21a030d5e65fdf2bfb128f4856469ff579d26af848fa4a4",
+  "positive_videos": 53,
+  "normal_videos": 62,
+  "windows": 340,
+  "seed": 22091211,
+  "steps": 64,
+  "learning_rate": 0.0007,
+  "weighted_bce_before": 0.8420698642730713,
+  "weighted_bce_after": 0.43815088272094727,
+  "records": [
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1105.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1105.avi",
+      "priority": 0,
+      "id": "P007",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P007",
+      "selected": [
+        [
+          4.833333333333333,
+          0.9928722381591797
+        ],
+        [
+          4.0,
+          0.9948758482933044
+        ],
+        [
+          2.4166666666666665,
+          0.9979979395866394
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/JJG0bHPur50_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/JJG0bHPur50",
+      "label": 1,
+      "sha256": "8ce4c03a41a19431d5fe869d8185a268a7d5ced232ccdc39c2ee7d0d1c85dfc0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/JJG0bHPur50_1.avi",
+      "priority": 2,
+      "id": "P034",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P034",
+      "selected": [
+        [
+          3.25,
+          0.9697301387786865
+        ],
+        [
+          4.0,
+          0.9743296504020691
+        ],
+        [
+          4.833333333333333,
+          0.9783937335014343
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/MzcX84QCuE8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/MzcX84QCuE8",
+      "label": 1,
+      "sha256": "a54dfad6e418b173d7f4664fcb5e2fd293b375539b4822eb7a9d5d8641046c44",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/MzcX84QCuE8_0.avi",
+      "priority": 2,
+      "id": "P110",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.95,
+          4.2
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P110",
+      "selected": [
+        [
+          4.833333333333333,
+          0.9822723865509033
+        ],
+        [
+          3.25,
+          0.994285523891449
+        ],
+        [
+          2.4166666666666665,
+          0.9981693029403687
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/oqCIUYdq_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/oqCIUYdq",
+      "label": 1,
+      "sha256": "0ebc2aa1d54cab33a7b76e6d413f74c0711363d97a9e1c5df62b2ba658b05209",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/oqCIUYdq_0.avi",
+      "priority": 2,
+      "id": "P118",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P118",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.9967601895332336
+        ],
+        [
+          4.833333333333333,
+          0.9970820546150208
+        ],
+        [
+          1.6666666666666667,
+          0.9995799660682678
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/as4zD6d86q0_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/as4zD6d86q0",
+      "label": 1,
+      "sha256": "5cadadef816afc855e0773e64bfdc19373521b5116fbd137ada75d1c47bde46d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/as4zD6d86q0_2.avi",
+      "priority": 2,
+      "id": "P092",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.05,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P092",
+      "selected": [
+        [
+          3.25,
+          0.8537279367446899
+        ],
+        [
+          2.4166666666666665,
+          0.8721770644187927
+        ],
+        [
+          4.0,
+          0.9387204647064209
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/NxtwlqSnLbY_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/NxtwlqSnLbY",
+      "label": 1,
+      "sha256": "d2e19d828f76ef03b47ebe28c8784b62376370e2ad50107d19fc77aa0cd63e25",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/NxtwlqSnLbY_1.avi",
+      "priority": 2,
+      "id": "P108",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.2,
+          3.0
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P108",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.1555097997188568
+        ],
+        [
+          3.25,
+          0.5061693787574768
+        ],
+        [
+          2.4166666666666665,
+          0.5336335897445679
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/dt8YUGoOSgQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/dt8YUGoOSgQ",
+      "label": 1,
+      "sha256": "7d9e4c56fe66b8db8a39ada00d10fb274a307370ef6cb6c282edf953cdfefba4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/dt8YUGoOSgQ_0.avi",
+      "priority": 2,
+      "id": "P124",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.2,
+          4.2
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P124",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.963054895401001
+        ],
+        [
+          3.25,
+          0.9633480906486511
+        ],
+        [
+          4.833333333333333,
+          0.9975704550743103
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/3OKArbzg1uc_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/3OKArbzg1uc",
+      "label": 1,
+      "sha256": "caee8607357cf0a9db0cb324e36d5fffefd6cabf815b9a5ec622548020eb0fc1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/3OKArbzg1uc_3.avi",
+      "priority": 0,
+      "id": "P002",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P002",
+      "selected": [
+        [
+          4.0,
+          0.9954547882080078
+        ],
+        [
+          2.4166666666666665,
+          0.9964138865470886
+        ],
+        [
+          3.25,
+          0.9986943602561951
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/tuQyUHkOpdk_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/tuQyUHkOpdk",
+      "label": 1,
+      "sha256": "f13b19d4a6ffb1558106c008547dd4a35b48d6df9e91de13d7d86ace4824bdc5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/tuQyUHkOpdk_0.avi",
+      "priority": 1,
+      "id": "P025",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.55,
+          3.79
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P025",
+      "selected": [
+        [
+          3.25,
+          0.7505491375923157
+        ],
+        [
+          4.0,
+          0.8925360441207886
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/umOs1WLBkuo_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/umOs1WLBkuo",
+      "label": 1,
+      "sha256": "e7124782c2e2b67f184aa39663a5c2c586b015261c72da2f8a1c82360aa92ec3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/umOs1WLBkuo_1.avi",
+      "priority": 2,
+      "id": "P041",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P041",
+      "selected": [
+        [
+          4.833333333333333,
+          0.999678373336792
+        ],
+        [
+          3.25,
+          0.9996944665908813
+        ],
+        [
+          2.4166666666666665,
+          0.9997922778129578
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/rfthfd_538.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/rfthfd",
+      "label": 1,
+      "sha256": "91e393ddf493289e0c651bd6af40f8c0567fea9908f080026cb3497b3e33dd00",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/rfthfd_538.avi",
+      "priority": 2,
+      "id": "P112",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          2.9
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P112",
+      "selected": [
+        [
+          3.25,
+          0.9651520252227783
+        ],
+        [
+          2.4166666666666665,
+          0.985865592956543
+        ],
+        [
+          1.6666666666666667,
+          0.9871182441711426
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/Fight/fbtEhNq5a6E_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/fbtEhNq5a6E",
+      "label": 1,
+      "sha256": "cd35d96277ee1d7e8b5c74f96c3d9bef26f4fdf0ff286af00f49429fbf2b63a7",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/fbtEhNq5a6E_0.avi",
+      "priority": 2,
+      "id": "P057",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.9,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P057",
+      "selected": [
+        [
+          4.833333333333333,
+          0.9695771336555481
+        ],
+        [
+          4.0,
+          0.978598415851593
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/8pKKdS7rhXo_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/8pKKdS7rhXo",
+      "label": 1,
+      "sha256": "ec9a5c417b9af111bd3af4d51d6c639a96002eed17dc49900192414a0a181dde",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/8pKKdS7rhXo_2.avi",
+      "priority": 0,
+      "id": "P010",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.95,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P010",
+      "selected": [
+        [
+          4.833333333333333,
+          0.35783207416534424
+        ],
+        [
+          4.0,
+          0.6719253659248352
+        ],
+        [
+          3.25,
+          0.987173318862915
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/7R1m3V8C30g_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/7R1m3V8C30g",
+      "label": 1,
+      "sha256": "211cfc02d19f3783bf1249f8f93822d87989dfcb16890612baf76b75b4497285",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/7R1m3V8C30g_0.avi",
+      "priority": 0,
+      "id": "P004",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P004",
+      "selected": [
+        [
+          4.833333333333333,
+          0.8082850575447083
+        ],
+        [
+          4.0,
+          0.8820245265960693
+        ],
+        [
+          3.25,
+          0.9194507598876953
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/dOM7frJMFbc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/dOM7frJMFbc",
+      "label": 1,
+      "sha256": "74a8e11c95b26d1b2bc1dbebbd643e2c1914e3d6b1100cb9e42c15c219019b33",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/dOM7frJMFbc_1.avi",
+      "priority": 2,
+      "id": "P139",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P139",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9397155046463013
+        ],
+        [
+          2.4166666666666665,
+          0.9806674718856812
+        ],
+        [
+          3.25,
+          0.9943559765815735
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/0H2s9UJcNJ0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/0H2s9UJcNJ0",
+      "label": 1,
+      "sha256": "8e0f0960ea8535201f6c31df2a0f28039e026ae4c7bb52918a2be7f6f316cb88",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/0H2s9UJcNJ0_0.avi",
+      "priority": 2,
+      "id": "P127",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.6,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P127",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9928534626960754
+        ],
+        [
+          2.4166666666666665,
+          0.9941976070404053
+        ],
+        [
+          4.833333333333333,
+          0.9971126317977905
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/vQKHxtrdEHM_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/vQKHxtrdEHM",
+      "label": 1,
+      "sha256": "86f6b38a76c3f6616e6c790f2a34abfe2f293a7c0ab3e536388bee36949d60b3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/vQKHxtrdEHM_5.avi",
+      "priority": 2,
+      "id": "P091",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          1.97
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P091",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9679274559020996
+        ],
+        [
+          2.4166666666666665,
+          0.9682852029800415
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/Fight/FXC43fACfPc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/FXC43fACfPc",
+      "label": 1,
+      "sha256": "d36a5edd0872a6563cf326f49e75dc6be0cdcf42d2bfc252ba37a5856e20fde9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/FXC43fACfPc_1.avi",
+      "priority": 2,
+      "id": "P052",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.0,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P052",
+      "selected": [
+        [
+          3.25,
+          0.7973031401634216
+        ],
+        [
+          4.833333333333333,
+          0.9549965858459473
+        ],
+        [
+          4.0,
+          0.9910193085670471
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/GuLMP_IOrR0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/GuLMP_IOrR0",
+      "label": 1,
+      "sha256": "7966965af31099b0ee68377a3e44d3e7b404c154aa95a768c0810093260217f9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/GuLMP_IOrR0_0.avi",
+      "priority": 2,
+      "id": "P088",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.0,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P088",
+      "selected": [
+        [
+          4.833333333333333,
+          0.9983487129211426
+        ],
+        [
+          4.0,
+          0.998977780342102
+        ],
+        [
+          3.25,
+          0.9993793964385986
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/1dsLuL5Lvbc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/1dsLuL5Lvbc",
+      "label": 1,
+      "sha256": "9147f2e8f649b7438a91f29935f382e2f6cbd1b7bf9beb53588c23428d21528e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/1dsLuL5Lvbc_1.avi",
+      "priority": 2,
+      "id": "P061",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.3,
+          2.4
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P061",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.9789388179779053
+        ],
+        [
+          1.6666666666666667,
+          0.9796696901321411
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/uGGFPY75IYQ_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/uGGFPY75IYQ",
+      "label": 1,
+      "sha256": "c801ff7e7fbc6741af0e416b4cdd5f66def20ac85e59d9bfd48e7c3f0e124947",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/uGGFPY75IYQ_1.avi",
+      "priority": 2,
+      "id": "P148",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P148",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9994157552719116
+        ],
+        [
+          2.4166666666666665,
+          0.9996980428695679
+        ],
+        [
+          3.25,
+          0.9999041557312012
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "196aef99b4c12adaafb9c29706af5de953ad2e6ca4846007c767f66498a1e9e9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_4.avi",
+      "priority": 0,
+      "id": "P009",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.3,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P009",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.8735262751579285
+        ],
+        [
+          4.833333333333333,
+          0.9555260539054871
+        ],
+        [
+          3.25,
+          0.9740758538246155
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g6jdqkcdgqk_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "label": 1,
+      "sha256": "253c8824c74313748562219faabdf88a0bea81b0ad10b742196798d0984f778c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g6jdqkcdgqk_1.avi",
+      "priority": 2,
+      "id": "P054",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.5,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P054",
+      "selected": [
+        [
+          4.833333333333333,
+          0.9565025568008423
+        ],
+        [
+          3.25,
+          0.9716946482658386
+        ],
+        [
+          4.0,
+          0.9886702299118042
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/OTVE3eLAuUM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/OTVE3eLAuUM",
+      "label": 1,
+      "sha256": "bb36957919bceb3dc8313bc40cc79c044b1894e79c2bd40214eff849a30c49a0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/OTVE3eLAuUM_0.avi",
+      "priority": 2,
+      "id": "P145",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.7,
+          3.8
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P145",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9516776204109192
+        ],
+        [
+          4.0,
+          0.9874054789543152
+        ],
+        [
+          3.25,
+          0.9979338645935059
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Qtcwz_K2Gvo_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Qtcwz_K2Gvo",
+      "label": 1,
+      "sha256": "04522a9c041329e05661313c834f5c71fc9c598e237de74cc9196ab7e9add53b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Qtcwz_K2Gvo_0.avi",
+      "priority": 1,
+      "id": "P026",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.2,
+          3.0
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P026",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9973378777503967
+        ],
+        [
+          3.25,
+          0.9986041188240051
+        ],
+        [
+          2.4166666666666665,
+          0.9987198114395142
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/RYFG_777.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/RYFG",
+      "label": 1,
+      "sha256": "ec4e98a89d58be19a4bee6d9a28e16f3a4c0ca603c125bb4647521a909126ac8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/RYFG_777.avi",
+      "priority": 2,
+      "id": "P031",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.2,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P031",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9467123746871948
+        ],
+        [
+          2.4166666666666665,
+          0.9752131700515747
+        ],
+        [
+          4.833333333333333,
+          0.9993754029273987
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/RTCFGASH_573.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/RTCFGASH",
+      "label": 1,
+      "sha256": "6b2d4e4263815a838430d908056ac6665e3af132da17fb8a8a4cf64a66c37230",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/RTCFGASH_573.avi",
+      "priority": 2,
+      "id": "P122",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.3,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P122",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9765520095825195
+        ],
+        [
+          2.4166666666666665,
+          0.9867264032363892
+        ],
+        [
+          4.833333333333333,
+          0.997294008731842
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/Fight/lUjx4FXvv34_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/lUjx4FXvv34",
+      "label": 1,
+      "sha256": "df15657d1083be07940e2c26b0b550493e5b7f0a60fdad010f97b2ab6e3024e4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/Fight/lUjx4FXvv34_0.avi",
+      "priority": 2,
+      "id": "P038",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          1.3,
+          3.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P038",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.32923394441604614
+        ],
+        [
+          3.25,
+          0.8539500832557678
+        ],
+        [
+          4.0,
+          0.9762837886810303
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "cfddf41ad271ea5b96cc85616b3c76cff9a79b3f55a070d550ee3ce2de72cb22",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_0.avi",
+      "priority": 0,
+      "id": "P006",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          2.4,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P006",
+      "selected": [
+        [
+          4.0,
+          0.18743272125720978
+        ],
+        [
+          4.833333333333333,
+          0.9523934125900269
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/Fight/OvDMIkTb4XU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "label": 1,
+      "sha256": "b49ea1ce0ddc25e252c5f63bedd0abfcef220ebbf2a5e0f8bed9253bce255009",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/OvDMIkTb4XU_0.avi",
+      "priority": 1,
+      "id": "P012",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [
+        [
+          0.15,
+          4.7
+        ]
+      ],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "P012",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9703933596611023
+        ],
+        [
+          3.25,
+          0.9773058295249939
+        ],
+        [
+          4.833333333333333,
+          0.9884946942329407
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_103_1_2_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_103_1_2_0_0.mp4",
+      "sha256": "020b68bb4ea3ef04630564010697e3779114b506e037eea4f0ac9ecb6cdd0bfd",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_103_1_2_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        118,
+        903
+      ],
+      "events": [
+        [
+          2.2666666666666666,
+          3.8
+        ],
+        [
+          5.4,
+          6.966666666666667
+        ],
+        [
+          8.0,
+          20.166666666666668
+        ],
+        [
+          24.333333333333332,
+          26.166666666666668
+        ]
+      ],
+      "selected": [
+        [
+          4.0,
+          0.9551326036453247
+        ],
+        [
+          16.833333333333332,
+          0.9603559970855713
+        ],
+        [
+          9.666666666666666,
+          0.9982183575630188
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_106_1_2_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_106_1_2_0_0.mp4",
+      "sha256": "2acc7d223a456691c738b9029a741a61986c59f627d6d1df6b9849e5ab56f0d0",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_106_1_2_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        0,
+        480
+      ],
+      "events": [
+        [
+          1.0333333333333334,
+          1.9
+        ],
+        [
+          4.333333333333333,
+          13.7
+        ]
+      ],
+      "selected": [
+        [
+          5.666666666666667,
+          0.973487377166748
+        ],
+        [
+          10.416666666666666,
+          0.9858695268630981
+        ],
+        [
+          8.0,
+          0.999078631401062
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_121_1_0_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_121_1_0_0_0.mp4",
+      "sha256": "567a4da9871fe715e78bc1f693dd722c54d0895b9fd880ad03049fc0ffa24287",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_121_1_0_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        11949,
+        12789
+      ],
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "selected": [
+        [
+          27.25,
+          0.9216339588165283
+        ],
+        [
+          22.416666666666668,
+          0.9296680688858032
+        ],
+        [
+          15.25,
+          0.9964852333068848
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_131_1_2_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_131_1_2_0_0.mp4",
+      "sha256": "ae2df0c05c9d15ce7aca72cc85c9dc28b1169a4a457d7c63b86ffa687acc7f70",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_131_1_2_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        666,
+        1140
+      ],
+      "events": [
+        [
+          0.0,
+          3.033333333333333
+        ],
+        [
+          8.0,
+          9.8
+        ]
+      ],
+      "selected": [
+        [
+          1.6666666666666667,
+          0.8903605937957764
+        ],
+        [
+          2.4166666666666665,
+          0.9906361699104309
+        ],
+        [
+          9.666666666666666,
+          0.9962617754936218
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_135_1_2_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_135_1_2_0_0.mp4",
+      "sha256": "2bd2c466ed654234c4799b0780d4f483c1014b1bd10eb4206c0b5ac3dc1042e0",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_135_1_2_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        0,
+        480
+      ],
+      "events": [
+        [
+          1.3666666666666667,
+          11.966666666666667
+        ]
+      ],
+      "selected": [
+        [
+          7.25,
+          0.8335399031639099
+        ],
+        [
+          8.0,
+          0.9408100843429565
+        ],
+        [
+          4.833333333333333,
+          0.9994518160820007
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha256": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        6960,
+        7680
+      ],
+      "events": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "selected": [
+        [
+          13.666666666666666,
+          0.3499636650085449
+        ],
+        [
+          19.25,
+          0.3626329302787781
+        ],
+        [
+          20.833333333333332,
+          0.6789405941963196
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "sha256": "e213b2c524001e58b6e0fce9ac00404eca852f8b7331c713393a86b4f5db9359",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        689,
+        1529
+      ],
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "selected": [
+        [
+          13.666666666666666,
+          0.01592169888317585
+        ],
+        [
+          14.416666666666666,
+          0.021143989637494087
+        ],
+        [
+          10.416666666666666,
+          0.8573917746543884
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha256": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        2640,
+        3480
+      ],
+      "events": [
+        [
+          0.0,
+          1.0666666666666667
+        ],
+        [
+          8.0,
+          23.366666666666667
+        ]
+      ],
+      "selected": [
+        [
+          12.833333333333334,
+          0.010425257496535778
+        ],
+        [
+          15.25,
+          0.014702280052006245
+        ],
+        [
+          1.6666666666666667,
+          0.27493128180503845
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "sha256": "0d2484b1a730a8d1da08cbd5347a7c91ed95480e3d0541d3941d772ff597ddc9",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        0,
+        480
+      ],
+      "events": [
+        [
+          1.8666666666666667,
+          15.4
+        ]
+      ],
+      "selected": [
+        [
+          13.666666666666666,
+          0.4379722476005554
+        ],
+        [
+          12.833333333333334,
+          0.6354066133499146
+        ],
+        [
+          8.833333333333334,
+          0.9963891506195068
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_192_1_0_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_192_1_0_0_0.mp4",
+      "sha256": "9cb22fec02a2dbf6bf0c7c655890de6bcf8ba786572fe1bb346a3d87e55aaf28",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_192_1_0_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        846,
+        1440
+      ],
+      "events": [
+        [
+          8.0,
+          15.4
+        ]
+      ],
+      "selected": [
+        [
+          13.666666666666666,
+          0.9052912592887878
+        ],
+        [
+          12.833333333333334,
+          0.9406285285949707
+        ],
+        [
+          15.25,
+          0.9835584759712219
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "sha256": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        1483,
+        2323
+      ],
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "selected": [
+        [
+          27.25,
+          0.42773863673210144
+        ],
+        [
+          26.416666666666668,
+          0.5611410737037659
+        ],
+        [
+          10.416666666666666,
+          0.9415594339370728
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+      "sha256": "3611b8554d7e250492db18d35307dc3d8da8ea1e764d8cfee3eef9a2d72f1515",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        0,
+        793
+      ],
+      "events": [
+        [
+          6.433333333333334,
+          25.533333333333335
+        ]
+      ],
+      "selected": [
+        [
+          14.416666666666666,
+          0.6597676873207092
+        ],
+        [
+          10.416666666666666,
+          0.7458429336547852
+        ],
+        [
+          25.666666666666668,
+          0.9919554591178894
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_203_1_0_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_203_1_0_0_0.mp4",
+      "sha256": "b3d7a76447a7f47b49c5ee7c5035ccc193478a9c38b8381607d0d3e29c7709c4",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_203_1_0_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        486,
+        1006
+      ],
+      "events": [
+        [
+          2.933333333333333,
+          5.733333333333333
+        ],
+        [
+          8.0,
+          11.333333333333334
+        ],
+        [
+          14.7,
+          15.8
+        ]
+      ],
+      "selected": [
+        [
+          11.25,
+          0.5441703796386719
+        ],
+        [
+          9.666666666666666,
+          0.7366551160812378
+        ],
+        [
+          5.666666666666667,
+          0.9062480330467224
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_210_1_0_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_210_1_0_0_0.mp4",
+      "sha256": "cc12339290435a89eb4f341574f19a17fd220ce0203e7e1d0372e4dbebf322aa",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_210_1_0_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        0,
+        480
+      ],
+      "events": [
+        [
+          0.5333333333333333,
+          16.0
+        ]
+      ],
+      "selected": [
+        [
+          6.416666666666667,
+          0.5620229244232178
+        ],
+        [
+          5.666666666666667,
+          0.6882534623146057
+        ],
+        [
+          9.666666666666666,
+          0.9061771631240845
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_25_1_2_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_25_1_2_0_0.mp4",
+      "sha256": "c6158e62aaed87aeab9898846d1881eb0a1cd6b9c9d47b80d8b435e7feb8d94d",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_25_1_2_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        829,
+        1669
+      ],
+      "events": [
+        [
+          6.666666666666667,
+          7.066666666666666
+        ],
+        [
+          7.1,
+          7.966666666666667
+        ],
+        [
+          8.0,
+          22.166666666666668
+        ]
+      ],
+      "selected": [
+        [
+          18.416666666666668,
+          0.9047229290008545
+        ],
+        [
+          20.083333333333332,
+          0.9211381673812866
+        ],
+        [
+          11.25,
+          0.9954472184181213
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_30_1_0_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_30_1_0_0_0.mp4",
+      "sha256": "8c518580c1ad45469ae398599563544f556fff4e4df3ad7c781f570ba8fd5b5a",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_30_1_0_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        738,
+        1578
+      ],
+      "events": [
+        [
+          8.0,
+          23.4
+        ]
+      ],
+      "selected": [
+        [
+          18.416666666666668,
+          0.0003052956599276513
+        ],
+        [
+          17.666666666666668,
+          0.0003731675387825817
+        ],
+        [
+          11.25,
+          0.26961639523506165
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_86_1_2_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_86_1_2_0_0.mp4",
+      "sha256": "a90398900928d9944d9a8ee7481806bb215bc25e476fac5489caa5c3fbf80565",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_86_1_2_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        720,
+        1440
+      ],
+      "events": [
+        [
+          8.0,
+          24.0
+        ]
+      ],
+      "selected": [
+        [
+          11.25,
+          0.9783262014389038
+        ],
+        [
+          12.083333333333334,
+          0.987447202205658
+        ],
+        [
+          16.083333333333332,
+          0.9997521042823792
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_9_1_2_0_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/fight/F_9_1_2_0_0.mp4",
+      "sha256": "6c068cf0525ac80637547b34d5b99b00c6729584e38cec0f54b5106f39b620b7",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/fight/F_9_1_2_0_0.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        1878,
+        2580
+      ],
+      "events": [
+        [
+          0.0,
+          0.8333333333333334
+        ],
+        [
+          1.4,
+          1.7
+        ],
+        [
+          1.7333333333333334,
+          2.7666666666666666
+        ],
+        [
+          8.0,
+          17.4
+        ]
+      ],
+      "selected": [
+        [
+          17.666666666666668,
+          0.7367729544639587
+        ],
+        [
+          16.833333333333332,
+          0.9329077005386353
+        ],
+        [
+          15.25,
+          0.9929149150848389
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "Fighting003_x264.mp4",
+      "root": "project_ucf",
+      "path": "Fighting003_x264.mp4",
+      "sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "group": "Fighting003_x264.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        1580,
+        2420
+      ],
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "selected": [
+        [
+          14.416666666666666,
+          0.337959349155426
+        ],
+        [
+          25.666666666666668,
+          0.38886260986328125
+        ],
+        [
+          10.416666666666666,
+          0.999007523059845
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "Fighting018_x264.mp4",
+      "root": "project_ucf",
+      "path": "Fighting018_x264.mp4",
+      "sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "group": "Fighting018_x264.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        0,
+        600
+      ],
+      "events": [
+        [
+          2.6666666666666665,
+          14.0
+        ]
+      ],
+      "selected": [
+        [
+          5.666666666666667,
+          0.34947705268859863
+        ],
+        [
+          4.0,
+          0.3647320866584778
+        ],
+        [
+          13.666666666666666,
+          0.9775541424751282
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "Fighting033_x264.mp4",
+      "root": "project_ucf",
+      "path": "Fighting033_x264.mp4",
+      "sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "group": "Fighting033_x264.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        330,
+        1020
+      ],
+      "events": [
+        [
+          8.0,
+          17.0
+        ]
+      ],
+      "selected": [
+        [
+          9.666666666666666,
+          0.9305768609046936
+        ],
+        [
+          10.416666666666666,
+          0.9745656847953796
+        ],
+        [
+          13.666666666666666,
+          0.9979033470153809
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "Fighting042_x264.mp4",
+      "root": "project_ucf",
+      "path": "Fighting042_x264.mp4",
+      "sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "group": "Fighting042_x264.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        50,
+        890
+      ],
+      "events": [
+        [
+          8.0,
+          28.0
+        ]
+      ],
+      "selected": [
+        [
+          11.25,
+          0.22496001422405243
+        ],
+        [
+          9.666666666666666,
+          0.4128703474998474
+        ],
+        [
+          26.416666666666668,
+          0.9917175769805908
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "Fighting047_x264.mp4",
+      "root": "project_ucf",
+      "path": "Fighting047_x264.mp4",
+      "sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+      "source": "UCF-Crime",
+      "setting": "ucf_mixed",
+      "group": "Fighting047_x264.mp4",
+      "label": 1,
+      "fps": 30.0,
+      "frames": [
+        0,
+        800
+      ],
+      "events": [
+        [
+          6.666666666666667,
+          26.666666666666668
+        ]
+      ],
+      "selected": [
+        [
+          26.416666666666668,
+          0.8060170412063599
+        ],
+        [
+          8.0,
+          0.8826268315315247
+        ],
+        [
+          12.083333333333334,
+          0.9982079267501831
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/rSumd9HEmrA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/rSumd9HEmrA",
+      "label": 0,
+      "sha256": "273d00fe4e3f10ac03b16aa84f25602927e5ce696deb5c21f106b31990915b1a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/rSumd9HEmrA_0.avi",
+      "priority": 2,
+      "id": "N249",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N249",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9942353367805481
+        ],
+        [
+          2.4166666666666665,
+          0.9896134734153748
+        ],
+        [
+          4.833333333333333,
+          0.9516394734382629
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/d_93UNyiVM4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/d_93UNyiVM4",
+      "label": 0,
+      "sha256": "abb831ad1179f47c71fb26feb72e90d9626f035fbcabeb9aa58c169d7c6e57c9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/d_93UNyiVM4_0.avi",
+      "priority": 2,
+      "id": "N226",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N226",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.9908148646354675
+        ],
+        [
+          4.0,
+          0.9881160259246826
+        ],
+        [
+          4.833333333333333,
+          0.9618684649467468
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_656_x264.mp4",
+      "path": "Normal_Videos_656_x264.mp4",
+      "sha256": "0413cad9f3cf371a83231a28e875cc874181392077e48b7a7b1836307c56a6b8",
+      "fps": 30.0,
+      "frames": [
+        547,
+        1267
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          15.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            15.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            24.0
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          20.833333333333332,
+          0.9888185858726501
+        ],
+        [
+          13.666666666666666,
+          0.9817507863044739
+        ],
+        [
+          17.666666666666668,
+          0.9373343586921692
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_129_x264.mp4",
+      "path": "Normal_Videos_129_x264.mp4",
+      "sha256": "d0700dd8b538ca372154a9b1d7701930c6301aa9f223be77da998188c06c5b81",
+      "fps": 30.0,
+      "frames": [
+        0,
+        467
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 15.566666666666666,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            7.416666666666667
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          4.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 15.566666666666666,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            3.25
+          ],
+          [
+            4.0,
+            15.566666666666666
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          8.833333333333334,
+          0.9867379665374756
+        ],
+        [
+          7.25,
+          0.9840463995933533
+        ],
+        [
+          1.6666666666666667,
+          0.7718139290809631
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_901_x264.mp4",
+      "path": "Normal_Videos_901_x264.mp4",
+      "sha256": "72b3d12bcb9663d0ff9668549b03b3885939e7d502bcc351ed1d2d89364ee61c",
+      "fps": 30.0,
+      "frames": [
+        225,
+        945
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            16.083333333333332
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          14.416666666666666,
+          0.9841290712356567
+        ],
+        [
+          3.25,
+          0.9802439212799072
+        ],
+        [
+          20.833333333333332,
+          0.35876256227493286
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/v4dhdnsxiX4_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 0,
+      "sha256": "ae1b084dee36f007992344194154011658167b9cfa3a9facae3b08ea5af27ed2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/v4dhdnsxiX4_1.avi",
+      "priority": 0,
+      "id": "N015",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N015",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.9828081727027893
+        ],
+        [
+          2.4166666666666665,
+          0.9677613973617554
+        ],
+        [
+          4.833333333333333,
+          0.9243448376655579
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_885_x264.mp4",
+      "path": "Normal_Videos_885_x264.mp4",
+      "sha256": "e50f86f15243fde66b353f0c2940db9b228b4105c96e0c152e379f0cd4217d81",
+      "fps": 30.0,
+      "frames": [
+        0,
+        474
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          7.5,
+          8.166666666666666,
+          9.0,
+          15.333333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 15.8,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            7.166666666666667
+          ],
+          [
+            7.5,
+            7.833333333333333
+          ],
+          [
+            8.166666666666666,
+            8.5
+          ],
+          [
+            9.0,
+            15.0
+          ],
+          [
+            15.333333333333334,
+            15.8
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          11.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 15.8,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            9.666666666666666
+          ],
+          [
+            11.25,
+            15.8
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          14.416666666666666,
+          0.9792937636375427
+        ],
+        [
+          15.25,
+          0.9786979556083679
+        ],
+        [
+          10.416666666666666,
+          0.7791218757629395
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_934_x264.mp4",
+      "path": "Normal_Videos_934_x264.mp4",
+      "sha256": "1e59d8998e4b060d139a481c8fc043c4854c97977755e8277bdc6b1798fd4dc9",
+      "fps": 30.0,
+      "frames": [
+        522,
+        1242
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          5.666666666666667,
+          7.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            3.25
+          ],
+          [
+            5.666666666666667,
+            6.416666666666667
+          ],
+          [
+            7.25,
+            21.666666666666668
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          18.416666666666668,
+          0.9766867160797119
+        ],
+        [
+          19.25,
+          0.9736673831939697
+        ],
+        [
+          23.25,
+          0.5087552070617676
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_033_x264.mp4",
+      "path": "Normal_Videos_033_x264.mp4",
+      "sha256": "5f972277a17564ec31d11e24392887b1e9648ef7ce05b063d347f9b7188dff34",
+      "fps": 30.0,
+      "frames": [
+        480,
+        1200
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          8.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            8.25,
+            19.083333333333332
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          6.416666666666667,
+          10.416666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            6.416666666666667,
+            9.666666666666666
+          ],
+          [
+            10.416666666666666,
+            18.416666666666668
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          14.416666666666666,
+          0.9708560705184937
+        ],
+        [
+          15.25,
+          0.9578161835670471
+        ],
+        [
+          23.25,
+          0.1522187441587448
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_745_x264.mp4",
+      "path": "Normal_Videos_745_x264.mp4",
+      "sha256": "a9d0e325e988b2dba2b7eb62a20eb5c0ad217bf93a2f2c040148f15a51174bb5",
+      "fps": 30.0,
+      "frames": [
+        0,
+        305
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 10.166666666666666,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667,
+          9.666666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 10.166666666666666,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            8.833333333333334
+          ],
+          [
+            9.666666666666666,
+            10.166666666666666
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          7.25,
+          0.9686846733093262
+        ],
+        [
+          6.416666666666667,
+          0.9521390795707703
+        ],
+        [
+          8.833333333333334,
+          0.804850697517395
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_878_x264.mp4",
+      "path": "Normal_Videos_878_x264.mp4",
+      "sha256": "703e418184a656dfa10ca668aaa6582b3988913d77cb721d4f132b39c78e9f7b",
+      "fps": 30.0,
+      "frames": [
+        0,
+        265
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 8.833333333333334,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 8.833333333333334,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            8.833333333333334
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.0,
+          0.9670129418373108
+        ],
+        [
+          4.833333333333333,
+          0.953931450843811
+        ],
+        [
+          2.4166666666666665,
+          0.8854421377182007
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_801_x264.mp4",
+      "path": "Normal_Videos_801_x264.mp4",
+      "sha256": "acfc54b9eb4868ef4fdd743155b9e201fb042f63d3fb0b36ce0043fda0944831",
+      "fps": 30.0,
+      "frames": [
+        1012,
+        1732
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          9.166666666666666,
+          9.5,
+          11.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            8.833333333333334
+          ],
+          [
+            9.166666666666666,
+            9.333333333333334
+          ],
+          [
+            9.5,
+            10.833333333333334
+          ],
+          [
+            11.0,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          3.25,
+          11.25,
+          23.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            10.416666666666666
+          ],
+          [
+            11.25,
+            12.833333333333334
+          ],
+          [
+            23.25,
+            24.0
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          11.25,
+          0.9618592262268066
+        ],
+        [
+          8.833333333333334,
+          0.935853898525238
+        ],
+        [
+          13.666666666666666,
+          0.3726867139339447
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_867_x264.mp4",
+      "path": "Normal_Videos_867_x264.mp4",
+      "sha256": "94565dfe8fabdcda03e260455f2f85c6d46d91e46362059ecd0ba501bc27bc8b",
+      "fps": 30.0,
+      "frames": [
+        0,
+        624
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          9.333333333333334,
+          9.666666666666666,
+          11.5,
+          13.5,
+          14.166666666666666,
+          19.166666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.8,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            9.166666666666666
+          ],
+          [
+            9.333333333333334,
+            9.5
+          ],
+          [
+            9.666666666666666,
+            10.333333333333334
+          ],
+          [
+            11.5,
+            13.333333333333334
+          ],
+          [
+            13.5,
+            14.0
+          ],
+          [
+            14.166666666666666,
+            19.0
+          ],
+          [
+            19.166666666666668,
+            20.75
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          2.4166666666666665,
+          8.0,
+          16.833333333333332,
+          18.416666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.8,
+        "alarm_intervals_s": [
+          [
+            2.4166666666666665,
+            4.0
+          ],
+          [
+            8.0,
+            16.083333333333332
+          ],
+          [
+            16.833333333333332,
+            17.666666666666668
+          ],
+          [
+            18.416666666666668,
+            20.8
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          3.25,
+          0.9451153874397278
+        ],
+        [
+          14.416666666666666,
+          0.9437310099601746
+        ],
+        [
+          5.666666666666667,
+          0.49394652247428894
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_196_x264.mp4",
+      "path": "Normal_Videos_196_x264.mp4",
+      "sha256": "4f9cafdbdaff4a935af19d55ea66f971afcf85050f56c99658227d976c4c14e4",
+      "fps": 30.0,
+      "frames": [
+        642,
+        1362
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          16.083333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            16.083333333333332,
+            18.416666666666668
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          16.833333333333332,
+          0.944781482219696
+        ],
+        [
+          17.666666666666668,
+          0.860589861869812
+        ],
+        [
+          12.083333333333334,
+          0.14269691705703735
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/DThokDTW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/DThokDTW",
+      "label": 0,
+      "sha256": "3e0b175a3734355a0ea4ce4739107b6faddf57809accd06442544be6974fc118",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/DThokDTW_0.avi",
+      "priority": 2,
+      "id": "N253",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N253",
+      "selected": [
+        [
+          4.833333333333333,
+          0.9444418549537659
+        ],
+        [
+          4.0,
+          0.9356887936592102
+        ],
+        [
+          1.6666666666666667,
+          0.21913358569145203
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_100_x264.mp4",
+      "path": "Normal_Videos_100_x264.mp4",
+      "sha256": "b4191e009215168d16309986cb8b3f6d78b9cfb2f9a6016d8ea566584ded4391",
+      "fps": 30.0,
+      "frames": [
+        0,
+        627
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 20.9,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          15.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 20.9,
+        "alarm_intervals_s": [
+          [
+            15.25,
+            16.083333333333332
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          15.25,
+          0.9319716691970825
+        ],
+        [
+          14.416666666666666,
+          0.6612239480018616
+        ],
+        [
+          16.833333333333332,
+          0.01019368041306734
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_310_x264.mp4",
+      "path": "Normal_Videos_310_x264.mp4",
+      "sha256": "526171eef4de6e3640ad8b9f06c991d00ec868e82ce83a729e8ea8c38f20b18c",
+      "fps": 30.0,
+      "frames": [
+        899,
+        1619
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          4.0,
+          12.833333333333334,
+          22.416666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            4.0,
+            5.666666666666667
+          ],
+          [
+            12.833333333333334,
+            15.25
+          ],
+          [
+            22.416666666666668,
+            23.25
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.0,
+          0.9218697547912598
+        ],
+        [
+          13.666666666666666,
+          0.9175901412963867
+        ],
+        [
+          16.833333333333332,
+          0.037488050758838654
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_912_x264.mp4",
+      "path": "Normal_Videos_912_x264.mp4",
+      "sha256": "20dfc08ffb127c44fa0027abe1a480aa796b7582479bdf4e70790f88dc35122a",
+      "fps": 30.0,
+      "frames": [
+        13,
+        733
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          3.25,
+          5.666666666666667,
+          8.0,
+          18.416666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            3.25,
+            4.0
+          ],
+          [
+            5.666666666666667,
+            7.25
+          ],
+          [
+            8.0,
+            9.666666666666666
+          ],
+          [
+            18.416666666666668,
+            21.666666666666668
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          8.833333333333334,
+          0.9056902527809143
+        ],
+        [
+          8.0,
+          0.881562352180481
+        ],
+        [
+          15.25,
+          0.029094021767377853
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_888_x264.mp4",
+      "path": "Normal_Videos_888_x264.mp4",
+      "sha256": "08f84a28b489ad23dae887ede0a666c594d584885606a50e07301366c217baa3",
+      "fps": 30.0,
+      "frames": [
+        0,
+        574
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 19.133333333333333,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            19.133333333333333
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          17.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 19.133333333333333,
+        "alarm_intervals_s": [
+          [
+            17.666666666666668,
+            18.416666666666668
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          17.666666666666668,
+          0.9004982113838196
+        ],
+        [
+          12.833333333333334,
+          0.8103107213973999
+        ],
+        [
+          15.25,
+          0.18399520218372345
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_911_x264.mp4",
+      "path": "Normal_Videos_911_x264.mp4",
+      "sha256": "a4b43e7339389e91b7fa5d9908e4e6a26d1cfaaec6d10b4aea1a8733c58df1de",
+      "fps": 30.0,
+      "frames": [
+        28,
+        748
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          1.6666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            1.6666666666666667,
+            6.416666666666667
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.833333333333333,
+          0.899281919002533
+        ],
+        [
+          5.666666666666667,
+          0.8846646547317505
+        ],
+        [
+          8.0,
+          0.20427852869033813
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/9CeKXVvD_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/9CeKXVvD",
+      "label": 0,
+      "sha256": "9e1004962298f2014d36945e0328b12da9d0febd85c4baedbd877b44a843a1d5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/9CeKXVvD_0.avi",
+      "priority": 1,
+      "id": "N060",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N060",
+      "selected": [
+        [
+          3.25,
+          0.8969097137451172
+        ],
+        [
+          4.0,
+          0.7930999398231506
+        ],
+        [
+          1.6666666666666667,
+          0.24037855863571167
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/wMcODEtzJIA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/wMcODEtzJIA",
+      "label": 0,
+      "sha256": "2ba226bc358cf7a9d43e1f990c0bbe20a68da2b6b43b1fa9182d92c9079e1da5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/wMcODEtzJIA_0.avi",
+      "priority": 1,
+      "id": "N054",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N054",
+      "selected": [
+        [
+          3.25,
+          0.89390629529953
+        ],
+        [
+          4.0,
+          0.6497752666473389
+        ],
+        [
+          1.6666666666666667,
+          0.031073860824108124
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_725_x264.mp4",
+      "path": "Normal_Videos_725_x264.mp4",
+      "sha256": "8c74f4505632042121e2a496cef900832e67d3c34f0eaacb12f9a74eb592b36b",
+      "fps": 30.0,
+      "frames": [
+        100,
+        820
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          5.666666666666667
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.666666666666667,
+            7.25
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          6.416666666666667,
+          0.8900179862976074
+        ],
+        [
+          5.666666666666667,
+          0.877410352230072
+        ],
+        [
+          13.666666666666666,
+          0.07746446132659912
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Wq0BuA8GM84_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Wq0BuA8GM84",
+      "label": 0,
+      "sha256": "20317c23d72a20b6871e9cd1832c5c8d8d1f388b6de8ff5a0bf5618a85f414a1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Wq0BuA8GM84_1.avi",
+      "priority": 2,
+      "id": "N132",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N132",
+      "selected": [
+        [
+          4.833333333333333,
+          0.874775767326355
+        ],
+        [
+          1.6666666666666667,
+          0.8401978611946106
+        ],
+        [
+          4.0,
+          0.7672591209411621
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_452_x264.mp4",
+      "path": "Normal_Videos_452_x264.mp4",
+      "sha256": "0442f8e12b30bb59a8b87701f68cebef802635eaf17f10471dce855e39ae40c3",
+      "fps": 30.0,
+      "frames": [
+        0,
+        443
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 14.766666666666667,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            14.766666666666667
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          4.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 14.766666666666667,
+        "alarm_intervals_s": [
+          [
+            4.0,
+            4.833333333333333
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.0,
+          0.8738849759101868
+        ],
+        [
+          4.833333333333333,
+          0.8135856986045837
+        ],
+        [
+          8.0,
+          0.10991796106100082
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/zZHTBiER_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/zZHTBiER",
+      "label": 0,
+      "sha256": "2748328b782c72e568276238deaca092b1e69121d8bca2f538430097911b83f6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/zZHTBiER_0.avi",
+      "priority": 2,
+      "id": "N126",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N126",
+      "selected": [
+        [
+          3.25,
+          0.8689051270484924
+        ],
+        [
+          4.833333333333333,
+          0.5788457989692688
+        ],
+        [
+          1.6666666666666667,
+          0.41112974286079407
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_641_x264.mp4",
+      "path": "Normal_Videos_641_x264.mp4",
+      "sha256": "b9581d4fe5d9ed70a8b91dde49a87f70facd3747d1c14a7abd255e66dcae8b54",
+      "fps": 30.0,
+      "frames": [
+        1440,
+        2160
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          4.833333333333333,
+          11.25
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            4.833333333333333,
+            5.666666666666667
+          ],
+          [
+            11.25,
+            12.083333333333334
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.833333333333333,
+          0.8620626330375671
+        ],
+        [
+          11.25,
+          0.8228291273117065
+        ],
+        [
+          9.666666666666666,
+          0.42220062017440796
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_041_x264.mp4",
+      "path": "Normal_Videos_041_x264.mp4",
+      "sha256": "c7f176acb31a5d37497d4579ba4d9e352138606caf3b2e1f7587987d06738abd",
+      "fps": 30.0,
+      "frames": [
+        274,
+        994
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          9.833333333333334,
+          11.166666666666666,
+          19.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            9.5
+          ],
+          [
+            9.833333333333334,
+            11.0
+          ],
+          [
+            11.166666666666666,
+            19.333333333333332
+          ],
+          [
+            19.5,
+            21.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          5.666666666666667,
+          9.666666666666666,
+          12.083333333333334
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.666666666666667,
+            6.416666666666667
+          ],
+          [
+            9.666666666666666,
+            10.416666666666666
+          ],
+          [
+            12.083333333333334,
+            12.833333333333334
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          5.666666666666667,
+          0.8617523908615112
+        ],
+        [
+          12.083333333333334,
+          0.8314130902290344
+        ],
+        [
+          14.416666666666666,
+          0.07662679255008698
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/80ySNph9_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/80ySNph9",
+      "label": 0,
+      "sha256": "9b85d2c10fbce693fe969757e1b4d215456d79f05673deccb7e96509070bb3b5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/80ySNph9_0.avi",
+      "priority": 2,
+      "id": "N164",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N164",
+      "selected": [
+        [
+          3.25,
+          0.855850100517273
+        ],
+        [
+          4.833333333333333,
+          0.7152814865112305
+        ],
+        [
+          2.4166666666666665,
+          0.4128076434135437
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_606_x264.mp4",
+      "path": "Normal_Videos_606_x264.mp4",
+      "sha256": "9175645e216cd0ab4fe23578324053566a6ab8718f98a77b4bb87d5c232c1596",
+      "fps": 30.0,
+      "frames": [
+        256,
+        976
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          18.166666666666668,
+          18.5,
+          18.833333333333332
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            18.166666666666668,
+            18.333333333333332
+          ],
+          [
+            18.5,
+            18.666666666666668
+          ],
+          [
+            18.833333333333332,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [
+          21.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            21.666666666666668,
+            22.416666666666668
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          21.666666666666668,
+          0.8422566056251526
+        ],
+        [
+          20.083333333333332,
+          0.7658728361129761
+        ],
+        [
+          5.666666666666667,
+          0.22776545584201813
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_831_x264.mp4",
+      "path": "Normal_Videos_831_x264.mp4",
+      "sha256": "85cc3f4149e7185e7d18d5028d7fb13f23ffa80f8663faf0f3268926c0767809",
+      "fps": 30.0,
+      "frames": [
+        0,
+        448
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 14.933333333333334,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [
+          10.416666666666666
+        ],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 14.933333333333334,
+        "alarm_intervals_s": [
+          [
+            10.416666666666666,
+            12.083333333333334
+          ]
+        ]
+      },
+      "label": 0,
+      "selected": [
+        [
+          11.25,
+          0.8398793339729309
+        ],
+        [
+          10.416666666666666,
+          0.8322095274925232
+        ],
+        [
+          5.666666666666667,
+          0.06834480911493301
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/u-VcErKk6Qs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/u-VcErKk6Qs",
+      "label": 0,
+      "sha256": "2af3ad275a5e11bb7e74f401fbf930da8edc35d6d35b2c330b3dd6371c2c4ac6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/u-VcErKk6Qs_0.avi",
+      "priority": 0,
+      "id": "N012",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N012",
+      "selected": [
+        [
+          4.833333333333333,
+          0.8264185786247253
+        ],
+        [
+          4.0,
+          0.5282256603240967
+        ],
+        [
+          2.4166666666666665,
+          0.250541090965271
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/hgMpDK55_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/hgMpDK55",
+      "label": 0,
+      "sha256": "7d8ca39ee310777766df801389390c931e781840cea823a19e380558dce41edf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/hgMpDK55_0.avi",
+      "priority": 2,
+      "id": "N227",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N227",
+      "selected": [
+        [
+          3.25,
+          0.8242745995521545
+        ],
+        [
+          2.4166666666666665,
+          0.7688621878623962
+        ],
+        [
+          1.6666666666666667,
+          0.5093919038772583
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/aoFX2ZCB_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/aoFX2ZCB",
+      "label": 0,
+      "sha256": "db06dbd1966012f6f74fe53f4d2aa4a399086903a6d7cbac7ac4adb291ed3fdf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/aoFX2ZCB_0.avi",
+      "priority": 2,
+      "id": "N118",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N118",
+      "selected": [
+        [
+          4.0,
+          0.8165024518966675
+        ],
+        [
+          3.25,
+          0.563350260257721
+        ],
+        [
+          1.6666666666666667,
+          0.09814946353435516
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_189_x264.mp4",
+      "path": "Normal_Videos_189_x264.mp4",
+      "sha256": "701602444956ab3ad4026f234b66865c9dbd54296e2d024328f81215636637a8",
+      "fps": 30.0,
+      "frames": [
+        8,
+        728
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          10.833333333333334,
+          14.333333333333334,
+          15.166666666666666,
+          21.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            10.833333333333334,
+            11.0
+          ],
+          [
+            14.333333333333334,
+            14.5
+          ],
+          [
+            15.166666666666666,
+            15.333333333333334
+          ],
+          [
+            21.0,
+            21.166666666666668
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.833333333333333,
+          0.8147459626197815
+        ],
+        [
+          4.0,
+          0.8108904957771301
+        ],
+        [
+          8.0,
+          0.06861812621355057
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_866_x264.mp4",
+      "path": "Normal_Videos_866_x264.mp4",
+      "sha256": "a3dee81c0a2dc47f08b173fbad7a82e98971fed7590c8797f9db704972ca33e7",
+      "fps": 30.0,
+      "frames": [
+        239,
+        959
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          11.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            9.166666666666666
+          ],
+          [
+            11.0,
+            24.0
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          10.416666666666666,
+          0.7952451109886169
+        ],
+        [
+          1.6666666666666667,
+          0.5566895008087158
+        ],
+        [
+          4.833333333333333,
+          0.002308883238583803
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/CKzrrb7E_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/CKzrrb7E",
+      "label": 0,
+      "sha256": "20ab901806855e24fe028944f1e0a4299239032245fbe6099293645331a72fcd",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/CKzrrb7E_0.avi",
+      "priority": 2,
+      "id": "N242",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N242",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.7920712232589722
+        ],
+        [
+          2.4166666666666665,
+          0.5986647009849548
+        ],
+        [
+          4.0,
+          0.12200407683849335
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_203_x264.mp4",
+      "path": "Normal_Videos_203_x264.mp4",
+      "sha256": "8e160f39416f3d8d7c111a5b95df2070def4244d4d15d29670ae12d513d93ada",
+      "fps": 30.0,
+      "frames": [
+        925,
+        1645
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          10.833333333333334,
+          12.0,
+          12.5,
+          12.833333333333334,
+          15.333333333333334,
+          18.0,
+          18.666666666666668,
+          19.0,
+          19.333333333333332,
+          20.666666666666668,
+          21.666666666666668,
+          23.666666666666668
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            10.166666666666666
+          ],
+          [
+            10.833333333333334,
+            11.5
+          ],
+          [
+            12.0,
+            12.166666666666666
+          ],
+          [
+            12.5,
+            12.666666666666666
+          ],
+          [
+            12.833333333333334,
+            13.0
+          ],
+          [
+            15.333333333333334,
+            16.666666666666668
+          ],
+          [
+            18.0,
+            18.166666666666668
+          ],
+          [
+            18.666666666666668,
+            18.833333333333332
+          ],
+          [
+            19.0,
+            19.166666666666668
+          ],
+          [
+            19.333333333333332,
+            20.5
+          ],
+          [
+            20.666666666666668,
+            21.5
+          ],
+          [
+            21.666666666666668,
+            22.166666666666668
+          ],
+          [
+            23.666666666666668,
+            23.833333333333332
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          6.416666666666667,
+          0.78949373960495
+        ],
+        [
+          21.666666666666668,
+          0.7610070109367371
+        ],
+        [
+          4.0,
+          0.5583724975585938
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_939_x264.mp4",
+      "path": "Normal_Videos_939_x264.mp4",
+      "sha256": "04579a3c0e47272be9c22140c91c53a9283b5707ebc5c5c70e658a31a259f9d5",
+      "fps": 30.0,
+      "frames": [
+        40,
+        760
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          11.25,
+          0.783139169216156
+        ],
+        [
+          4.833333333333333,
+          0.6876975893974304
+        ],
+        [
+          20.833333333333332,
+          0.0056781829334795475
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_931_x264.mp4",
+      "path": "Normal_Videos_931_x264.mp4",
+      "sha256": "2b13963b49fe8ea01e1f7eb713c3736ce96bb8278a209831a2553ee66c26b6ae",
+      "fps": 30.0,
+      "frames": [
+        522,
+        1242
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.0,
+          0.7668161392211914
+        ],
+        [
+          20.833333333333332,
+          0.7283787727355957
+        ],
+        [
+          8.0,
+          0.6381075382232666
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/JWFfsHEG_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/JWFfsHEG",
+      "label": 0,
+      "sha256": "17a2ace2fe0037270432807bfb83a5542d1fc3236877f698f09cd15d7ca75d73",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/JWFfsHEG_0.avi",
+      "priority": 2,
+      "id": "N234",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N234",
+      "selected": [
+        [
+          4.0,
+          0.7658453583717346
+        ],
+        [
+          4.833333333333333,
+          0.7094367146492004
+        ],
+        [
+          2.4166666666666665,
+          0.17561788856983185
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/GXvqyqYi_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/GXvqyqYi",
+      "label": 0,
+      "sha256": "170bcd18776b4ea46c0983989706cdc3774d56daf98575d89685931f9bab9753",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/GXvqyqYi_0.avi",
+      "priority": 2,
+      "id": "N206",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N206",
+      "selected": [
+        [
+          4.833333333333333,
+          0.764581561088562
+        ],
+        [
+          1.6666666666666667,
+          0.7483755350112915
+        ],
+        [
+          3.25,
+          0.7195242643356323
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/ykI6keNQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/ykI6keNQ",
+      "label": 0,
+      "sha256": "351ebd349ff3d203a35f1e8591c7a33084e37a6b3921cdfbe04122a274470d4f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/ykI6keNQ_0.avi",
+      "priority": 2,
+      "id": "N286",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N286",
+      "selected": [
+        [
+          4.833333333333333,
+          0.08629854768514633
+        ],
+        [
+          3.25,
+          0.08119673281908035
+        ],
+        [
+          1.6666666666666667,
+          0.02803272008895874
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_27_1_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_27_1_0_1_0.mp4",
+      "sha256": "1f838a92d12d3eb09850fe1702cde3e808d7382dc06dfc56b38473b92dcb0956",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/normal/N_27_1_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        180,
+        780
+      ],
+      "events": [],
+      "selected": [
+        [
+          6.416666666666667,
+          0.00016746166511438787
+        ],
+        [
+          8.0,
+          7.186383299995214e-05
+        ],
+        [
+          10.416666666666666,
+          2.635219402691291e-07
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_495_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_495_0_0_1_0.mp4",
+      "sha256": "81ce765efd81fc18f6a93ff64d284270030818478ae06300bfc1b9b41d6ccdca",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_495_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        1140,
+        1740
+      ],
+      "events": [],
+      "selected": [
+        [
+          15.25,
+          0.006628846749663353
+        ],
+        [
+          16.083333333333332,
+          0.0037439404986798763
+        ],
+        [
+          1.6666666666666667,
+          0.0001482686202507466
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_508_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_508_0_0_1_0.mp4",
+      "sha256": "0c3204b2405201536ca1cae4f22967507bc409e6b7ec83774ba0a20a1889b407",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_508_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        900,
+        1500
+      ],
+      "events": [],
+      "selected": [
+        [
+          12.083333333333334,
+          0.00020168896298855543
+        ],
+        [
+          6.416666666666667,
+          0.00016895342560019344
+        ],
+        [
+          13.666666666666666,
+          4.0885377529775724e-05
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_115_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_115_0_0_1_0.mp4",
+      "sha256": "f26dfefd42488f5733d38e398d0d9709a1dd8da8e89aaef8b98cb722c2523854",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_115_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        35460,
+        36060
+      ],
+      "events": [],
+      "selected": [
+        [
+          12.083333333333334,
+          0.02270594984292984
+        ],
+        [
+          19.25,
+          0.015683431178331375
+        ],
+        [
+          5.666666666666667,
+          0.00020733832207042724
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/OdxnpEnn_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/OdxnpEnn",
+      "label": 0,
+      "sha256": "a5bb675cfe6545b596d7fd26c54029c2bf2c18e08a4ba24523a3fbca73d6d6c4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/OdxnpEnn_0.avi",
+      "priority": 0,
+      "id": "N032",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N032",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.0522124283015728
+        ],
+        [
+          1.6666666666666667,
+          0.051613081246614456
+        ],
+        [
+          4.0,
+          0.03570468723773956
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_553_1_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_553_1_0_1_0.mp4",
+      "sha256": "726f19d271da4be3ea3294725cfac3befaadbb699ea97868ab129a9afc3c6c0e",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/normal/N_553_1_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        1380,
+        1980
+      ],
+      "events": [],
+      "selected": [
+        [
+          3.25,
+          0.023361988365650177
+        ],
+        [
+          4.0,
+          0.00937651190906763
+        ],
+        [
+          5.666666666666667,
+          0.0011065028375014663
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_868_x264.mp4",
+      "path": "Normal_Videos_868_x264.mp4",
+      "sha256": "b20309f628ad25d1cb9c0b8adf6b7aa65ccca9a56335823ddb4aee650f901fac",
+      "fps": 30.0,
+      "frames": [
+        840,
+        1560
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          7.5,
+          13.166666666666666,
+          13.5
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            5.833333333333333
+          ],
+          [
+            7.5,
+            8.333333333333334
+          ],
+          [
+            13.166666666666666,
+            13.333333333333334
+          ],
+          [
+            13.5,
+            13.666666666666666
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          4.833333333333333,
+          0.6351612210273743
+        ],
+        [
+          4.0,
+          0.5757741928100586
+        ],
+        [
+          7.25,
+          0.1549365222454071
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_930_x264.mp4",
+      "path": "Normal_Videos_930_x264.mp4",
+      "sha256": "74cba984c5a89e0a3278aa7d97f1c13e5c8587bed46da6e0ee11ced3475cf689",
+      "fps": 30.0,
+      "frames": [
+        1233,
+        1953
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          5.666666666666667,
+          0.438142865896225
+        ],
+        [
+          18.416666666666668,
+          0.4232892692089081
+        ],
+        [
+          12.833333333333334,
+          0.3266105055809021
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_251_x264.mp4",
+      "path": "Normal_Videos_251_x264.mp4",
+      "sha256": "362c2d6ef0046e34213a563c7ac7d6d0ba58036e5dd9f69cf53bce94a4d6b8ad",
+      "fps": 30.0,
+      "frames": [
+        0,
+        405
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [
+          5.75,
+          6.5,
+          9.0,
+          9.333333333333334,
+          9.666666666666666,
+          10.166666666666666,
+          12.5,
+          13.0
+        ],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 13.5,
+        "alarm_intervals_s": [
+          [
+            5.75,
+            5.833333333333333
+          ],
+          [
+            6.5,
+            6.666666666666667
+          ],
+          [
+            9.0,
+            9.166666666666666
+          ],
+          [
+            9.333333333333334,
+            9.5
+          ],
+          [
+            9.666666666666666,
+            10.0
+          ],
+          [
+            10.166666666666666,
+            11.5
+          ],
+          [
+            12.5,
+            12.666666666666666
+          ],
+          [
+            13.0,
+            13.5
+          ]
+        ]
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 13.5,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          6.416666666666667,
+          0.6903849840164185
+        ],
+        [
+          8.0,
+          0.6263190507888794
+        ],
+        [
+          11.25,
+          0.12451516836881638
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/hbTlgnTw_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/hbTlgnTw",
+      "label": 0,
+      "sha256": "9dab07f16f5584fb9829c5ebed42924e9c3b5ba5480ffceac4875d0cd6304791",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/hbTlgnTw_0.avi",
+      "priority": 0,
+      "id": "N033",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N033",
+      "selected": [
+        [
+          1.6666666666666667,
+          0.5616891980171204
+        ],
+        [
+          2.4166666666666665,
+          0.12961243093013763
+        ],
+        [
+          4.0,
+          0.008985084481537342
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "root": "ucf_recent",
+      "id": "Normal_Videos_933_x264.mp4",
+      "path": "Normal_Videos_933_x264.mp4",
+      "sha256": "9e6d124b36a65b840ff6f57884a3edf1aec0d8249f9b35cf226a77e1fbb4bb28",
+      "fps": 30.0,
+      "frames": [
+        525,
+        1245
+      ],
+      "events": [],
+      "standard": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 3.9166666666666665,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "indoor": {
+        "onsets": [],
+        "event_delays_s": [],
+        "first_score_s": 1.6666666666666667,
+        "available_events": 0,
+        "duration_s": 24.0,
+        "alarm_intervals_s": []
+      },
+      "label": 0,
+      "selected": [
+        [
+          1.6666666666666667,
+          0.29081010818481445
+        ],
+        [
+          5.666666666666667,
+          0.2854515016078949
+        ],
+        [
+          3.25,
+          0.06911066919565201
+        ]
+      ],
+      "cohort": "ucf_70_normal"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/az7WDDFT_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/az7WDDFT",
+      "label": 0,
+      "sha256": "2395486166d64bed23306b25baa5249530b34804dfb1935e65f938ef55c0f970",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/az7WDDFT_0.avi",
+      "priority": 2,
+      "id": "N134",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N134",
+      "selected": [
+        [
+          3.25,
+          0.08837009966373444
+        ],
+        [
+          4.0,
+          0.0802820548415184
+        ],
+        [
+          2.4166666666666665,
+          0.060220930725336075
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "path": "ek-ortamlar/indirilen/rwf-train/NonFight/pLb6Zimq_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_train_external_to_r3d18",
+      "source_group": "RWF-2000/pLb6Zimq",
+      "label": 0,
+      "sha256": "91533d6eb7d145de8279af098d7a3a5dfb863b99102d9f7718c1d852444ee2dd",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/train/NonFight/pLb6Zimq_0.avi",
+      "priority": 2,
+      "id": "N220",
+      "fps": 10.0,
+      "source_frames": 50,
+      "same_view_candidates": [],
+      "same_view_neighbors": [],
+      "root": "rwf",
+      "frames": [
+        0,
+        50
+      ],
+      "events": [],
+      "source_context": "visual_indoor_stationary",
+      "catalogue_row": "N220",
+      "selected": [
+        [
+          2.4166666666666665,
+          0.050803035497665405
+        ],
+        [
+          1.6666666666666667,
+          0.0417349599301815
+        ],
+        [
+          4.0,
+          0.010464487597346306
+        ]
+      ],
+      "cohort": "rwf_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_93_1_1_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_93_1_1_1_0.mp4",
+      "sha256": "4db621e29af022c313bed5461cdec59c1e11ce2a8518e500d88072bbcaa1c7b1",
+      "source": "UBI-Fights",
+      "setting": "other_view",
+      "group": "UBI_FIGHTS/normal/N_93_1_1_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        180,
+        780
+      ],
+      "events": [],
+      "selected": [
+        [
+          12.083333333333334,
+          0.1601702868938446
+        ],
+        [
+          16.083333333333332,
+          0.12238720804452896
+        ],
+        [
+          2.4166666666666665,
+          0.00039550469955429435
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_117_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_117_0_0_1_0.mp4",
+      "sha256": "4141a665073b491a127467c55dccf4c3b64233575181f0bcbf22565afc5ec248",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_117_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        2820,
+        3420
+      ],
+      "events": [],
+      "selected": [
+        [
+          2.4166666666666665,
+          0.00027199246687814593
+        ],
+        [
+          10.416666666666666,
+          0.00021546466450672597
+        ],
+        [
+          8.833333333333334,
+          5.206077912589535e-05
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_394_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_394_0_0_1_0.mp4",
+      "sha256": "ea546011f5c19109d75d13e2064b10456576457ff5eb32d4c73b00309c7fba36",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_394_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        180,
+        780
+      ],
+      "events": [],
+      "selected": [
+        [
+          4.833333333333333,
+          0.00014142185682430863
+        ],
+        [
+          12.083333333333334,
+          0.00013130783918313682
+        ],
+        [
+          6.416666666666667,
+          2.8246464353287593e-05
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_203_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_203_0_0_1_0.mp4",
+      "sha256": "21fde77fecf78003fb6f869cdad0243288c3d7e8d7b86c4187f6ac8f35a574e5",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_203_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        420,
+        1020
+      ],
+      "events": [],
+      "selected": [
+        [
+          5.666666666666667,
+          0.0028702125418931246
+        ],
+        [
+          6.416666666666667,
+          0.0011650198139250278
+        ],
+        [
+          2.4166666666666665,
+          0.00021414588263724
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_308_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_308_0_0_1_0.mp4",
+      "sha256": "2c95d9c39b9d9e7890f02afc28981d3cf9fa3489092b48e5f53b21f1a6553a8a",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_308_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        3060,
+        3660
+      ],
+      "events": [],
+      "selected": [
+        [
+          19.25,
+          0.0012252599699422717
+        ],
+        [
+          7.25,
+          0.0003028622013516724
+        ],
+        [
+          2.4166666666666665,
+          8.379040082218125e-06
+        ]
+      ],
+      "cohort": "archive_100"
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_382_0_0_1_0.mp4",
+      "root": "ubi_archive",
+      "path": "UBI_FIGHTS/normal/N_382_0_0_1_0.mp4",
+      "sha256": "3097f5e53b40125d4d21284dd4cacd7fe9c0b72f6588caf32cbc626cc4fcdab4",
+      "source": "UBI-Fights",
+      "setting": "fixed_indoor",
+      "group": "UBI_FIGHTS/normal/N_382_0_0_1_0.mp4",
+      "label": 0,
+      "fps": 30.0,
+      "frames": [
+        0,
+        480
+      ],
+      "events": [],
+      "selected": [
+        [
+          7.25,
+          0.005701212678104639
+        ],
+        [
+          6.416666666666667,
+          0.005042882636189461
+        ],
+        [
+          13.666666666666666,
+          0.00032963286503218114
+        ]
+      ],
+      "cohort": "archive_100"
+    }
+  ]
+}
