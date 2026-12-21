@@ -1,0 +1,1776 @@
+{
+  "scope": "Replay saved R3D-18 scores at source time. The external set is previously collected, separated for this rule. Its time bounds cover only two events.",
+  "model_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "deployed_threshold": 0.82,
+  "calibration_sha256": "21e74c27df4cd54aa9a85fda1a23b001e4fd43359b3dd5b3f78b4236ee4b96a8",
+  "evaluation_sha256": "212d5429d2351cd17816c93350db06caf22edcd63ed533dc871a5c0074b53c3e",
+  "selection": {
+    "immediate": 0.94,
+    "previous": 0.7,
+    "calibration": {
+      "videos": 274,
+      "positives": 53,
+      "normals": 221,
+      "positive_clips_with_alarm": 49,
+      "normal_clips_with_alarm": 25,
+      "normal_alarm_onsets": 44,
+      "normal_seconds": 3724.0000000000005,
+      "normal_alarms_per_hour": 42.53490870032223,
+      "labeled_events": 66,
+      "events_covered": 55,
+      "events_with_new_onset": 41,
+      "events_with_new_onset_within_5s": 37,
+      "median_new_onset_s": 1.4666666666666668
+    },
+    "losses": {
+      "lost_positive_clips": [
+        "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+      ],
+      "lost_event_coverage": [
+        "rwf_100/P038/1",
+        "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+      ],
+      "extra_event_delay_gt_085s": [
+        "rwf_100/P057/1",
+        "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+      ],
+      "lost_new_event_onsets": [
+        "rwf_100/P038/1",
+        "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+      ]
+    },
+    "passes": false
+  },
+  "calibration": {
+    "baseline": {
+      "videos": 274,
+      "positives": 53,
+      "normals": 221,
+      "positive_clips_with_alarm": 50,
+      "normal_clips_with_alarm": 35,
+      "normal_alarm_onsets": 60,
+      "normal_seconds": 3724.0000000000005,
+      "normal_alarms_per_hour": 58.002148227712134,
+      "labeled_events": 66,
+      "events_covered": 57,
+      "events_with_new_onset": 43,
+      "events_with_new_onset_within_5s": 39,
+      "median_new_onset_s": 1.4666666666666668
+    },
+    "strict_two": {
+      "videos": 274,
+      "positives": 53,
+      "normals": 221,
+      "positive_clips_with_alarm": 48,
+      "normal_clips_with_alarm": 21,
+      "normal_alarm_onsets": 33,
+      "normal_seconds": 3724.0000000000005,
+      "normal_alarms_per_hour": 31.90118152524167,
+      "labeled_events": 66,
+      "events_covered": 49,
+      "events_with_new_onset": 37,
+      "events_with_new_onset_within_5s": 31,
+      "median_new_onset_s": 2.2166666666666663
+    },
+    "candidate": {
+      "videos": 274,
+      "positives": 53,
+      "normals": 221,
+      "positive_clips_with_alarm": 49,
+      "normal_clips_with_alarm": 25,
+      "normal_alarm_onsets": 44,
+      "normal_seconds": 3724.0000000000005,
+      "normal_alarms_per_hour": 42.53490870032223,
+      "labeled_events": 66,
+      "events_covered": 55,
+      "events_with_new_onset": 41,
+      "events_with_new_onset_within_5s": 37,
+      "median_new_onset_s": 1.4666666666666668
+    },
+    "losses": {
+      "lost_positive_clips": [
+        "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+      ],
+      "lost_event_coverage": [
+        "rwf_100/P038/1",
+        "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+      ],
+      "extra_event_delay_gt_085s": [
+        "rwf_100/P057/1",
+        "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+      ],
+      "lost_new_event_onsets": [
+        "rwf_100/P038/1",
+        "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+      ]
+    },
+    "passes": false,
+    "by_cohort": {
+      "rwf_100": {
+        "baseline": {
+          "videos": 100,
+          "positives": 30,
+          "normals": 70,
+          "positive_clips_with_alarm": 29,
+          "normal_clips_with_alarm": 11,
+          "normal_alarm_onsets": 12,
+          "normal_seconds": 350.0,
+          "normal_alarms_per_hour": 123.42857142857143,
+          "labeled_events": 30,
+          "events_covered": 27,
+          "events_with_new_onset": 26,
+          "events_with_new_onset_within_5s": 26,
+          "median_new_onset_s": 1.4166666666666667
+        },
+        "strict_two": {
+          "videos": 100,
+          "positives": 30,
+          "normals": 70,
+          "positive_clips_with_alarm": 28,
+          "normal_clips_with_alarm": 4,
+          "normal_alarm_onsets": 4,
+          "normal_seconds": 350.0,
+          "normal_alarms_per_hour": 41.142857142857146,
+          "labeled_events": 30,
+          "events_covered": 23,
+          "events_with_new_onset": 23,
+          "events_with_new_onset_within_5s": 23,
+          "median_new_onset_s": 2.1166666666666667
+        },
+        "candidate": {
+          "videos": 100,
+          "positives": 30,
+          "normals": 70,
+          "positive_clips_with_alarm": 29,
+          "normal_clips_with_alarm": 6,
+          "normal_alarm_onsets": 6,
+          "normal_seconds": 350.0,
+          "normal_alarms_per_hour": 61.714285714285715,
+          "labeled_events": 30,
+          "events_covered": 26,
+          "events_with_new_onset": 25,
+          "events_with_new_onset_within_5s": 25,
+          "median_new_onset_s": 1.3666666666666667
+        }
+      },
+      "archive_100": {
+        "baseline": {
+          "videos": 100,
+          "positives": 23,
+          "normals": 77,
+          "positive_clips_with_alarm": 21,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 1488.0,
+          "normal_alarms_per_hour": 0.0,
+          "labeled_events": 36,
+          "events_covered": 30,
+          "events_with_new_onset": 17,
+          "events_with_new_onset_within_5s": 13,
+          "median_new_onset_s": 1.6666666666666667
+        },
+        "strict_two": {
+          "videos": 100,
+          "positives": 23,
+          "normals": 77,
+          "positive_clips_with_alarm": 20,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 1488.0,
+          "normal_alarms_per_hour": 0.0,
+          "labeled_events": 36,
+          "events_covered": 26,
+          "events_with_new_onset": 14,
+          "events_with_new_onset_within_5s": 8,
+          "median_new_onset_s": 3.4833333333333334
+        },
+        "candidate": {
+          "videos": 100,
+          "positives": 23,
+          "normals": 77,
+          "positive_clips_with_alarm": 20,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 1488.0,
+          "normal_alarms_per_hour": 0.0,
+          "labeled_events": 36,
+          "events_covered": 29,
+          "events_with_new_onset": 16,
+          "events_with_new_onset_within_5s": 12,
+          "median_new_onset_s": 2.1499999999999995
+        }
+      },
+      "ucf_70_normal": {
+        "baseline": {
+          "videos": 70,
+          "positives": 0,
+          "normals": 70,
+          "positive_clips_with_alarm": 0,
+          "normal_clips_with_alarm": 22,
+          "normal_alarm_onsets": 41,
+          "normal_seconds": 1556.0,
+          "normal_alarms_per_hour": 94.8586118251928,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "strict_two": {
+          "videos": 70,
+          "positives": 0,
+          "normals": 70,
+          "positive_clips_with_alarm": 0,
+          "normal_clips_with_alarm": 16,
+          "normal_alarm_onsets": 25,
+          "normal_seconds": 1556.0,
+          "normal_alarms_per_hour": 57.840616966580974,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "candidate": {
+          "videos": 70,
+          "positives": 0,
+          "normals": 70,
+          "positive_clips_with_alarm": 0,
+          "normal_clips_with_alarm": 17,
+          "normal_alarm_onsets": 33,
+          "normal_seconds": 1556.0,
+          "normal_alarms_per_hour": 76.34961439588689,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        }
+      },
+      "meva": {
+        "baseline": {
+          "videos": 4,
+          "positives": 0,
+          "normals": 4,
+          "positive_clips_with_alarm": 0,
+          "normal_clips_with_alarm": 2,
+          "normal_alarm_onsets": 7,
+          "normal_seconds": 330.0,
+          "normal_alarms_per_hour": 76.36363636363636,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "strict_two": {
+          "videos": 4,
+          "positives": 0,
+          "normals": 4,
+          "positive_clips_with_alarm": 0,
+          "normal_clips_with_alarm": 1,
+          "normal_alarm_onsets": 4,
+          "normal_seconds": 330.0,
+          "normal_alarms_per_hour": 43.63636363636363,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "candidate": {
+          "videos": 4,
+          "positives": 0,
+          "normals": 4,
+          "positive_clips_with_alarm": 0,
+          "normal_clips_with_alarm": 2,
+          "normal_alarm_onsets": 5,
+          "normal_seconds": 330.0,
+          "normal_alarms_per_hour": 54.54545454545455,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        }
+      }
+    }
+  },
+  "evaluation": {
+    "baseline": {
+      "videos": 100,
+      "positives": 30,
+      "normals": 70,
+      "positive_clips_with_alarm": 26,
+      "normal_clips_with_alarm": 19,
+      "normal_alarm_onsets": 22,
+      "normal_seconds": 350.0,
+      "normal_alarms_per_hour": 226.28571428571428,
+      "labeled_events": 2,
+      "events_covered": 2,
+      "events_with_new_onset": 2,
+      "events_with_new_onset_within_5s": 1,
+      "median_new_onset_s": 24.244999999999997
+    },
+    "strict_two": {
+      "videos": 100,
+      "positives": 30,
+      "normals": 70,
+      "positive_clips_with_alarm": 24,
+      "normal_clips_with_alarm": 15,
+      "normal_alarm_onsets": 15,
+      "normal_seconds": 350.0,
+      "normal_alarms_per_hour": 154.28571428571428,
+      "labeled_events": 2,
+      "events_covered": 2,
+      "events_with_new_onset": 1,
+      "events_with_new_onset_within_5s": 1,
+      "median_new_onset_s": 4.661666666666666
+    },
+    "candidate": {
+      "videos": 100,
+      "positives": 30,
+      "normals": 70,
+      "positive_clips_with_alarm": 24,
+      "normal_clips_with_alarm": 17,
+      "normal_alarm_onsets": 17,
+      "normal_seconds": 350.0,
+      "normal_alarms_per_hour": 174.85714285714286,
+      "labeled_events": 2,
+      "events_covered": 2,
+      "events_with_new_onset": 2,
+      "events_with_new_onset_within_5s": 1,
+      "median_new_onset_s": 24.244999999999997
+    },
+    "losses": {
+      "lost_positive_clips": [
+        "rwf_new_external/f50PQz7mXds_1",
+        "rwf_new_external/fRYqXRRcqCs_0"
+      ],
+      "lost_event_coverage": [],
+      "extra_event_delay_gt_085s": [],
+      "lost_new_event_onsets": []
+    },
+    "passes": false,
+    "by_cohort": {
+      "ashen_timed": {
+        "baseline": {
+          "videos": 2,
+          "positives": 2,
+          "normals": 0,
+          "positive_clips_with_alarm": 2,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 0,
+          "normal_alarms_per_hour": null,
+          "labeled_events": 2,
+          "events_covered": 2,
+          "events_with_new_onset": 2,
+          "events_with_new_onset_within_5s": 1,
+          "median_new_onset_s": 24.244999999999997
+        },
+        "strict_two": {
+          "videos": 2,
+          "positives": 2,
+          "normals": 0,
+          "positive_clips_with_alarm": 2,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 0,
+          "normal_alarms_per_hour": null,
+          "labeled_events": 2,
+          "events_covered": 2,
+          "events_with_new_onset": 1,
+          "events_with_new_onset_within_5s": 1,
+          "median_new_onset_s": 4.661666666666666
+        },
+        "candidate": {
+          "videos": 2,
+          "positives": 2,
+          "normals": 0,
+          "positive_clips_with_alarm": 2,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 0,
+          "normal_alarms_per_hour": null,
+          "labeled_events": 2,
+          "events_covered": 2,
+          "events_with_new_onset": 2,
+          "events_with_new_onset_within_5s": 1,
+          "median_new_onset_s": 24.244999999999997
+        }
+      },
+      "rwf_new_validation": {
+        "baseline": {
+          "videos": 60,
+          "positives": 11,
+          "normals": 49,
+          "positive_clips_with_alarm": 10,
+          "normal_clips_with_alarm": 11,
+          "normal_alarm_onsets": 12,
+          "normal_seconds": 245.0,
+          "normal_alarms_per_hour": 176.3265306122449,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "strict_two": {
+          "videos": 60,
+          "positives": 11,
+          "normals": 49,
+          "positive_clips_with_alarm": 10,
+          "normal_clips_with_alarm": 8,
+          "normal_alarm_onsets": 8,
+          "normal_seconds": 245.0,
+          "normal_alarms_per_hour": 117.55102040816327,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "candidate": {
+          "videos": 60,
+          "positives": 11,
+          "normals": 49,
+          "positive_clips_with_alarm": 10,
+          "normal_clips_with_alarm": 9,
+          "normal_alarm_onsets": 9,
+          "normal_seconds": 245.0,
+          "normal_alarms_per_hour": 132.24489795918367,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        }
+      },
+      "rwf_new_external": {
+        "baseline": {
+          "videos": 38,
+          "positives": 17,
+          "normals": 21,
+          "positive_clips_with_alarm": 14,
+          "normal_clips_with_alarm": 8,
+          "normal_alarm_onsets": 10,
+          "normal_seconds": 105.0,
+          "normal_alarms_per_hour": 342.85714285714283,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "strict_two": {
+          "videos": 38,
+          "positives": 17,
+          "normals": 21,
+          "positive_clips_with_alarm": 12,
+          "normal_clips_with_alarm": 7,
+          "normal_alarm_onsets": 7,
+          "normal_seconds": 105.0,
+          "normal_alarms_per_hour": 240.0,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        },
+        "candidate": {
+          "videos": 38,
+          "positives": 17,
+          "normals": 21,
+          "positive_clips_with_alarm": 12,
+          "normal_clips_with_alarm": 8,
+          "normal_alarm_onsets": 8,
+          "normal_seconds": 105.0,
+          "normal_alarms_per_hour": 274.2857142857143,
+          "labeled_events": 0,
+          "events_covered": 0,
+          "events_with_new_onset": 0,
+          "events_with_new_onset_within_5s": 0,
+          "median_new_onset_s": null
+        }
+      }
+    }
+  },
+  "candidates": [
+    {
+      "immediate": 0.88,
+      "previous": 0.7,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 29,
+        "normal_alarm_onsets": 48,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 46.40171858216971,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 37,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.88,
+      "previous": 0.74,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 28,
+        "normal_alarm_onsets": 47,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 45.43501611170784,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 37,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.88,
+      "previous": 0.78,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 25,
+        "normal_alarm_onsets": 43,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 41.56820622986036,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 36,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.88,
+      "previous": 0.82,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 25,
+        "normal_alarm_onsets": 39,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 37.701396348012885,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 36,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.9,
+      "previous": 0.7,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 27,
+        "normal_alarm_onsets": 46,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 44.46831364124596,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 37,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.9,
+      "previous": 0.74,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 26,
+        "normal_alarm_onsets": 44,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 42.53490870032223,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 36,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.9,
+      "previous": 0.78,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 23,
+        "normal_alarm_onsets": 40,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 38.66809881847475,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 35,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.9,
+      "previous": 0.82,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 23,
+        "normal_alarm_onsets": 36,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 34.80128893662728,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 35,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.92,
+      "previous": 0.7,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 26,
+        "normal_alarm_onsets": 45,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 43.501611170784095,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 37,
+        "median_new_onset_s": 1.4666666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.92,
+      "previous": 0.74,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 25,
+        "normal_alarm_onsets": 42,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 40.60150375939849,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 36,
+        "median_new_onset_s": 1.4916666666666667
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.92,
+      "previous": 0.78,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 22,
+        "normal_alarm_onsets": 38,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 36.73469387755102,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 35,
+        "median_new_onset_s": 1.4916666666666667
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.92,
+      "previous": 0.82,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 22,
+        "normal_alarm_onsets": 34,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 32.867883995703544,
+        "labeled_events": 66,
+        "events_covered": 54,
+        "events_with_new_onset": 39,
+        "events_with_new_onset_within_5s": 34,
+        "median_new_onset_s": 1.4666666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.94,
+      "previous": 0.7,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 25,
+        "normal_alarm_onsets": 44,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 42.53490870032223,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 37,
+        "median_new_onset_s": 1.4666666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.94,
+      "previous": 0.74,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 24,
+        "normal_alarm_onsets": 41,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 39.63480128893662,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 36,
+        "median_new_onset_s": 1.4916666666666667
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.94,
+      "previous": 0.78,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 37,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 35.76799140708915,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 35,
+        "median_new_onset_s": 1.4916666666666667
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.94,
+      "previous": 0.82,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 49,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 33,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 31.90118152524167,
+        "labeled_events": 66,
+        "events_covered": 54,
+        "events_with_new_onset": 39,
+        "events_with_new_onset_within_5s": 34,
+        "median_new_onset_s": 1.4666666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.96,
+      "previous": 0.7,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 25,
+        "normal_alarm_onsets": 44,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 42.53490870032223,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 42,
+        "events_with_new_onset_within_5s": 38,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.96,
+      "previous": 0.74,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 24,
+        "normal_alarm_onsets": 41,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 39.63480128893662,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 37,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.96,
+      "previous": 0.78,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 37,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 35.76799140708915,
+        "labeled_events": 66,
+        "events_covered": 55,
+        "events_with_new_onset": 41,
+        "events_with_new_onset_within_5s": 36,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.96,
+      "previous": 0.82,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 33,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 31.90118152524167,
+        "labeled_events": 66,
+        "events_covered": 54,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 34,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.98,
+      "previous": 0.7,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 25,
+        "normal_alarm_onsets": 44,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 42.53490870032223,
+        "labeled_events": 66,
+        "events_covered": 52,
+        "events_with_new_onset": 40,
+        "events_with_new_onset_within_5s": 36,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.98,
+      "previous": 0.74,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 24,
+        "normal_alarm_onsets": 41,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 39.63480128893662,
+        "labeled_events": 66,
+        "events_covered": 52,
+        "events_with_new_onset": 39,
+        "events_with_new_onset_within_5s": 35,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.98,
+      "previous": 0.78,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 37,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 35.76799140708915,
+        "labeled_events": 66,
+        "events_covered": 52,
+        "events_with_new_onset": 39,
+        "events_with_new_onset_within_5s": 34,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.98,
+      "previous": 0.82,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 33,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 31.90118152524167,
+        "labeled_events": 66,
+        "events_covered": 50,
+        "events_with_new_onset": 37,
+        "events_with_new_onset_within_5s": 31,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P057/1",
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P057/1",
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.99,
+      "previous": 0.7,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 25,
+        "normal_alarm_onsets": 44,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 42.53490870032223,
+        "labeled_events": 66,
+        "events_covered": 51,
+        "events_with_new_onset": 39,
+        "events_with_new_onset_within_5s": 35,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.99,
+      "previous": 0.74,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 24,
+        "normal_alarm_onsets": 41,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 39.63480128893662,
+        "labeled_events": 66,
+        "events_covered": 51,
+        "events_with_new_onset": 38,
+        "events_with_new_onset_within_5s": 34,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.99,
+      "previous": 0.78,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 37,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 35.76799140708915,
+        "labeled_events": 66,
+        "events_covered": 51,
+        "events_with_new_onset": 38,
+        "events_with_new_onset_within_5s": 33,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "rwf_100/P057/1",
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    },
+    {
+      "immediate": 0.99,
+      "previous": 0.82,
+      "calibration": {
+        "videos": 274,
+        "positives": 53,
+        "normals": 221,
+        "positive_clips_with_alarm": 48,
+        "normal_clips_with_alarm": 21,
+        "normal_alarm_onsets": 33,
+        "normal_seconds": 3724.0000000000005,
+        "normal_alarms_per_hour": 31.90118152524167,
+        "labeled_events": 66,
+        "events_covered": 49,
+        "events_with_new_onset": 36,
+        "events_with_new_onset_within_5s": 30,
+        "median_new_onset_s": 1.5166666666666668
+      },
+      "losses": {
+        "lost_positive_clips": [
+          "rwf_100/P006",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4"
+        ],
+        "lost_event_coverage": [
+          "rwf_100/P057/1",
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ],
+        "extra_event_delay_gt_085s": [
+          "archive_100/UBI_FIGHTS/fight/F_170_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_210_1_0_0_0.mp4/1"
+        ],
+        "lost_new_event_onsets": [
+          "rwf_100/P057/1",
+          "rwf_100/P091/1",
+          "rwf_100/P061/1",
+          "rwf_100/P038/1",
+          "archive_100/UBI_FIGHTS/fight/F_106_1_2_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_163_0_0_1_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/1",
+          "archive_100/UBI_FIGHTS/fight/F_203_1_0_0_0.mp4/2",
+          "archive_100/UBI_FIGHTS/fight/F_9_1_2_0_0.mp4/2"
+        ]
+      },
+      "passes": false
+    }
+  ],
+  "short_regression_sha256": "6ecc631be0da500d79de15589af0472084320f4370fcdbe2e2edf6417c597ee7",
+  "short_regression": {
+    "baseline": {
+      "videos": 11,
+      "positives": 11,
+      "normals": 0,
+      "positive_clips_with_alarm": 10,
+      "normal_clips_with_alarm": 0,
+      "normal_alarm_onsets": 0,
+      "normal_seconds": 0,
+      "normal_alarms_per_hour": null,
+      "labeled_events": 11,
+      "events_covered": 9,
+      "events_with_new_onset": 9,
+      "events_with_new_onset_within_5s": 9,
+      "median_new_onset_s": 1.6666666666666667
+    },
+    "strict_two": {
+      "videos": 11,
+      "positives": 11,
+      "normals": 0,
+      "positive_clips_with_alarm": 4,
+      "normal_clips_with_alarm": 0,
+      "normal_alarm_onsets": 0,
+      "normal_seconds": 0,
+      "normal_alarms_per_hour": null,
+      "labeled_events": 11,
+      "events_covered": 3,
+      "events_with_new_onset": 3,
+      "events_with_new_onset_within_5s": 3,
+      "median_new_onset_s": 1.85
+    },
+    "candidate": {
+      "videos": 11,
+      "positives": 11,
+      "normals": 0,
+      "positive_clips_with_alarm": 9,
+      "normal_clips_with_alarm": 0,
+      "normal_alarm_onsets": 0,
+      "normal_seconds": 0,
+      "normal_alarms_per_hour": null,
+      "labeled_events": 11,
+      "events_covered": 8,
+      "events_with_new_onset": 8,
+      "events_with_new_onset_within_5s": 8,
+      "median_new_onset_s": 1.6666666666666667
+    },
+    "losses": {
+      "lost_positive_clips": [
+        "short_fight/K07"
+      ],
+      "lost_event_coverage": [
+        "short_fight/K07/1"
+      ],
+      "extra_event_delay_gt_085s": [],
+      "lost_new_event_onsets": [
+        "short_fight/K07/1"
+      ]
+    },
+    "passes": false,
+    "by_cohort": {
+      "short_fight": {
+        "baseline": {
+          "videos": 11,
+          "positives": 11,
+          "normals": 0,
+          "positive_clips_with_alarm": 10,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 0,
+          "normal_alarms_per_hour": null,
+          "labeled_events": 11,
+          "events_covered": 9,
+          "events_with_new_onset": 9,
+          "events_with_new_onset_within_5s": 9,
+          "median_new_onset_s": 1.6666666666666667
+        },
+        "strict_two": {
+          "videos": 11,
+          "positives": 11,
+          "normals": 0,
+          "positive_clips_with_alarm": 4,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 0,
+          "normal_alarms_per_hour": null,
+          "labeled_events": 11,
+          "events_covered": 3,
+          "events_with_new_onset": 3,
+          "events_with_new_onset_within_5s": 3,
+          "median_new_onset_s": 1.85
+        },
+        "candidate": {
+          "videos": 11,
+          "positives": 11,
+          "normals": 0,
+          "positive_clips_with_alarm": 9,
+          "normal_clips_with_alarm": 0,
+          "normal_alarm_onsets": 0,
+          "normal_seconds": 0,
+          "normal_alarms_per_hour": null,
+          "labeled_events": 11,
+          "events_covered": 8,
+          "events_with_new_onset": 8,
+          "events_with_new_onset_within_5s": 8,
+          "median_new_onset_s": 1.6666666666666667
+        }
+      }
+    }
+  },
+  "eligible_for_live_check": false
+}
