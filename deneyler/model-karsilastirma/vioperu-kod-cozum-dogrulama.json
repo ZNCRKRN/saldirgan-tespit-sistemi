@@ -1,0 +1,6 @@
+{
+  "method": "FFmpeg strict decode with malformed text metadata tolerated on retry",
+  "checked": 274,
+  "metadata_encoding_retries": 5,
+  "issues": []
+}

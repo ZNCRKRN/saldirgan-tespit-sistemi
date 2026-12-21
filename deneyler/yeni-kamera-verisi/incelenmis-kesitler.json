@@ -1,0 +1,255 @@
+{
+  "scope": "Provisional, conservatively reviewed 1.6-second fitting windows. The five official UCF clips, VioPeru fifty clips and original holdout fingerprints are excluded/screened.",
+  "excluded_potential_overlap": [],
+  "held_fingerprint_files": 797,
+  "records": [
+    {
+      "path": "uca-adaylar/Fighting016_x264.mp4",
+      "sha256": "af6605c605841a59f884089136612805238a6fe400e9d3308c8120f2c8e289a4",
+      "source": "UCA",
+      "camera_group": "Fighting016_x264.mp4",
+      "label": 1,
+      "intervals_frames": [
+        [
+          108,
+          156
+        ],
+        [
+          450,
+          498
+        ]
+      ],
+      "review": "Sampled frames corroborate active physical contact near publisher-described time.",
+      "overlap_fingerprint_frames": 194
+    },
+    {
+      "path": "uca-adaylar/Fighting024_x264.mp4",
+      "sha256": "9ced07b25a34171ccbc866d5bd4274a3feb083201dcfd11c3736fd468d1206d9",
+      "source": "UCA",
+      "camera_group": "Fighting024_x264.mp4",
+      "label": 1,
+      "intervals_frames": [
+        [
+          111,
+          159
+        ]
+      ],
+      "review": "Sampled frames corroborate active physical contact near publisher-described time.",
+      "overlap_fingerprint_frames": 437
+    },
+    {
+      "path": "uca-adaylar/Fighting026_x264.mp4",
+      "sha256": "830ca909f4b555dac8c34177452903853cb4cffccd63371bdf5c934642274656",
+      "source": "UCA",
+      "camera_group": "Fighting026_x264.mp4",
+      "label": 1,
+      "intervals_frames": [
+        [
+          342,
+          390
+        ],
+        [
+          462,
+          510
+        ],
+        [
+          585,
+          633
+        ],
+        [
+          705,
+          753
+        ]
+      ],
+      "review": "Sampled frames corroborate active physical contact near publisher-described time.",
+      "overlap_fingerprint_frames": 222
+    },
+    {
+      "path": "uca-adaylar/Fighting029_x264.mp4",
+      "sha256": "1e6da3072b08d449526ac8555adbf7b936098a876134ab6fd6a7bbf472c15f39",
+      "source": "UCA",
+      "camera_group": "Fighting029_x264.mp4",
+      "label": 1,
+      "intervals_frames": [
+        [
+          741,
+          789
+        ],
+        [
+          1722,
+          1770
+        ],
+        [
+          2226,
+          2274
+        ],
+        [
+          4068,
+          4116
+        ]
+      ],
+      "review": "Sampled frames corroborate active physical contact near publisher-described time.",
+      "overlap_fingerprint_frames": 290
+    },
+    {
+      "path": "uca-adaylar/Fighting032_x264.mp4",
+      "sha256": "e1b5fd021d5f59053c475dc0f25be706068cbb9678076d71fe30d56d7eee614e",
+      "source": "UCA",
+      "camera_group": "Fighting032_x264.mp4",
+      "label": 1,
+      "intervals_frames": [
+        [
+          492,
+          540
+        ],
+        [
+          564,
+          612
+        ]
+      ],
+      "review": "Sampled frames corroborate active physical contact near publisher-described time.",
+      "overlap_fingerprint_frames": 90
+    },
+    {
+      "path": "uca-adaylar/Fighting038_x264.mp4",
+      "sha256": "923e7eb1a6b598ddc67970fd20187b87de8d33cf4014f0bd7e33699a632572d9",
+      "source": "UCA",
+      "camera_group": "Fighting038_x264.mp4",
+      "label": 1,
+      "intervals_frames": [
+        [
+          351,
+          399
+        ],
+        [
+          555,
+          603
+        ],
+        [
+          624,
+          672
+        ]
+      ],
+      "review": "Sampled frames corroborate active physical contact near publisher-described time.",
+      "overlap_fingerprint_frames": 54
+    },
+    {
+      "path": "meva-adaylar/2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "sha256": "b54a6b6ff3b3da09fbabc78f41b3c40d4a93568d252e209ff9d92886c2c0b86d",
+      "source": "MEVA",
+      "camera_group": "G421",
+      "label": 0,
+      "intervals_frames": [
+        [
+          292,
+          340
+        ],
+        [
+          1406,
+          1454
+        ],
+        [
+          1970,
+          2018
+        ],
+        [
+          2897,
+          2945
+        ],
+        [
+          4076,
+          4124
+        ],
+        [
+          4229,
+          4277
+        ],
+        [
+          5312,
+          5360
+        ]
+      ],
+      "review": "Publisher ordinary activity annotations and sampled visual review."
+    },
+    {
+      "path": "meva-zor-normal/2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+      "sha256": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c",
+      "source": "MEVA",
+      "camera_group": "G421",
+      "label": 0,
+      "intervals_frames": [
+        [
+          374,
+          422
+        ],
+        [
+          762,
+          810
+        ],
+        [
+          2332,
+          2380
+        ],
+        [
+          2534,
+          2582
+        ],
+        [
+          3006,
+          3054
+        ],
+        [
+          7186,
+          7234
+        ],
+        [
+          7290,
+          7338
+        ],
+        [
+          7450,
+          7498
+        ],
+        [
+          7536,
+          7584
+        ],
+        [
+          7606,
+          7654
+        ],
+        [
+          7713,
+          7761
+        ],
+        [
+          8698,
+          8746
+        ],
+        [
+          8785,
+          8833
+        ]
+      ],
+      "review": "Official close-interaction annotations and reviewed nonviolent sampled frames."
+    },
+    {
+      "path": "meva-zor-normal/2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+      "sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+      "source": "MEVA",
+      "camera_group": "G420",
+      "label": 0,
+      "intervals_frames": [
+        [
+          8134,
+          8182
+        ],
+        [
+          8848,
+          8896
+        ]
+      ],
+      "review": "Official close-interaction annotations and reviewed nonviolent sampled frames."
+    }
+  ]
+}

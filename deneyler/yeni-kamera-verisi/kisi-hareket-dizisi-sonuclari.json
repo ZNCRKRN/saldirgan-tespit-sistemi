@@ -1,0 +1,1344 @@
+{
+  "scope": "Feasibility screen on reviewed development and external pilot recordings. Positive segments use labelled onsets. Normal segments use R3D-18 peak windows. These sampled results are not end-to-end alarm rates.",
+  "benchmark_sha256": "47bcff0ec162dfa9309ce8ffcbb77233fe0c17862a1a33ead41b60bedec068e0",
+  "detector": "Keypoint R-CNN (torchvision) [CUDA]",
+  "sample_hz": 4,
+  "elapsed_s": 102.33914799999911,
+  "summary": {
+    "all_events": {
+      "segments": 33,
+      "two_people": 33,
+      "persistent_pair": 27,
+      "usable_pose": 27,
+      "median_peak_arm_approach": 1.0862906594654405
+    },
+    "missed_in_first_5s": {
+      "segments": 26,
+      "two_people": 26,
+      "persistent_pair": 21,
+      "usable_pose": 21,
+      "median_peak_arm_approach": 1.0862906594654405
+    },
+    "hard_normal": {
+      "segments": 14,
+      "two_people": 14,
+      "persistent_pair": 12,
+      "usable_pose": 10,
+      "median_peak_arm_approach": 0.7568556714024262
+    },
+    "pose_available_pairwise_rank": 0.5476190476190477,
+    "pair_sequences": {
+      "sequences_available": {
+        "missed_events": 19,
+        "normal_segments": 8
+      },
+      "matched_sample_comparison": {
+        "missed_events": 19,
+        "normal_segments": 8,
+        "single_arm_approach_rank": 0.6513157894736842,
+        "reciprocal_arms_rank": 0.6842105263157895,
+        "reciprocal_arms_with_body_change_rank": 0.6644736842105263
+      },
+      "single_motion_report_sha256": "13810fabb49e13e6076cfe9addf6ef7fa2401df027c4b1f1babd660bc54ede0d",
+      "history_target_s": 1.25
+    }
+  },
+  "records": [
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 17,
+      "usable_pose_samples": 17,
+      "peak_arm_approach": 1.8267541309693893,
+      "sequence_samples": 14,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.40064106127520993,
+          "reciprocal_arms_with_body_change": 0.20032053063760497,
+          "closing": 0.0,
+          "reopening": 0.09434404232859406,
+          "start_s": 0.26666666666666666,
+          "end_s": 1.6
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.40064106127520993,
+          "reciprocal_arms_with_body_change": 0.20032053063760497,
+          "closing": 0.0,
+          "reopening": 0.09434404232859406,
+          "start_s": 0.26666666666666666,
+          "end_s": 1.6
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 38.166666666666664,
+      "end_s": 43.166666666666664,
+      "base_delay_s": 1.0333333333333385,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 19,
+      "peak_arm_approach": 1.6776242887567367,
+      "sequence_samples": 19,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.584477174172895,
+          "reciprocal_arms_with_body_change": 0.2922385870864475,
+          "closing": 0.236918939859589,
+          "reopening": 0.0,
+          "start_s": 40.56666666666667,
+          "end_s": 41.9
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.584477174172895,
+          "reciprocal_arms_with_body_change": 0.4243578479502352,
+          "closing": 0.33686736735928485,
+          "reopening": 0.11302345643416462,
+          "start_s": 41.36666666666667,
+          "end_s": 42.7
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 60.766666666666666,
+      "end_s": 64.0,
+      "base_delay_s": 0.8333333333333357,
+      "samples": 13,
+      "two_people_samples": 13,
+      "persistent_pair_samples": 13,
+      "usable_pose_samples": 13,
+      "peak_arm_approach": 0.53380812801366,
+      "sequence_samples": 13,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.3555854936074128,
+          "reciprocal_arms_with_body_change": 0.1777927468037064,
+          "closing": 0.09727296129370122,
+          "reopening": 0.0,
+          "start_s": 59.7,
+          "end_s": 61.03333333333333
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.3555854936074128,
+          "reciprocal_arms_with_body_change": 0.1799902595667382,
+          "closing": 0.0030899921432930855,
+          "reopening": 0.03013644878247912,
+          "start_s": 60.5,
+          "end_s": 61.833333333333336
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 80.0,
+      "end_s": 81.5,
+      "base_delay_s": null,
+      "samples": 6,
+      "two_people_samples": 6,
+      "persistent_pair_samples": 6,
+      "usable_pose_samples": 6,
+      "peak_arm_approach": 1.010398912339445,
+      "sequence_samples": 6,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.5075870757758908,
+          "reciprocal_arms_with_body_change": 0.30722184850724454,
+          "closing": 0.08677041270512115,
+          "reopening": 0.05262969958172137,
+          "start_s": 79.73333333333333,
+          "end_s": 81.06666666666666
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.5075870757758908,
+          "reciprocal_arms_with_body_change": 0.30722184850724454,
+          "closing": 0.08677041270512115,
+          "reopening": 0.05262969958172137,
+          "start_s": 79.73333333333333,
+          "end_s": 81.06666666666666
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 96.0,
+      "end_s": 96.03333333333333,
+      "base_delay_s": null,
+      "samples": 1,
+      "two_people_samples": 1,
+      "persistent_pair_samples": 1,
+      "usable_pose_samples": 1,
+      "peak_arm_approach": 0.01533490475070227,
+      "sequence_samples": 1,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.07005776113310572,
+          "reciprocal_arms_with_body_change": 0.03502888056655286,
+          "closing": 0.30653330767278336,
+          "reopening": 0.0,
+          "start_s": 94.66666666666667,
+          "end_s": 96.0
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.07005776113310572,
+          "reciprocal_arms_with_body_change": 0.03502888056655286,
+          "closing": 0.30653330767278336,
+          "reopening": 0.0,
+          "start_s": 94.66666666666667,
+          "end_s": 96.0
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 144.0,
+      "end_s": 148.7,
+      "base_delay_s": null,
+      "samples": 18,
+      "two_people_samples": 18,
+      "persistent_pair_samples": 18,
+      "usable_pose_samples": 18,
+      "peak_arm_approach": 0.9768821485618927,
+      "sequence_samples": 18,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.5452921228400159,
+          "reciprocal_arms_with_body_change": 0.2796505574374383,
+          "closing": 0.006422700534301828,
+          "reopening": 0.030962203466515126,
+          "start_s": 146.66666666666666,
+          "end_s": 148.0
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.5452921228400159,
+          "reciprocal_arms_with_body_change": 0.2796505574374383,
+          "closing": 0.006422700534301828,
+          "reopening": 0.030962203466515126,
+          "start_s": 146.66666666666666,
+          "end_s": 148.0
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 148.73333333333332,
+      "end_s": 148.93333333333334,
+      "base_delay_s": 0.0666666666666913,
+      "samples": 1,
+      "two_people_samples": 1,
+      "persistent_pair_samples": 1,
+      "usable_pose_samples": 1,
+      "peak_arm_approach": 1.3589319569900127,
+      "sequence_samples": 1,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.4645534837133524,
+          "reciprocal_arms_with_body_change": 0.2322767418566762,
+          "closing": 0.07943087951982147,
+          "reopening": 0.0,
+          "start_s": 147.4,
+          "end_s": 148.73333333333332
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.4645534837133524,
+          "reciprocal_arms_with_body_change": 0.2322767418566762,
+          "closing": 0.07943087951982147,
+          "reopening": 0.0,
+          "start_s": 147.4,
+          "end_s": 148.73333333333332
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 148.96666666666667,
+      "end_s": 149.2,
+      "base_delay_s": null,
+      "samples": 1,
+      "two_people_samples": 1,
+      "persistent_pair_samples": 1,
+      "usable_pose_samples": 1,
+      "peak_arm_approach": 0.17765215682442148,
+      "sequence_samples": 1,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.4661903526943762,
+          "reciprocal_arms_with_body_change": 0.2330951763471881,
+          "closing": 0.10754876129571311,
+          "reopening": 0.0,
+          "start_s": 147.63333333333333,
+          "end_s": 148.96666666666667
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.4661903526943762,
+          "reciprocal_arms_with_body_change": 0.2330951763471881,
+          "closing": 0.10754876129571311,
+          "reopening": 0.0,
+          "start_s": 147.63333333333333,
+          "end_s": 148.96666666666667
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 149.23333333333332,
+      "end_s": 149.96666666666667,
+      "base_delay_s": null,
+      "samples": 3,
+      "two_people_samples": 3,
+      "persistent_pair_samples": 3,
+      "usable_pose_samples": 3,
+      "peak_arm_approach": 2.1273358643272786,
+      "sequence_samples": 3,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.7945211743046215,
+          "reciprocal_arms_with_body_change": 0.3972605871523108,
+          "closing": 0.10762481627668252,
+          "reopening": 0.0,
+          "start_s": 148.16666666666666,
+          "end_s": 149.5
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.7945211743046215,
+          "reciprocal_arms_with_body_change": 0.3972605871523108,
+          "closing": 0.10762481627668252,
+          "reopening": 0.0,
+          "start_s": 148.16666666666666,
+          "end_s": 149.5
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 156.83333333333334,
+      "end_s": 160.0,
+      "base_delay_s": null,
+      "samples": 12,
+      "two_people_samples": 12,
+      "persistent_pair_samples": 12,
+      "usable_pose_samples": 12,
+      "peak_arm_approach": 1.0330083090732374,
+      "sequence_samples": 12,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.3120187010793036,
+          "reciprocal_arms_with_body_change": 0.1560093505396518,
+          "closing": 0.18719871042957859,
+          "reopening": 0.0,
+          "start_s": 158.16666666666666,
+          "end_s": 159.5
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.3120187010793036,
+          "reciprocal_arms_with_body_change": 0.1560093505396518,
+          "closing": 0.18719871042957859,
+          "reopening": 0.0,
+          "start_s": 158.16666666666666,
+          "end_s": 159.5
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_15_0_0_0_0.mp4",
+      "sha": "d293c6f3ed2757171eeefd3f8e9834863004ac144812e75184aee6a8087d0fd0",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 240.0,
+      "end_s": 245.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 2,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "sha": "e213b2c524001e58b6e0fce9ac00404eca852f8b7331c713393a86b4f5db9359",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 1,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_163_0_0_1_0.mp4",
+      "sha": "e213b2c524001e58b6e0fce9ac00404eca852f8b7331c713393a86b4f5db9359",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 30.966666666666665,
+      "end_s": 35.96666666666667,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 12,
+      "persistent_pair_samples": 3,
+      "usable_pose_samples": 2,
+      "peak_arm_approach": 1.0600348937228754,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 5.833333333333333,
+      "end_s": 10.833333333333332,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 17,
+      "persistent_pair_samples": 8,
+      "usable_pose_samples": 4,
+      "peak_arm_approach": 0.0,
+      "sequence_samples": 5,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.0,
+          "reciprocal_arms_with_body_change": 0.0,
+          "closing": 0.0345437560480748,
+          "reopening": 0.18842022952251736,
+          "start_s": 4.5,
+          "end_s": 5.833333333333333
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.0,
+          "reciprocal_arms_with_body_change": 0.0,
+          "closing": 0.0345437560480748,
+          "reopening": 0.18842022952251736,
+          "start_s": 4.5,
+          "end_s": 5.833333333333333
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 32.0,
+      "end_s": 32.166666666666664,
+      "base_delay_s": null,
+      "samples": 1,
+      "two_people_samples": 1,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 48.0,
+      "end_s": 53.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 17,
+      "usable_pose_samples": 11,
+      "peak_arm_approach": 1.3301602585063108,
+      "sequence_samples": 6,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.31062974460551696,
+          "reciprocal_arms_with_body_change": 0.162371239393762,
+          "closing": 0.07702342247090543,
+          "reopening": 0.01135816388086841,
+          "start_s": 50.93333333333333,
+          "end_s": 52.266666666666666
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.31062974460551696,
+          "reciprocal_arms_with_body_change": 0.162371239393762,
+          "closing": 0.07702342247090543,
+          "reopening": 0.01135816388086841,
+          "start_s": 50.93333333333333,
+          "end_s": 52.266666666666666
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 62.733333333333334,
+      "end_s": 64.0,
+      "base_delay_s": null,
+      "samples": 5,
+      "two_people_samples": 5,
+      "persistent_pair_samples": 5,
+      "usable_pose_samples": 5,
+      "peak_arm_approach": 1.1857873273148156,
+      "sequence_samples": 4,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.4137753194394584,
+          "reciprocal_arms_with_body_change": 0.2068876597197292,
+          "closing": 0.5369793406940011,
+          "reopening": 0.0,
+          "start_s": 62.2,
+          "end_s": 63.53333333333333
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.4137753194394584,
+          "reciprocal_arms_with_body_change": 0.2068876597197292,
+          "closing": 0.5369793406940011,
+          "reopening": 0.0,
+          "start_s": 62.2,
+          "end_s": 63.53333333333333
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 67.26666666666667,
+      "end_s": 72.16666666666667,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 18,
+      "usable_pose_samples": 17,
+      "peak_arm_approach": 1.3231209728408637,
+      "sequence_samples": 11,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.30203131853933585,
+          "reciprocal_arms_with_body_change": 0.15101565926966792,
+          "closing": 0.10835848367332201,
+          "reopening": 0.0,
+          "start_s": 66.2,
+          "end_s": 67.53333333333333
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.30203131853933585,
+          "reciprocal_arms_with_body_change": 0.15101565926966792,
+          "closing": 0.10835848367332201,
+          "reopening": 0.0,
+          "start_s": 66.2,
+          "end_s": 67.53333333333333
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 78.36666666666666,
+      "end_s": 83.36666666666666,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 19,
+      "peak_arm_approach": 4.522850262366385,
+      "sequence_samples": 19,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.8515389429983409,
+          "reciprocal_arms_with_body_change": 0.42576947149917044,
+          "closing": 0.0,
+          "reopening": 0.011893199135465826,
+          "start_s": 81.03333333333333,
+          "end_s": 82.36666666666666
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.8515389429983409,
+          "reciprocal_arms_with_body_change": 0.42576947149917044,
+          "closing": 0.0,
+          "reopening": 0.011893199135465826,
+          "start_s": 81.03333333333333,
+          "end_s": 82.36666666666666
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 96.0,
+      "end_s": 101.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 19,
+      "peak_arm_approach": 2.389184766929634,
+      "sequence_samples": 17,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 1.044166914266781,
+          "reciprocal_arms_with_body_change": 0.5220834571333905,
+          "closing": 0.03002850203218932,
+          "reopening": 0.0,
+          "start_s": 96.26666666666667,
+          "end_s": 97.6
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 1.044166914266781,
+          "reciprocal_arms_with_body_change": 0.5220834571333905,
+          "closing": 0.03002850203218932,
+          "reopening": 0.0,
+          "start_s": 96.26666666666667,
+          "end_s": 97.6
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 144.0,
+      "end_s": 144.83333333333334,
+      "base_delay_s": null,
+      "samples": 4,
+      "two_people_samples": 4,
+      "persistent_pair_samples": 3,
+      "usable_pose_samples": 1,
+      "peak_arm_approach": 0.03983183999820426,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 152.5,
+      "end_s": 157.5,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 14,
+      "usable_pose_samples": 8,
+      "peak_arm_approach": 1.1582063141995929,
+      "sequence_samples": 4,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.15067627458811625,
+          "reciprocal_arms_with_body_change": 0.08078433217669317,
+          "closing": 0.01807250311146391,
+          "reopening": 0.36106965675418057,
+          "start_s": 155.96666666666667,
+          "end_s": 157.3
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.15067627458811625,
+          "reciprocal_arms_with_body_change": 0.08078433217669317,
+          "closing": 0.01807250311146391,
+          "reopening": 0.36106965675418057,
+          "start_s": 155.96666666666667,
+          "end_s": 157.3
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_164_0_0_1_0.mp4",
+      "sha": "4f9070b9fc3de9fc03a556fff78d6cb52619e3003ce8b6a9f3c03f907bfcc62a",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 187.16666666666666,
+      "end_s": 192.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 17,
+      "peak_arm_approach": 0.9653020787984029,
+      "sequence_samples": 16,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.41177339399947194,
+          "reciprocal_arms_with_body_change": 0.20588669699973597,
+          "closing": 0.0,
+          "reopening": 0.04794723790263733,
+          "start_s": 189.56666666666666,
+          "end_s": 190.9
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.41177339399947194,
+          "reciprocal_arms_with_body_change": 0.24537349076787415,
+          "closing": 0.4130825943660309,
+          "reopening": 0.04794723790263733,
+          "start_s": 189.83333333333334,
+          "end_s": 191.16666666666666
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_170_0_0_1_0.mp4",
+      "sha": "0d2484b1a730a8d1da08cbd5347a7c91ed95480e3d0541d3941d772ff597ddc9",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 1.8666666666666667,
+      "end_s": 6.866666666666667,
+      "base_delay_s": 4.533333333333333,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 18,
+      "usable_pose_samples": 18,
+      "peak_arm_approach": 0.7670995884074238,
+      "sequence_samples": 15,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.499662290058263,
+          "reciprocal_arms_with_body_change": 0.25160502340003904,
+          "closing": 0.001775077293406202,
+          "reopening": 0.07211020925396211,
+          "start_s": 4.8,
+          "end_s": 6.133333333333334
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.499662290058263,
+          "reciprocal_arms_with_body_change": 0.25160502340003904,
+          "closing": 0.001775077293406202,
+          "reopening": 0.07211020925396211,
+          "start_s": 4.8,
+          "end_s": 6.133333333333334
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "sha": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 18.533333333333335,
+      "end_s": 22.633333333333333,
+      "base_delay_s": null,
+      "samples": 16,
+      "two_people_samples": 4,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "sha": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 32.06666666666667,
+      "end_s": 37.06666666666667,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 6,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_199_0_0_0_0.mp4",
+      "sha": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 57.43333333333333,
+      "end_s": 62.43333333333333,
+      "base_delay_s": 6.56666666666667,
+      "samples": 19,
+      "two_people_samples": 10,
+      "persistent_pair_samples": 9,
+      "usable_pose_samples": 9,
+      "peak_arm_approach": 1.176777032939793,
+      "sequence_samples": 5,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.20488644377156018,
+          "reciprocal_arms_with_body_change": 0.10244322188578009,
+          "closing": 0.021121131515446756,
+          "reopening": 0.0,
+          "start_s": 57.166666666666664,
+          "end_s": 58.5
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.20488644377156018,
+          "reciprocal_arms_with_body_change": 0.10244322188578009,
+          "closing": 0.021121131515446756,
+          "reopening": 0.0,
+          "start_s": 57.166666666666664,
+          "end_s": 58.5
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/fight/F_200_0_0_0_1.mp4",
+      "sha": "3611b8554d7e250492db18d35307dc3d8da8ea1e764d8cfee3eef9a2d72f1515",
+      "suite": "ubi",
+      "label": 1,
+      "start_s": 6.433333333333334,
+      "end_s": 11.433333333333334,
+      "base_delay_s": 0.7666666666666666,
+      "samples": 19,
+      "two_people_samples": 17,
+      "persistent_pair_samples": 14,
+      "usable_pose_samples": 2,
+      "peak_arm_approach": 0.0,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_253_0_0_1_0.mp4",
+      "sha": "21ccf6b860e8fb7a297437e958133bf4a04057e705391ec98d284e14b886eee1",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 139.9,
+      "end_s": 144.9,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 16,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_251_0_0_1_0.mp4",
+      "sha": "951cdabcb614d76b67c603a976232cd9c5f08e9d6ad34492ca283d1f57e4f4d7",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 17,
+      "persistent_pair_samples": 11,
+      "usable_pose_samples": 9,
+      "peak_arm_approach": 0.4072329880318209,
+      "sequence_samples": 3,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.17281489387133345,
+          "reciprocal_arms_with_body_change": 0.08640744693566672,
+          "closing": 0.4182030362232295,
+          "reopening": 0.0,
+          "start_s": 0.5333333333333333,
+          "end_s": 1.8666666666666667
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.17281489387133345,
+          "reciprocal_arms_with_body_change": 0.08640744693566672,
+          "closing": 0.4182030362232295,
+          "reopening": 0.0,
+          "start_s": 0.5333333333333333,
+          "end_s": 1.8666666666666667
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_401_0_0_1_0.mp4",
+      "sha": "3c07aa77c857ebb9942c74f941549bd80bce6693f45501185cbf5fb59436af4a",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 23.9,
+      "end_s": 28.9,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 17,
+      "usable_pose_samples": 17,
+      "peak_arm_approach": 0.5115680272124932,
+      "sequence_samples": 12,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.20448082050505445,
+          "reciprocal_arms_with_body_change": 0.10224041025252723,
+          "closing": 0.288550749809106,
+          "reopening": 0.0,
+          "start_s": 25.233333333333334,
+          "end_s": 26.566666666666666
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.20448082050505445,
+          "reciprocal_arms_with_body_change": 0.10224041025252723,
+          "closing": 0.288550749809106,
+          "reopening": 0.0,
+          "start_s": 25.233333333333334,
+          "end_s": 26.566666666666666
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_115_0_0_1_0.mp4",
+      "sha": "f26dfefd42488f5733d38e398d0d9709a1dd8da8e89aaef8b98cb722c2523854",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 2269.5,
+      "end_s": 2274.5,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 14,
+      "peak_arm_approach": 1.228552759826362,
+      "sequence_samples": 12,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.39696616428712533,
+          "reciprocal_arms_with_body_change": 0.2354298902473569,
+          "closing": 0.09296092186532318,
+          "reopening": 0.04653647014241574,
+          "start_s": 2271.1,
+          "end_s": 2272.4333333333334
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.39696616428712533,
+          "reciprocal_arms_with_body_change": 0.2354298902473569,
+          "closing": 0.09296092186532318,
+          "reopening": 0.04653647014241574,
+          "start_s": 2271.1,
+          "end_s": 2272.4333333333334
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_378_0_0_1_0.mp4",
+      "sha": "cec4adbf625c7eff6cc94b896f5af1088348685ef99f054a6c0549c66db52062",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 54.3,
+      "end_s": 59.3,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 19,
+      "peak_arm_approach": 2.6077326289865996,
+      "sequence_samples": 15,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 1.133560005286156,
+          "reciprocal_arms_with_body_change": 0.749175422418156,
+          "closing": 0.6133233402644782,
+          "reopening": 0.0804524766772422,
+          "start_s": 57.5,
+          "end_s": 58.833333333333336
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 1.133560005286156,
+          "reciprocal_arms_with_body_change": 0.749175422418156,
+          "closing": 0.6133233402644782,
+          "reopening": 0.0804524766772422,
+          "start_s": 57.5,
+          "end_s": 58.833333333333336
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_308_0_0_1_0.mp4",
+      "sha": "2c95d9c39b9d9e7890f02afc28981d3cf9fa3489092b48e5f53b21f1a6553a8a",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 158.3,
+      "end_s": 163.3,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 4,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_407_0_0_1_0.mp4",
+      "sha": "d698eb21ae0e458ea6cdadea471ecddcc68ffe11af34489731367b79da0589e3",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 0.0,
+      "end_s": 5.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 17,
+      "persistent_pair_samples": 10,
+      "usable_pose_samples": 10,
+      "peak_arm_approach": 0.47104709221472113,
+      "sequence_samples": 6,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.06747059647695643,
+          "reciprocal_arms_with_body_change": 0.03373529823847821,
+          "closing": 0.2959334775396377,
+          "reopening": 0.0,
+          "start_s": 2.1333333333333333,
+          "end_s": 3.466666666666667
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.06747059647695643,
+          "reciprocal_arms_with_body_change": 0.03373529823847821,
+          "closing": 0.2959334775396377,
+          "reopening": 0.0,
+          "start_s": 2.1333333333333333,
+          "end_s": 3.466666666666667
+        }
+      }
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_514_0_0_1_0.mp4",
+      "sha": "bfe58137472a1fd07677256956bc7ebf0b9dd830234dfdbb66854c57e622d81a",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 806.3,
+      "end_s": 811.3,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 14,
+      "persistent_pair_samples": 2,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_355_0_0_1_0.mp4",
+      "sha": "f303bc93f992823b145dd92fe933a58afb8c9555c5f5c2100bed27ad1458dba4",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 377.5,
+      "end_s": 382.5,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 6,
+      "usable_pose_samples": 6,
+      "peak_arm_approach": 1.2192321355088445,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_438_0_0_1_0.mp4",
+      "sha": "0745fecfafd33368345a9d7923dc1b18b503562cf7995af8f4126ba7d53684a5",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 627.1,
+      "end_s": 632.1,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 6,
+      "usable_pose_samples": 4,
+      "peak_arm_approach": 1.9574873866326057,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_189_0_0_1_0.mp4",
+      "sha": "7e3d842c133ee2ced83e43afee0766da6b0c4dee7b00a530d190f1fe9be199cc",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 39.1,
+      "end_s": 44.1,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 1,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "UBI_FIGHTS/normal/N_415_0_0_1_0.mp4",
+      "sha": "61c6e1fb073c0c61a9c748b4599b9833c6d674c34d2495b99a5585bf06a90318",
+      "suite": "ubi",
+      "label": 0,
+      "start_s": 118.3,
+      "end_s": 123.3,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 13,
+      "usable_pose_samples": 11,
+      "peak_arm_approach": 0.8802749356054639,
+      "sequence_samples": 4,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.20377149675402312,
+          "reciprocal_arms_with_body_change": 0.10188574837701156,
+          "closing": 0.2869248607768782,
+          "reopening": 0.0,
+          "start_s": 118.3,
+          "end_s": 119.63333333333334
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.20377149675402312,
+          "reciprocal_arms_with_body_change": 0.10188574837701156,
+          "closing": 0.2869248607768782,
+          "reopening": 0.0,
+          "start_s": 118.3,
+          "end_s": 119.63333333333334
+        }
+      }
+    },
+    {
+      "id": "Fighting003_x264.mp4",
+      "sha": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+      "suite": "external",
+      "label": 1,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "base_delay_s": 7.399999999999999,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 17,
+      "usable_pose_samples": 15,
+      "peak_arm_approach": 1.0862906594654405,
+      "sequence_samples": 11,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.23356678572994055,
+          "reciprocal_arms_with_body_change": 0.11678339286497028,
+          "closing": 0.0,
+          "reopening": 0.06288981890213835,
+          "start_s": 13.933333333333334,
+          "end_s": 15.266666666666667
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.23356678572994055,
+          "reciprocal_arms_with_body_change": 0.12822511148713084,
+          "closing": 0.05391118482722357,
+          "reopening": 0.024493462515235265,
+          "start_s": 14.2,
+          "end_s": 15.533333333333333
+        }
+      }
+    },
+    {
+      "id": "Fighting018_x264.mp4",
+      "sha": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+      "suite": "external",
+      "label": 1,
+      "start_s": 2.6666666666666665,
+      "end_s": 7.666666666666666,
+      "base_delay_s": 5.333333333333334,
+      "samples": 19,
+      "two_people_samples": 17,
+      "persistent_pair_samples": 13,
+      "usable_pose_samples": 12,
+      "peak_arm_approach": 0.3630874623900374,
+      "sequence_samples": 7,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.1906252997191867,
+          "reciprocal_arms_with_body_change": 0.09531264985959335,
+          "closing": 0.03888469532930339,
+          "reopening": 0.0,
+          "start_s": 1.6,
+          "end_s": 2.933333333333333
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.1906252997191867,
+          "reciprocal_arms_with_body_change": 0.09531264985959335,
+          "closing": 0.03888469532930339,
+          "reopening": 0.0,
+          "start_s": 1.6,
+          "end_s": 2.933333333333333
+        }
+      }
+    },
+    {
+      "id": "Fighting033_x264.mp4",
+      "sha": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+      "suite": "external",
+      "label": 1,
+      "start_s": 15.0,
+      "end_s": 20.0,
+      "base_delay_s": 1.8000000000000007,
+      "samples": 19,
+      "two_people_samples": 18,
+      "persistent_pair_samples": 13,
+      "usable_pose_samples": 13,
+      "peak_arm_approach": 1.6486047956225147,
+      "sequence_samples": 10,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.932909049450708,
+          "reciprocal_arms_with_body_change": 0.466454524725354,
+          "closing": 0.4785072593389803,
+          "reopening": 0.0,
+          "start_s": 16.066666666666666,
+          "end_s": 17.4
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.932909049450708,
+          "reciprocal_arms_with_body_change": 0.466454524725354,
+          "closing": 0.4785072593389803,
+          "reopening": 0.0,
+          "start_s": 16.066666666666666,
+          "end_s": 17.4
+        }
+      }
+    },
+    {
+      "id": "Fighting042_x264.mp4",
+      "sha": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+      "suite": "external",
+      "label": 1,
+      "start_s": 9.666666666666666,
+      "end_s": 14.666666666666666,
+      "base_delay_s": 4.733333333333334,
+      "samples": 19,
+      "two_people_samples": 3,
+      "persistent_pair_samples": 0,
+      "usable_pose_samples": 0,
+      "peak_arm_approach": null,
+      "sequence_samples": 0,
+      "strongest_sequence": {}
+    },
+    {
+      "id": "Fighting047_x264.mp4",
+      "sha": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+      "suite": "external",
+      "label": 1,
+      "start_s": 6.666666666666667,
+      "end_s": 11.666666666666668,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 16,
+      "usable_pose_samples": 16,
+      "peak_arm_approach": 1.299798238324699,
+      "sequence_samples": 13,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.7810382200216194,
+          "reciprocal_arms_with_body_change": 0.3905191100108097,
+          "closing": 0.14923603620255954,
+          "reopening": 0.0,
+          "start_s": 9.333333333333334,
+          "end_s": 10.666666666666666
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.7810382200216194,
+          "reciprocal_arms_with_body_change": 0.3905191100108097,
+          "closing": 0.14923603620255954,
+          "reopening": 0.0,
+          "start_s": 9.333333333333334,
+          "end_s": 10.666666666666666
+        }
+      }
+    },
+    {
+      "id": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+      "sha": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c",
+      "suite": "external",
+      "label": 0,
+      "start_s": 25.0,
+      "end_s": 30.0,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 19,
+      "peak_arm_approach": 0.6334364071993885,
+      "sequence_samples": 19,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.17321270612505968,
+          "reciprocal_arms_with_body_change": 0.08660635306252984,
+          "closing": 0.15641957323579792,
+          "reopening": 0.0,
+          "start_s": 26.066666666666666,
+          "end_s": 27.4
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.16449886403661934,
+          "reciprocal_arms_with_body_change": 0.08760887241152579,
+          "closing": 0.031540604471679556,
+          "reopening": 0.016290204873460556,
+          "start_s": 26.866666666666667,
+          "end_s": 28.2
+        }
+      }
+    },
+    {
+      "id": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+      "sha": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+      "suite": "external",
+      "label": 0,
+      "start_s": 7.1,
+      "end_s": 12.1,
+      "base_delay_s": null,
+      "samples": 19,
+      "two_people_samples": 19,
+      "persistent_pair_samples": 19,
+      "usable_pose_samples": 19,
+      "peak_arm_approach": 0.35348232080817354,
+      "sequence_samples": 16,
+      "strongest_sequence": {
+        "reciprocal_arms": {
+          "reciprocal_arms": 0.2310724918726693,
+          "reciprocal_arms_with_body_change": 0.11553624593633464,
+          "closing": 0.0,
+          "reopening": 0.059635500720403856,
+          "start_s": 7.633333333333334,
+          "end_s": 8.966666666666667
+        },
+        "reciprocal_arms_with_body_change": {
+          "reciprocal_arms": 0.2310724918726693,
+          "reciprocal_arms_with_body_change": 0.11698616412675115,
+          "closing": 0.0031373665005860474,
+          "reopening": 0.042554016609234524,
+          "start_s": 8.166666666666666,
+          "end_s": 9.5
+        }
+      }
+    }
+  ]
+}

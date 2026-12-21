@@ -1,0 +1,941 @@
+{
+  "scope": "Paired offline file analysis, using the exact standard application upload route and the fixed R3D-18 indoor route. The standard route does not expose comparable timestamp intervals.",
+  "manifest_sha256": "64ff262bb88cae966e8ebd4b8d8fc85b0463f2496e0fdac90fd0c5f02198da12",
+  "standard_checkpoint_sha256": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+  "indoor_checkpoint_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "thresholds": {
+    "standard": 0.8,
+    "indoor": 0.82
+  },
+  "aggregate": {
+    "videos": 50,
+    "standard": {
+      "tp": 12,
+      "tn": 14,
+      "fp": 16,
+      "fn": 8,
+      "accuracy": 0.52,
+      "sensitivity": 0.6,
+      "specificity": 0.4666666666666667,
+      "balanced_accuracy": 0.5333333333333333
+    },
+    "r3d": {
+      "tp": 18,
+      "tn": 27,
+      "fp": 3,
+      "fn": 2,
+      "accuracy": 0.9,
+      "sensitivity": 0.9,
+      "specificity": 0.9,
+      "balanced_accuracy": 0.9
+    },
+    "corrected_from_standard": 21,
+    "worsened_from_standard": 2
+  },
+  "by_environment": {
+    "yeme_icme_servis": {
+      "videos": 50,
+      "standard": {
+        "tp": 12,
+        "tn": 14,
+        "fp": 16,
+        "fn": 8,
+        "accuracy": 0.52,
+        "sensitivity": 0.6,
+        "specificity": 0.4666666666666667,
+        "balanced_accuracy": 0.5333333333333333
+      },
+      "r3d": {
+        "tp": 18,
+        "tn": 27,
+        "fp": 3,
+        "fn": 2,
+        "accuracy": 0.9,
+        "sensitivity": 0.9,
+        "specificity": 0.9,
+        "balanced_accuracy": 0.9
+      },
+      "corrected_from_standard": 21,
+      "worsened_from_standard": 2
+    }
+  },
+  "by_staging": {
+    "recorded": {
+      "videos": 50,
+      "standard": {
+        "tp": 12,
+        "tn": 14,
+        "fp": 16,
+        "fn": 8,
+        "accuracy": 0.52,
+        "sensitivity": 0.6,
+        "specificity": 0.4666666666666667,
+        "balanced_accuracy": 0.5333333333333333
+      },
+      "r3d": {
+        "tp": 18,
+        "tn": 27,
+        "fp": 3,
+        "fn": 2,
+        "accuracy": 0.9,
+        "sensitivity": 0.9,
+        "specificity": 0.9,
+        "balanced_accuracy": 0.9
+      },
+      "corrected_from_standard": 21,
+      "worsened_from_standard": 2
+    }
+  },
+  "records": [
+    {
+      "id": "yeme_icme_servis-01",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "8b233e7e0f7080d9b4eea2be32bbfa9dab2ba0d8bbbcad31001eeeb267c81b13",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-01.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.939,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-02",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "b995c1c4bbbd1b26f9de95cf349db47e4c5bed67db64760a39e7aac5e7fc6fab",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-02.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.956,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-03",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "1e530c4eb1a7b04bc38023afa63b294027d1921415e26bd47af57ba8ea6e821a",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-03.mp4",
+        "processed_frames": 3,
+        "attacker_frames": 2,
+        "max_threat_score": 0.952,
+        "alerts_created": 2,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (2 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-04",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "6d9d29c9aa6851104e4b4235eaf98190fda931dea395d93c12e2148f565ca6ea",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-04.mp4",
+        "processed_frames": 3,
+        "attacker_frames": 2,
+        "max_threat_score": 0.945,
+        "alerts_created": 2,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (2 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-05",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "a9a5ebb50d3a0534d383f8081fdae75630487aa6fd23b1069208397ebfad001c",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-05.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.155,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-06",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "e3d0c22c0d2bf2db568cb03a275c7c619a19943b2e688ae1b95c860a1b8b091d",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-06.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.832,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-07",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "395e1403bb8ab3a9c0a3433dffbc1444c7e4ad71dfd7c6b9bae79a274f604872",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-07.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.933,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-08",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "e438e89f04355ecd6003ec61b47b74e8e5de74ce1fcf899749b972e52e4ca9e7",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-08.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-09",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "d56c33224fd7bae45f272c4b6877569bf61b9233a86ac687d83184b8b982c9d8",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-09.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.959,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-10",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "2bef9d521ebb279cc1006b8d4788081024fe06bdc6004db761985a3cf6ef38f5",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-10.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.891,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-11",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "e55c39257650efd7e11ccb75ced9c287912c491c6bb29cd3748519cef7a6436e",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-11.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-12",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "f2d28bfca080caf1797b6f6dc2b1e45995957049fb54407948e4f6353be0d0ea",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-12.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.797,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-13",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "80e205eca1231fd98b301bc8140f795fb56452e936d01292ed5d3e60add096bc",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-13.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.954,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-14",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "9c0901c2b5de5923fb2ec3dce246cd40c5e85ed9079e8c3b933c9cadfda31eab",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-14.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.872,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-15",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "1ea81d5c169faccc6f085502c79a4e9b920e064fd5748342fa74e688511b93ee",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-15.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-16",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "e7ee3c5777994aa03fa6abe0d98e7c70ea54935535dccb2ebf45bb353d7aaea3",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-16.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.068,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-17",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "313b63ebce93fff4c42ed71d13ac63868ba03d1868e358a334552f937d5cef4e",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-17.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.95,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-18",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "c4d9e47bd38cc524fa309d8ac8e607ed7d662283f73e132839f3a52c68d5373d",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-18.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.957,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-19",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "3845ff22181f23127f0ac4f942a59c08bd56af29d37601bf2081c3e1a497c625",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-19.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.108,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-20",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 1,
+      "sha256": "775a96be60847fb75fb6066d28465d0832cee3e6f6415d10090c129b8c998b7a",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-20.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.796,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-21",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "58f385533396bb4229105866f605ae2f985a5b1ff4b7e206d7ff5961c19a2e78",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-21.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-22",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "f9f66181dc56b792c2c4db4548ebfb93b0c338232ac38e8ff6574427fc8f5ef0",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-22.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.948,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-23",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "7adcec4eb23921faaf311a680223f46c459a78c0cbd2230ab840372366b873db",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-23.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.599,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-24",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "a4f2a7e1a428c625eb72e6e8b0f1a1b974dfc61d86f4e565a17ac0cc105e8b6a",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-24.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.33,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-25",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "c66095056d98d1ae66faf71ee240cad1c45575ce501b489b6d3bb3a34bb4e0fa",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-25.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.887,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-26",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "487cd6bed9db93711f6611ab8f27389ae41a4676e0314309ca7ddc1532e26d9d",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-26.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.949,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-27",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "f76b3981dbb8dcd3ac5dcdc31103d6865cc3ee26526d84d68ef61a50957ee0a4",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-27.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.132,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-28",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "bc1460742a85f9288e864685d1ed75dd65706cebd645e1e10125e8589f1a463c",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-28.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-29",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "e849507d0aa74c8876e155f1bbb7a273d714d462576a919e143591e170458ff7",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-29.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.061,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-30",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "071fd17b3ec402cceabc6c651001b75eb5aae7268300dcaeb265e54fae002efc",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-30.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.821,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-31",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "12daccdaea3d8b3eaf0b005143f3e16679fdcd7c5cde87b5a5cb4a786de34e9d",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-31.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.911,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-32",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "8fd818f1f4356e4fe032b885995795bed76787e7f6adc504dd90d38ad1b3b3f3",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-32.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.96,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-33",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "bed46bea1d9fb24c84e116ed3cf825f677605405ef0d5c44c55bc2c665d89da2",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-33.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.616,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-34",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "be0da3f8b52af8637c3df18d25f3257968164d365a85403fa4bedd6b611e5e24",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-34.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.714,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-35",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "acfe7b5d558c719d3af668d65664a130716db6e8dfa13eabd75b3dbcc46f383e",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-35.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.955,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-36",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "cbf761378e18f4bfcff4af08cf7682350f698df64ee2b334eb22a7ca84f977c8",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-36.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.672,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-37",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "978751b12672de9c5b26c0f047d9e1403e0751eb67b9d149f409eda58ab7b828",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-37.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.947,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-38",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "00a2178b6a3940e1dc69a1ec495064016b3a18d535e196e08495a32e79255848",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-38.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.28,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-39",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "c3f144c13eb5b794531e83f5a520d63c242750878d2ed9f6b422c2dfd159d760",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-39.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.948,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-40",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "b6e821939a26fddb76f086fbe239b9beafb36e8b1e756851887edbdd3c121f38",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-40.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.413,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-41",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "383af9e622ef79a97ccaced853ed609a0e288e1d5a79d3ba2254263db03d78d1",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-41.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.958,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-42",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "eae86bbc310d03f66f0381ce302b1707e43a8f3d5388ca9ecc6fcca5188cf0dd",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-42.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.916,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-43",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "9beb40784935f20682397688b21894c6ce58be68e9a0e3d3f37e088562136dea",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-43.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.903,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-44",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "0c4e7280a4fc2c9a57f91da08579fb3eec14df8c0204547f14df125114130073",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-44.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.937,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-45",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "3c330fe1f81c5d8e827539260e850714ddb980f015347bbeea49215673826a50",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-45.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-46",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "d4891dae73e5387021f0410d6da61f723294bdb2fbbc8405ca37db8e50c18e92",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-46.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.356,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-47",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "e13978950323e17c845c5b13b2f9404755de7aad641f8b4f3c5fd281348f3ce6",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-47.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.952,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-48",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "c94d9134ee02c1764ce721146a5a2f59b7006ede216fb5e1b316697c63cb5459",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-48.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.952,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-49",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "dc7dfc2235a3654759dc33e2392cf666e8ce784fda2f4b70b9cac673ef5521a2",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "yeme_icme_servis-49.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.953,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "yeme_icme_servis-50",
+      "environment": "yeme_icme_servis",
+      "staged": false,
+      "label": 0,
+      "sha256": "f325a7ab664045ce48c9967d12333e95100248a977d8231923198fe5bb6faeeb",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "yeme_icme_servis-50.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.126,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "Sampled-frame review of all 11 VioPeru errors from the original MViT head with consecutive-window confirmation at the fixed cutoff in veri-katkisi-sonuclari.json. Publisher labels and performance metrics remain in force.",
+  "positive_errors": [
+    {"path": "val/Fight/f139and.avi", "observed": "Crowd moves and gathers in a street filmed from above."},
+    {"path": "val/Fight/f137and.avi", "observed": "Wide street view with people occupying a small part of the image."},
+    {"path": "val/Fight/f96and.avi", "observed": "A distant group moves at an intersection."},
+    {"path": "val/Fight/f135and.avi", "observed": "Wide street view with small figures and smoke obscuring part of the crowd."},
+    {"path": "val/Fight/f136and.avi", "observed": "Same wide street view as f135and, with a distant crowd."}
+  ],
+  "normal_errors": [
+    {"path": "val/NonFight/nf46sanj.avi", "view_group": "outdoor_night_plaza", "confirmed_score": 0.983, "observed": "Wide view of lit outdoor paths with people at a distance."},
+    {"path": "val/NonFight/nf43sanj.avi", "view_group": "outdoor_night_plaza", "confirmed_score": 0.980, "observed": "Same night view of a plaza."},
+    {"path": "val/NonFight/nf45sanj.avi", "view_group": "outdoor_night_plaza", "confirmed_score": 0.979, "observed": "Same night view of a plaza."},
+    {"path": "val/NonFight/nf73and.avi", "confirmed_score": 0.612, "observed": "Night street with moving blue illumination."},
+    {"path": "val/NonFight/nf3tala.avi", "confirmed_score": 0.584, "observed": "People and vehicles at a fuel pump, from an overhead view."},
+    {"path": "val/NonFight/nf94and.avi", "confirmed_score": 0.480, "observed": "Wide street with distant pedestrians and a zoom change near the end."}
+  ],
+  "limit": "The five missed positive clips use outdoor street cameras. Sampled stills do not resolve what physically happens among the distant people. Camera-group counts describe observed views, not independently confirmed camera metadata."
+}

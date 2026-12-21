@@ -1,0 +1,193 @@
+{
+  "scope": "Camera/source groups separate for the fitted verifier. Previously measured UBI and external cohorts replayed after training; no choices use their labels here. The base R3D model predates this split.",
+  "checkpoint": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "training_inputs": "698816c304bff427df06a5dc0efb6232ae2f886591c3b37b5abc2b4df2b61b74",
+  "manifest": "18fc050e6ab25aab387d82856bbd271dee55681366e36ef593fbfbc47134d50d",
+  "fitted": {
+    "coef": [
+      -0.31140256601247535,
+      0.0742616519352152
+    ],
+    "bias": 0.22891648227255781,
+    "labeled_groups": {
+      "1": 28,
+      "0": 18
+    },
+    "cutoff": 0.5505016052904689,
+    "examples": {
+      "UBI_1": 34,
+      "UBI_0": 23,
+      "AIRTLab_0": 9
+    }
+  },
+  "calibration": {
+    "sparse_UBI": {
+      "baseline_negative_alarms": 5,
+      "gated_negative_alarms": 5,
+      "gated_positive_alarms": 7
+    },
+    "sources": {
+      "AIRTLab": {
+        "base": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 12,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_alarm_seconds": 0.0,
+          "normal_duration_seconds": 66.667
+        },
+        "gated": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 12,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_alarm_seconds": 0.0,
+          "normal_duration_seconds": 66.667
+        }
+      },
+      "SCFD": {
+        "base": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 10,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_alarm_seconds": 0.0,
+          "normal_duration_seconds": 20.202
+        },
+        "gated": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 10,
+          "fn": 0,
+          "accuracy": 1.0,
+          "false_alarm_seconds": 0.0,
+          "normal_duration_seconds": 20.202
+        }
+      }
+    }
+  },
+  "ubi": {
+    "base": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 15,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 19.14,
+      "alarm_seconds_labeled_pct": 25.31,
+      "intervals_with_completed_alarm": 8,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "local": {
+      "threshold": 0.83,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 17,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 24.96,
+      "alarm_seconds_labeled_pct": 28.48,
+      "intervals_with_completed_alarm": 10,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "gated": {
+      "threshold": 0.83,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 14,
+      "normal_alarm_seconds": 33.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 5,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 20.0,
+      "alarm_seconds_labeled_pct": 30.7,
+      "intervals_with_completed_alarm": 9,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 10.924855491329481
+    }
+  },
+  "other_sources": {
+    "VioPeru": {
+      "base": {
+        "tp": 13,
+        "fp": 5,
+        "tn": 20,
+        "fn": 12,
+        "accuracy": 0.66,
+        "false_alarm_seconds": 21.633,
+        "normal_duration_seconds": 125.3
+      },
+      "local": {
+        "tp": 16,
+        "fp": 6,
+        "tn": 19,
+        "fn": 9,
+        "accuracy": 0.7,
+        "false_alarm_seconds": 20.5,
+        "normal_duration_seconds": 125.3
+      },
+      "gated": {
+        "tp": 11,
+        "fp": 5,
+        "tn": 20,
+        "fn": 14,
+        "accuracy": 0.62,
+        "false_alarm_seconds": 18.9,
+        "normal_duration_seconds": 125.3
+      }
+    },
+    "CAVIAR_Grenoble": {
+      "base": {
+        "tp": 4,
+        "fp": 4,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "false_alarm_seconds": 27.56,
+        "normal_duration_seconds": 113.28
+      },
+      "local": {
+        "tp": 4,
+        "fp": 4,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "false_alarm_seconds": 26.76,
+        "normal_duration_seconds": 113.28
+      },
+      "gated": {
+        "tp": 4,
+        "fp": 4,
+        "tn": 0,
+        "fn": 0,
+        "accuracy": 0.5,
+        "false_alarm_seconds": 26.76,
+        "normal_duration_seconds": 113.28
+      }
+    }
+  },
+  "gates": {
+    "more_timed_events": true,
+    "preserves_positive_videos": true,
+    "preserves_normal_seconds": true,
+    "preserves_normal_intervals": true,
+    "other_sources_preserved": false
+  },
+  "action": "retain_original"
+}

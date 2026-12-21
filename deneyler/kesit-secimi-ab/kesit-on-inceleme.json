@@ -1,0 +1,286 @@
+{
+  "schema": "gorsel-on-inceleme-v1",
+  "method": "Assistant visual triage. Six equally spaced frames per clip: 0, 3, 6, 9, 12, 15.",
+  "scope": "Sampling of the exact first training epoch windows. Not independently human-reviewed or suitable as training ground truth.",
+  "meanings": {
+    "gorunur": "Apparent active physical fighting or assault is visible in the sampled frames.",
+    "gorunmuyor": "No active fighting is visible in the sampled frames. A missed transition between samples is possible.",
+    "spor_musabakasi": "Organized combat sport is visible, a different context from indoor surveillance fight detection.",
+    "belirsiz": "Can't reliably distinguish the action or its context from the sampled frames."
+  },
+  "manifest_sha256": "efbee11c97f648cd2e5ecf6193166a034ca7bccb76948bc3ada2ea898242b0a2",
+  "counts": {
+    "gorunmuyor": 3,
+    "gorunur": 20,
+    "belirsiz": 24,
+    "spor_musabakasi": 3
+  },
+  "by_source": {
+    "RLVS": {
+      "gorunmuyor": 3,
+      "gorunur": 17,
+      "belirsiz": 22,
+      "spor_musabakasi": 3
+    },
+    "SCFD": {
+      "gorunur": 2,
+      "belirsiz": 1
+    },
+    "AIRTLab": {
+      "gorunur": 1,
+      "belirsiz": 1
+    }
+  },
+  "records": [
+    {
+      "id": "K01",
+      "source": "RLVS",
+      "assessment": "gorunmuyor"
+    },
+    {
+      "id": "K02",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K03",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K04",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K05",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K06",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K07",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K08",
+      "source": "SCFD",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K09",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K10",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K11",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K12",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K13",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K14",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K15",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K16",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K17",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K18",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K19",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K20",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K21",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K22",
+      "source": "RLVS",
+      "assessment": "spor_musabakasi"
+    },
+    {
+      "id": "K23",
+      "source": "SCFD",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K24",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K25",
+      "source": "AIRTLab",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K26",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K27",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K28",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K29",
+      "source": "RLVS",
+      "assessment": "gorunmuyor"
+    },
+    {
+      "id": "K30",
+      "source": "SCFD",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K31",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K32",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K33",
+      "source": "RLVS",
+      "assessment": "spor_musabakasi"
+    },
+    {
+      "id": "K34",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K35",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K36",
+      "source": "AIRTLab",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K37",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K38",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K39",
+      "source": "RLVS",
+      "assessment": "gorunmuyor"
+    },
+    {
+      "id": "K40",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K41",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K42",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K43",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K44",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K45",
+      "source": "RLVS",
+      "assessment": "spor_musabakasi"
+    },
+    {
+      "id": "K46",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K47",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    },
+    {
+      "id": "K48",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K49",
+      "source": "RLVS",
+      "assessment": "gorunur"
+    },
+    {
+      "id": "K50",
+      "source": "RLVS",
+      "assessment": "belirsiz"
+    }
+  ]
+}

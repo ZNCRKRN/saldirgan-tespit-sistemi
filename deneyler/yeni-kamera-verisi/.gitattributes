@@ -1,2 +1,4 @@
 ortak-100-alarm/*.json -text
 bagimsiz-100-kamera/*.json -text
+# Recorded SHA-256 values use the Windows bytes of replay inputs.
+yeni-dis-test/*.json text eol=crlf

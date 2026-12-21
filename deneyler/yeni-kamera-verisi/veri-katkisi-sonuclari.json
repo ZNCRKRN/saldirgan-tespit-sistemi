@@ -1,0 +1,1582 @@
+{
+  "scope": "Paired study on the same frozen encoder. Primary cutoffs respect the historical calibration clip budget and the long UBI normal recordings budget. The long-normal-only operating point was evaluated first and exposed weak calibration coverage. UBI development, VioPeru and the five UCF test videos do not choose cutoffs.",
+  "added_examples_by_source": {
+    "UCA": 16,
+    "MEVA": 22
+  },
+  "added_labels": {
+    "1": 16,
+    "0": 22
+  },
+  "original_examples": 487,
+  "same_camera_normal_examples": 10,
+  "target_false_seconds_per_normal_hour": 13.526011560693643,
+  "base": {
+    "ubi": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 15,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 19.14,
+      "alarm_seconds_labeled_pct": 25.31,
+      "intervals_with_completed_alarm": 8,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "vioperu": {
+      "tp": 13,
+      "tn": 20,
+      "fp": 5,
+      "fn": 12,
+      "accuracy": 0.66,
+      "balanced_accuracy": 0.66,
+      "normal_videos": 25,
+      "normal_videos_with_alarm": 5,
+      "normal_alarm_intervals": 5,
+      "normal_hours": 0.03480555555555556,
+      "normal_alarm_seconds": 21.633,
+      "false_alarm_seconds_per_hour": 621.5387071029528
+    },
+    "ucf": [
+      {
+        "threshold": 0.82,
+        "highest_score": 0.9985941052436829,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.13333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 12.0,
+            "end_s": 13.6,
+            "peak_score": 0.8312
+          },
+          {
+            "start_s": 16.0,
+            "end_s": 21.6,
+            "peak_score": 0.9723
+          },
+          {
+            "start_s": 22.4,
+            "end_s": 25.6,
+            "peak_score": 0.9026
+          },
+          {
+            "start_s": 28.8,
+            "end_s": 32.8,
+            "peak_score": 0.9053
+          },
+          {
+            "start_s": 35.2,
+            "end_s": 39.2,
+            "peak_score": 0.9705
+          },
+          {
+            "start_s": 40.0,
+            "end_s": 66.367,
+            "peak_score": 0.9986
+          },
+          {
+            "start_s": 66.4,
+            "end_s": 76.0,
+            "peak_score": 0.9767
+          },
+          {
+            "start_s": 80.8,
+            "end_s": 100.8,
+            "peak_score": 0.9942
+          }
+        ]
+      },
+      {
+        "threshold": 0.82,
+        "highest_score": 0.968031644821167,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          5.333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 6.4,
+            "end_s": 11.2,
+            "peak_score": 0.9271
+          },
+          {
+            "start_s": 12.0,
+            "end_s": 13.8,
+            "peak_score": 0.968
+          }
+        ]
+      },
+      {
+        "threshold": 0.82,
+        "highest_score": 0.998840868473053,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          1.8
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 5.6,
+            "end_s": 16.8,
+            "peak_score": 0.9857
+          },
+          {
+            "start_s": 19.2,
+            "end_s": 36.833,
+            "peak_score": 0.9988
+          }
+        ]
+      },
+      {
+        "threshold": 0.82,
+        "highest_score": 0.9929643869400024,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          4.733333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 12.8,
+            "end_s": 20.0,
+            "peak_score": 0.9636
+          },
+          {
+            "start_s": 21.6,
+            "end_s": 44.8,
+            "peak_score": 0.993
+          },
+          {
+            "start_s": 50.4,
+            "end_s": 68.0,
+            "peak_score": 0.9917
+          },
+          {
+            "start_s": 70.4,
+            "end_s": 72.0,
+            "peak_score": 0.829
+          }
+        ]
+      },
+      {
+        "threshold": 0.82,
+        "highest_score": 0.9999334812164307,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.5333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 2.4,
+            "end_s": 64.8,
+            "peak_score": 0.9999
+          },
+          {
+            "start_s": 65.6,
+            "end_s": 132.8,
+            "peak_score": 0.9995
+          },
+          {
+            "start_s": 134.4,
+            "end_s": 136.0,
+            "peak_score": 0.8534
+          },
+          {
+            "start_s": 136.8,
+            "end_s": 148.633,
+            "peak_score": 0.9916
+          }
+        ]
+      }
+    ],
+    "temporal_confirmation": {
+      "scope": "Earlier window must start 0.4 to 0.85 seconds before the current window. Primary cutoff stays unchanged. The equal-load cutoff is retrospective.",
+      "ubi": {
+        "threshold": 0.82,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 1,
+        "normal_ranges": 11,
+        "normal_alarm_seconds": 23.2,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 3,
+        "matches_iou50": 1,
+        "labeled_seconds_covered_pct": 12.44,
+        "alarm_seconds_labeled_pct": 25.65,
+        "intervals_with_completed_alarm": 6,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 7.543352601156069
+      },
+      "vioperu": {
+        "tp": 9,
+        "tn": 20,
+        "fp": 5,
+        "fn": 16,
+        "accuracy": 0.58,
+        "balanced_accuracy": 0.5800000000000001,
+        "normal_videos": 25,
+        "normal_videos_with_alarm": 5,
+        "normal_alarm_intervals": 5,
+        "normal_hours": 0.03480555555555556,
+        "normal_alarm_seconds": 16.8,
+        "false_alarm_seconds_per_hour": 482.6815642458099
+      },
+      "diagnostic_equal_ubi_false_load": {
+        "threshold": 0.7092342972755433,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 1,
+        "normal_ranges": 15,
+        "normal_alarm_seconds": 41.6,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 10,
+        "matches_iou50": 3,
+        "labeled_seconds_covered_pct": 22.35,
+        "alarm_seconds_labeled_pct": 27.0,
+        "intervals_with_completed_alarm": 9,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 13.526011560693643
+      },
+      "ucf": [
+        {
+          "threshold": 0.82,
+          "highest_score": 0.9969052672386169,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.13333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 16.8,
+              "end_s": 20.0,
+              "peak_score": 0.9324
+            },
+            {
+              "start_s": 23.2,
+              "end_s": 25.6,
+              "peak_score": 0.8511
+            },
+            {
+              "start_s": 29.6,
+              "end_s": 32.8,
+              "peak_score": 0.9044
+            },
+            {
+              "start_s": 36.0,
+              "end_s": 39.2,
+              "peak_score": 0.9693
+            },
+            {
+              "start_s": 40.8,
+              "end_s": 42.4,
+              "peak_score": 0.8822
+            },
+            {
+              "start_s": 43.2,
+              "end_s": 48.8,
+              "peak_score": 0.9788
+            },
+            {
+              "start_s": 49.6,
+              "end_s": 66.367,
+              "peak_score": 0.9969
+            },
+            {
+              "start_s": 67.2,
+              "end_s": 76.0,
+              "peak_score": 0.9521
+            },
+            {
+              "start_s": 81.6,
+              "end_s": 100.8,
+              "peak_score": 0.9865
+            }
+          ]
+        },
+        {
+          "threshold": 0.82,
+          "highest_score": 0.8850224018096924,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            6.133333333333334
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 7.2,
+              "end_s": 11.2,
+              "peak_score": 0.885
+            }
+          ]
+        },
+        {
+          "threshold": 0.82,
+          "highest_score": 0.9970197081565857,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            2.6
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 6.4,
+              "end_s": 16.8,
+              "peak_score": 0.9809
+            },
+            {
+              "start_s": 20.0,
+              "end_s": 36.833,
+              "peak_score": 0.997
+            }
+          ]
+        },
+        {
+          "threshold": 0.82,
+          "highest_score": 0.9903602600097656,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            5.2
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 13.267,
+              "end_s": 18.4,
+              "peak_score": 0.9493
+            },
+            {
+              "start_s": 22.4,
+              "end_s": 32.0,
+              "peak_score": 0.9782
+            },
+            {
+              "start_s": 32.8,
+              "end_s": 44.8,
+              "peak_score": 0.9776
+            },
+            {
+              "start_s": 51.2,
+              "end_s": 54.4,
+              "peak_score": 0.8759
+            },
+            {
+              "start_s": 55.2,
+              "end_s": 56.8,
+              "peak_score": 0.8455
+            },
+            {
+              "start_s": 57.6,
+              "end_s": 66.4,
+              "peak_score": 0.9904
+            }
+          ]
+        },
+        {
+          "threshold": 0.82,
+          "highest_score": 0.9999058246612549,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.5333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 3.2,
+              "end_s": 64.8,
+              "peak_score": 0.9999
+            },
+            {
+              "start_s": 66.4,
+              "end_s": 109.6,
+              "peak_score": 0.9972
+            },
+            {
+              "start_s": 110.4,
+              "end_s": 132.8,
+              "peak_score": 0.9984
+            },
+            {
+              "start_s": 137.6,
+              "end_s": 148.633,
+              "peak_score": 0.9903
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "arms": {
+    "A_original_only": {
+      "threshold": 0.4661805864158617,
+      "calibration": {
+        "normal_videos": 12,
+        "normal_videos_with_alarm": 0,
+        "normal_alarm_intervals": 0,
+        "normal_hours": 0.6666666666666666,
+        "normal_alarm_seconds": 0.0,
+        "false_alarm_seconds_per_hour": 0.0
+      },
+      "clip_calibration": {
+        "threshold": 0.4661805864158617,
+        "normal_windows": 66,
+        "base_fp": 19,
+        "candidate_fp": 19,
+        "base_tp": 22,
+        "candidate_tp": 23
+      },
+      "ubi": {
+        "threshold": 0.4661805864158617,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 4,
+        "normal_ranges": 20,
+        "normal_alarm_seconds": 81.033,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 10,
+        "matches_iou50": 3,
+        "labeled_seconds_covered_pct": 32.5,
+        "alarm_seconds_labeled_pct": 28.61,
+        "intervals_with_completed_alarm": 14,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 26.347434971098266
+      },
+      "long_only_ubi": {
+        "threshold": 0.1,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 10,
+        "normal_ranges": 74,
+        "normal_alarm_seconds": 422.333,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 21,
+        "matches_iou50": 3,
+        "labeled_seconds_covered_pct": 69.83,
+        "alarm_seconds_labeled_pct": 19.33,
+        "intervals_with_completed_alarm": 24,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 137.31925578034685
+      },
+      "long_only_vioperu": {
+        "tp": 23,
+        "tn": 8,
+        "fp": 17,
+        "fn": 2,
+        "accuracy": 0.62,
+        "balanced_accuracy": 0.62,
+        "normal_videos": 25,
+        "normal_videos_with_alarm": 17,
+        "normal_alarm_intervals": 17,
+        "normal_hours": 0.03480555555555556,
+        "normal_alarm_seconds": 73.133,
+        "false_alarm_seconds_per_hour": 2101.187549880287
+      },
+      "diagnostic_equal_ubi_false_load": {
+        "threshold": 0.5668314361405953,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 1,
+        "normal_ranges": 13,
+        "normal_alarm_seconds": 41.6,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 7,
+        "matches_iou50": 2,
+        "labeled_seconds_covered_pct": 26.77,
+        "alarm_seconds_labeled_pct": 33.14,
+        "intervals_with_completed_alarm": 11,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 13.526011560693643
+      },
+      "vioperu": {
+        "tp": 21,
+        "tn": 16,
+        "fp": 9,
+        "fn": 4,
+        "accuracy": 0.74,
+        "balanced_accuracy": 0.74,
+        "normal_videos": 25,
+        "normal_videos_with_alarm": 9,
+        "normal_alarm_intervals": 10,
+        "normal_hours": 0.03480555555555556,
+        "normal_alarm_seconds": 31.887,
+        "false_alarm_seconds_per_hour": 916.1468475658419
+      },
+      "ucf": [
+        {
+          "threshold": 0.4661805864158617,
+          "highest_score": 0.9974643100853187,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.13333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 12.0,
+              "end_s": 103.4,
+              "peak_score": 0.9975
+            }
+          ]
+        },
+        {
+          "threshold": 0.4661805864158617,
+          "highest_score": 0.9553874983580743,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.5333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 1.6,
+              "end_s": 16.8,
+              "peak_score": 0.9554
+            },
+            {
+              "start_s": 36.567,
+              "end_s": 38.167,
+              "peak_score": 0.6215
+            }
+          ]
+        },
+        {
+          "threshold": 0.4661805864158617,
+          "highest_score": 0.9924738250158414,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.2
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 1.6,
+              "peak_score": 0.4899
+            },
+            {
+              "start_s": 4.8,
+              "end_s": 36.833,
+              "peak_score": 0.9925
+            }
+          ]
+        },
+        {
+          "threshold": 0.4661805864158617,
+          "highest_score": 0.9877369140651137,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.7333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 6.4,
+              "peak_score": 0.7834
+            },
+            {
+              "start_s": 8.8,
+              "end_s": 74.567,
+              "peak_score": 0.9877
+            }
+          ]
+        },
+        {
+          "threshold": 0.4661805864158617,
+          "highest_score": 0.9993539874754475,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.5333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 148.633,
+              "peak_score": 0.9994
+            }
+          ]
+        }
+      ],
+      "temporal_confirmation": {
+        "scope": "Earlier window must start 0.4 to 0.85 seconds before the current window. Primary cutoff stays unchanged. The equal-load cutoff is retrospective.",
+        "ubi": {
+          "threshold": 0.4661805864158617,
+          "positive_videos": 6,
+          "normal_videos": 53,
+          "positive_videos_with_alarm": 6,
+          "normal_videos_with_alarm": 1,
+          "normal_ranges": 14,
+          "normal_alarm_seconds": 47.2,
+          "labeled_intervals": 28,
+          "intervals_covered_at_least_half": 8,
+          "matches_iou50": 2,
+          "labeled_seconds_covered_pct": 24.08,
+          "alarm_seconds_labeled_pct": 31.54,
+          "intervals_with_completed_alarm": 9,
+          "normal_hours": 3.0755555555555554,
+          "false_alarm_seconds_per_hour": 15.346820809248557
+        },
+        "vioperu": {
+          "tp": 20,
+          "tn": 19,
+          "fp": 6,
+          "fn": 5,
+          "accuracy": 0.78,
+          "balanced_accuracy": 0.78,
+          "normal_videos": 25,
+          "normal_videos_with_alarm": 6,
+          "normal_alarm_intervals": 6,
+          "normal_hours": 0.03480555555555556,
+          "normal_alarm_seconds": 19.333,
+          "false_alarm_seconds_per_hour": 555.4573024740622
+        },
+        "diagnostic_equal_ubi_false_load": {
+          "threshold": 0.47459785115270114,
+          "positive_videos": 6,
+          "normal_videos": 53,
+          "positive_videos_with_alarm": 6,
+          "normal_videos_with_alarm": 1,
+          "normal_ranges": 13,
+          "normal_alarm_seconds": 41.6,
+          "labeled_intervals": 28,
+          "intervals_covered_at_least_half": 8,
+          "matches_iou50": 2,
+          "labeled_seconds_covered_pct": 22.5,
+          "alarm_seconds_labeled_pct": 31.0,
+          "intervals_with_completed_alarm": 9,
+          "normal_hours": 3.0755555555555554,
+          "false_alarm_seconds_per_hour": 13.526011560693643
+        },
+        "ucf": [
+          {
+            "threshold": 0.4661805864158617,
+            "highest_score": 0.996361347870392,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.13333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 12.8,
+                "end_s": 15.2,
+                "peak_score": 0.4959
+              },
+              {
+                "start_s": 16.0,
+                "end_s": 25.6,
+                "peak_score": 0.9199
+              },
+              {
+                "start_s": 26.4,
+                "end_s": 28.0,
+                "peak_score": 0.4726
+              },
+              {
+                "start_s": 28.8,
+                "end_s": 42.4,
+                "peak_score": 0.9579
+              },
+              {
+                "start_s": 43.2,
+                "end_s": 103.2,
+                "peak_score": 0.9964
+              }
+            ]
+          },
+          {
+            "threshold": 0.4661805864158617,
+            "highest_score": 0.9197925532333283,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              1.3333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 2.4,
+                "end_s": 4.8,
+                "peak_score": 0.6091
+              },
+              {
+                "start_s": 5.6,
+                "end_s": 16.8,
+                "peak_score": 0.9198
+              }
+            ]
+          },
+          {
+            "threshold": 0.4661805864158617,
+            "highest_score": 0.9868846686268232,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.2
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 5.6,
+                "end_s": 36.833,
+                "peak_score": 0.9869
+              }
+            ]
+          },
+          {
+            "threshold": 0.4661805864158617,
+            "highest_score": 0.9775747483431411,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              1.5333333333333334
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 0.8,
+                "end_s": 6.4,
+                "peak_score": 0.7525
+              },
+              {
+                "start_s": 9.6,
+                "end_s": 74.4,
+                "peak_score": 0.9776
+              }
+            ]
+          },
+          {
+            "threshold": 0.4661805864158617,
+            "highest_score": 0.9992268782964407,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.5333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 0.8,
+                "end_s": 148.633,
+                "peak_score": 0.9992
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "B_with_new": {
+      "threshold": 0.5106223904086891,
+      "calibration": {
+        "normal_videos": 12,
+        "normal_videos_with_alarm": 0,
+        "normal_alarm_intervals": 0,
+        "normal_hours": 0.6666666666666666,
+        "normal_alarm_seconds": 0.0,
+        "false_alarm_seconds_per_hour": 0.0
+      },
+      "clip_calibration": {
+        "threshold": 0.5106223904086891,
+        "normal_windows": 66,
+        "base_fp": 19,
+        "candidate_fp": 19,
+        "base_tp": 22,
+        "candidate_tp": 20
+      },
+      "ubi": {
+        "threshold": 0.5106223904086891,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 3,
+        "normal_ranges": 17,
+        "normal_alarm_seconds": 52.8,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 9,
+        "matches_iou50": 3,
+        "labeled_seconds_covered_pct": 33.6,
+        "alarm_seconds_labeled_pct": 34.23,
+        "intervals_with_completed_alarm": 13,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 17.167630057803468
+      },
+      "long_only_ubi": {
+        "threshold": 0.1,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 9,
+        "normal_ranges": 72,
+        "normal_alarm_seconds": 413.533,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 21,
+        "matches_iou50": 3,
+        "labeled_seconds_covered_pct": 67.93,
+        "alarm_seconds_labeled_pct": 19.18,
+        "intervals_with_completed_alarm": 24,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 134.45798410404626
+      },
+      "long_only_vioperu": {
+        "tp": 23,
+        "tn": 8,
+        "fp": 17,
+        "fn": 2,
+        "accuracy": 0.62,
+        "balanced_accuracy": 0.62,
+        "normal_videos": 25,
+        "normal_videos_with_alarm": 17,
+        "normal_alarm_intervals": 17,
+        "normal_hours": 0.03480555555555556,
+        "normal_alarm_seconds": 74.6,
+        "false_alarm_seconds_per_hour": 2143.335993615323
+      },
+      "diagnostic_equal_ubi_false_load": {
+        "threshold": 0.5366606619432931,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 3,
+        "normal_ranges": 16,
+        "normal_alarm_seconds": 41.6,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 7,
+        "matches_iou50": 3,
+        "labeled_seconds_covered_pct": 31.95,
+        "alarm_seconds_labeled_pct": 35.13,
+        "intervals_with_completed_alarm": 12,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 13.526011560693643
+      },
+      "vioperu": {
+        "tp": 21,
+        "tn": 15,
+        "fp": 10,
+        "fn": 4,
+        "accuracy": 0.72,
+        "balanced_accuracy": 0.72,
+        "normal_videos": 25,
+        "normal_videos_with_alarm": 10,
+        "normal_alarm_intervals": 10,
+        "normal_hours": 0.03480555555555556,
+        "normal_alarm_seconds": 41.453,
+        "false_alarm_seconds_per_hour": 1190.9880287310455
+      },
+      "ucf": [
+        {
+          "threshold": 0.5106223904086891,
+          "highest_score": 0.9980499112457726,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.13333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 12.0,
+              "end_s": 13.6,
+              "peak_score": 0.6926
+            },
+            {
+              "start_s": 15.2,
+              "end_s": 27.2,
+              "peak_score": 0.9492
+            },
+            {
+              "start_s": 28.0,
+              "end_s": 103.4,
+              "peak_score": 0.998
+            }
+          ]
+        },
+        {
+          "threshold": 0.5106223904086891,
+          "highest_score": 0.9668222185481861,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.5333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 1.6,
+              "end_s": 16.8,
+              "peak_score": 0.9668
+            },
+            {
+              "start_s": 36.567,
+              "end_s": 38.167,
+              "peak_score": 0.6149
+            }
+          ]
+        },
+        {
+          "threshold": 0.5106223904086891,
+          "highest_score": 0.9938500248403797,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.2
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 4.8,
+              "end_s": 36.833,
+              "peak_score": 0.9939
+            }
+          ]
+        },
+        {
+          "threshold": 0.5106223904086891,
+          "highest_score": 0.9910579625609299,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.7333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 6.4,
+              "peak_score": 0.8232
+            },
+            {
+              "start_s": 8.8,
+              "end_s": 74.4,
+              "peak_score": 0.9911
+            }
+          ]
+        },
+        {
+          "threshold": 0.5106223904086891,
+          "highest_score": 0.9993321548388964,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.5333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 148.633,
+              "peak_score": 0.9993
+            }
+          ]
+        }
+      ],
+      "temporal_confirmation": {
+        "scope": "Earlier window must start 0.4 to 0.85 seconds before the current window. Primary cutoff stays unchanged. The equal-load cutoff is retrospective.",
+        "ubi": {
+          "threshold": 0.5106223904086891,
+          "positive_videos": 6,
+          "normal_videos": 53,
+          "positive_videos_with_alarm": 6,
+          "normal_videos_with_alarm": 1,
+          "normal_ranges": 9,
+          "normal_alarm_seconds": 28.0,
+          "labeled_intervals": 28,
+          "intervals_covered_at_least_half": 5,
+          "matches_iou50": 2,
+          "labeled_seconds_covered_pct": 24.28,
+          "alarm_seconds_labeled_pct": 36.84,
+          "intervals_with_completed_alarm": 9,
+          "normal_hours": 3.0755555555555554,
+          "false_alarm_seconds_per_hour": 9.104046242774567
+        },
+        "vioperu": {
+          "tp": 19,
+          "tn": 17,
+          "fp": 8,
+          "fn": 6,
+          "accuracy": 0.72,
+          "balanced_accuracy": 0.72,
+          "normal_videos": 25,
+          "normal_videos_with_alarm": 8,
+          "normal_alarm_intervals": 8,
+          "normal_hours": 0.03480555555555556,
+          "normal_alarm_seconds": 27.2,
+          "false_alarm_seconds_per_hour": 781.484437350359
+        },
+        "diagnostic_equal_ubi_false_load": {
+          "threshold": 0.4633721880131874,
+          "positive_videos": 6,
+          "normal_videos": 53,
+          "positive_videos_with_alarm": 6,
+          "normal_videos_with_alarm": 1,
+          "normal_ranges": 12,
+          "normal_alarm_seconds": 40.0,
+          "labeled_intervals": 28,
+          "intervals_covered_at_least_half": 6,
+          "matches_iou50": 1,
+          "labeled_seconds_covered_pct": 27.04,
+          "alarm_seconds_labeled_pct": 35.26,
+          "intervals_with_completed_alarm": 9,
+          "normal_hours": 3.0755555555555554,
+          "false_alarm_seconds_per_hour": 13.00578034682081
+        },
+        "ucf": [
+          {
+            "threshold": 0.5106223904086891,
+            "highest_score": 0.9969188392122039,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.13333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 16.0,
+                "end_s": 25.6,
+                "peak_score": 0.9195
+              },
+              {
+                "start_s": 28.8,
+                "end_s": 103.2,
+                "peak_score": 0.9969
+              }
+            ]
+          },
+          {
+            "threshold": 0.5106223904086891,
+            "highest_score": 0.9150508749322156,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              1.3333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 2.4,
+                "end_s": 4.8,
+                "peak_score": 0.6017
+              },
+              {
+                "start_s": 5.6,
+                "end_s": 16.8,
+                "peak_score": 0.9151
+              }
+            ]
+          },
+          {
+            "threshold": 0.5106223904086891,
+            "highest_score": 0.98932732737735,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.2
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 5.6,
+                "end_s": 36.833,
+                "peak_score": 0.9893
+              }
+            ]
+          },
+          {
+            "threshold": 0.5106223904086891,
+            "highest_score": 0.9854613222000269,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              1.5333333333333334
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 0.8,
+                "end_s": 6.4,
+                "peak_score": 0.8022
+              },
+              {
+                "start_s": 9.6,
+                "end_s": 74.4,
+                "peak_score": 0.9855
+              }
+            ]
+          },
+          {
+            "threshold": 0.5106223904086891,
+            "highest_score": 0.9993239809645262,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.5333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 0.8,
+                "end_s": 148.633,
+                "peak_score": 0.9993
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "C_with_same_camera_negatives": {
+      "threshold": 0.45705211792589356,
+      "calibration": {
+        "normal_videos": 12,
+        "normal_videos_with_alarm": 0,
+        "normal_alarm_intervals": 0,
+        "normal_hours": 0.6666666666666666,
+        "normal_alarm_seconds": 0.0,
+        "false_alarm_seconds_per_hour": 0.0
+      },
+      "clip_calibration": {
+        "threshold": 0.45705211792589356,
+        "normal_windows": 66,
+        "base_fp": 19,
+        "candidate_fp": 19,
+        "base_tp": 22,
+        "candidate_tp": 20
+      },
+      "ubi": {
+        "threshold": 0.45705211792589356,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 3,
+        "normal_ranges": 16,
+        "normal_alarm_seconds": 70.633,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 7,
+        "matches_iou50": 2,
+        "labeled_seconds_covered_pct": 32.16,
+        "alarm_seconds_labeled_pct": 31.14,
+        "intervals_with_completed_alarm": 10,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 22.965932080924855
+      },
+      "long_only_ubi": {
+        "threshold": 0.1,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 9,
+        "normal_ranges": 67,
+        "normal_alarm_seconds": 363.2,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 21,
+        "matches_iou50": 3,
+        "labeled_seconds_covered_pct": 67.75,
+        "alarm_seconds_labeled_pct": 20.59,
+        "intervals_with_completed_alarm": 23,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 118.09248554913295
+      },
+      "long_only_vioperu": {
+        "tp": 23,
+        "tn": 8,
+        "fp": 17,
+        "fn": 2,
+        "accuracy": 0.62,
+        "balanced_accuracy": 0.62,
+        "normal_videos": 25,
+        "normal_videos_with_alarm": 17,
+        "normal_alarm_intervals": 17,
+        "normal_hours": 0.03480555555555556,
+        "normal_alarm_seconds": 73.933,
+        "false_alarm_seconds_per_hour": 2124.1723862729446
+      },
+      "diagnostic_equal_ubi_false_load": {
+        "threshold": 0.5164359694463262,
+        "positive_videos": 6,
+        "normal_videos": 53,
+        "positive_videos_with_alarm": 6,
+        "normal_videos_with_alarm": 2,
+        "normal_ranges": 16,
+        "normal_alarm_seconds": 40.8,
+        "labeled_intervals": 28,
+        "intervals_covered_at_least_half": 6,
+        "matches_iou50": 2,
+        "labeled_seconds_covered_pct": 29.43,
+        "alarm_seconds_labeled_pct": 36.09,
+        "intervals_with_completed_alarm": 10,
+        "normal_hours": 3.0755555555555554,
+        "false_alarm_seconds_per_hour": 13.265895953757225
+      },
+      "vioperu": {
+        "tp": 21,
+        "tn": 13,
+        "fp": 12,
+        "fn": 4,
+        "accuracy": 0.68,
+        "balanced_accuracy": 0.6799999999999999,
+        "normal_videos": 25,
+        "normal_videos_with_alarm": 12,
+        "normal_alarm_intervals": 12,
+        "normal_hours": 0.03480555555555556,
+        "normal_alarm_seconds": 46.186,
+        "false_alarm_seconds_per_hour": 1326.972067039106
+      },
+      "ucf": [
+        {
+          "threshold": 0.45705211792589356,
+          "highest_score": 0.9976440208241227,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.13333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 12.0,
+              "end_s": 14.4,
+              "peak_score": 0.6569
+            },
+            {
+              "start_s": 15.2,
+              "end_s": 103.4,
+              "peak_score": 0.9976
+            }
+          ]
+        },
+        {
+          "threshold": 0.45705211792589356,
+          "highest_score": 0.9690110656521133,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.5333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 1.6,
+              "end_s": 16.8,
+              "peak_score": 0.969
+            },
+            {
+              "start_s": 36.567,
+              "end_s": 38.167,
+              "peak_score": 0.6659
+            }
+          ]
+        },
+        {
+          "threshold": 0.45705211792589356,
+          "highest_score": 0.9929327530863737,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.2
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 1.6,
+              "peak_score": 0.48
+            },
+            {
+              "start_s": 4.8,
+              "end_s": 36.833,
+              "peak_score": 0.9929
+            }
+          ]
+        },
+        {
+          "threshold": 0.45705211792589356,
+          "highest_score": 0.9896084777502963,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.7333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 6.4,
+              "peak_score": 0.7954
+            },
+            {
+              "start_s": 8.8,
+              "end_s": 74.567,
+              "peak_score": 0.9896
+            }
+          ]
+        },
+        {
+          "threshold": 0.45705211792589356,
+          "highest_score": 0.9994735923717378,
+          "timed_events": 1,
+          "first_timed_delay_seconds": [
+            0.5333333333333333
+          ],
+          "alarm_intervals": [
+            {
+              "start_s": 0.0,
+              "end_s": 148.633,
+              "peak_score": 0.9995
+            }
+          ]
+        }
+      ],
+      "temporal_confirmation": {
+        "scope": "Earlier window must start 0.4 to 0.85 seconds before the current window. Primary cutoff stays unchanged. The equal-load cutoff is retrospective.",
+        "ubi": {
+          "threshold": 0.45705211792589356,
+          "positive_videos": 6,
+          "normal_videos": 53,
+          "positive_videos_with_alarm": 6,
+          "normal_videos_with_alarm": 1,
+          "normal_ranges": 13,
+          "normal_alarm_seconds": 37.6,
+          "labeled_intervals": 28,
+          "intervals_covered_at_least_half": 4,
+          "matches_iou50": 3,
+          "labeled_seconds_covered_pct": 25.69,
+          "alarm_seconds_labeled_pct": 37.02,
+          "intervals_with_completed_alarm": 7,
+          "normal_hours": 3.0755555555555554,
+          "false_alarm_seconds_per_hour": 12.225433526011562
+        },
+        "vioperu": {
+          "tp": 19,
+          "tn": 17,
+          "fp": 8,
+          "fn": 6,
+          "accuracy": 0.72,
+          "balanced_accuracy": 0.72,
+          "normal_videos": 25,
+          "normal_videos_with_alarm": 8,
+          "normal_alarm_intervals": 8,
+          "normal_hours": 0.03480555555555556,
+          "normal_alarm_seconds": 27.867,
+          "false_alarm_seconds_per_hour": 800.6480446927372
+        },
+        "diagnostic_equal_ubi_false_load": {
+          "threshold": 0.4434867196461198,
+          "positive_videos": 6,
+          "normal_videos": 53,
+          "positive_videos_with_alarm": 6,
+          "normal_videos_with_alarm": 1,
+          "normal_ranges": 13,
+          "normal_alarm_seconds": 41.6,
+          "labeled_intervals": 28,
+          "intervals_covered_at_least_half": 4,
+          "matches_iou50": 3,
+          "labeled_seconds_covered_pct": 25.69,
+          "alarm_seconds_labeled_pct": 34.5,
+          "intervals_with_completed_alarm": 7,
+          "normal_hours": 3.0755555555555554,
+          "false_alarm_seconds_per_hour": 13.526011560693643
+        },
+        "ucf": [
+          {
+            "threshold": 0.45705211792589356,
+            "highest_score": 0.9967563886811758,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.13333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 12.8,
+                "end_s": 14.4,
+                "peak_score": 0.5063
+              },
+              {
+                "start_s": 16.0,
+                "end_s": 25.6,
+                "peak_score": 0.9284
+              },
+              {
+                "start_s": 26.4,
+                "end_s": 28.0,
+                "peak_score": 0.5227
+              },
+              {
+                "start_s": 28.8,
+                "end_s": 103.2,
+                "peak_score": 0.9968
+              }
+            ]
+          },
+          {
+            "threshold": 0.45705211792589356,
+            "highest_score": 0.9157885645796565,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              1.3333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 2.4,
+                "end_s": 4.8,
+                "peak_score": 0.5515
+              },
+              {
+                "start_s": 5.6,
+                "end_s": 16.8,
+                "peak_score": 0.9158
+              }
+            ]
+          },
+          {
+            "threshold": 0.45705211792589356,
+            "highest_score": 0.9882953172409537,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.2
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 5.6,
+                "end_s": 36.833,
+                "peak_score": 0.9883
+              }
+            ]
+          },
+          {
+            "threshold": 0.45705211792589356,
+            "highest_score": 0.9844781959870885,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              1.5333333333333334
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 0.8,
+                "end_s": 6.4,
+                "peak_score": 0.7639
+              },
+              {
+                "start_s": 9.6,
+                "end_s": 74.4,
+                "peak_score": 0.9845
+              }
+            ]
+          },
+          {
+            "threshold": 0.45705211792589356,
+            "highest_score": 0.9993985507492406,
+            "timed_events": 1,
+            "first_timed_delay_seconds": [
+              0.5333333333333333
+            ],
+            "alarm_intervals": [
+              {
+                "start_s": 0.8,
+                "end_s": 148.633,
+                "peak_score": 0.9994
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "other_external_replays": {
+    "CAVIAR_Grenoble": {
+      "baseline": {
+        "tp": 4,
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "normal_videos": 4,
+        "normal_videos_with_alarm": 4,
+        "normal_alarm_intervals": 8,
+        "normal_hours": 0.031466666666666664,
+        "normal_alarm_seconds": 27.56,
+        "false_alarm_seconds_per_hour": 875.8474576271187
+      },
+      "original_candidate": {
+        "tp": 4,
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "normal_videos": 4,
+        "normal_videos_with_alarm": 4,
+        "normal_alarm_intervals": 8,
+        "normal_hours": 0.031466666666666664,
+        "normal_alarm_seconds": 64.2,
+        "false_alarm_seconds_per_hour": 2040.254237288136
+      },
+      "original_candidate_confirmed": {
+        "tp": 4,
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5,
+        "normal_videos": 4,
+        "normal_videos_with_alarm": 4,
+        "normal_alarm_intervals": 8,
+        "normal_hours": 0.031466666666666664,
+        "normal_alarm_seconds": 55.36,
+        "false_alarm_seconds_per_hour": 1759.3220338983053
+      }
+    },
+    "AIRTLab": {
+      "baseline": {
+        "tp": 15,
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.9270833333333333,
+        "normal_videos": 12,
+        "normal_videos_with_alarm": 1,
+        "normal_alarm_intervals": 1,
+        "normal_hours": 0.019944444444444438,
+        "normal_alarm_seconds": 1.8,
+        "false_alarm_seconds_per_hour": 90.2506963788301
+      },
+      "original_candidate": {
+        "tp": 14,
+        "tn": 9,
+        "fp": 3,
+        "fn": 2,
+        "accuracy": 0.8214285714285714,
+        "balanced_accuracy": 0.8125,
+        "normal_videos": 12,
+        "normal_videos_with_alarm": 3,
+        "normal_alarm_intervals": 3,
+        "normal_hours": 0.019944444444444438,
+        "normal_alarm_seconds": 5.867,
+        "false_alarm_seconds_per_hour": 294.1671309192201
+      },
+      "original_candidate_confirmed": {
+        "tp": 13,
+        "tn": 11,
+        "fp": 1,
+        "fn": 3,
+        "accuracy": 0.8571428571428571,
+        "balanced_accuracy": 0.8645833333333333,
+        "normal_videos": 12,
+        "normal_videos_with_alarm": 1,
+        "normal_alarm_intervals": 1,
+        "normal_hours": 0.019944444444444438,
+        "normal_alarm_seconds": 1.6,
+        "false_alarm_seconds_per_hour": 80.2228412256268
+      }
+    },
+    "SCFD": {
+      "baseline": {
+        "tp": 10,
+        "tn": 7,
+        "fp": 9,
+        "fn": 1,
+        "accuracy": 0.6296296296296297,
+        "balanced_accuracy": 0.6732954545454546,
+        "normal_videos": 16,
+        "normal_videos_with_alarm": 9,
+        "normal_alarm_intervals": 9,
+        "normal_hours": 0.00970611111111111,
+        "normal_alarm_seconds": 20.93,
+        "false_alarm_seconds_per_hour": 2156.373418808311
+      },
+      "original_candidate": {
+        "tp": 11,
+        "tn": 4,
+        "fp": 12,
+        "fn": 0,
+        "accuracy": 0.5555555555555556,
+        "balanced_accuracy": 0.625,
+        "normal_videos": 16,
+        "normal_videos_with_alarm": 12,
+        "normal_alarm_intervals": 12,
+        "normal_hours": 0.00970611111111111,
+        "normal_alarm_seconds": 26.536,
+        "false_alarm_seconds_per_hour": 2733.947684734703
+      },
+      "original_candidate_confirmed": {
+        "tp": 10,
+        "tn": 5,
+        "fp": 11,
+        "fn": 1,
+        "accuracy": 0.5555555555555556,
+        "balanced_accuracy": 0.6107954545454546,
+        "normal_videos": 16,
+        "normal_videos_with_alarm": 11,
+        "normal_alarm_intervals": 11,
+        "normal_hours": 0.00970611111111111,
+        "normal_alarm_seconds": 19.134,
+        "false_alarm_seconds_per_hour": 1971.3353557323567
+      }
+    }
+  }
+}

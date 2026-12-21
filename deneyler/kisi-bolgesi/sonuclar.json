@@ -1,0 +1,127 @@
+{
+  "scope": "Development only. Fixed score rule; no tuning on UBI or VioPeru.",
+  "method": "Score clips above full-frame probability 0.50 in a fixed crop around the nearest qualifying person pair. Average global and crop logits; use global score when the pair is unavailable.",
+  "checkpoint": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "manifest": "18fc050e6ab25aab387d82856bbd271dee55681366e36ef593fbfbc47134d50d",
+  "primary_threshold": 0.82,
+  "ubi": {
+    "baseline": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 15,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 19.14,
+      "alarm_seconds_labeled_pct": 25.31,
+      "intervals_with_completed_alarm": 8,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "baseline_070": {
+      "threshold": 0.7,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 20,
+      "normal_alarm_seconds": 75.2,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 11,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 30.05,
+      "alarm_seconds_labeled_pct": 25.19,
+      "intervals_with_completed_alarm": 11,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 24.450867052023124
+    },
+    "local": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 18,
+      "normal_alarm_seconds": 44.0,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 8,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 26.23,
+      "alarm_seconds_labeled_pct": 28.2,
+      "intervals_with_completed_alarm": 10,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 14.306358381502891
+    },
+    "matched_alarm_budget_diagnostic": {
+      "threshold": 0.8286995887756349,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 17,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 24.96,
+      "alarm_seconds_labeled_pct": 28.38,
+      "intervals_with_completed_alarm": 10,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "windows": 15101,
+    "positive_candidates": 385,
+    "positive_with_local_view": 271,
+    "normal_candidates": 123,
+    "normal_with_local_view": 30
+  },
+  "other_development_sources": {
+    "AIRTLab": {
+      "baseline": {
+        "tp": 15,
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.9270833333333333
+      },
+      "local": {
+        "tp": 15,
+        "tn": 10,
+        "fp": 2,
+        "fn": 1,
+        "accuracy": 0.8928571428571429,
+        "balanced_accuracy": 0.8854166666666667
+      }
+    },
+    "SCFD": {
+      "baseline": {
+        "tp": 10,
+        "tn": 7,
+        "fp": 9,
+        "fn": 1,
+        "accuracy": 0.6296296296296297,
+        "balanced_accuracy": 0.6732954545454546
+      },
+      "local": {
+        "tp": 10,
+        "tn": 8,
+        "fp": 8,
+        "fn": 1,
+        "accuracy": 0.6666666666666666,
+        "balanced_accuracy": 0.7045454545454546
+      }
+    }
+  },
+  "gates": {
+    "more_events": true,
+    "false_alarm_preserved": false,
+    "positive_videos_preserved": true,
+    "other_sources_preserved": false
+  },
+  "action": "retain_original"
+}

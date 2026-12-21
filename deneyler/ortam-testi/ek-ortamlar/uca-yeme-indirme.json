@@ -1,0 +1,531 @@
+{
+  "records": [
+    {
+      "id": "UCA/Assault013_x264",
+      "path": "indirilen/uca-yeme/Assault013_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Assault013_x264",
+      "sha256": "6f8de30b1fdaf10ff1b82ae2c9017d4b78b2ac58563da85fbc285029b7a911ef",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 1,
+      "captions": {
+        "duration": 79.34,
+        "timestamps": [
+          [
+            1.3,
+            18.5
+          ],
+          [
+            19.0,
+            26.8
+          ],
+          [
+            19.5,
+            26.0
+          ],
+          [
+            41.8,
+            79.3
+          ]
+        ],
+        "sentences": [
+          "In the restaurant, two women wanted to leave after finishing their meal, but they quickly returned as soon as they reached the door.",
+          "Two thugs with sticks came in and beat people on sight, knocking the man next to the bar to the ground.",
+          "Several other women were also kicked out of the restaurant and then left one after another.",
+          "Two or three people came in from outside, lifted up the unconscious man on the ground, and placed him at the table."
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Assault/Assault013_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos007_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos007_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos007_x264",
+      "sha256": "60c25cc7d40276b2ed18042808046d75e918f6ea2f6b87badc4276c9f5240510",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 32.88,
+        "timestamps": [
+          [
+            0.0,
+            0.8
+          ],
+          [
+            0.3,
+            5.5
+          ],
+          [
+            11.2,
+            14.5
+          ],
+          [
+            16.3,
+            19.1
+          ],
+          [
+            19.3,
+            22.6
+          ],
+          [
+            31.9,
+            32.8
+          ]
+        ],
+        "sentences": [
+          "In a restaurant, there are many orange tables and chairs. There are many products on the shelves on one side of the store. There are green words written on the wall next to the shelves. The content is Keshanfang",
+          "A man wearing white short-sleeves sat on an orange table in the center of the room. The man held a cup in his hand and took a sip of water in the cup. Then the man put the cup on on the table",
+          "A woman wearing glasses is standing in front of the shelf. She is wearing short sleeves with black spots and a white bag on her left arm. The woman is holding a yellow item in her hand. Then he put the item on the table in front of him",
+          "A short-haired woman wearing a green apron is turning her head to talk to a woman wearing glasses",
+          "The woman wearing glasses approached the woman in the green apron and stopped behind her, but still kept a certain distance from the woman in the green apron, and then remained standing to observe her clothing. woman in green apron",
+          "The woman wearing glasses turned and walked back"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos007_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos156_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos156_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos156_x264",
+      "sha256": "57b7b5e7718f0f86d7f642ea98a02c992877546ea2cf13d75b8d3d191d9fe804",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 24.85,
+        "timestamps": [
+          [
+            0.0,
+            24.2
+          ]
+        ],
+        "sentences": [
+          "In a restaurant, there are some people eating, some standing and chatting, and some passing by."
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos156_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos218_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos218_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos218_x264",
+      "sha256": "7f914b25fdbb0dcae04733ed4b9709c12123b956ecdf1b3c70a96b1889399a5f",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 41.15,
+        "timestamps": [
+          [
+            0.0,
+            11.0
+          ],
+          [
+            12.1,
+            16.3
+          ],
+          [
+            16.2,
+            27.2
+          ],
+          [
+            27.2,
+            41.0
+          ]
+        ],
+        "sentences": [
+          "A man in white clothes puts the cup on the plate on the counter in the restaurant",
+          "Then the man in white moved the plate and opened the black box under the counter",
+          "The man in white put the ice cubes in the box into the cup and then closed the box",
+          "After closing the box, the man in white put down his hand and lowered his head to look at the ground, then left immediately"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos218_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos219_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos219_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos219_x264",
+      "sha256": "b271be82aed734e1e7e79e71dd3ffe8d046870753e1d6ff8a21966e952bd896a",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 89.03,
+        "timestamps": [
+          [
+            0.0,
+            8.2
+          ],
+          [
+            8.2,
+            11.2
+          ],
+          [
+            11.2,
+            13.1
+          ],
+          [
+            15.0,
+            23.0
+          ],
+          [
+            24.2,
+            50.0
+          ],
+          [
+            53.1,
+            56.2
+          ],
+          [
+            58.1,
+            67.2
+          ],
+          [
+            68.1,
+            76.3
+          ],
+          [
+            77.1,
+            88.0
+          ]
+        ],
+        "sentences": [
+          "A female clerk is leaning on the counter in the restaurant, and several diners are eating",
+          "The female clerk put her hands behind her back and put them in front of her",
+          "A customer in blue walked out of the corner of the restaurant and walked towards the female clerk, who immediately stood up",
+          "The customer in blue stopped pacing and then turned around. The customer in blue and the female clerk looked outside the restaurant at the same time",
+          "The female clerk turned her head back, the customer in blue paced back and forth, turned around and entered the blind spot of the camera, the female clerk continued to lean on the counter",
+          "The female clerk turned sideways, talked to the clerk at the counter, and put her toes on the ground",
+          "A bald customer got up, walked straight out of the restaurant, and left the restaurant",
+          "The female clerk raised her hand to support her chin, got up and walked into the restaurant",
+          "The bald customer returned to the counter, chatted with the clerk at the counter, and then left the restaurant"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos219_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos221_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos221_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos221_x264",
+      "sha256": "29f926b752ed9bdf2108def4542aabd43d18587fa600bb100ac0cea794f40e0a",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 74.35,
+        "timestamps": [
+          [
+            0.0,
+            7.1
+          ],
+          [
+            8.0,
+            13.0
+          ],
+          [
+            14.1,
+            22.2
+          ],
+          [
+            23.0,
+            31.0
+          ],
+          [
+            35.1,
+            48.0
+          ],
+          [
+            52.1,
+            58.1
+          ]
+        ],
+        "sentences": [
+          "A man in pink clothes near the restaurant counter approaches to drink water, a man in blue clothes sits on the seat next to the counter, and a man in dark blue clothes stands next to the counter",
+          "The man in pink walked to the side and looked at the restaurant with one hand on his hip",
+          "The man in dark blue walked to the counter to talk to the man in pink",
+          "A man in red walked towards the counter from the corner of the restaurant. He bent down in front of the counter and put down his things. He stood up and gave the man in pink something to the counter.",
+          "The man in red immediately cleared the table. The three of them looked at him. The man in blue stood up and walked to the corner of the restaurant. The man in dark blue came out of the counter and looked out.",
+          "The man in red and the man in dark blue walked into the counter, and the three began to look for things"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos221_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos233_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos233_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos233_x264",
+      "sha256": "1fe2458ae3eadba3986d88653f2856c35e698f1e172d293f51e3ad01ccc92ebb",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 30.64,
+        "timestamps": [
+          [
+            0.0,
+            4.1
+          ],
+          [
+            4.1,
+            11.1
+          ],
+          [
+            13.0,
+            18.0
+          ],
+          [
+            18.1,
+            30.1
+          ]
+        ],
+        "sentences": [
+          " There were several people in the restaurant. After the female clerk in black ponytail talked with the clerk a next to him, the clerk passed behind her",
+          "The clerks are working one after another, and the customers are talking and walking around",
+          "Staff a is a female clerk in black ponytail walking back and forth to send tickets to customers",
+          "The store door was pushed open, a woman entered the store and started ordering food. During this period, clerk a prepared food for the customer on the left side of the table."
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos233_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos341_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos341_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos341_x264",
+      "sha256": "7a6d07d55c9cc0ae141100d47c0796c13a7c3050c496c787514ad09c540249c1",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 29.65,
+        "timestamps": [
+          [
+            0.0,
+            21.1
+          ],
+          [
+            26.1,
+            29.1
+          ]
+        ],
+        "sentences": [
+          " There are several diners eating in a restaurant. A man in green is holding food and walking out of the camera's field of view. A group of diners is preparing to order at the dining table.",
+          "A boy in red in the upper right corner is eating food and walking towards the camera"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos341_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos344_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos344_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos344_x264",
+      "sha256": "cf0627fe9102a4268019a22e38b9ce2a074c8493f3ded9ed1490a4c91085b149",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 7.04,
+        "timestamps": [
+          [
+            0.0,
+            7.0
+          ],
+          [
+            0.0,
+            7.0
+          ]
+        ],
+        "sentences": [
+          "In a restaurant, two people entered from the door and walked inside.",
+          "The waiter has been clearing the table"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos344_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos409_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos409_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos409_x264",
+      "sha256": "ec2b708d765a379a909ababcf39418022aee8e2d9aba22100ba84f9b2b04a790",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 123.0,
+        "timestamps": [
+          [
+            0.7,
+            121.7
+          ],
+          [
+            0.2,
+            121.7
+          ],
+          [
+            0.3,
+            119.7
+          ]
+        ],
+        "sentences": [
+          "There are many white tables and red chairs in the restaurant",
+          "Many people eating at the table",
+          "Someone is walking between the tables and aisles"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos409_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos410_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos410_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos410_x264",
+      "sha256": "6874b5239fb0b55c90f967401054f6121b6975aa18c84d7a4fce94ad0f1298e9",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 132.84,
+        "timestamps": [
+          [
+            0.9,
+            121.6
+          ],
+          [
+            0.2,
+            40.8
+          ],
+          [
+            0.8,
+            40.2
+          ],
+          [
+            45.3,
+            50.2
+          ],
+          [
+            60.1,
+            100.4
+          ],
+          [
+            60.6,
+            100.9
+          ],
+          [
+            60.1,
+            100.7
+          ],
+          [
+            120.2,
+            123.1
+          ]
+        ],
+        "sentences": [
+          "Five people talking in front of the aisle",
+          "Next to the aisle is a restaurant where many people are eating.",
+          " Various people walk through the aisle from time to time",
+          "A man in green clothes walked up to the person talking.",
+          "Five people talking in front of the aisle",
+          "There are many people eating in the restaurant next to the aisle",
+          "There are many people of all kinds walking through the aisle from time to time",
+          "These people walked into the restaurant on the left"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos410_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos436_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos436_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos436_x264",
+      "sha256": "ec6cda6e0c9e0d4344b205580fea1ed6ccc3ce2efdf2c17d2a2878df022fa20a",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 70.19,
+        "timestamps": [
+          [
+            0.0,
+            12.2
+          ],
+          [
+            12.5,
+            22.3
+          ],
+          [
+            23.1,
+            43.3
+          ],
+          [
+            43.4,
+            47.2
+          ],
+          [
+            27.5,
+            43.0
+          ],
+          [
+            49.2,
+            63.5
+          ]
+        ],
+        "sentences": [
+          "In a restaurant, all the diners are eating",
+          "The waiter on the left side of the screen is carrying a plate of food and delivers it to the table in the lower right corner of the video",
+          "The waiter walked to the top of the screen and started wiping the table",
+          "The waiter took something away",
+          "A woman in a silver vest and a child walked to the table on the left side of the screen",
+          "A waiter brought something white to the table on the right"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos436_x264.mp4"
+    },
+    {
+      "id": "UCA/Normal_Videos476_x264",
+      "path": "indirilen/uca-yeme/Normal_Videos476_x264.mp4",
+      "source": "UCA",
+      "source_group": "UCF/Normal_Videos476_x264",
+      "sha256": "b14b30833401209b13c14df363f8ea3a0292ced680d9e49e91924796f0b66581",
+      "url": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+      "label": 0,
+      "captions": {
+        "duration": 154.9,
+        "timestamps": [
+          [
+            0.0,
+            23.1
+          ],
+          [
+            23.1,
+            43.0
+          ],
+          [
+            49.1,
+            80.1
+          ],
+          [
+            80.1,
+            99.0
+          ],
+          [
+            115.0,
+            129.1
+          ],
+          [
+            129.1,
+            154.0
+          ]
+        ],
+        "sentences": [
+          "There were several customers eating in a restaurant. A long-haired female customer above walked down. After meeting a female customer, the two walked up. During this period, two customers were with them. peers",
+          "A customer below is walking upwards carrying a bag, several customers are walking opposite to him, and then customers carrying bags are also walking downwards",
+          "A braided female customer below is walking upwards holding a plate, followed by two customers. A female customer above is blocked by two customers, and then the three of them walk towards the bottom of the camera",
+          "A long-haired female customer below walks upwards. A waiter appears at the corner to talk to the customer, then picks up something and walks downwards",
+          "The camera focuses on two customers eating. The customer carrying a bag next to the man in white walks up, and then jumps to several customers walking down.",
+          "The man in white picked up the cup and drank, then played with his mobile phone. A customer walked down"
+        ]
+      },
+      "archive_member": "UCF_Crimes/Videos/Training_Normal_Videos_Anomaly/Normal_Videos476_x264.mp4"
+    }
+  ],
+  "skipped": []
+}

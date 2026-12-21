@@ -1,0 +1,1001 @@
+{
+  "source": "https://mevadata.org/",
+  "license": "CC-BY-4.0",
+  "matching_catalogue": [
+    {
+      "stem": "2018-03-07.11-10-01.11-15-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8788,
+          "end_frame": 8830
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 357,
+          "end_frame": 439
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 751,
+          "end_frame": 822
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8695,
+          "end_frame": 8748
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 2286,
+          "end_frame": 2425
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7310,
+          "end_frame": 7417
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7522,
+          "end_frame": 7598
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7191,
+          "end_frame": 7280
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7579,
+          "end_frame": 7681
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 2411,
+          "end_frame": 2704
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7132,
+          "end_frame": 7289
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7604,
+          "end_frame": 7870
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7262,
+          "end_frame": 7365
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7412,
+          "end_frame": 7537
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7462,
+          "end_frame": 7554
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3000,
+          "end_frame": 3059
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-13.17-10-00.17-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-10-00.17-15-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 833,
+          "end_frame": 906
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 6951,
+          "end_frame": 7012
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 7107,
+          "end_frame": 7317
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8264,
+          "end_frame": 8859
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 0,
+          "end_frame": 62
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1754,
+          "end_frame": 1817
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 2752,
+          "end_frame": 2977
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 341,
+          "end_frame": 701
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 387,
+          "end_frame": 716
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1103,
+          "end_frame": 2200
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 2233,
+          "end_frame": 3121
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1397,
+          "end_frame": 1489
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 3094,
+          "end_frame": 3173
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 2748,
+          "end_frame": 2857
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1927,
+          "end_frame": 2028
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 3855,
+          "end_frame": 4009
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 3312,
+          "end_frame": 3774
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 5341,
+          "end_frame": 5899
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 6182,
+          "end_frame": 6827
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 746,
+          "end_frame": 846
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-07.17-30-00.17-35-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-30-00.17-35-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3661,
+          "end_frame": 3743
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3784,
+          "end_frame": 3859
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 139,
+          "end_frame": 225
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 777,
+          "end_frame": 859
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 6932,
+          "end_frame": 7017
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 6869,
+          "end_frame": 6937
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1648,
+          "end_frame": 1787
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 1463,
+          "end_frame": 1569
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 1574,
+          "end_frame": 1674
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 1646,
+          "end_frame": 1785
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-15.15-10-00.15-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-10-00.15-15-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8104,
+          "end_frame": 8195
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8247,
+          "end_frame": 8336
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8323,
+          "end_frame": 8438
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 8323,
+          "end_frame": 8454
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8375,
+          "end_frame": 8442
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-15.15-15-00.15-20-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-15-00.15-20-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_embraces_person",
+          "start_frame": 2543,
+          "end_frame": 2649
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-13.15-50-00.15-55-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/15/2018-03-13.15-50-00.15-55-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2513,
+          "end_frame": 2600
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3275,
+          "end_frame": 3338
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3652,
+          "end_frame": 3753
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5008,
+          "end_frame": 5069
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 7193,
+          "end_frame": 7253
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 7331,
+          "end_frame": 7413
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8221,
+          "end_frame": 8293
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8400,
+          "end_frame": 8471
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 4093,
+          "end_frame": 4204
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5338,
+          "end_frame": 5414
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5889,
+          "end_frame": 5952
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6227,
+          "end_frame": 6312
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 4942,
+          "end_frame": 5025
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 5889,
+          "end_frame": 5947
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1051,
+          "end_frame": 1080
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 5859,
+          "end_frame": 5921
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-15.14-50-00.14-55-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/14/2018-03-15.14-50-00.14-55-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 4513,
+          "end_frame": 4601
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 810,
+          "end_frame": 870
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 849,
+          "end_frame": 918
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 873,
+          "end_frame": 936
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 308,
+          "end_frame": 379
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 373,
+          "end_frame": 438
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 970,
+          "end_frame": 1039
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1546,
+          "end_frame": 1635
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6811,
+          "end_frame": 6877
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 7967,
+          "end_frame": 8215
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8086,
+          "end_frame": 8169
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5819,
+          "end_frame": 5892
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8177,
+          "end_frame": 8257
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-07.17-35-00.17-40-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-35-00.17-40-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1898,
+          "end_frame": 1981
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 1642,
+          "end_frame": 1918
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 5563,
+          "end_frame": 5659
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6102,
+          "end_frame": 6189
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 857,
+          "end_frame": 971
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6512,
+          "end_frame": 6586
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.17-10-00.17-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-10-00.17-15-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 6381,
+          "end_frame": 6487
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 7868,
+          "end_frame": 7939
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8130,
+          "end_frame": 8185
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8829,
+          "end_frame": 8915
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.11-35-01.11-40-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-35-01.11-40-01.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 2991,
+          "end_frame": 3081
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-01.school.G419.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 4667,
+          "end_frame": 4731
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.16-35-01.16-40-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-35-01.16-40-01.school.G420.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8519,
+          "end_frame": 8610
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-12.10-00-00.10-05-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-00-00.10-05-00.school.G420.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 7069,
+          "end_frame": 7146
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-07.11-00-01.11-05-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-01.11-05-01.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1187,
+          "end_frame": 1267
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1581,
+          "end_frame": 1657
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6549,
+          "end_frame": 6646
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6304,
+          "end_frame": 6407
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1033,
+          "end_frame": 1101
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1169,
+          "end_frame": 1246
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2277,
+          "end_frame": 2344
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2507,
+          "end_frame": 2654
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3953,
+          "end_frame": 4017
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 4139,
+          "end_frame": 4225
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8330,
+          "end_frame": 8398
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-15.15-35-00.15-40-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-35-00.15-40-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 380,
+          "end_frame": 450
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2125,
+          "end_frame": 2206
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 949,
+          "end_frame": 1020
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1291,
+          "end_frame": 1360
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1376,
+          "end_frame": 1443
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5644,
+          "end_frame": 5724
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6737,
+          "end_frame": 6818
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6785,
+          "end_frame": 6875
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 7070,
+          "end_frame": 7139
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 7091,
+          "end_frame": 7141
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5982,
+          "end_frame": 6053
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-07.16-50-00.16-55-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-50-00.16-55-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2253,
+          "end_frame": 2320
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2393,
+          "end_frame": 2458
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 4253,
+          "end_frame": 4323
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 4363,
+          "end_frame": 4431
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3317,
+          "end_frame": 3402
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5688,
+          "end_frame": 5755
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 5835,
+          "end_frame": 5907
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6639,
+          "end_frame": 6708
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6758,
+          "end_frame": 6818
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8574,
+          "end_frame": 8663
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-15.15-30-00.15-35-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-30-00.15-35-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1980,
+          "end_frame": 2052
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2154,
+          "end_frame": 2223
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 1181,
+          "end_frame": 1268
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 4674,
+          "end_frame": 4746
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 4842,
+          "end_frame": 4915
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 6657,
+          "end_frame": 6751
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.11-45-01.11-50-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-45-01.11-50-01.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 4868,
+          "end_frame": 4933
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2574,
+          "end_frame": 2635
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 2400,
+          "end_frame": 2460
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.16-20-00.16-25-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-00.16-25-00.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 380,
+          "end_frame": 449
+        }
+      ]
+    },
+    {
+      "stem": "2018-03-11.16-20-01.16-25-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-01.16-25-01.school.G419.r13.avi",
+      "events": [
+        {
+          "label": "person_transfers_object",
+          "start_frame": 429,
+          "end_frame": 489
+        }
+      ]
+    }
+  ],
+  "downloaded": [
+    {
+      "stem": "2018-03-07.11-10-01.11-15-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8788,
+          "end_frame": 8830
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 357,
+          "end_frame": 439
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 751,
+          "end_frame": 822
+        },
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8695,
+          "end_frame": 8748
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 2286,
+          "end_frame": 2425
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7310,
+          "end_frame": 7417
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7522,
+          "end_frame": 7598
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7191,
+          "end_frame": 7280
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7579,
+          "end_frame": 7681
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 2411,
+          "end_frame": 2704
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7132,
+          "end_frame": 7289
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7604,
+          "end_frame": 7870
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7262,
+          "end_frame": 7365
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7412,
+          "end_frame": 7537
+        },
+        {
+          "label": "person_embraces_person",
+          "start_frame": 7462,
+          "end_frame": 7554
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 3000,
+          "end_frame": 3059
+        }
+      ],
+      "path": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+      "bytes": 140349362,
+      "sha256": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c"
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+      "events": [
+        {
+          "label": "hand_interacts_with_person",
+          "start_frame": 8130,
+          "end_frame": 8185
+        },
+        {
+          "label": "person_transfers_object",
+          "start_frame": 8829,
+          "end_frame": 8915
+        }
+      ],
+      "path": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+      "bytes": 74892660,
+      "sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170"
+    }
+  ]
+}

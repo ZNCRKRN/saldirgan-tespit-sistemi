@@ -1,0 +1,398 @@
+{
+  "environment": "yeme_icme_servis",
+  "target": {
+    "1": 20,
+    "0": 30
+  },
+  "protocol": "Visually reviewed indoor dining, bar or food-service clips. Select before testing, one original source per retained item. RWF videos outside this project's training are screened against known historical fingerprints. Publisher labels and visible action determine the two classes.",
+  "clips": [
+    {
+      "catalog": "scfd",
+      "label": 1,
+      "number": 5
+    },
+    {
+      "catalog": "scfd",
+      "label": 1,
+      "number": 9
+    },
+    {
+      "catalog": "ubi",
+      "label": 1,
+      "number": 8,
+      "crop_s": [
+        46.8,
+        61.0
+      ],
+      "events_s": [
+        [
+          48.0,
+          59.63
+        ]
+      ]
+    },
+    {
+      "catalog": "uca026",
+      "label": 1,
+      "number": 26,
+      "crop_s": [
+        10.0,
+        24.0
+      ],
+      "events_s": [
+        [
+          11.4,
+          13.0
+        ],
+        [
+          15.4,
+          17.0
+        ],
+        [
+          19.5,
+          21.1
+        ],
+        [
+          23.5,
+          24.0
+        ]
+      ]
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 13
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 22
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 89
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 123
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 124
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 136
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 147
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 154
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 206
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 212
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 213
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 3
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 19
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 27
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 35
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 155
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 165
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 181
+    },
+    {
+      "catalog": "rwf",
+      "label": 1,
+      "number": 77
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 27
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 61
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 74
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 87
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 109
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 182
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 204
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 207
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 1,
+      "number": 221
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 13
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 61
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 102
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 180
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 189
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 215
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 249
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 305
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 317
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 141
+    },
+    {
+      "catalog": "rwf-ek",
+      "label": 0,
+      "number": 207
+    },
+    {
+      "catalog": "rwf",
+      "label": 0,
+      "number": 2
+    },
+    {
+      "catalog": "rwf",
+      "label": 0,
+      "number": 47
+    },
+    {
+      "catalog": "rwf",
+      "label": 0,
+      "number": 98
+    },
+    {
+      "catalog": "rwf",
+      "label": 0,
+      "number": 141
+    },
+    {
+      "catalog": "rwf",
+      "label": 0,
+      "number": 165
+    },
+    {
+      "catalog": "ubi",
+      "label": 0,
+      "number": 28
+    },
+    {
+      "catalog": "ubi",
+      "label": 0,
+      "number": 49
+    },
+    {
+      "catalog": "ubi",
+      "label": 0,
+      "number": 72
+    },
+    {
+      "catalog": "ubi",
+      "label": 0,
+      "number": 26
+    },
+    {
+      "catalog": "ubi",
+      "label": 0,
+      "number": 30
+    },
+    {
+      "catalog": "ubi",
+      "label": 0,
+      "number": 35
+    },
+    {
+      "catalog": "scfd",
+      "label": 0,
+      "number": 42
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 2,
+      "crop_s": [
+        3.1,
+        10.1
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 3,
+      "crop_s": [
+        2.1,
+        9.1
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 4,
+      "crop_s": [
+        0.6999999999999997,
+        7.699999999999999
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 5,
+      "crop_s": [
+        0.133,
+        7.1
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 6,
+      "crop_s": [
+        0.0,
+        4.1
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 7,
+      "crop_s": [
+        3.1,
+        10.1
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 9,
+      "crop_s": [
+        3.8000000000000003,
+        10.8
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 11,
+      "crop_s": [
+        2.6999999999999997,
+        9.7
+      ]
+    },
+    {
+      "catalog": "uca-yeme",
+      "label": 0,
+      "number": 12,
+      "crop_s": [
+        3.1,
+        10.1
+      ]
+    }
+  ]
+}

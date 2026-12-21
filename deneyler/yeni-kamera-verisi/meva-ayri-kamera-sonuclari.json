@@ -1,0 +1,174 @@
+{
+  "scope": "Held cameras, locked thresholds. Activity annotations are non-exhaustive. Alarm intervals are raw observations pending video review.",
+  "total_seconds": 902.0666666666666,
+  "records": [
+    {
+      "camera": "G423",
+      "path": "2018-03-05.13-15-00.13-20-00.school.G423.r13.avi",
+      "sha256": "298bcb3dfdf55f50a8656d123021099e22a0cd6012f9b0c06a8ca10bf1aa0a36",
+      "duration_seconds": 300.0,
+      "results": {
+        "R3D18": {
+          "threshold": 0.82,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.2683379054069519
+        },
+        "A_original_only": {
+          "threshold": 0.4661805864158617,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.0699113178716479
+        },
+        "B_with_new": {
+          "threshold": 0.5106223904086891,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.11721812897095382
+        },
+        "C_with_same_camera_negatives": {
+          "threshold": 0.45705211792589356,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.131914071106238
+        },
+        "R3D18_confirmed": {
+          "threshold": 0.82,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.2471609264612198
+        },
+        "A_original_only_confirmed": {
+          "threshold": 0.4661805864158617,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.05983586943626294
+        },
+        "B_with_new_confirmed": {
+          "threshold": 0.5106223904086891,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.09559740255863888
+        },
+        "C_with_same_camera_negatives_confirmed": {
+          "threshold": 0.45705211792589356,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.10389929989949478
+        }
+      }
+    },
+    {
+      "camera": "G326",
+      "path": "2018-03-07.11-05-00.11-10-00.admin.G326.r13.avi",
+      "sha256": "7d8ed25ce7f9226f2e2477f8001696bb298899f36c41e3eb95bd953217348fc8",
+      "duration_seconds": 300.06666666666666,
+      "results": {
+        "R3D18": {
+          "threshold": 0.82,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.7680034041404724
+        },
+        "A_original_only": {
+          "threshold": 0.4661805864158617,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.45377926624955617
+        },
+        "B_with_new": {
+          "threshold": 0.5106223904086891,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.37448057034112914
+        },
+        "C_with_same_camera_negatives": {
+          "threshold": 0.45705211792589356,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.43078701676902065
+        },
+        "R3D18_confirmed": {
+          "threshold": 0.82,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.537077784538269
+        },
+        "A_original_only_confirmed": {
+          "threshold": 0.4661805864158617,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.37337886091851963
+        },
+        "B_with_new_confirmed": {
+          "threshold": 0.5106223904086891,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.2799231276342747
+        },
+        "C_with_same_camera_negatives_confirmed": {
+          "threshold": 0.45705211792589356,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.3119735935781383
+        }
+      }
+    },
+    {
+      "camera": "G329",
+      "path": "2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi",
+      "sha256": "8f1441bc1a89e625f084e5829e286ab2d559bba50e7f6ad13ead47daabfdac34",
+      "duration_seconds": 302.0,
+      "results": {
+        "R3D18": {
+          "threshold": 0.82,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.8079156875610352
+        },
+        "A_original_only": {
+          "threshold": 0.4661805864158617,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.3002039920281131
+        },
+        "B_with_new": {
+          "threshold": 0.5106223904086891,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.2991834345926119
+        },
+        "C_with_same_camera_negatives": {
+          "threshold": 0.45705211792589356,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.3407894616730883
+        },
+        "R3D18_confirmed": {
+          "threshold": 0.82,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.7279296517372131
+        },
+        "A_original_only_confirmed": {
+          "threshold": 0.4661805864158617,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.22420450882987789
+        },
+        "B_with_new_confirmed": {
+          "threshold": 0.5106223904086891,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.22039505938872503
+        },
+        "C_with_same_camera_negatives_confirmed": {
+          "threshold": 0.45705211792589356,
+          "intervals": [],
+          "alarm_seconds": 0,
+          "peak": 0.28008003803725146
+        }
+      }
+    }
+  ]
+}

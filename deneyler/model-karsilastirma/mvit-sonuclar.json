@@ -1,0 +1,139 @@
+{
+  "scope": "Fixed detector and frozen MViTv2 encoder. Calibration used separated labelled clips. The known external cohorts were not used to fit weights or choose the deployed threshold.",
+  "base_sha": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "calibration": {
+    "threshold": 0.46618058641614,
+    "normal_windows": 66,
+    "base_fp": 19,
+    "candidate_fp": 19,
+    "base_tp": 22,
+    "candidate_tp": 23
+  },
+  "external": {
+    "VioPeru": {
+      "base": {
+        "tp": 13,
+        "tn": 20,
+        "fp": 5,
+        "fn": 12,
+        "accuracy": 0.66,
+        "balanced_accuracy": 0.66
+      },
+      "candidate": {
+        "tp": 21,
+        "tn": 16,
+        "fp": 9,
+        "fn": 4,
+        "accuracy": 0.74,
+        "balanced_accuracy": 0.74
+      }
+    },
+    "CAVIAR_Grenoble": {
+      "base": {
+        "tp": 4,
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5
+      },
+      "candidate": {
+        "tp": 4,
+        "tn": 0,
+        "fp": 4,
+        "fn": 0,
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.5
+      }
+    },
+    "AIRTLab": {
+      "base": {
+        "tp": 15,
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.9270833333333333
+      },
+      "candidate": {
+        "tp": 14,
+        "tn": 9,
+        "fp": 3,
+        "fn": 2,
+        "accuracy": 0.8214285714285714,
+        "balanced_accuracy": 0.8125
+      }
+    },
+    "SCFD": {
+      "base": {
+        "tp": 10,
+        "tn": 7,
+        "fp": 9,
+        "fn": 1,
+        "accuracy": 0.6296296296296297,
+        "balanced_accuracy": 0.6732954545454546
+      },
+      "candidate": {
+        "tp": 11,
+        "tn": 4,
+        "fp": 12,
+        "fn": 0,
+        "accuracy": 0.5555555555555556,
+        "balanced_accuracy": 0.625
+      }
+    }
+  },
+  "ubi": {
+    "base": {
+      "threshold": 0.82,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 15,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 19.14,
+      "alarm_seconds_labeled_pct": 25.31,
+      "intervals_with_completed_alarm": 8,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    },
+    "candidate": {
+      "threshold": 0.46618058641614,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 4,
+      "normal_ranges": 20,
+      "normal_alarm_seconds": 81.033,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 10,
+      "matches_iou50": 3,
+      "labeled_seconds_covered_pct": 32.5,
+      "alarm_seconds_labeled_pct": 28.61,
+      "intervals_with_completed_alarm": 14,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 26.347434971098266
+    },
+    "retrospective_same_alarm_budget": {
+      "threshold": 0.5668314361406843,
+      "positive_videos": 6,
+      "normal_videos": 53,
+      "positive_videos_with_alarm": 6,
+      "normal_videos_with_alarm": 1,
+      "normal_ranges": 13,
+      "normal_alarm_seconds": 41.6,
+      "labeled_intervals": 28,
+      "intervals_covered_at_least_half": 7,
+      "matches_iou50": 2,
+      "labeled_seconds_covered_pct": 26.77,
+      "alarm_seconds_labeled_pct": 33.14,
+      "intervals_with_completed_alarm": 11,
+      "normal_hours": 3.0755555555555554,
+      "false_alarm_seconds_per_hour": 13.526011560693643
+    }
+  }
+}

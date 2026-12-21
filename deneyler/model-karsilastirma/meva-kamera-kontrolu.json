@@ -1,0 +1,26 @@
+{
+  "scope": "Two synchronized angles of one indoor site. Source clips were not used for fitting or threshold selection. They have not been exhaustively annotated for this application, so this is a read/scan pilot.",
+  "license_url": "https://mevadata.org/resources/MEVA-data-license.txt",
+  "results": [
+    {
+      "path": "2018-03-05.09-50-16.09-55-00.school.G419.r13.avi",
+      "sha256": "bd9caa146edeba18673d1b1edcf694593348122fc72fb83028fae9b717ee9e87",
+      "duration": 284.03333333333336,
+      "windows": 365,
+      "base_peak": 0.0435972698032856,
+      "candidate_peak": 0.0,
+      "base_alarm": [],
+      "mvit_alarm": []
+    },
+    {
+      "path": "2018-03-05.09-50-16.09-55-02.school.G420.r13.avi",
+      "sha256": "72a570e93def7ad9f54ad20943bd214b67ad9aa16839cc5b8acbd1f8456b3baa",
+      "duration": 286.0,
+      "windows": 367,
+      "base_peak": 0.4861615002155304,
+      "candidate_peak": 0.04632527378919889,
+      "base_alarm": [],
+      "mvit_alarm": []
+    }
+  ]
+}

@@ -1,0 +1,2659 @@
+{
+  "method": "Reconstruct legacy model scores on the exact source frames consumed by the 1x WebSocket run. All rule variants reuse measured frame receipt times; their own timings are not measured.",
+  "input_sha256": "372d945915f7707ba910de7927a360b51bac68f90d1192200ec211a33445645c",
+  "checkpoint_sha256": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+  "summary": {
+    "actual": {
+      "events": 5,
+      "events_with_timely_alarm": 4,
+      "events_with_alarm_within_2s": 1,
+      "events_with_alarm_within_5s": 4,
+      "timely_alarm_median_delay_seconds": 3.2051081666638006,
+      "positive_clips_with_early_alarm": 2,
+      "positive_clips_with_post_event_alarm": 0,
+      "normals": 2,
+      "normal_seconds": 60.0,
+      "normals_with_false_alarm": 0,
+      "normal_false_alarm_onsets": 0
+    },
+    "raw": {
+      "events": 5,
+      "events_with_timely_alarm": 1,
+      "events_with_alarm_within_2s": 0,
+      "events_with_alarm_within_5s": 0,
+      "timely_alarm_median_delay_seconds": 11.095581233331663,
+      "positive_clips_with_early_alarm": 4,
+      "positive_clips_with_post_event_alarm": 0,
+      "normals": 2,
+      "normal_seconds": 60.0,
+      "normals_with_false_alarm": 0,
+      "normal_false_alarm_onsets": 0
+    },
+    "motion": {
+      "events": 5,
+      "events_with_timely_alarm": 1,
+      "events_with_alarm_within_2s": 0,
+      "events_with_alarm_within_5s": 0,
+      "timely_alarm_median_delay_seconds": 11.095581233331663,
+      "positive_clips_with_early_alarm": 4,
+      "positive_clips_with_post_event_alarm": 0,
+      "normals": 2,
+      "normal_seconds": 60.0,
+      "normals_with_false_alarm": 0,
+      "normal_false_alarm_onsets": 0
+    },
+    "persistence": {
+      "events": 5,
+      "events_with_timely_alarm": 2,
+      "events_with_alarm_within_2s": 0,
+      "events_with_alarm_within_5s": 2,
+      "timely_alarm_median_delay_seconds": 3.51690691666469,
+      "positive_clips_with_early_alarm": 2,
+      "positive_clips_with_post_event_alarm": 0,
+      "normals": 2,
+      "normal_seconds": 60.0,
+      "normals_with_false_alarm": 0,
+      "normal_false_alarm_onsets": 0
+    },
+    "motion_and_persistence": {
+      "events": 5,
+      "events_with_timely_alarm": 2,
+      "events_with_alarm_within_2s": 0,
+      "events_with_alarm_within_5s": 2,
+      "timely_alarm_median_delay_seconds": 3.51690691666469,
+      "positive_clips_with_early_alarm": 2,
+      "positive_clips_with_post_event_alarm": 0,
+      "normals": 2,
+      "normal_seconds": 60.0,
+      "normals_with_false_alarm": 0,
+      "normal_false_alarm_onsets": 0
+    }
+  },
+  "records": [
+    {
+      "source": "Fighting003_x264.mp4",
+      "labelled_event": [
+        15.0,
+        57.733333333333334
+      ],
+      "trace": [
+        {
+          "source_frame": 1793,
+          "received_s": 14.78559729999688,
+          "alert": false,
+          "frame_counter": 48,
+          "raw": 0.9593579769134521,
+          "energy": 60.078125,
+          "adjusted": 0.9593579769134521
+        },
+        {
+          "source_frame": 1821,
+          "received_s": 15.198188199996366,
+          "alert": false,
+          "frame_counter": 50,
+          "raw": 0.9587541818618774,
+          "energy": 60.59375,
+          "adjusted": 0.9587541818618774
+        },
+        {
+          "source_frame": 1879,
+          "received_s": 17.127777299996524,
+          "alert": false,
+          "frame_counter": 60,
+          "raw": 0.9592703580856323,
+          "energy": 65.671875,
+          "adjusted": 0.9592703580856323
+        },
+        {
+          "source_frame": 1930,
+          "received_s": 18.98290399999678,
+          "alert": true,
+          "frame_counter": 70,
+          "raw": 0.9590191841125488,
+          "energy": 65.53125,
+          "adjusted": 0.9590191841125488
+        },
+        {
+          "source_frame": 1992,
+          "received_s": 20.871210400000564,
+          "alert": true,
+          "frame_counter": 80,
+          "raw": 0.9595231413841248,
+          "energy": 75.765625,
+          "adjusted": 0.9595231413841248
+        },
+        {
+          "source_frame": 2041,
+          "received_s": 22.460078500000236,
+          "alert": true,
+          "frame_counter": 90,
+          "raw": 0.959240734577179,
+          "energy": 77.96875,
+          "adjusted": 0.959240734577179
+        },
+        {
+          "source_frame": 2092,
+          "received_s": 24.202640099996643,
+          "alert": true,
+          "frame_counter": 100,
+          "raw": 0.9588498473167419,
+          "energy": 79.921875,
+          "adjusted": 0.9588498473167419
+        },
+        {
+          "source_frame": 2148,
+          "received_s": 26.085778100001335,
+          "alert": true,
+          "frame_counter": 110,
+          "raw": 0.9593310952186584,
+          "energy": 76.34375,
+          "adjusted": 0.9593310952186584
+        },
+        {
+          "source_frame": 2199,
+          "received_s": 27.79136859999562,
+          "alert": true,
+          "frame_counter": 120,
+          "raw": 0.9581748247146606,
+          "energy": 64.65625,
+          "adjusted": 0.9581748247146606
+        },
+        {
+          "source_frame": 2242,
+          "received_s": 29.229535899998154,
+          "alert": true,
+          "frame_counter": 130,
+          "raw": 0.9584785103797913,
+          "energy": 61.5625,
+          "adjusted": 0.9584785103797913
+        },
+        {
+          "source_frame": 2289,
+          "received_s": 30.7761537999977,
+          "alert": true,
+          "frame_counter": 140,
+          "raw": 0.9582828879356384,
+          "energy": 60.0625,
+          "adjusted": 0.9582828879356384
+        },
+        {
+          "source_frame": 2339,
+          "received_s": 32.45251719999942,
+          "alert": true,
+          "frame_counter": 150,
+          "raw": 0.957920253276825,
+          "energy": 60.71875,
+          "adjusted": 0.957920253276825
+        },
+        {
+          "source_frame": 2386,
+          "received_s": 34.043870100002096,
+          "alert": true,
+          "frame_counter": 160,
+          "raw": 0.9574114084243774,
+          "energy": 55.796875,
+          "adjusted": 0.9574114084243774
+        },
+        {
+          "source_frame": 2437,
+          "received_s": 35.71262040000147,
+          "alert": true,
+          "frame_counter": 170,
+          "raw": 0.9570391774177551,
+          "energy": 60.9375,
+          "adjusted": 0.9570391774177551
+        },
+        {
+          "source_frame": 2483,
+          "received_s": 37.250636400000076,
+          "alert": true,
+          "frame_counter": 180,
+          "raw": 0.9567438960075378,
+          "energy": 67.46875,
+          "adjusted": 0.9567438960075378
+        },
+        {
+          "source_frame": 2533,
+          "received_s": 38.93226940000022,
+          "alert": true,
+          "frame_counter": 190,
+          "raw": 0.9569138288497925,
+          "energy": 63.953125,
+          "adjusted": 0.9569138288497925
+        },
+        {
+          "source_frame": 2583,
+          "received_s": 40.56440299999667,
+          "alert": true,
+          "frame_counter": 200,
+          "raw": 0.9576062560081482,
+          "energy": 68.078125,
+          "adjusted": 0.9576062560081482
+        },
+        {
+          "source_frame": 2630,
+          "received_s": 42.173640900000464,
+          "alert": true,
+          "frame_counter": 210,
+          "raw": 0.9578474760055542,
+          "energy": 68.90625,
+          "adjusted": 0.9578474760055542
+        },
+        {
+          "source_frame": 2674,
+          "received_s": 43.63897239999642,
+          "alert": true,
+          "frame_counter": 220,
+          "raw": 0.9580826759338379,
+          "energy": 64.734375,
+          "adjusted": 0.9580826759338379
+        },
+        {
+          "source_frame": 2717,
+          "received_s": 45.082545699995535,
+          "alert": true,
+          "frame_counter": 230,
+          "raw": 0.9584597945213318,
+          "energy": 56.609375,
+          "adjusted": 0.9584597945213318
+        },
+        {
+          "source_frame": 2761,
+          "received_s": 46.51385139999911,
+          "alert": true,
+          "frame_counter": 240,
+          "raw": 0.9594538807868958,
+          "energy": 50.9375,
+          "adjusted": 0.9594538807868958
+        },
+        {
+          "source_frame": 2804,
+          "received_s": 47.971122700000706,
+          "alert": true,
+          "frame_counter": 250,
+          "raw": 0.9597393870353699,
+          "energy": 51.390625,
+          "adjusted": 0.9597393870353699
+        },
+        {
+          "source_frame": 2850,
+          "received_s": 49.46261219999724,
+          "alert": true,
+          "frame_counter": 260,
+          "raw": 0.960377037525177,
+          "energy": 54.28125,
+          "adjusted": 0.960377037525177
+        },
+        {
+          "source_frame": 2897,
+          "received_s": 51.06148779999785,
+          "alert": true,
+          "frame_counter": 270,
+          "raw": 0.960267961025238,
+          "energy": 57.265625,
+          "adjusted": 0.960267961025238
+        },
+        {
+          "source_frame": 2943,
+          "received_s": 52.57244920000085,
+          "alert": true,
+          "frame_counter": 280,
+          "raw": 0.9605718851089478,
+          "energy": 55.890625,
+          "adjusted": 0.9605718851089478
+        },
+        {
+          "source_frame": 2988,
+          "received_s": 54.058288499996706,
+          "alert": true,
+          "frame_counter": 290,
+          "raw": 0.9602649807929993,
+          "energy": 52.578125,
+          "adjusted": 0.9602649807929993
+        },
+        {
+          "source_frame": 3032,
+          "received_s": 55.54162070000166,
+          "alert": true,
+          "frame_counter": 300,
+          "raw": 0.9600540995597839,
+          "energy": 47.40625,
+          "adjusted": 0.9600540995597839
+        },
+        {
+          "source_frame": 3075,
+          "received_s": 57.00402029999532,
+          "alert": true,
+          "frame_counter": 310,
+          "raw": 0.9594053030014038,
+          "energy": 51.6875,
+          "adjusted": 0.9594053030014038
+        }
+      ],
+      "comparison": {
+        "production_alert_frames_missing_from_motion_and_persistence": 0,
+        "frames_passing_motion_and_persistence_without_emitted_alert": 0
+      },
+      "routes": {
+        "actual": {
+          "source": "Fighting003_x264.mp4",
+          "source_sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+          "fps": 30.0,
+          "replay_source_frames": [
+            1370,
+            3102
+          ],
+          "replay_seconds": 57.733333333333334,
+          "event_replay_seconds": [
+            15.0,
+            57.733333333333334
+          ],
+          "event_source_frames": [
+            1820,
+            3102
+          ],
+          "frames_processed": 316,
+          "capture_to_receive_median_seconds": 0.1812166166668856,
+          "alarm_onsets_seconds": [
+            18.98290399999678
+          ],
+          "emitted_alert_messages": 247,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 1,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 3.982903999996779,
+          "within_2s": false,
+          "within_5s": true
+        },
+        "raw": {
+          "source": "Fighting003_x264.mp4",
+          "source_sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+          "fps": 30.0,
+          "replay_source_frames": [
+            1370,
+            3102
+          ],
+          "replay_seconds": 57.733333333333334,
+          "event_replay_seconds": [
+            15.0,
+            57.733333333333334
+          ],
+          "event_source_frames": [
+            1820,
+            3102
+          ],
+          "frames_processed": 316,
+          "capture_to_receive_median_seconds": 0.1812166166668856,
+          "alarm_onsets_seconds": [
+            14.78559729999688
+          ],
+          "emitted_alert_messages": 269,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion": {
+          "source": "Fighting003_x264.mp4",
+          "source_sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+          "fps": 30.0,
+          "replay_source_frames": [
+            1370,
+            3102
+          ],
+          "replay_seconds": 57.733333333333334,
+          "event_replay_seconds": [
+            15.0,
+            57.733333333333334
+          ],
+          "event_source_frames": [
+            1820,
+            3102
+          ],
+          "frames_processed": 316,
+          "capture_to_receive_median_seconds": 0.1812166166668856,
+          "alarm_onsets_seconds": [
+            14.78559729999688
+          ],
+          "emitted_alert_messages": 269,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "persistence": {
+          "source": "Fighting003_x264.mp4",
+          "source_sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+          "fps": 30.0,
+          "replay_source_frames": [
+            1370,
+            3102
+          ],
+          "replay_seconds": 57.733333333333334,
+          "event_replay_seconds": [
+            15.0,
+            57.733333333333334
+          ],
+          "event_source_frames": [
+            1820,
+            3102
+          ],
+          "frames_processed": 316,
+          "capture_to_receive_median_seconds": 0.1812166166668856,
+          "alarm_onsets_seconds": [
+            18.98290399999678
+          ],
+          "emitted_alert_messages": 247,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 1,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 3.982903999996779,
+          "within_2s": false,
+          "within_5s": true
+        },
+        "motion_and_persistence": {
+          "source": "Fighting003_x264.mp4",
+          "source_sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+          "fps": 30.0,
+          "replay_source_frames": [
+            1370,
+            3102
+          ],
+          "replay_seconds": 57.733333333333334,
+          "event_replay_seconds": [
+            15.0,
+            57.733333333333334
+          ],
+          "event_source_frames": [
+            1820,
+            3102
+          ],
+          "frames_processed": 316,
+          "capture_to_receive_median_seconds": 0.1812166166668856,
+          "alarm_onsets_seconds": [
+            18.98290399999678
+          ],
+          "emitted_alert_messages": 247,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 1,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 3.982903999996779,
+          "within_2s": false,
+          "within_5s": true
+        }
+      }
+    },
+    {
+      "source": "Fighting018_x264.mp4",
+      "labelled_event": [
+        2.6666666666666665,
+        14.0
+      ],
+      "trace": [
+        {
+          "source_frame": 182,
+          "received_s": 6.219169299998612,
+          "alert": false,
+          "frame_counter": 48,
+          "raw": 0.09270819276571274,
+          "energy": 31.078125,
+          "adjusted": 0.09270819276571274
+        },
+        {
+          "source_frame": 204,
+          "received_s": 6.949645499997132,
+          "alert": false,
+          "frame_counter": 50,
+          "raw": 0.1265023797750473,
+          "energy": 31.859375,
+          "adjusted": 0.1265023797750473
+        },
+        {
+          "source_frame": 244,
+          "received_s": 8.263166600001568,
+          "alert": false,
+          "frame_counter": 60,
+          "raw": 0.28069552779197693,
+          "energy": 41.828125,
+          "adjusted": 0.28069552779197693
+        },
+        {
+          "source_frame": 285,
+          "received_s": 9.64375149999978,
+          "alert": false,
+          "frame_counter": 70,
+          "raw": 0.5532634258270264,
+          "energy": 31.515625,
+          "adjusted": 0.5532634258270264
+        },
+        {
+          "source_frame": 326,
+          "received_s": 11.000097299998743,
+          "alert": false,
+          "frame_counter": 80,
+          "raw": 0.6378387808799744,
+          "energy": 41.15625,
+          "adjusted": 0.6378387808799744
+        },
+        {
+          "source_frame": 366,
+          "received_s": 12.343999999997322,
+          "alert": false,
+          "frame_counter": 90,
+          "raw": 0.7477930784225464,
+          "energy": 41.828125,
+          "adjusted": 0.7477930784225464
+        },
+        {
+          "source_frame": 408,
+          "received_s": 13.762247899998329,
+          "alert": false,
+          "frame_counter": 100,
+          "raw": 0.8621308207511902,
+          "energy": 42.109375,
+          "adjusted": 0.8621308207511902
+        },
+        {
+          "source_frame": 456,
+          "received_s": 15.356850500000292,
+          "alert": false,
+          "frame_counter": 110,
+          "raw": 0.591100811958313,
+          "energy": 36.21875,
+          "adjusted": 0.591100811958313
+        },
+        {
+          "source_frame": 502,
+          "received_s": 16.864376400000765,
+          "alert": false,
+          "frame_counter": 120,
+          "raw": 0.4777093231678009,
+          "energy": 46.125,
+          "adjusted": 0.4777093231678009
+        },
+        {
+          "source_frame": 543,
+          "received_s": 18.25935919999756,
+          "alert": false,
+          "frame_counter": 130,
+          "raw": 0.6968039274215698,
+          "energy": 35.296875,
+          "adjusted": 0.6968039274215698
+        },
+        {
+          "source_frame": 585,
+          "received_s": 19.65294939999876,
+          "alert": false,
+          "frame_counter": 140,
+          "raw": 0.6615340709686279,
+          "energy": 23.0625,
+          "adjusted": 0.6615340709686279
+        },
+        {
+          "source_frame": 629,
+          "received_s": 21.091952499999024,
+          "alert": false,
+          "frame_counter": 150,
+          "raw": 0.4999634027481079,
+          "energy": 20.984375,
+          "adjusted": 0.4999634027481079
+        },
+        {
+          "source_frame": 669,
+          "received_s": 22.458129500002542,
+          "alert": false,
+          "frame_counter": 160,
+          "raw": 0.5430630445480347,
+          "energy": 13.90625,
+          "adjusted": 0.5430630445480347
+        },
+        {
+          "source_frame": 712,
+          "received_s": 23.87445260000095,
+          "alert": false,
+          "frame_counter": 170,
+          "raw": 0.41249698400497437,
+          "energy": 12.859375,
+          "adjusted": 0.41249698400497437
+        }
+      ],
+      "comparison": {
+        "production_alert_frames_missing_from_motion_and_persistence": 0,
+        "frames_passing_motion_and_persistence_without_emitted_alert": 0
+      },
+      "routes": {
+        "actual": {
+          "source": "Fighting018_x264.mp4",
+          "source_sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            720
+          ],
+          "replay_seconds": 24.0,
+          "event_replay_seconds": [
+            2.6666666666666665,
+            14.0
+          ],
+          "event_source_frames": [
+            80,
+            420
+          ],
+          "frames_processed": 172,
+          "capture_to_receive_median_seconds": 0.16136683333218874,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "raw": {
+          "source": "Fighting018_x264.mp4",
+          "source_sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            720
+          ],
+          "replay_seconds": 24.0,
+          "event_replay_seconds": [
+            2.6666666666666665,
+            14.0
+          ],
+          "event_source_frames": [
+            80,
+            420
+          ],
+          "frames_processed": 172,
+          "capture_to_receive_median_seconds": 0.16136683333218874,
+          "alarm_onsets_seconds": [
+            13.762247899998329
+          ],
+          "emitted_alert_messages": 10,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 1,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 11.095581233331663,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion": {
+          "source": "Fighting018_x264.mp4",
+          "source_sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            720
+          ],
+          "replay_seconds": 24.0,
+          "event_replay_seconds": [
+            2.6666666666666665,
+            14.0
+          ],
+          "event_source_frames": [
+            80,
+            420
+          ],
+          "frames_processed": 172,
+          "capture_to_receive_median_seconds": 0.16136683333218874,
+          "alarm_onsets_seconds": [
+            13.762247899998329
+          ],
+          "emitted_alert_messages": 10,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 1,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 11.095581233331663,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "persistence": {
+          "source": "Fighting018_x264.mp4",
+          "source_sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            720
+          ],
+          "replay_seconds": 24.0,
+          "event_replay_seconds": [
+            2.6666666666666665,
+            14.0
+          ],
+          "event_source_frames": [
+            80,
+            420
+          ],
+          "frames_processed": 172,
+          "capture_to_receive_median_seconds": 0.16136683333218874,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion_and_persistence": {
+          "source": "Fighting018_x264.mp4",
+          "source_sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            720
+          ],
+          "replay_seconds": 24.0,
+          "event_replay_seconds": [
+            2.6666666666666665,
+            14.0
+          ],
+          "event_source_frames": [
+            80,
+            420
+          ],
+          "frames_processed": 172,
+          "capture_to_receive_median_seconds": 0.16136683333218874,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        }
+      }
+    },
+    {
+      "source": "Fighting033_x264.mp4",
+      "labelled_event": [
+        15.0,
+        24.0
+      ],
+      "trace": [
+        {
+          "source_frame": 300,
+          "received_s": 6.138837399994372,
+          "alert": false,
+          "frame_counter": 48,
+          "raw": 0.9458351135253906,
+          "energy": 22.140625,
+          "adjusted": 0.9458351135253906
+        },
+        {
+          "source_frame": 308,
+          "received_s": 6.442980799998622,
+          "alert": false,
+          "frame_counter": 50,
+          "raw": 0.936036229133606,
+          "energy": 21.25,
+          "adjusted": 0.936036229133606
+        },
+        {
+          "source_frame": 350,
+          "received_s": 7.800175199998193,
+          "alert": false,
+          "frame_counter": 60,
+          "raw": 0.9445270299911499,
+          "energy": 15.484375,
+          "adjusted": 0.9445270299911499
+        },
+        {
+          "source_frame": 389,
+          "received_s": 9.096319199998106,
+          "alert": true,
+          "frame_counter": 70,
+          "raw": 0.9473053812980652,
+          "energy": 12.65625,
+          "adjusted": 0.9473053812980652
+        },
+        {
+          "source_frame": 428,
+          "received_s": 10.410384099996008,
+          "alert": true,
+          "frame_counter": 80,
+          "raw": 0.945244550704956,
+          "energy": 12.578125,
+          "adjusted": 0.945244550704956
+        },
+        {
+          "source_frame": 468,
+          "received_s": 11.751657000000705,
+          "alert": true,
+          "frame_counter": 90,
+          "raw": 0.9410976767539978,
+          "energy": 13.21875,
+          "adjusted": 0.9410976767539978
+        },
+        {
+          "source_frame": 508,
+          "received_s": 13.088845499994932,
+          "alert": true,
+          "frame_counter": 100,
+          "raw": 0.9414784908294678,
+          "energy": 17.734375,
+          "adjusted": 0.9414784908294678
+        },
+        {
+          "source_frame": 548,
+          "received_s": 14.40285220000078,
+          "alert": true,
+          "frame_counter": 110,
+          "raw": 0.9477927088737488,
+          "energy": 21.0,
+          "adjusted": 0.9477927088737488
+        },
+        {
+          "source_frame": 587,
+          "received_s": 15.70198679999885,
+          "alert": true,
+          "frame_counter": 120,
+          "raw": 0.9474117159843445,
+          "energy": 21.46875,
+          "adjusted": 0.9474117159843445
+        },
+        {
+          "source_frame": 628,
+          "received_s": 17.086038199995528,
+          "alert": true,
+          "frame_counter": 130,
+          "raw": 0.9502622485160828,
+          "energy": 19.609375,
+          "adjusted": 0.9502622485160828
+        },
+        {
+          "source_frame": 670,
+          "received_s": 18.498439499999222,
+          "alert": true,
+          "frame_counter": 140,
+          "raw": 0.9509522914886475,
+          "energy": 19.9375,
+          "adjusted": 0.9509522914886475
+        },
+        {
+          "source_frame": 714,
+          "received_s": 19.925061499998264,
+          "alert": true,
+          "frame_counter": 150,
+          "raw": 0.9520097374916077,
+          "energy": 19.515625,
+          "adjusted": 0.9520097374916077
+        },
+        {
+          "source_frame": 756,
+          "received_s": 21.3483236999964,
+          "alert": true,
+          "frame_counter": 160,
+          "raw": 0.9453110694885254,
+          "energy": 25.296875,
+          "adjusted": 0.9453110694885254
+        },
+        {
+          "source_frame": 802,
+          "received_s": 22.887870499995188,
+          "alert": true,
+          "frame_counter": 170,
+          "raw": 0.9347716569900513,
+          "energy": 28.6875,
+          "adjusted": 0.9347716569900513
+        },
+        {
+          "source_frame": 846,
+          "received_s": 24.355937899999844,
+          "alert": true,
+          "frame_counter": 180,
+          "raw": 0.8882429599761963,
+          "energy": 23.375,
+          "adjusted": 0.8882429599761963
+        },
+        {
+          "source_frame": 891,
+          "received_s": 25.870033299994247,
+          "alert": true,
+          "frame_counter": 190,
+          "raw": 0.8419564366340637,
+          "energy": 22.703125,
+          "adjusted": 0.8419564366340637
+        },
+        {
+          "source_frame": 933,
+          "received_s": 27.227128599995922,
+          "alert": true,
+          "frame_counter": 200,
+          "raw": 0.8373122811317444,
+          "energy": 22.71875,
+          "adjusted": 0.8373122811317444
+        },
+        {
+          "source_frame": 976,
+          "received_s": 28.694250399996236,
+          "alert": true,
+          "frame_counter": 210,
+          "raw": 0.8928078413009644,
+          "energy": 24.625,
+          "adjusted": 0.8928078413009644
+        },
+        {
+          "source_frame": 1019,
+          "received_s": 30.133355999998457,
+          "alert": true,
+          "frame_counter": 220,
+          "raw": 0.9368848204612732,
+          "energy": 30.34375,
+          "adjusted": 0.9368848204612732
+        },
+        {
+          "source_frame": 1061,
+          "received_s": 31.530513099998643,
+          "alert": true,
+          "frame_counter": 230,
+          "raw": 0.9446508288383484,
+          "energy": 38.21875,
+          "adjusted": 0.9446508288383484
+        },
+        {
+          "source_frame": 1103,
+          "received_s": 32.919968599999265,
+          "alert": true,
+          "frame_counter": 240,
+          "raw": 0.9430153369903564,
+          "energy": 39.671875,
+          "adjusted": 0.9430153369903564
+        }
+      ],
+      "comparison": {
+        "production_alert_frames_missing_from_motion_and_persistence": 0,
+        "frames_passing_motion_and_persistence_without_emitted_alert": 6
+      },
+      "routes": {
+        "actual": {
+          "source": "Fighting033_x264.mp4",
+          "source_sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+          "fps": 30.0,
+          "replay_source_frames": [
+            120,
+            1105
+          ],
+          "replay_seconds": 32.833333333333336,
+          "event_replay_seconds": [
+            15.0,
+            24.0
+          ],
+          "event_source_frames": [
+            570,
+            840
+          ],
+          "frames_processed": 241,
+          "capture_to_receive_median_seconds": 0.16510616666588973,
+          "alarm_onsets_seconds": [
+            9.096319199998106,
+            18.359306499995,
+            18.971140299996478,
+            20.649939399998402
+          ],
+          "emitted_alert_messages": 166,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 3,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 3.359306499995,
+          "within_2s": false,
+          "within_5s": true
+        },
+        "raw": {
+          "source": "Fighting033_x264.mp4",
+          "source_sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+          "fps": 30.0,
+          "replay_source_frames": [
+            120,
+            1105
+          ],
+          "replay_seconds": 32.833333333333336,
+          "event_replay_seconds": [
+            15.0,
+            24.0
+          ],
+          "event_source_frames": [
+            570,
+            840
+          ],
+          "frames_processed": 241,
+          "capture_to_receive_median_seconds": 0.16510616666588973,
+          "alarm_onsets_seconds": [
+            6.138837399994372
+          ],
+          "emitted_alert_messages": 194,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion": {
+          "source": "Fighting033_x264.mp4",
+          "source_sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+          "fps": 30.0,
+          "replay_source_frames": [
+            120,
+            1105
+          ],
+          "replay_seconds": 32.833333333333336,
+          "event_replay_seconds": [
+            15.0,
+            24.0
+          ],
+          "event_source_frames": [
+            570,
+            840
+          ],
+          "frames_processed": 241,
+          "capture_to_receive_median_seconds": 0.16510616666588973,
+          "alarm_onsets_seconds": [
+            6.138837399994372
+          ],
+          "emitted_alert_messages": 194,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "persistence": {
+          "source": "Fighting033_x264.mp4",
+          "source_sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+          "fps": 30.0,
+          "replay_source_frames": [
+            120,
+            1105
+          ],
+          "replay_seconds": 32.833333333333336,
+          "event_replay_seconds": [
+            15.0,
+            24.0
+          ],
+          "event_source_frames": [
+            570,
+            840
+          ],
+          "frames_processed": 241,
+          "capture_to_receive_median_seconds": 0.16510616666588973,
+          "alarm_onsets_seconds": [
+            9.096319199998106
+          ],
+          "emitted_alert_messages": 172,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion_and_persistence": {
+          "source": "Fighting033_x264.mp4",
+          "source_sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+          "fps": 30.0,
+          "replay_source_frames": [
+            120,
+            1105
+          ],
+          "replay_seconds": 32.833333333333336,
+          "event_replay_seconds": [
+            15.0,
+            24.0
+          ],
+          "event_source_frames": [
+            570,
+            840
+          ],
+          "frames_processed": 241,
+          "capture_to_receive_median_seconds": 0.16510616666588973,
+          "alarm_onsets_seconds": [
+            9.096319199998106
+          ],
+          "emitted_alert_messages": 172,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        }
+      }
+    },
+    {
+      "source": "Fighting042_x264.mp4",
+      "labelled_event": [
+        9.666666666666666,
+        40.0
+      ],
+      "trace": [
+        {
+          "source_frame": 161,
+          "received_s": 5.502945100000943,
+          "alert": false,
+          "frame_counter": 48,
+          "raw": 0.9342490434646606,
+          "energy": 52.140625,
+          "adjusted": 0.9342490434646606
+        },
+        {
+          "source_frame": 169,
+          "received_s": 5.777887399999599,
+          "alert": false,
+          "frame_counter": 50,
+          "raw": 0.9378616809844971,
+          "energy": 47.984375,
+          "adjusted": 0.9378616809844971
+        },
+        {
+          "source_frame": 207,
+          "received_s": 7.0282506000003195,
+          "alert": false,
+          "frame_counter": 60,
+          "raw": 0.9346275925636292,
+          "energy": 39.671875,
+          "adjusted": 0.9346275925636292
+        },
+        {
+          "source_frame": 244,
+          "received_s": 8.292198199997074,
+          "alert": false,
+          "frame_counter": 70,
+          "raw": 0.9296566247940063,
+          "energy": 37.171875,
+          "adjusted": 0.9296566247940063
+        },
+        {
+          "source_frame": 284,
+          "received_s": 9.585170799997286,
+          "alert": false,
+          "frame_counter": 80,
+          "raw": 0.9210837483406067,
+          "energy": 60.03125,
+          "adjusted": 0.9210837483406067
+        },
+        {
+          "source_frame": 319,
+          "received_s": 10.749855699999898,
+          "alert": false,
+          "frame_counter": 90,
+          "raw": 0.9225035309791565,
+          "energy": 62.84375,
+          "adjusted": 0.9225035309791565
+        },
+        {
+          "source_frame": 357,
+          "received_s": 12.061798299997463,
+          "alert": true,
+          "frame_counter": 100,
+          "raw": 0.9128884077072144,
+          "energy": 79.015625,
+          "adjusted": 0.9128884077072144
+        },
+        {
+          "source_frame": 394,
+          "received_s": 13.292564899995341,
+          "alert": false,
+          "frame_counter": 110,
+          "raw": 0.9158983826637268,
+          "energy": 76.6875,
+          "adjusted": 0.9158983826637268
+        },
+        {
+          "source_frame": 433,
+          "received_s": 14.570775200001663,
+          "alert": false,
+          "frame_counter": 120,
+          "raw": 0.9261868000030518,
+          "energy": 71.3125,
+          "adjusted": 0.9261868000030518
+        },
+        {
+          "source_frame": 470,
+          "received_s": 15.818170599995938,
+          "alert": false,
+          "frame_counter": 130,
+          "raw": 0.9161137342453003,
+          "energy": 69.578125,
+          "adjusted": 0.9161137342453003
+        },
+        {
+          "source_frame": 510,
+          "received_s": 17.142544900001667,
+          "alert": false,
+          "frame_counter": 140,
+          "raw": 0.9277196526527405,
+          "energy": 76.6875,
+          "adjusted": 0.9277196526527405
+        },
+        {
+          "source_frame": 548,
+          "received_s": 18.432286600000225,
+          "alert": true,
+          "frame_counter": 150,
+          "raw": 0.9119154214859009,
+          "energy": 65.046875,
+          "adjusted": 0.9119154214859009
+        },
+        {
+          "source_frame": 588,
+          "received_s": 19.75504969999747,
+          "alert": false,
+          "frame_counter": 160,
+          "raw": 0.8912200927734375,
+          "energy": 68.578125,
+          "adjusted": 0.8912200927734375
+        },
+        {
+          "source_frame": 628,
+          "received_s": 21.100370200001635,
+          "alert": true,
+          "frame_counter": 170,
+          "raw": 0.8991503715515137,
+          "energy": 71.453125,
+          "adjusted": 0.8991503715515137
+        },
+        {
+          "source_frame": 668,
+          "received_s": 22.434952099996735,
+          "alert": false,
+          "frame_counter": 180,
+          "raw": 0.8902737498283386,
+          "energy": 68.453125,
+          "adjusted": 0.8902737498283386
+        },
+        {
+          "source_frame": 710,
+          "received_s": 23.818569399998523,
+          "alert": false,
+          "frame_counter": 190,
+          "raw": 0.8987783193588257,
+          "energy": 68.984375,
+          "adjusted": 0.8987783193588257
+        },
+        {
+          "source_frame": 751,
+          "received_s": 25.20138990000123,
+          "alert": false,
+          "frame_counter": 200,
+          "raw": 0.897859513759613,
+          "energy": 74.03125,
+          "adjusted": 0.897859513759613
+        },
+        {
+          "source_frame": 791,
+          "received_s": 26.51602439999988,
+          "alert": false,
+          "frame_counter": 210,
+          "raw": 0.9263081550598145,
+          "energy": 70.5,
+          "adjusted": 0.9263081550598145
+        },
+        {
+          "source_frame": 833,
+          "received_s": 27.94904719999613,
+          "alert": true,
+          "frame_counter": 220,
+          "raw": 0.9448840618133545,
+          "energy": 75.609375,
+          "adjusted": 0.9448840618133545
+        },
+        {
+          "source_frame": 876,
+          "received_s": 29.37274559999787,
+          "alert": false,
+          "frame_counter": 230,
+          "raw": 0.9469467997550964,
+          "energy": 80.1875,
+          "adjusted": 0.9469467997550964
+        },
+        {
+          "source_frame": 916,
+          "received_s": 30.686460999997507,
+          "alert": false,
+          "frame_counter": 240,
+          "raw": 0.9500932693481445,
+          "energy": 77.9375,
+          "adjusted": 0.9500932693481445
+        },
+        {
+          "source_frame": 957,
+          "received_s": 32.06293789999472,
+          "alert": true,
+          "frame_counter": 250,
+          "raw": 0.9480383396148682,
+          "energy": 73.6875,
+          "adjusted": 0.9480383396148682
+        },
+        {
+          "source_frame": 1000,
+          "received_s": 33.498994599998696,
+          "alert": true,
+          "frame_counter": 260,
+          "raw": 0.9493898153305054,
+          "energy": 72.78125,
+          "adjusted": 0.9493898153305054
+        },
+        {
+          "source_frame": 1042,
+          "received_s": 34.88152379999519,
+          "alert": true,
+          "frame_counter": 270,
+          "raw": 0.9527112245559692,
+          "energy": 81.078125,
+          "adjusted": 0.9527112245559692
+        },
+        {
+          "source_frame": 1083,
+          "received_s": 36.25594049999927,
+          "alert": true,
+          "frame_counter": 280,
+          "raw": 0.9508742690086365,
+          "energy": 75.0,
+          "adjusted": 0.9508742690086365
+        },
+        {
+          "source_frame": 1127,
+          "received_s": 37.731281899999885,
+          "alert": true,
+          "frame_counter": 290,
+          "raw": 0.9532549381256104,
+          "energy": 80.453125,
+          "adjusted": 0.9532549381256104
+        },
+        {
+          "source_frame": 1170,
+          "received_s": 39.13414239999838,
+          "alert": true,
+          "frame_counter": 300,
+          "raw": 0.9549950957298279,
+          "energy": 54.03125,
+          "adjusted": 0.9549950957298279
+        },
+        {
+          "source_frame": 1209,
+          "received_s": 40.45079299999634,
+          "alert": true,
+          "frame_counter": 310,
+          "raw": 0.9543777108192444,
+          "energy": 74.328125,
+          "adjusted": 0.9543777108192444
+        },
+        {
+          "source_frame": 1248,
+          "received_s": 41.7416682999974,
+          "alert": false,
+          "frame_counter": 320,
+          "raw": 0.9499487280845642,
+          "energy": 79.640625,
+          "adjusted": 0.9499487280845642
+        },
+        {
+          "source_frame": 1288,
+          "received_s": 43.0640934999974,
+          "alert": false,
+          "frame_counter": 330,
+          "raw": 0.9457200765609741,
+          "energy": 85.140625,
+          "adjusted": 0.9457200765609741
+        },
+        {
+          "source_frame": 1327,
+          "received_s": 44.41226630000165,
+          "alert": false,
+          "frame_counter": 340,
+          "raw": 0.9507783651351929,
+          "energy": 86.890625,
+          "adjusted": 0.9507783651351929
+        },
+        {
+          "source_frame": 1367,
+          "received_s": 45.72940689999814,
+          "alert": false,
+          "frame_counter": 350,
+          "raw": 0.9506341814994812,
+          "energy": 85.484375,
+          "adjusted": 0.9506341814994812
+        },
+        {
+          "source_frame": 1406,
+          "received_s": 47.01813949999632,
+          "alert": false,
+          "frame_counter": 360,
+          "raw": 0.9461419582366943,
+          "energy": 59.234375,
+          "adjusted": 0.9461419582366943
+        },
+        {
+          "source_frame": 1445,
+          "received_s": 48.30807320000167,
+          "alert": false,
+          "frame_counter": 370,
+          "raw": 0.9533714056015015,
+          "energy": 35.421875,
+          "adjusted": 0.9533714056015015
+        },
+        {
+          "source_frame": 1482,
+          "received_s": 49.574821299996984,
+          "alert": false,
+          "frame_counter": 380,
+          "raw": 0.9520403146743774,
+          "energy": 27.203125,
+          "adjusted": 0.9520403146743774
+        }
+      ],
+      "comparison": {
+        "production_alert_frames_missing_from_motion_and_persistence": 0,
+        "frames_passing_motion_and_persistence_without_emitted_alert": 215
+      },
+      "routes": {
+        "actual": {
+          "source": "Fighting042_x264.mp4",
+          "source_sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            1500
+          ],
+          "replay_seconds": 50.0,
+          "event_replay_seconds": [
+            9.666666666666666,
+            40.0
+          ],
+          "event_source_frames": [
+            290,
+            1200
+          ],
+          "frames_processed": 384,
+          "capture_to_receive_median_seconds": 0.1535055333345856,
+          "alarm_onsets_seconds": [
+            9.242153399995004,
+            9.731979199998023,
+            11.928641799997422,
+            18.29349319999892,
+            20.431704999995418,
+            25.371766899996146,
+            27.55300349999743,
+            30.85116790000029
+          ],
+          "emitted_alert_messages": 100,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 7,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 0.06531253333135645,
+          "within_2s": true,
+          "within_5s": true
+        },
+        "raw": {
+          "source": "Fighting042_x264.mp4",
+          "source_sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            1500
+          ],
+          "replay_seconds": 50.0,
+          "event_replay_seconds": [
+            9.666666666666666,
+            40.0
+          ],
+          "event_source_frames": [
+            290,
+            1200
+          ],
+          "frames_processed": 384,
+          "capture_to_receive_median_seconds": 0.1535055333345856,
+          "alarm_onsets_seconds": [
+            5.502945100000943
+          ],
+          "emitted_alert_messages": 337,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion": {
+          "source": "Fighting042_x264.mp4",
+          "source_sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            1500
+          ],
+          "replay_seconds": 50.0,
+          "event_replay_seconds": [
+            9.666666666666666,
+            40.0
+          ],
+          "event_source_frames": [
+            290,
+            1200
+          ],
+          "frames_processed": 384,
+          "capture_to_receive_median_seconds": 0.1535055333345856,
+          "alarm_onsets_seconds": [
+            5.502945100000943
+          ],
+          "emitted_alert_messages": 337,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "persistence": {
+          "source": "Fighting042_x264.mp4",
+          "source_sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            1500
+          ],
+          "replay_seconds": 50.0,
+          "event_replay_seconds": [
+            9.666666666666666,
+            40.0
+          ],
+          "event_source_frames": [
+            290,
+            1200
+          ],
+          "frames_processed": 384,
+          "capture_to_receive_median_seconds": 0.1535055333345856,
+          "alarm_onsets_seconds": [
+            8.292198199997074
+          ],
+          "emitted_alert_messages": 315,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion_and_persistence": {
+          "source": "Fighting042_x264.mp4",
+          "source_sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            1500
+          ],
+          "replay_seconds": 50.0,
+          "event_replay_seconds": [
+            9.666666666666666,
+            40.0
+          ],
+          "event_source_frames": [
+            290,
+            1200
+          ],
+          "frames_processed": 384,
+          "capture_to_receive_median_seconds": 0.1535055333345856,
+          "alarm_onsets_seconds": [
+            8.292198199997074
+          ],
+          "emitted_alert_messages": 315,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        }
+      }
+    },
+    {
+      "source": "Fighting047_x264.mp4",
+      "labelled_event": [
+        6.666666666666667,
+        61.0
+      ],
+      "trace": [
+        {
+          "source_frame": 184,
+          "received_s": 6.27571529999841,
+          "alert": false,
+          "frame_counter": 48,
+          "raw": 0.9391887187957764,
+          "energy": 42.90625,
+          "adjusted": 0.9391887187957764
+        },
+        {
+          "source_frame": 194,
+          "received_s": 6.613405399999465,
+          "alert": false,
+          "frame_counter": 50,
+          "raw": 0.9413511753082275,
+          "energy": 47.328125,
+          "adjusted": 0.9413511753082275
+        },
+        {
+          "source_frame": 240,
+          "received_s": 8.180537499996717,
+          "alert": false,
+          "frame_counter": 60,
+          "raw": 0.9459483027458191,
+          "energy": 42.90625,
+          "adjusted": 0.9459483027458191
+        },
+        {
+          "source_frame": 286,
+          "received_s": 9.717576499999268,
+          "alert": true,
+          "frame_counter": 70,
+          "raw": 0.9500834345817566,
+          "energy": 42.25,
+          "adjusted": 0.9500834345817566
+        },
+        {
+          "source_frame": 331,
+          "received_s": 11.202432899997802,
+          "alert": true,
+          "frame_counter": 80,
+          "raw": 0.950921356678009,
+          "energy": 43.546875,
+          "adjusted": 0.950921356678009
+        },
+        {
+          "source_frame": 378,
+          "received_s": 12.787072299994179,
+          "alert": true,
+          "frame_counter": 90,
+          "raw": 0.9529616832733154,
+          "energy": 44.734375,
+          "adjusted": 0.9529616832733154
+        },
+        {
+          "source_frame": 423,
+          "received_s": 14.261345599996275,
+          "alert": true,
+          "frame_counter": 100,
+          "raw": 0.9493604898452759,
+          "energy": 41.65625,
+          "adjusted": 0.9493604898452759
+        },
+        {
+          "source_frame": 467,
+          "received_s": 15.722118799996679,
+          "alert": true,
+          "frame_counter": 110,
+          "raw": 0.9415290951728821,
+          "energy": 40.46875,
+          "adjusted": 0.9415290951728821
+        },
+        {
+          "source_frame": 512,
+          "received_s": 17.22219889999542,
+          "alert": true,
+          "frame_counter": 120,
+          "raw": 0.9303047060966492,
+          "energy": 29.8125,
+          "adjusted": 0.9303047060966492
+        },
+        {
+          "source_frame": 558,
+          "received_s": 18.772922599993763,
+          "alert": true,
+          "frame_counter": 130,
+          "raw": 0.9099357724189758,
+          "energy": 30.65625,
+          "adjusted": 0.9099357724189758
+        },
+        {
+          "source_frame": 603,
+          "received_s": 20.279951399999845,
+          "alert": true,
+          "frame_counter": 140,
+          "raw": 0.8423236608505249,
+          "energy": 21.90625,
+          "adjusted": 0.8423236608505249
+        },
+        {
+          "source_frame": 647,
+          "received_s": 21.711435099998198,
+          "alert": true,
+          "frame_counter": 150,
+          "raw": 0.8573874235153198,
+          "energy": 21.796875,
+          "adjusted": 0.8573874235153198
+        },
+        {
+          "source_frame": 694,
+          "received_s": 23.305348399997456,
+          "alert": true,
+          "frame_counter": 160,
+          "raw": 0.8618815541267395,
+          "energy": 20.03125,
+          "adjusted": 0.8618815541267395
+        },
+        {
+          "source_frame": 739,
+          "received_s": 24.820968100000755,
+          "alert": false,
+          "frame_counter": 170,
+          "raw": 0.8174840211868286,
+          "energy": 18.234375,
+          "adjusted": 0.8174840211868286
+        },
+        {
+          "source_frame": 785,
+          "received_s": 26.35642669999652,
+          "alert": true,
+          "frame_counter": 180,
+          "raw": 0.8920186758041382,
+          "energy": 21.265625,
+          "adjusted": 0.8920186758041382
+        },
+        {
+          "source_frame": 829,
+          "received_s": 27.813428299996303,
+          "alert": true,
+          "frame_counter": 190,
+          "raw": 0.922869086265564,
+          "energy": 26.71875,
+          "adjusted": 0.922869086265564
+        },
+        {
+          "source_frame": 878,
+          "received_s": 29.40363139999681,
+          "alert": false,
+          "frame_counter": 200,
+          "raw": 0.9254409074783325,
+          "energy": 31.59375,
+          "adjusted": 0.9254409074783325
+        },
+        {
+          "source_frame": 929,
+          "received_s": 31.14406429999508,
+          "alert": true,
+          "frame_counter": 210,
+          "raw": 0.9385012984275818,
+          "energy": 39.875,
+          "adjusted": 0.9385012984275818
+        },
+        {
+          "source_frame": 975,
+          "received_s": 32.691054899994924,
+          "alert": true,
+          "frame_counter": 220,
+          "raw": 0.9464855790138245,
+          "energy": 42.90625,
+          "adjusted": 0.9464855790138245
+        },
+        {
+          "source_frame": 1025,
+          "received_s": 34.34244679999392,
+          "alert": false,
+          "frame_counter": 230,
+          "raw": 0.9499361515045166,
+          "energy": 46.03125,
+          "adjusted": 0.9499361515045166
+        },
+        {
+          "source_frame": 1071,
+          "received_s": 35.86817489999521,
+          "alert": true,
+          "frame_counter": 240,
+          "raw": 0.9527471661567688,
+          "energy": 43.671875,
+          "adjusted": 0.9527471661567688
+        },
+        {
+          "source_frame": 1122,
+          "received_s": 37.55673679999745,
+          "alert": true,
+          "frame_counter": 250,
+          "raw": 0.9548673629760742,
+          "energy": 44.515625,
+          "adjusted": 0.9548673629760742
+        },
+        {
+          "source_frame": 1179,
+          "received_s": 39.48781589999999,
+          "alert": true,
+          "frame_counter": 260,
+          "raw": 0.9560053944587708,
+          "energy": 51.390625,
+          "adjusted": 0.9560053944587708
+        },
+        {
+          "source_frame": 1239,
+          "received_s": 41.46756389999791,
+          "alert": true,
+          "frame_counter": 270,
+          "raw": 0.9549039602279663,
+          "energy": 45.546875,
+          "adjusted": 0.9549039602279663
+        },
+        {
+          "source_frame": 1293,
+          "received_s": 43.276829700000235,
+          "alert": true,
+          "frame_counter": 280,
+          "raw": 0.9545096755027771,
+          "energy": 45.046875,
+          "adjusted": 0.9545096755027771
+        },
+        {
+          "source_frame": 1344,
+          "received_s": 44.954354699999385,
+          "alert": true,
+          "frame_counter": 290,
+          "raw": 0.9547803997993469,
+          "energy": 45.015625,
+          "adjusted": 0.9547803997993469
+        },
+        {
+          "source_frame": 1397,
+          "received_s": 46.73050569999759,
+          "alert": true,
+          "frame_counter": 300,
+          "raw": 0.9561471939086914,
+          "energy": 47.765625,
+          "adjusted": 0.9561471939086914
+        },
+        {
+          "source_frame": 1451,
+          "received_s": 48.52511179999419,
+          "alert": true,
+          "frame_counter": 310,
+          "raw": 0.9561097025871277,
+          "energy": 45.046875,
+          "adjusted": 0.9561097025871277
+        },
+        {
+          "source_frame": 1498,
+          "received_s": 50.099821099996916,
+          "alert": true,
+          "frame_counter": 320,
+          "raw": 0.9563704133033752,
+          "energy": 47.953125,
+          "adjusted": 0.9563704133033752
+        },
+        {
+          "source_frame": 1545,
+          "received_s": 51.64337069999601,
+          "alert": false,
+          "frame_counter": 330,
+          "raw": 0.9565226435661316,
+          "energy": 53.875,
+          "adjusted": 0.9565226435661316
+        },
+        {
+          "source_frame": 1589,
+          "received_s": 53.124897699999565,
+          "alert": true,
+          "frame_counter": 340,
+          "raw": 0.9564809799194336,
+          "energy": 54.09375,
+          "adjusted": 0.9564809799194336
+        },
+        {
+          "source_frame": 1634,
+          "received_s": 54.62329449999379,
+          "alert": true,
+          "frame_counter": 350,
+          "raw": 0.9571007490158081,
+          "energy": 55.578125,
+          "adjusted": 0.9571007490158081
+        },
+        {
+          "source_frame": 1686,
+          "received_s": 56.36340349999955,
+          "alert": true,
+          "frame_counter": 360,
+          "raw": 0.9569583535194397,
+          "energy": 53.875,
+          "adjusted": 0.9569583535194397
+        },
+        {
+          "source_frame": 1737,
+          "received_s": 58.04704839999613,
+          "alert": true,
+          "frame_counter": 370,
+          "raw": 0.9572141170501709,
+          "energy": 49.28125,
+          "adjusted": 0.9572141170501709
+        },
+        {
+          "source_frame": 1785,
+          "received_s": 59.66200279999612,
+          "alert": true,
+          "frame_counter": 380,
+          "raw": 0.9574521780014038,
+          "energy": 48.671875,
+          "adjusted": 0.9574521780014038
+        },
+        {
+          "source_frame": 1835,
+          "received_s": 61.32620469999529,
+          "alert": true,
+          "frame_counter": 390,
+          "raw": 0.9554533362388611,
+          "energy": 53.921875,
+          "adjusted": 0.9554533362388611
+        },
+        {
+          "source_frame": 1881,
+          "received_s": 62.86028239999723,
+          "alert": true,
+          "frame_counter": 400,
+          "raw": 0.9558133482933044,
+          "energy": 59.9375,
+          "adjusted": 0.9558133482933044
+        },
+        {
+          "source_frame": 1930,
+          "received_s": 64.48834409999836,
+          "alert": true,
+          "frame_counter": 410,
+          "raw": 0.9557492136955261,
+          "energy": 66.546875,
+          "adjusted": 0.9557492136955261
+        },
+        {
+          "source_frame": 1981,
+          "received_s": 66.18348219999461,
+          "alert": true,
+          "frame_counter": 420,
+          "raw": 0.9559018015861511,
+          "energy": 66.46875,
+          "adjusted": 0.9559018015861511
+        },
+        {
+          "source_frame": 2028,
+          "received_s": 67.74808929999563,
+          "alert": true,
+          "frame_counter": 430,
+          "raw": 0.9563935399055481,
+          "energy": 57.765625,
+          "adjusted": 0.9563935399055481
+        },
+        {
+          "source_frame": 2072,
+          "received_s": 69.23957119999977,
+          "alert": true,
+          "frame_counter": 440,
+          "raw": 0.9563008546829224,
+          "energy": 59.109375,
+          "adjusted": 0.9563008546829224
+        },
+        {
+          "source_frame": 2121,
+          "received_s": 70.86099579999427,
+          "alert": true,
+          "frame_counter": 450,
+          "raw": 0.9567703008651733,
+          "energy": 49.921875,
+          "adjusted": 0.9567703008651733
+        }
+      ],
+      "comparison": {
+        "production_alert_frames_missing_from_motion_and_persistence": 0,
+        "frames_passing_motion_and_persistence_without_emitted_alert": 22
+      },
+      "routes": {
+        "actual": {
+          "source": "Fighting047_x264.mp4",
+          "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            2130
+          ],
+          "replay_seconds": 71.0,
+          "event_replay_seconds": [
+            6.666666666666667,
+            61.0
+          ],
+          "event_source_frames": [
+            200,
+            1830
+          ],
+          "frames_processed": 452,
+          "capture_to_receive_median_seconds": 0.18048063332947395,
+          "alarm_onsets_seconds": [
+            9.717576499999268,
+            13.51642329999595,
+            16.8134155000007,
+            25.036097500000324,
+            26.780633499998657,
+            29.61001949999627,
+            34.530615099996794,
+            51.86006759999873,
+            53.597684099993785
+          ],
+          "emitted_alert_messages": 361,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 9,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 3.050909833332601,
+          "within_2s": false,
+          "within_5s": true
+        },
+        "raw": {
+          "source": "Fighting047_x264.mp4",
+          "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            2130
+          ],
+          "replay_seconds": 71.0,
+          "event_replay_seconds": [
+            6.666666666666667,
+            61.0
+          ],
+          "event_source_frames": [
+            200,
+            1830
+          ],
+          "frames_processed": 452,
+          "capture_to_receive_median_seconds": 0.18048063332947395,
+          "alarm_onsets_seconds": [
+            6.27571529999841
+          ],
+          "emitted_alert_messages": 405,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion": {
+          "source": "Fighting047_x264.mp4",
+          "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            2130
+          ],
+          "replay_seconds": 71.0,
+          "event_replay_seconds": [
+            6.666666666666667,
+            61.0
+          ],
+          "event_source_frames": [
+            200,
+            1830
+          ],
+          "frames_processed": 452,
+          "capture_to_receive_median_seconds": 0.18048063332947395,
+          "alarm_onsets_seconds": [
+            6.27571529999841
+          ],
+          "emitted_alert_messages": 405,
+          "alarm_active_at_event_start": true,
+          "early_alarm_onsets": 1,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "persistence": {
+          "source": "Fighting047_x264.mp4",
+          "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            2130
+          ],
+          "replay_seconds": 71.0,
+          "event_replay_seconds": [
+            6.666666666666667,
+            61.0
+          ],
+          "event_source_frames": [
+            200,
+            1830
+          ],
+          "frames_processed": 452,
+          "capture_to_receive_median_seconds": 0.18048063332947395,
+          "alarm_onsets_seconds": [
+            9.717576499999268
+          ],
+          "emitted_alert_messages": 383,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 1,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 3.050909833332601,
+          "within_2s": false,
+          "within_5s": true
+        },
+        "motion_and_persistence": {
+          "source": "Fighting047_x264.mp4",
+          "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            2130
+          ],
+          "replay_seconds": 71.0,
+          "event_replay_seconds": [
+            6.666666666666667,
+            61.0
+          ],
+          "event_source_frames": [
+            200,
+            1830
+          ],
+          "frames_processed": 452,
+          "capture_to_receive_median_seconds": 0.18048063332947395,
+          "alarm_onsets_seconds": [
+            9.717576499999268
+          ],
+          "emitted_alert_messages": 383,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 1,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": 3.050909833332601,
+          "within_2s": false,
+          "within_5s": true
+        }
+      }
+    },
+    {
+      "source": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+      "labelled_event": null,
+      "trace": [
+        {
+          "source_frame": 342,
+          "received_s": 11.760425999993458,
+          "alert": false,
+          "frame_counter": 48,
+          "raw": 0.07591412216424942,
+          "energy": 29.78125,
+          "adjusted": 0.07591412216424942
+        },
+        {
+          "source_frame": 363,
+          "received_s": 12.50398559999303,
+          "alert": false,
+          "frame_counter": 50,
+          "raw": 0.08107265830039978,
+          "energy": 29.734375,
+          "adjusted": 0.08107265830039978
+        },
+        {
+          "source_frame": 439,
+          "received_s": 14.92667189999338,
+          "alert": false,
+          "frame_counter": 60,
+          "raw": 0.08128559589385986,
+          "energy": 28.3125,
+          "adjusted": 0.08128559589385986
+        },
+        {
+          "source_frame": 515,
+          "received_s": 17.45246269999916,
+          "alert": false,
+          "frame_counter": 70,
+          "raw": 0.09569428861141205,
+          "energy": 33.328125,
+          "adjusted": 0.09569428861141205
+        },
+        {
+          "source_frame": 591,
+          "received_s": 20.06259449999925,
+          "alert": false,
+          "frame_counter": 80,
+          "raw": 0.08113245666027069,
+          "energy": 28.640625,
+          "adjusted": 0.08113245666027069
+        },
+        {
+          "source_frame": 666,
+          "received_s": 22.541488999995636,
+          "alert": false,
+          "frame_counter": 90,
+          "raw": 0.10320160537958145,
+          "energy": 29.828125,
+          "adjusted": 0.10320160537958145
+        },
+        {
+          "source_frame": 741,
+          "received_s": 25.07769809999445,
+          "alert": false,
+          "frame_counter": 100,
+          "raw": 0.10857272893190384,
+          "energy": 34.046875,
+          "adjusted": 0.10857272893190384
+        },
+        {
+          "source_frame": 819,
+          "received_s": 27.69015809999837,
+          "alert": false,
+          "frame_counter": 110,
+          "raw": 0.10458560287952423,
+          "energy": 36.46875,
+          "adjusted": 0.10458560287952423
+        },
+        {
+          "source_frame": 899,
+          "received_s": 30.53385729999718,
+          "alert": false,
+          "frame_counter": 120,
+          "raw": 0.10690970718860626,
+          "energy": 39.734375,
+          "adjusted": 0.10690970718860626
+        }
+      ],
+      "comparison": {
+        "production_alert_frames_missing_from_motion_and_persistence": 0,
+        "frames_passing_motion_and_persistence_without_emitted_alert": 0
+      },
+      "routes": {
+        "actual": {
+          "source": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+          "source_sha256": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            900
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 120,
+          "capture_to_receive_median_seconds": 0.3497529833313213,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "raw": {
+          "source": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+          "source_sha256": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            900
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 120,
+          "capture_to_receive_median_seconds": 0.3497529833313213,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion": {
+          "source": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+          "source_sha256": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            900
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 120,
+          "capture_to_receive_median_seconds": 0.3497529833313213,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "persistence": {
+          "source": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+          "source_sha256": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            900
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 120,
+          "capture_to_receive_median_seconds": 0.3497529833313213,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion_and_persistence": {
+          "source": "2018-03-07.11-10-01.11-15-01.school.G421.r13.avi",
+          "source_sha256": "67878c8fcfb2a6dbe28a9a177f2ad1bd7a9868d3dd72694893a6937695119a8c",
+          "fps": 30.0,
+          "replay_source_frames": [
+            0,
+            900
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 120,
+          "capture_to_receive_median_seconds": 0.3497529833313213,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        }
+      }
+    },
+    {
+      "source": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+      "labelled_event": null,
+      "trace": [
+        {
+          "source_frame": 7895,
+          "received_s": 7.443181300004653,
+          "alert": false,
+          "frame_counter": 48,
+          "raw": 0.28335028886795044,
+          "energy": 30.640625,
+          "adjusted": 0.28335028886795044
+        },
+        {
+          "source_frame": 7909,
+          "received_s": 7.908823500001745,
+          "alert": false,
+          "frame_counter": 50,
+          "raw": 0.25386494398117065,
+          "energy": 27.296875,
+          "adjusted": 0.25386494398117065
+        },
+        {
+          "source_frame": 7961,
+          "received_s": 9.664972099999432,
+          "alert": false,
+          "frame_counter": 60,
+          "raw": 0.20555992424488068,
+          "energy": 33.8125,
+          "adjusted": 0.20555992424488068
+        },
+        {
+          "source_frame": 8017,
+          "received_s": 11.531642800000554,
+          "alert": false,
+          "frame_counter": 70,
+          "raw": 0.16404253244400024,
+          "energy": 36.84375,
+          "adjusted": 0.16404253244400024
+        },
+        {
+          "source_frame": 8071,
+          "received_s": 13.310879199998453,
+          "alert": false,
+          "frame_counter": 80,
+          "raw": 0.1806078851222992,
+          "energy": 37.3125,
+          "adjusted": 0.1806078851222992
+        },
+        {
+          "source_frame": 8125,
+          "received_s": 15.107945299998391,
+          "alert": false,
+          "frame_counter": 90,
+          "raw": 0.160994291305542,
+          "energy": 41.84375,
+          "adjusted": 0.160994291305542
+        },
+        {
+          "source_frame": 8180,
+          "received_s": 16.944150800001808,
+          "alert": false,
+          "frame_counter": 100,
+          "raw": 0.17790918052196503,
+          "energy": 44.140625,
+          "adjusted": 0.17790918052196503
+        },
+        {
+          "source_frame": 8230,
+          "received_s": 18.666512399999192,
+          "alert": false,
+          "frame_counter": 110,
+          "raw": 0.23930175602436066,
+          "energy": 42.375,
+          "adjusted": 0.23930175602436066
+        },
+        {
+          "source_frame": 8281,
+          "received_s": 20.329783100001805,
+          "alert": false,
+          "frame_counter": 120,
+          "raw": 0.1799512803554535,
+          "energy": 55.484375,
+          "adjusted": 0.1799512803554535
+        },
+        {
+          "source_frame": 8328,
+          "received_s": 21.93166000000201,
+          "alert": false,
+          "frame_counter": 130,
+          "raw": 0.2857234477996826,
+          "energy": 49.46875,
+          "adjusted": 0.2857234477996826
+        },
+        {
+          "source_frame": 8379,
+          "received_s": 23.561810400002287,
+          "alert": false,
+          "frame_counter": 140,
+          "raw": 0.29811352491378784,
+          "energy": 39.59375,
+          "adjusted": 0.29811352491378784
+        },
+        {
+          "source_frame": 8427,
+          "received_s": 25.19240130000253,
+          "alert": false,
+          "frame_counter": 150,
+          "raw": 0.34597668051719666,
+          "energy": 2.328125,
+          "adjusted": 0.0520903068316127
+        },
+        {
+          "source_frame": 8477,
+          "received_s": 26.913077299999713,
+          "alert": false,
+          "frame_counter": 160,
+          "raw": 0.4371629059314728,
+          "energy": 1.3125,
+          "adjusted": 0.02091892811586149
+        },
+        {
+          "source_frame": 8528,
+          "received_s": 28.56939119999879,
+          "alert": false,
+          "frame_counter": 170,
+          "raw": 0.4617834687232971,
+          "energy": 1.328125,
+          "adjusted": 0.022626312673108055
+        },
+        {
+          "source_frame": 8578,
+          "received_s": 30.256168500003696,
+          "alert": false,
+          "frame_counter": 180,
+          "raw": 0.45758798718452454,
+          "energy": 1.203125,
+          "adjusted": 0.018398974446730186
+        }
+      ],
+      "comparison": {
+        "production_alert_frames_missing_from_motion_and_persistence": 0,
+        "frames_passing_motion_and_persistence_without_emitted_alert": 0
+      },
+      "routes": {
+        "actual": {
+          "source": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+          "source_sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+          "fps": 30.0,
+          "replay_source_frames": [
+            7680,
+            8580
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 181,
+          "capture_to_receive_median_seconds": 0.21368730000103753,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "raw": {
+          "source": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+          "source_sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+          "fps": 30.0,
+          "replay_source_frames": [
+            7680,
+            8580
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 181,
+          "capture_to_receive_median_seconds": 0.21368730000103753,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion": {
+          "source": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+          "source_sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+          "fps": 30.0,
+          "replay_source_frames": [
+            7680,
+            8580
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 181,
+          "capture_to_receive_median_seconds": 0.21368730000103753,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "persistence": {
+          "source": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+          "source_sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+          "fps": 30.0,
+          "replay_source_frames": [
+            7680,
+            8580
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 181,
+          "capture_to_receive_median_seconds": 0.21368730000103753,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        },
+        "motion_and_persistence": {
+          "source": "2018-03-11.16-15-01.16-20-01.school.G420.r13.avi",
+          "source_sha256": "d35c9073a1a53e5ba90efb6ecfa50c7a613eba795bba73d77a21cc246de34170",
+          "fps": 30.0,
+          "replay_source_frames": [
+            7680,
+            8580
+          ],
+          "replay_seconds": 30.0,
+          "event_replay_seconds": null,
+          "event_source_frames": null,
+          "frames_processed": 181,
+          "capture_to_receive_median_seconds": 0.21368730000103753,
+          "alarm_onsets_seconds": [],
+          "emitted_alert_messages": 0,
+          "alarm_active_at_event_start": false,
+          "early_alarm_onsets": 0,
+          "timely_alarm_onsets": 0,
+          "post_event_alarm_onsets": 0,
+          "timely_delay_seconds": null,
+          "within_2s": false,
+          "within_5s": false
+        }
+      }
+    }
+  ]
+}

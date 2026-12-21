@@ -1,0 +1,804 @@
+{
+  "scope": "Retrospective diagnosis only. Restrict to the already fitted rescue score and 0.83 decision threshold.",
+  "counts": {
+    "distinct_gates_tested": 79,
+    "best_UBI_events_and_VioPeru_hits_at_both_budgets": [
+      9,
+      11
+    ],
+    "best_VioPeru_hits_preserving_its_normal_budget": 11,
+    "any_guarded_improvement": false
+  },
+  "thresholds": [
+    {
+      "cutoff": -100.0,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": -0.05052274510088125,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": -0.009956408269651438,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.034706141479822185,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.0357675576671335,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.04465742567881801,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.04947179808060701,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.07069786514983499,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.07225532384264148,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.07400604994126193,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.09444904918260304,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.1022050221578679,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 41.6,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.10267311734448666,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.10535059998070066,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.11866667501841079,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.13005174889015758,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.13715016152522475,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.14741599229778526,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.14931982263306245,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 16,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.15076764991716707,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.151580649589134,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.15767153564305647,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.16368480709934446,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.16851850936492344,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.17072993630080152,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.18373974018558042,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.18545510636981505,
+      "ubi_events": 10,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.1860534583802999,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.19497662260914453,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 15,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.19668501262507787,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 14,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.20320566742116888,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 14,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.20894219008691184,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 14,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.20954936644702316,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 13,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.21773528274328247,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.22246493878658002,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.22259928382034705,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.22629165237902343,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.8,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.2314186327964922,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.23631081394987202,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.23645697834269622,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.23826721459496408,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.2396009385331827,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.2565980448585325,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 12,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.2634040378790491,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.2745066414777297,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 40.0,
+      "ubi_alarm_intervals": 17,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.27540711900961284,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 38.4,
+      "ubi_alarm_intervals": 16,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.2815458057381692,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 38.4,
+      "ubi_alarm_intervals": 16,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.2878356573586522,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 38.4,
+      "ubi_alarm_intervals": 16,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.28952906535110773,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 38.4,
+      "ubi_alarm_intervals": 16,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.30189844918886405,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 38.4,
+      "ubi_alarm_intervals": 16,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.3136449714896073,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 38.4,
+      "ubi_alarm_intervals": 16,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.3144222171971534,
+      "ubi_events": 9,
+      "ubi_safe": false,
+      "ubi_alarm_seconds": 38.4,
+      "ubi_alarm_intervals": 16,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.3244517827448314,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.32456023909318193,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.3392267144128818,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.3434316834314794,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.34811465915645873,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.3483673503996013,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.35456661267784734,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 6,
+      "vioperu_safe": false
+    },
+    {
+      "cutoff": 0.3658642142347632,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.3782538206153225,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.37900595927803676,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.38876857076384524,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.40469584496945266,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.4257978018376843,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 36.8,
+      "ubi_alarm_intervals": 15,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.45239747419591086,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 35.2,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.4612312401204632,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 35.2,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.4759949661495892,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.49151960538655565,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.5017000836899915,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.5134059425142385,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.549219572170962,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.5796727942609281,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 11,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.5798358138828188,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 10,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.5949646264416545,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 10,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.5978850403344603,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 10,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.6130726484011313,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 10,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.6488155934223598,
+      "ubi_events": 9,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 10,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    },
+    {
+      "cutoff": 0.7427562792490445,
+      "ubi_events": 8,
+      "ubi_safe": true,
+      "ubi_alarm_seconds": 33.6,
+      "ubi_alarm_intervals": 14,
+      "vioperu_tp": 10,
+      "vioperu_fp": 5,
+      "vioperu_safe": true
+    }
+  ]
+}

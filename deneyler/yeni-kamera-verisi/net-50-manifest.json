@@ -1,0 +1,850 @@
+{
+  "scope": "25 visibly clear positive clips and 25 visibly clear indoor normal clips selected without model scoring. AIRTLab is staged and each activity contributes a single camera angle. Known previous validation and rehearsal recordings are included. The seven long positives are trimmed in time only. Event boundaries are estimated from sampled frames.",
+  "class_counts": {
+    "1": 25,
+    "0": 25
+  },
+  "by_source": {
+    "AIRTLab": {
+      "1": 13,
+      "0": 11
+    },
+    "SCFD": {
+      "1": 5,
+      "0": 14
+    },
+    "UBI": {
+      "1": 4
+    },
+    "UCF": {
+      "1": 3
+    }
+  },
+  "records": [
+    {
+      "id": "K01",
+      "path": "net-50-klipler/K01_violent-cam1-2.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-2.mp4",
+      "source_sha256": "258e1c261130b151c5e23f81cdc6eaf022b9a690bac46dad0d1ac557010be374",
+      "sha256": "258e1c261130b151c5e23f81cdc6eaf022b9a690bac46dad0d1ac557010be374",
+      "label": 1,
+      "event_frames": [
+        46,
+        96
+      ],
+      "source_clip_frames": [
+        0,
+        158
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K02",
+      "path": "net-50-klipler/K02_violent-cam1-32.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-32.mp4",
+      "source_sha256": "505f54856b78fb62f0a05fff82857489f366302b99e583bb4f0ff609dbf2a6d3",
+      "sha256": "505f54856b78fb62f0a05fff82857489f366302b99e583bb4f0ff609dbf2a6d3",
+      "label": 1,
+      "event_frames": [
+        15,
+        147
+      ],
+      "source_clip_frames": [
+        0,
+        156
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K03",
+      "path": "net-50-klipler/K03_violent-cam1-34.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-34.mp4",
+      "source_sha256": "a1bbadeef91206f6db070305b8cfc092cc7da3d4d06a8ef3ad20cadae548c2de",
+      "sha256": "a1bbadeef91206f6db070305b8cfc092cc7da3d4d06a8ef3ad20cadae548c2de",
+      "label": 1,
+      "event_frames": [
+        22,
+        177
+      ],
+      "source_clip_frames": [
+        0,
+        178
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K04",
+      "path": "net-50-klipler/K04_violent-cam1-56.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-56.mp4",
+      "source_sha256": "6c30741ea1957c3e0825160e4978aa98719007e9697a7b8cf2607d519ad1b04a",
+      "sha256": "6c30741ea1957c3e0825160e4978aa98719007e9697a7b8cf2607d519ad1b04a",
+      "label": 1,
+      "event_frames": [
+        32,
+        106
+      ],
+      "source_clip_frames": [
+        0,
+        159
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K05",
+      "path": "net-50-klipler/K05_violent-cam1-71.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-71.mp4",
+      "source_sha256": "a5d7826f6a6e77077d83fba2b0ef6b2872ba342bfeec8ce8b530a5f711baa4c7",
+      "sha256": "a5d7826f6a6e77077d83fba2b0ef6b2872ba342bfeec8ce8b530a5f711baa4c7",
+      "label": 1,
+      "event_frames": [
+        42,
+        142
+      ],
+      "source_clip_frames": [
+        0,
+        200
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K06",
+      "path": "net-50-klipler/K06_violent-cam1-72.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-72.mp4",
+      "source_sha256": "000cf1d2b4e34c70ce494f5179a2574aefc882f64f81366e90c86b5bf9ae4ba6",
+      "sha256": "000cf1d2b4e34c70ce494f5179a2574aefc882f64f81366e90c86b5bf9ae4ba6",
+      "label": 1,
+      "event_frames": [
+        36,
+        132
+      ],
+      "source_clip_frames": [
+        0,
+        165
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K07",
+      "path": "net-50-klipler/K07_violent-cam1-99.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-99.mp4",
+      "source_sha256": "1becb347c461a8e73fc7f901c36eca64745ea9f05fb6f50edc0bf1d8c3447e04",
+      "sha256": "1becb347c461a8e73fc7f901c36eca64745ea9f05fb6f50edc0bf1d8c3447e04",
+      "label": 1,
+      "event_frames": [
+        40,
+        83
+      ],
+      "source_clip_frames": [
+        0,
+        84
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K08",
+      "path": "net-50-klipler/K08_violent-cam1-101.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-101.mp4",
+      "source_sha256": "aaf27024a31dfdec436a357f416340671c9819ff204bf6ef6e6a0bc55a835a06",
+      "sha256": "aaf27024a31dfdec436a357f416340671c9819ff204bf6ef6e6a0bc55a835a06",
+      "label": 1,
+      "event_frames": [
+        0,
+        182
+      ],
+      "source_clip_frames": [
+        0,
+        182
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K09",
+      "path": "net-50-klipler/K09_violent-cam1-102.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-102.mp4",
+      "source_sha256": "9fffc973c84bc801488357ce4de502d171a1ba301bbba6fb3e4c905f2d063772",
+      "sha256": "9fffc973c84bc801488357ce4de502d171a1ba301bbba6fb3e4c905f2d063772",
+      "label": 1,
+      "event_frames": [
+        54,
+        106
+      ],
+      "source_clip_frames": [
+        0,
+        106
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K10",
+      "path": "net-50-klipler/K10_violent-cam1-15.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-15.mp4",
+      "source_sha256": "ccd673f92e1b5177eb5956079b825315b12418e331ed24b6c2d846d92e5d0fcb",
+      "sha256": "ccd673f92e1b5177eb5956079b825315b12418e331ed24b6c2d846d92e5d0fcb",
+      "label": 1,
+      "event_frames": [
+        24,
+        174
+      ],
+      "source_clip_frames": [
+        0,
+        295
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K11",
+      "path": "net-50-klipler/K11_violent-cam1-35.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-35.mp4",
+      "source_sha256": "1a6fefee2585bd9d776b1d92c25de4f6711fce71442d4cf4be01330b4ec377f5",
+      "sha256": "1a6fefee2585bd9d776b1d92c25de4f6711fce71442d4cf4be01330b4ec377f5",
+      "label": 1,
+      "event_frames": [
+        51,
+        194
+      ],
+      "source_clip_frames": [
+        0,
+        230
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K12",
+      "path": "net-50-klipler/K12_violent-cam1-76.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-76.mp4",
+      "source_sha256": "52b895a0f75c749e5e64cb159655e0aa6d0527428bd9ee20b739979ce544f060",
+      "sha256": "52b895a0f75c749e5e64cb159655e0aa6d0527428bd9ee20b739979ce544f060",
+      "label": 1,
+      "event_frames": [
+        34,
+        267
+      ],
+      "source_clip_frames": [
+        0,
+        274
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K13",
+      "path": "net-50-klipler/K13_violent-cam1-8.mp4",
+      "source": "AIRTLab",
+      "source_name": "violent-cam1-8.mp4",
+      "source_sha256": "fb20b0514fb3579776da00b027f057453756e971a182466268a489800a3321b3",
+      "sha256": "fb20b0514fb3579776da00b027f057453756e971a182466268a489800a3321b3",
+      "label": 1,
+      "event_frames": [
+        20,
+        190
+      ],
+      "source_clip_frames": [
+        0,
+        203
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K14",
+      "path": "net-50-klipler/K14_fi001.mp4",
+      "source": "SCFD",
+      "source_name": "fi001.mp4",
+      "source_sha256": "06feae2185f0e181660fe6a3fd0e8c6a65495bfe86a4bd980dd9e096fe4c2234",
+      "sha256": "06feae2185f0e181660fe6a3fd0e8c6a65495bfe86a4bd980dd9e096fe4c2234",
+      "label": 1,
+      "event_frames": [
+        0,
+        53
+      ],
+      "source_clip_frames": [
+        0,
+        53
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K15",
+      "path": "net-50-klipler/K15_fi003.mp4",
+      "source": "SCFD",
+      "source_name": "fi003.mp4",
+      "source_sha256": "b8ac10d529e1e9b2ee715344c88dfa6083d859c1b7955ad20cc7f27aca5f6305",
+      "sha256": "b8ac10d529e1e9b2ee715344c88dfa6083d859c1b7955ad20cc7f27aca5f6305",
+      "label": 1,
+      "event_frames": [
+        0,
+        60
+      ],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K16",
+      "path": "net-50-klipler/K16_fi041.mp4",
+      "source": "SCFD",
+      "source_name": "fi041.mp4",
+      "source_sha256": "3274402a63c1232290ace4bb991ac618b5d673af97a8658a891d4c00a9bb7bd3",
+      "sha256": "3274402a63c1232290ace4bb991ac618b5d673af97a8658a891d4c00a9bb7bd3",
+      "label": 1,
+      "event_frames": [
+        0,
+        48
+      ],
+      "source_clip_frames": [
+        0,
+        48
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K17",
+      "path": "net-50-klipler/K17_fi144.mp4",
+      "source": "SCFD",
+      "source_name": "fi144.mp4",
+      "source_sha256": "15654b41a9e0356bb8c063f5973d85bb5e6417be13afdb18a9ee1761829cae41",
+      "sha256": "15654b41a9e0356bb8c063f5973d85bb5e6417be13afdb18a9ee1761829cae41",
+      "label": 1,
+      "event_frames": [
+        0,
+        60
+      ],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K18",
+      "path": "net-50-klipler/K18_fi147.mp4",
+      "source": "SCFD",
+      "source_name": "fi147.mp4",
+      "source_sha256": "7cbc07f1b97a4f87388eeca63efec1d87ba3604243fa7ba66e3f5f468afbcb07",
+      "sha256": "7cbc07f1b97a4f87388eeca63efec1d87ba3604243fa7ba66e3f5f468afbcb07",
+      "label": 1,
+      "event_frames": [
+        0,
+        60
+      ],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K19",
+      "path": "net-50-klipler/K19_F_163_0_0_1_0.mp4",
+      "source": "UBI",
+      "source_name": "F_163_0_0_1_0.mp4",
+      "source_sha256": "e213b2c524001e58b6e0fce9ac00404eca852f8b7331c713393a86b4f5db9359",
+      "sha256": "d44dc87256950ed98ac5473d1235c76fb3df6838d7c248a70355d5bd24ed8476",
+      "label": 1,
+      "event_frames": [
+        54,
+        267
+      ],
+      "source_clip_frames": [
+        642,
+        954
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K20",
+      "path": "net-50-klipler/K20_F_170_0_0_1_0.mp4",
+      "source": "UBI",
+      "source_name": "F_170_0_0_1_0.mp4",
+      "source_sha256": "0d2484b1a730a8d1da08cbd5347a7c91ed95480e3d0541d3941d772ff597ddc9",
+      "sha256": "7b4ed05ab513d0bbc62507bae33cad96be5aa65de88ee5cee4230750c4df39b6",
+      "label": 1,
+      "event_frames": [
+        57,
+        274
+      ],
+      "source_clip_frames": [
+        114,
+        435
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K21",
+      "path": "net-50-klipler/K21_F_199_0_0_0_0.mp4",
+      "source": "UBI",
+      "source_name": "F_199_0_0_0_0.mp4",
+      "source_sha256": "c6748ab8cf6da316108a82437a468d37306e10dcc81736fd215cf031e839c1a9",
+      "sha256": "75c13eecc9a69eb6c5baf9dc22edfdca3f5c08fa8730b85f9459d2ffe6d08657",
+      "label": 1,
+      "event_frames": [
+        38,
+        161
+      ],
+      "source_clip_frames": [
+        518,
+        723
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K22",
+      "path": "net-50-klipler/K22_F_200_0_0_0_1.mp4",
+      "source": "UBI",
+      "source_name": "F_200_0_0_0_1.mp4",
+      "source_sha256": "3611b8554d7e250492db18d35307dc3d8da8ea1e764d8cfee3eef9a2d72f1515",
+      "sha256": "845ed77ecd9814b012f1f7461a3fbffe1cee9005d9b3753ddd4579e87fcaa79b",
+      "label": 1,
+      "event_frames": [
+        33,
+        258
+      ],
+      "source_clip_frames": [
+        160,
+        450
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K23",
+      "path": "net-50-klipler/K23_Fighting033_x264.mp4",
+      "source": "UCF",
+      "source_name": "Fighting033_x264.mp4",
+      "source_sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+      "sha256": "c6329885eb29b0c5d2f46bd1b25b43e5ba01ef385b0f79adff3fabc9d5fb8934",
+      "label": 1,
+      "event_frames": [
+        42,
+        211
+      ],
+      "source_clip_frames": [
+        560,
+        816
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K24",
+      "path": "net-50-klipler/K24_Fighting042_x264.mp4",
+      "source": "UCF",
+      "source_name": "Fighting042_x264.mp4",
+      "source_sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+      "sha256": "d994beda05176469ae38359e2de76fd695eac64a80f7f4e81e25a6e2c4cbb6f4",
+      "label": 1,
+      "event_frames": [
+        43,
+        252
+      ],
+      "source_clip_frames": [
+        711,
+        1008
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "K25",
+      "path": "net-50-klipler/K25_Fighting047_x264.mp4",
+      "source": "UCF",
+      "source_name": "Fighting047_x264.mp4",
+      "source_sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+      "sha256": "bd6409c32596183d7999e7d548218105b6e06c3dc0e738f8dad01d22086ae3e0",
+      "label": 1,
+      "event_frames": [
+        57,
+        276
+      ],
+      "source_clip_frames": [
+        1506,
+        1830
+      ],
+      "review": "Visible physical aggression"
+    },
+    {
+      "id": "N01",
+      "path": "net-50-klipler/N01_non-violent-cam1-26.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-26.mp4",
+      "source_sha256": "b8e2d4754d5b2087879a4e803a66edb863c35034cb7c8a51ba68d63ec4db661e",
+      "sha256": "b8e2d4754d5b2087879a4e803a66edb863c35034cb7c8a51ba68d63ec4db661e",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        224
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N02",
+      "path": "net-50-klipler/N02_non-violent-cam1-41.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-41.mp4",
+      "source_sha256": "91978a72594b094837c41a73d2f6955c9e77ef90a3e24a859898416b47ef909d",
+      "sha256": "91978a72594b094837c41a73d2f6955c9e77ef90a3e24a859898416b47ef909d",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        189
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N03",
+      "path": "net-50-klipler/N03_non-violent-cam1-47.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-47.mp4",
+      "source_sha256": "a6d632e26acc97f66e68d5f48efb27685df4f06d461dfe8478c8ba5d9912025b",
+      "sha256": "a6d632e26acc97f66e68d5f48efb27685df4f06d461dfe8478c8ba5d9912025b",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        165
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N04",
+      "path": "net-50-klipler/N04_non-violent-cam1-49.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-49.mp4",
+      "source_sha256": "2979dcaaaa213381de78984ff27934049da5a022239d7be190c3edf010e847f9",
+      "sha256": "2979dcaaaa213381de78984ff27934049da5a022239d7be190c3edf010e847f9",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        151
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N05",
+      "path": "net-50-klipler/N05_non-violent-cam1-53.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-53.mp4",
+      "source_sha256": "30883b9bb1fa4fc3c583c67c292d4b2b8a996e2de67493b1c1c2b7c95437ee89",
+      "sha256": "30883b9bb1fa4fc3c583c67c292d4b2b8a996e2de67493b1c1c2b7c95437ee89",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        150
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N06",
+      "path": "net-50-klipler/N06_non-violent-cam1-60.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-60.mp4",
+      "source_sha256": "7a76c4e4737d9a79f235b4baee27c70ae3f4f61c2798a02efd3175a77e24bf61",
+      "sha256": "7a76c4e4737d9a79f235b4baee27c70ae3f4f61c2798a02efd3175a77e24bf61",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        198
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N07",
+      "path": "net-50-klipler/N07_non-violent-cam1-29.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-29.mp4",
+      "source_sha256": "82d594a18a082083c29026426fd9f7dd0b8033d0e8b8ca2fc5c8154b23a334ff",
+      "sha256": "82d594a18a082083c29026426fd9f7dd0b8033d0e8b8ca2fc5c8154b23a334ff",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        129
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N08",
+      "path": "net-50-klipler/N08_non-violent-cam1-3.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-3.mp4",
+      "source_sha256": "e4fabd94f9a5775728954f59883379035658f3986e91db72fa6e6baa2de6ce5a",
+      "sha256": "e4fabd94f9a5775728954f59883379035658f3986e91db72fa6e6baa2de6ce5a",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        131
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N09",
+      "path": "net-50-klipler/N09_non-violent-cam1-30.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-30.mp4",
+      "source_sha256": "d85221c5f047f6872e9859028323f0ecd8970bb2d7d21d395980e46ff3b86052",
+      "sha256": "d85221c5f047f6872e9859028323f0ecd8970bb2d7d21d395980e46ff3b86052",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        243
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N10",
+      "path": "net-50-klipler/N10_non-violent-cam1-5.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-5.mp4",
+      "source_sha256": "f9760f3d67cd7e9d77eca3a51d6e0fa005a6114c053493ffd2b58f3ff1d6484f",
+      "sha256": "f9760f3d67cd7e9d77eca3a51d6e0fa005a6114c053493ffd2b58f3ff1d6484f",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        154
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N11",
+      "path": "net-50-klipler/N11_non-violent-cam1-57.mp4",
+      "source": "AIRTLab",
+      "source_name": "non-violent-cam1-57.mp4",
+      "source_sha256": "2878932c69ddb21ae46ca9f7a8306728ef71ef49c04e78c1f1156c84fb0155aa",
+      "sha256": "2878932c69ddb21ae46ca9f7a8306728ef71ef49c04e78c1f1156c84fb0155aa",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        186
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N12",
+      "path": "net-50-klipler/N12_nofi001.mp4",
+      "source": "SCFD",
+      "source_name": "nofi001.mp4",
+      "source_sha256": "a2f34ed67204d3c4deda02d43d96ce0d6446fcbcfa334ef2dd37ee27ba08eec0",
+      "sha256": "a2f34ed67204d3c4deda02d43d96ce0d6446fcbcfa334ef2dd37ee27ba08eec0",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        78
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N13",
+      "path": "net-50-klipler/N13_nofi003.mp4",
+      "source": "SCFD",
+      "source_name": "nofi003.mp4",
+      "source_sha256": "8fd0210d40b2f79a63500aab89deedad92daba6ad40953a41a60fcd050b26144",
+      "sha256": "8fd0210d40b2f79a63500aab89deedad92daba6ad40953a41a60fcd050b26144",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N14",
+      "path": "net-50-klipler/N14_nofi139.mp4",
+      "source": "SCFD",
+      "source_name": "nofi139.mp4",
+      "source_sha256": "7a34e5ed7b2b6f0156eea2ecd0c04307f0c7ce5d6888158e018618a76ae61bf2",
+      "sha256": "7a34e5ed7b2b6f0156eea2ecd0c04307f0c7ce5d6888158e018618a76ae61bf2",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N15",
+      "path": "net-50-klipler/N15_nofi140.mp4",
+      "source": "SCFD",
+      "source_name": "nofi140.mp4",
+      "source_sha256": "ed4fc2baa3760f428bac0064fead00be40a046f2bc340f95943c0fcb8ea1681f",
+      "sha256": "ed4fc2baa3760f428bac0064fead00be40a046f2bc340f95943c0fcb8ea1681f",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N16",
+      "path": "net-50-klipler/N16_nofi141.mp4",
+      "source": "SCFD",
+      "source_name": "nofi141.mp4",
+      "source_sha256": "27c17e4b66947d1053eb0c3fd91cc25dc207076340ae9753a547316e3447c84f",
+      "sha256": "27c17e4b66947d1053eb0c3fd91cc25dc207076340ae9753a547316e3447c84f",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N17",
+      "path": "net-50-klipler/N17_nofi142.mp4",
+      "source": "SCFD",
+      "source_name": "nofi142.mp4",
+      "source_sha256": "9ec87964d534d505f088aeedc8b489eef63b8951ff978465bef1dbe53da06d7c",
+      "sha256": "9ec87964d534d505f088aeedc8b489eef63b8951ff978465bef1dbe53da06d7c",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N18",
+      "path": "net-50-klipler/N18_nofi145.mp4",
+      "source": "SCFD",
+      "source_name": "nofi145.mp4",
+      "source_sha256": "a710811760ef7874894698764c07975d8a1a7878fbbefaba5dbc8f5ec56b745e",
+      "sha256": "a710811760ef7874894698764c07975d8a1a7878fbbefaba5dbc8f5ec56b745e",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N19",
+      "path": "net-50-klipler/N19_nofi033.mp4",
+      "source": "SCFD",
+      "source_name": "nofi033.mp4",
+      "source_sha256": "7b3b682aa9aed913d46c483287dbb193c511a513a5a4787ef0df37cbd9fa22f7",
+      "sha256": "7b3b682aa9aed913d46c483287dbb193c511a513a5a4787ef0df37cbd9fa22f7",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        48
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N20",
+      "path": "net-50-klipler/N20_nofi109.mp4",
+      "source": "SCFD",
+      "source_name": "nofi109.mp4",
+      "source_sha256": "9dd0f2b5a4733523201fddbd3b8101d8dc6682540b1ac49b3a070c449360a5e0",
+      "sha256": "9dd0f2b5a4733523201fddbd3b8101d8dc6682540b1ac49b3a070c449360a5e0",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N21",
+      "path": "net-50-klipler/N21_nofi110.mp4",
+      "source": "SCFD",
+      "source_name": "nofi110.mp4",
+      "source_sha256": "dd3aca85eb43b4d508a65b6e43899561c19bc416f18ae473a5d82fa977f1f0f4",
+      "sha256": "dd3aca85eb43b4d508a65b6e43899561c19bc416f18ae473a5d82fa977f1f0f4",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N22",
+      "path": "net-50-klipler/N22_nofi111.mp4",
+      "source": "SCFD",
+      "source_name": "nofi111.mp4",
+      "source_sha256": "4bea58da8a2202ad6e43787dae426ad2f429fe326ec203a73546ad9e4c6370d9",
+      "sha256": "4bea58da8a2202ad6e43787dae426ad2f429fe326ec203a73546ad9e4c6370d9",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N23",
+      "path": "net-50-klipler/N23_nofi113.mp4",
+      "source": "SCFD",
+      "source_name": "nofi113.mp4",
+      "source_sha256": "71fb8f37a41e5db2a9cea4b01ba71f215786691a8fa9d256af9a0de817cf5809",
+      "sha256": "71fb8f37a41e5db2a9cea4b01ba71f215786691a8fa9d256af9a0de817cf5809",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N24",
+      "path": "net-50-klipler/N24_nofi114.mp4",
+      "source": "SCFD",
+      "source_name": "nofi114.mp4",
+      "source_sha256": "0c1852d60d20bbc1247c347ba7a79299dc8f7b15ecdcc509f4dba1ad779d7428",
+      "sha256": "0c1852d60d20bbc1247c347ba7a79299dc8f7b15ecdcc509f4dba1ad779d7428",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    },
+    {
+      "id": "N25",
+      "path": "net-50-klipler/N25_nofi115.mp4",
+      "source": "SCFD",
+      "source_name": "nofi115.mp4",
+      "source_sha256": "8e2834726bd5f19657c0a87f95d918b737569ced6096e477fa57f651c71066d7",
+      "sha256": "8e2834726bd5f19657c0a87f95d918b737569ced6096e477fa57f651c71066d7",
+      "label": 0,
+      "event_frames": [],
+      "source_clip_frames": [
+        0,
+        60
+      ],
+      "review": "Clearly nonviolent indoor activity"
+    }
+  ]
+}

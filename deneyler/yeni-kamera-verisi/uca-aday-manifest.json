@@ -1,0 +1,132 @@
+{
+  "records": [
+    {
+      "path": "Fighting002_x264.mp4",
+      "size": 16956492,
+      "sha256": "c1b32e3e549ca0b076e69f69ef564a40aef3cfe7e4d787b18b7ddd6a9e0b7b9c",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting002_x264.mp4",
+      "described_intervals_seconds": [],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting010_x264.mp4",
+      "size": 45606324,
+      "sha256": "5cee348d54ba4fbd3ea40038715c956655193d461369f59cc7e85935b257af84",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting010_x264.mp4",
+      "described_intervals_seconds": [],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting016_x264.mp4",
+      "size": 22400970,
+      "sha256": "af6605c605841a59f884089136612805238a6fe400e9d3308c8120f2c8e289a4",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting016_x264.mp4",
+      "described_intervals_seconds": [],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting023_x264.mp4",
+      "size": 3445440,
+      "sha256": "4abd559b41063c50b020320c28601fda56812ef7013da9fa4369e5e7d5d0ac8e",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting023_x264.mp4",
+      "described_intervals_seconds": [],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting024_x264.mp4",
+      "size": 54892178,
+      "sha256": "9ced07b25a34171ccbc866d5bd4274a3feb083201dcfd11c3736fd468d1206d9",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting024_x264.mp4",
+      "described_intervals_seconds": [
+        [
+          107.4,
+          128.1
+        ]
+      ],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting026_x264.mp4",
+      "size": 16126352,
+      "sha256": "830ca909f4b555dac8c34177452903853cb4cffccd63371bdf5c934642274656",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting026_x264.mp4",
+      "described_intervals_seconds": [
+        [
+          11.0,
+          14.3
+        ],
+        [
+          18.8,
+          29.2
+        ]
+      ],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting029_x264.mp4",
+      "size": 20245334,
+      "sha256": "1e6da3072b08d449526ac8555adbf7b936098a876134ab6fd6a7bbf472c15f39",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting029_x264.mp4",
+      "described_intervals_seconds": [
+        [
+          2.8,
+          12.9
+        ],
+        [
+          37.4,
+          68.9
+        ],
+        [
+          37.4,
+          68.9
+        ],
+        [
+          94.6,
+          119.2
+        ],
+        [
+          126.7,
+          145.0
+        ]
+      ],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting032_x264.mp4",
+      "size": 12045086,
+      "sha256": "e1b5fd021d5f59053c475dc0f25be706068cbb9678076d71fe30d56d7eee614e",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting032_x264.mp4",
+      "described_intervals_seconds": [],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting037_x264.mp4",
+      "size": 32343397,
+      "sha256": "89ef7191e2b1d7e627e9bdcdc503c988d04369e19bf8575afe298ccb9c241b1e",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting037_x264.mp4",
+      "described_intervals_seconds": [],
+      "purpose": "Review before assigning physical-fight labels."
+    },
+    {
+      "path": "Fighting038_x264.mp4",
+      "size": 6099419,
+      "sha256": "923e7eb1a6b598ddc67970fd20187b87de8d33cf4014f0bd7e33699a632572d9",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting038_x264.mp4",
+      "described_intervals_seconds": [
+        [
+          11.3,
+          13.7
+        ],
+        [
+          18.2,
+          20.2
+        ],
+        [
+          24.3,
+          26.6
+        ]
+      ],
+      "purpose": "Review before assigning physical-fight labels."
+    }
+  ]
+}

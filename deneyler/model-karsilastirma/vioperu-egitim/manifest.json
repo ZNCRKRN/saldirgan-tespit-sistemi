@@ -1,0 +1,1574 @@
+{
+  "revision": "cbd84b77469455fde4c796b2bac0f98e3d46c3a3",
+  "source": "hhuillcen/VioPeru",
+  "records": [
+    {
+      "path": "train/Fight/f100and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 907968,
+      "sha256": "a4f5461c2ca4088ccd9d401b9a2e0f47c20579d9aaebc6d658a738081cae32cc"
+    },
+    {
+      "path": "train/Fight/f101and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 953306,
+      "sha256": "48abef1055220795c5ca6e5337e51773f90bd1eab3b8aa738acee29afe93099e"
+    },
+    {
+      "path": "train/Fight/f102and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 967678,
+      "sha256": "5388ece1788aaf163f2d4354bbe4d1a35b70e22f7a5a10ff3e9b076f16976c43"
+    },
+    {
+      "path": "train/Fight/f103and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 974502,
+      "sha256": "76e88f72933b60b3b88e267da7ea7d14b80167fe9fa43514184b76b6699d555a"
+    },
+    {
+      "path": "train/Fight/f104and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 907938,
+      "sha256": "a8e643b944d089a51df01a59d20ad365705ac8a61f5209f79d3a988ee8a752e6"
+    },
+    {
+      "path": "train/Fight/f105and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1024874,
+      "sha256": "f55aabbf7f230bbed51fec2d29584d71ab8c91dd804c55c2daa3c7a4986da595"
+    },
+    {
+      "path": "train/Fight/f106and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1140080,
+      "sha256": "29be6b490ccc6946fb39ba55dfde838de0d006659236ff0c0d1a656e3280eefc"
+    },
+    {
+      "path": "train/Fight/f108and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2969342,
+      "sha256": "1f1e22b62f1bab9d0885578dfbab3b6ba53f091d3a4da5869b69be4fd4eba2c1"
+    },
+    {
+      "path": "train/Fight/f109and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2121814,
+      "sha256": "6a6dfe8f88336a14cd86c67aa4434ab193adfc0112f2c171ec86c7a698bd912a"
+    },
+    {
+      "path": "train/Fight/f10tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 208310,
+      "sha256": "1e20e200da9093d4adb409a5dc8e2843d5e0e1dc69f6ef77a6b0827dfcd2cf2b"
+    },
+    {
+      "path": "train/Fight/f110and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 3447972,
+      "sha256": "d29d39bd58b6eaa1a697cb12f504d85830a2356a30f7d1db9aeeea101e85f132"
+    },
+    {
+      "path": "train/Fight/f111and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 3457362,
+      "sha256": "b8b0403b360143381f2d57b5653b371ca1704e3cc3e0438b4b0e0f4c078ad5e9"
+    },
+    {
+      "path": "train/Fight/f112and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 10030870,
+      "sha256": "8bb14933ee19d06deeb265372174869b61545db3f884ddabcfe0f9823bd85f44"
+    },
+    {
+      "path": "train/Fight/f113and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1191550,
+      "sha256": "b8e147edf63e53ef774b9b9d9a1378c5d9eeff1681644f1b149d1fc8a5214e43"
+    },
+    {
+      "path": "train/Fight/f119and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 3249736,
+      "sha256": "3b2123fcc16daf92c169ca9c6f560b30bf1802bfae52229e3622949082631475"
+    },
+    {
+      "path": "train/Fight/f11tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 178908,
+      "sha256": "013361bf221aaef280d56e314ae06c0583b417b5f99eb81a3d37f9dd4d9ab325"
+    },
+    {
+      "path": "train/Fight/f120and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2357202,
+      "sha256": "5bcfee990cf16eb8aad211f48004f6653bbaa72b8259119b63bea239a190584a"
+    },
+    {
+      "path": "train/Fight/f121and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2427902,
+      "sha256": "c57c1f27719eea8f70dca733ae70ee11c1c9232d3882c7d0c0c33b9a0b54d81b"
+    },
+    {
+      "path": "train/Fight/f122and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2124016,
+      "sha256": "882ad10415a6e6f892fb8503050979e2827c19a6e754d7d4e50d962f65e6e20c"
+    },
+    {
+      "path": "train/Fight/f123and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2209840,
+      "sha256": "9f1d9bdcfaa96dd9e6af42dd266576e0c4a084718724ddb9526ec13d24181752"
+    },
+    {
+      "path": "train/Fight/f124and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 3291344,
+      "sha256": "262e1e9bb3b004575a68d187e983dee04bcf91b8c8b62737462cdbf9d4baafa0"
+    },
+    {
+      "path": "train/Fight/f125and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1714510,
+      "sha256": "4ded3e9b32982dcb7bb9ff13374710cfa688a7cea4021ef813a37e5db72f7111"
+    },
+    {
+      "path": "train/Fight/f126and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1040614,
+      "sha256": "35c466b8687834907e0272d849c4009d94575a46b9e12c0f3479988018450ff9"
+    },
+    {
+      "path": "train/Fight/f127and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1323874,
+      "sha256": "1744622e7989c6d2c55d2e3ca07f3cc5801c035aa33697269464ef4e521ef5da"
+    },
+    {
+      "path": "train/Fight/f128and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1542694,
+      "sha256": "baf8e5cd4f6004bce50511540ed58a5fb642c3f75934f21f07e31c23a43f4842"
+    },
+    {
+      "path": "train/Fight/f129and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 908062,
+      "sha256": "8aea9996871e50eaa938a24df35de82f1b983ab4fc55eaabf6019d86156485d8"
+    },
+    {
+      "path": "train/Fight/f12tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 190332,
+      "sha256": "2bfc56226dea87f9311f82aa4cb6a4fe186126ee8b7b4f60514bc8f818c74fe2"
+    },
+    {
+      "path": "train/Fight/f130and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2869010,
+      "sha256": "74b95398a49c1d6021e66490181ca5ccbadbd3adfc8da42f97ccf82e5647f274"
+    },
+    {
+      "path": "train/Fight/f131and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 3471154,
+      "sha256": "8434ccc786a17aceb6b500a465deddda6cc271f734d187df3918e9673dbd357b"
+    },
+    {
+      "path": "train/Fight/f132and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1414318,
+      "sha256": "c8ffb6b572a007c69072922510f367853a25ee4a00de0d0e1849c2909fc7256f"
+    },
+    {
+      "path": "train/Fight/f13tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 327264,
+      "sha256": "e47eac18935942fb3bd37106129f11c7dd1736af0674b46d23427acaf82c437a"
+    },
+    {
+      "path": "train/Fight/f140and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1881410,
+      "sha256": "71d5a49c86ca38f60f29dc9c8d491797bbfd266f9d9a984b58ee1cdafd425786"
+    },
+    {
+      "path": "train/Fight/f141and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1642078,
+      "sha256": "75bc035f8fba79d25d470c7bce2af1f684d7e2ded4ead8397acde997126c1622"
+    },
+    {
+      "path": "train/Fight/f142and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2219268,
+      "sha256": "b298bfca23535d79bfdf2fd1fbda720ca7777e4ab350678c99fe0826eb59fe3e"
+    },
+    {
+      "path": "train/Fight/f143and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 1895352,
+      "sha256": "2d863fcffa8101e75ef9eec2e50f9aeda2d57530fbd4c4e2677bf21b936f16c7"
+    },
+    {
+      "path": "train/Fight/f144and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 403272,
+      "sha256": "748c1f1deb12a658dcb22549dbed3b964afd285aa93547a859653de4a995ab51"
+    },
+    {
+      "path": "train/Fight/f14tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 301772,
+      "sha256": "e5d6e7c853c7236ef7084fb15bb28a54cc2347d5d701b57a1b7ce4228b8f40d1"
+    },
+    {
+      "path": "train/Fight/f1tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 547964,
+      "sha256": "bfacb0102612bb150894ac441f3b6770104ec839c40f9784f71344ed0e718274"
+    },
+    {
+      "path": "train/Fight/f20tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 329336,
+      "sha256": "a901789fc7004d7770f1b74f87d7a21bf88e9cea90be5a00b5bc09ab26b98fd9"
+    },
+    {
+      "path": "train/Fight/f22tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1160036,
+      "sha256": "8b8b87c317f9e39851a45e3f23477252fbae47ce2c0030e51d9b9e029f7bc487"
+    },
+    {
+      "path": "train/Fight/f23tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1164536,
+      "sha256": "f6bc92119a489cae4c6b86d7d39b17c5feb55682e286e16f237d66a53e7658f6"
+    },
+    {
+      "path": "train/Fight/f24tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1099754,
+      "sha256": "9fe81cc17869005d798e6d7022d9fadc18ca4f1db109ef91cd833aee28fbf724"
+    },
+    {
+      "path": "train/Fight/f25tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1271624,
+      "sha256": "9faff8c08b8cb6012ee244a1c4cf7bbb85fcb61fa8dce35ddcaa724b980a97f6"
+    },
+    {
+      "path": "train/Fight/f26tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1167456,
+      "sha256": "4acdad28baed3373a77650f1fced7b2a8f808880ad4df0deed85205df173afdb"
+    },
+    {
+      "path": "train/Fight/f27tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1217142,
+      "sha256": "0f9971f08c4fd9ed3622cbd8092bc44d9cb9e2ff159ff6fb6de054e4234f092a"
+    },
+    {
+      "path": "train/Fight/f28tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1456056,
+      "sha256": "429888bedad88f09173cb02b2ffbe251f86e52926eaecd6be686ba37cde66e3e"
+    },
+    {
+      "path": "train/Fight/f29tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1443906,
+      "sha256": "f0df3b8ec95745ea5622e81e8d84e536b579ec38e18af95d9c2ed93c8e0f910b"
+    },
+    {
+      "path": "train/Fight/f2tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 542580,
+      "sha256": "55e4b0ab3b6454f21638b763143e25a2efd6afeb97798427c3ddbc3cb31abe92"
+    },
+    {
+      "path": "train/Fight/f30tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1447156,
+      "sha256": "b44c2f0eed33a46b7d0967800ba9e1ae1c9d3b93c445b5c096f0cb39b155c597"
+    },
+    {
+      "path": "train/Fight/f31tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 897732,
+      "sha256": "290164f4a086b943a863e24f2a46aa77ada7becda01269ecea618c095ddcc553"
+    },
+    {
+      "path": "train/Fight/f32tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 718750,
+      "sha256": "3c4f89742591c8dfaed0e7464814c807112d8cb75215ffcef89a8eebf32ef1ca"
+    },
+    {
+      "path": "train/Fight/f33tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 898620,
+      "sha256": "8edd74f8a5519295a16c7418ee2030ac0536846c0fcdc0a3ca613e707427cddd"
+    },
+    {
+      "path": "train/Fight/f34tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1026822,
+      "sha256": "621f57fb074fd9e89e4e94cc289ea020cdfb9973d05298cb89a612ecece14225"
+    },
+    {
+      "path": "train/Fight/f35tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 899786,
+      "sha256": "4482ed0a7cf0e940936ceb9d0ed26d52a56862fb1b8674a0f44e6386b8a02d32"
+    },
+    {
+      "path": "train/Fight/f36tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 958848,
+      "sha256": "c16d5dc6e485c398f544a5cf69793aa25a193b115765ddac24380564d423768c"
+    },
+    {
+      "path": "train/Fight/f37tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1161160,
+      "sha256": "6e6bdf5bf35f220d0738f76cc2f708de0e65a8bc0eaffa5692810145f2e47955"
+    },
+    {
+      "path": "train/Fight/f38tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1650168,
+      "sha256": "6f586831cf91316f59e7537efd816a151a42d2053c3a30f252d0a355d08a3b72"
+    },
+    {
+      "path": "train/Fight/f39tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1853402,
+      "sha256": "7963429ee6375ead07ea172f6c67c1973ad55c51724c4aedd4531d763a467810"
+    },
+    {
+      "path": "train/Fight/f3tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 639644,
+      "sha256": "48aa551a7e6c18c38a51fc3e4ff48976facb42f50f3dbd67786b4c33c46e4f0d"
+    },
+    {
+      "path": "train/Fight/f40tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 2355546,
+      "sha256": "2ea005d32fc5aebb47f8b417ae77b3d79ec8ecdc6731ab4d5eee7c18f45fbabb"
+    },
+    {
+      "path": "train/Fight/f41tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 129164,
+      "sha256": "16a13a156e80f796cfe6d684573dfceac5ee295cc3a7b895831f212951e21cbe"
+    },
+    {
+      "path": "train/Fight/f42tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 105858,
+      "sha256": "df2aaefd7be35b43e2861a76be66122fc1b61345840ea1871a79b31552fbe0c9"
+    },
+    {
+      "path": "train/Fight/f43tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 191768,
+      "sha256": "8dfb972a57db1b9d7c696956ff0e37e286e5283b223298e4e62c343b6c06f853"
+    },
+    {
+      "path": "train/Fight/f44tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 199592,
+      "sha256": "db5dcbd4820cc648cb3c935e21667dd72c5fd9f7c12b34fe2b8a1b1b7f6bd238"
+    },
+    {
+      "path": "train/Fight/f45tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 204576,
+      "sha256": "e7e36d19a3cad4f1a078cca3215c3e64fda56e0801bad574d24537415790248a"
+    },
+    {
+      "path": "train/Fight/f46tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 191674,
+      "sha256": "443dd04e8f2a3e68eb4eef09205256535128f53012d317aa8c78e0088e8e3b0f"
+    },
+    {
+      "path": "train/Fight/f47tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 186968,
+      "sha256": "ef8ca3dacc85eb64b920c04128e4acff49e06f5a44d83204901f634f433f802e"
+    },
+    {
+      "path": "train/Fight/f48tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 189850,
+      "sha256": "99bb8204f72ba0cbd8a3cf7a57d69a8ddd93932248f3439208e3ee5d4f9c8fff"
+    },
+    {
+      "path": "train/Fight/f49tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 214764,
+      "sha256": "9ceb4a8041f80535ad4f9d00175c0038757e7bf70ae8c8f98cde56e26806b059"
+    },
+    {
+      "path": "train/Fight/f4tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 641214,
+      "sha256": "f6fc0094b0d88e0096c27179c3b5633bdc2342eba437652627e107fc7359bedb"
+    },
+    {
+      "path": "train/Fight/f50tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 131666,
+      "sha256": "a74a1e0e0959fffd26a8cdf67cf0386e8c12e8e1f055c1b1a12d8497eb3b9f45"
+    },
+    {
+      "path": "train/Fight/f51tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 136204,
+      "sha256": "c681048be931f44cd622d244436a448269b6eba59fcb9bd5450aa12eaa37dec3"
+    },
+    {
+      "path": "train/Fight/f52tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 153322,
+      "sha256": "445215fedf1100e38f38805251773ed632c9a8fcee8f18d7c50d84c131a55255"
+    },
+    {
+      "path": "train/Fight/f53tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 681908,
+      "sha256": "6e3a94d9f04caf3db410be62d09849299ee7542ac28fad18d258a4bb52852fe2"
+    },
+    {
+      "path": "train/Fight/f54tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 785022,
+      "sha256": "cfd7f3f6485ff8a8f88737ae238334fc1a9951ba287a8b88339e77be22f58cb8"
+    },
+    {
+      "path": "train/Fight/f55tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 723888,
+      "sha256": "0b1d820a03e9b7c643cf22b928eb2ce1792047ea7c1aa1396880926cb4fdc640"
+    },
+    {
+      "path": "train/Fight/f56tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 886462,
+      "sha256": "647742f5f3030070b3ca0490d159fb24c86ce27586a54960d6f6f801c2018464"
+    },
+    {
+      "path": "train/Fight/f57tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 2124428,
+      "sha256": "8e949487c26ca2451d8ad015b766b5aaeba8ca4fb24562bb4c8dad920ace8b3c"
+    },
+    {
+      "path": "train/Fight/f58tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1815360,
+      "sha256": "d366a0da8159ecd94f7824eb6d16194772ab1362093fb5999541dda7573a94a5"
+    },
+    {
+      "path": "train/Fight/f59tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 2021042,
+      "sha256": "d236ed0d7b987a4a46df054f42e96b671ded71a06224db1b9e6526fa8ea67fc3"
+    },
+    {
+      "path": "train/Fight/f5tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 657280,
+      "sha256": "14ccf6f3762388814d1cdbf2f19d4fca7559cdefb0b67b2de300745ebd998199"
+    },
+    {
+      "path": "train/Fight/f60tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1430734,
+      "sha256": "02fe7398d8ba4361c1d9101408c586c68b7c4b6fb609377ff4169bb3ce9e9d5f"
+    },
+    {
+      "path": "train/Fight/f61tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1260154,
+      "sha256": "eaa1eebf64b00464eaa2ecc3fe10e07ac336b500218a632578bdbaef74d7b74c"
+    },
+    {
+      "path": "train/Fight/f62tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1402452,
+      "sha256": "10223a7c82009841272a13e67f713608f863b2754af1939be639b1b9e266bc6c"
+    },
+    {
+      "path": "train/Fight/f63tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1268250,
+      "sha256": "180dd461db41d8cc4273108128f82bfc5160ef5cee662c14a6241e1bdea64440"
+    },
+    {
+      "path": "train/Fight/f64tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 1356744,
+      "sha256": "2cc9043123a96ed14d5a02301cc3877c1e2d44af6b7d4dccd39920edf762f85a"
+    },
+    {
+      "path": "train/Fight/f65sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 3845144,
+      "sha256": "e8cbec7909c08d97485a779ea901f89e760c8c02615a43631cf483f0a9799bf8"
+    },
+    {
+      "path": "train/Fight/f68sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 943800,
+      "sha256": "f95f3512249fa9d7192199f79bbe2404dbc1aaaf82430071aff8e66a050a4a65"
+    },
+    {
+      "path": "train/Fight/f69sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 1099100,
+      "sha256": "6b7aea58731fc2b51c6926dbef643c1fdfb0cbce9438f30e13c0113e3b5a27d0"
+    },
+    {
+      "path": "train/Fight/f6tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 648342,
+      "sha256": "7f6146ea9402cccf7e88059ce7b4e1d2f9a2d346e613d8b6fea3f52d9dd42788"
+    },
+    {
+      "path": "train/Fight/f70sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 1547670,
+      "sha256": "e297d003ca51ecbda30773db0af5a468f3ab072d0a1856c620e83e2f22c9a093"
+    },
+    {
+      "path": "train/Fight/f71sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 921786,
+      "sha256": "3e13508a8a6dddba9a64b99f2fdc42b56adc18515105edf39c30ac0757eb9f51"
+    },
+    {
+      "path": "train/Fight/f72sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 805648,
+      "sha256": "2bc0ce9076b089d3cc80c28a10f54daee18652faf275a73df3038ade6b1fb1a1"
+    },
+    {
+      "path": "train/Fight/f73sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 695372,
+      "sha256": "d7916ed17a757af8e5d06a74f9f168fadb93506f19fcccff1be4add6ea5e5220"
+    },
+    {
+      "path": "train/Fight/f74sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 704570,
+      "sha256": "ef5279a5794b61696e79da202a6a50796ae86baad2609804ee0f8032af22af7b"
+    },
+    {
+      "path": "train/Fight/f75sanj.avi",
+      "label": 1,
+      "city": "sanj",
+      "size": 852532,
+      "sha256": "8d27ce3a73840c9b13e3b08fd8d31741559038273fc7f1d3e7ea1345516b1253"
+    },
+    {
+      "path": "train/Fight/f7tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 84984,
+      "sha256": "bdaeae3b5228d2655526c81723fa51b3ac1fbf352011aab89f77487d45f098ff"
+    },
+    {
+      "path": "train/Fight/f83and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2357780,
+      "sha256": "15cd5cc5bf533b52a2a9134308278f842c97c47b6ecb3a066474b8262dbbe374"
+    },
+    {
+      "path": "train/Fight/f84and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2575710,
+      "sha256": "7d9b72c3eb0e99d5faa138948285f21ff8a697ce41b4accdf00469eff2c23371"
+    },
+    {
+      "path": "train/Fight/f85and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2511226,
+      "sha256": "8e8ab4475705c325ad0f63de13d20719dd64b83ada744b8d47f3e4d67f1f7e0b"
+    },
+    {
+      "path": "train/Fight/f86and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2704956,
+      "sha256": "19e14e5328170b840f11412ee9046858ad63f853f5581235eb90e9bd69999a31"
+    },
+    {
+      "path": "train/Fight/f87and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2679768,
+      "sha256": "66154edc16cd2e21daa8f67bb1a21b2a5b42f07126704bc41c4800baa98f2036"
+    },
+    {
+      "path": "train/Fight/f88and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2996958,
+      "sha256": "3d5d1b02036e0551a111ee97c2bad66f48cb77bfca2517f23c30a821e452f4ca"
+    },
+    {
+      "path": "train/Fight/f89and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 2758806,
+      "sha256": "8a560318f30ddf1d2f7d4b7932c75a1d634198afa9a8a3f16be336d88d1760d0"
+    },
+    {
+      "path": "train/Fight/f8tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 112498,
+      "sha256": "bb261384f5f29c78e43d12ad79ec1e2b2140de4882ee61f9e88ff8a63c6b8043"
+    },
+    {
+      "path": "train/Fight/f91and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 4176856,
+      "sha256": "0fead3652242b1572171646dd6dac5f28c1f7fcb6730d01d749440774955375d"
+    },
+    {
+      "path": "train/Fight/f92and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 4858424,
+      "sha256": "d0894febb35412f8a439910b5b6a0ad3be3521596987736b0735857b008f304f"
+    },
+    {
+      "path": "train/Fight/f93and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 4567294,
+      "sha256": "aa4b800f673f1da2a3c72967aec889581ccf6899299a9bd5a1deed78ff03d7d6"
+    },
+    {
+      "path": "train/Fight/f94and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 3043534,
+      "sha256": "432973c69553ab6bdce286e271efe0df385ffa279e43b03e54eec2315ac9e575"
+    },
+    {
+      "path": "train/Fight/f95and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 3076548,
+      "sha256": "ec5472a84b09a10acf3258130de9eb44145e37503d530004f91593bb697eb816"
+    },
+    {
+      "path": "train/Fight/f99and.avi",
+      "label": 1,
+      "city": "and",
+      "size": 988998,
+      "sha256": "e95182cfb29da2f4735a329201361afcf063fb977966e044a3354aef7a84521b"
+    },
+    {
+      "path": "train/Fight/f9tala.avi",
+      "label": 1,
+      "city": "tala",
+      "size": 200064,
+      "sha256": "3319ebfaa40b45ae0d6b18a40c4055d455a4021a90163cb8e32f222f27107813"
+    },
+    {
+      "path": "train/NonFight/nf100and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1716164,
+      "sha256": "4754d68283034631da166825f0e5f3c5908b6309933e6e6e061eeae9d527d3e4"
+    },
+    {
+      "path": "train/NonFight/nf101and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1187242,
+      "sha256": "10a386b5fe5bc2ab45650e16a51f4fcb2f98506dcf0a36a566fcdc11b57be733"
+    },
+    {
+      "path": "train/NonFight/nf102and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1225512,
+      "sha256": "dd2ce09c6430a936e2e217c427764fdbfc89432fb69a27ed76326be730307a3e"
+    },
+    {
+      "path": "train/NonFight/nf103and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1342206,
+      "sha256": "63a520a3c2d6760cab923f0ba09c7b7e299598e9b5ad8dcf0cd26874a670904a"
+    },
+    {
+      "path": "train/NonFight/nf104and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1181952,
+      "sha256": "5db04c86051d2909816f4abe31286b8a9f1af145a30dbb435d5a06c7bd9f7c17"
+    },
+    {
+      "path": "train/NonFight/nf105and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1347492,
+      "sha256": "198ae9288a3c5374b45c8599f5c7c7981f013a8d07dc3662c65e9af2a89dda63"
+    },
+    {
+      "path": "train/NonFight/nf106and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1247106,
+      "sha256": "70703d34bfcdf17f6dbc18adf52c98b3090d59666f1bfc21d58b6b552b4b7b9d"
+    },
+    {
+      "path": "train/NonFight/nf107and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1320850,
+      "sha256": "8c10fc9ba1aae20a43e5a0288d38f31fcf1291df39aa405c87c7feaddce91806"
+    },
+    {
+      "path": "train/NonFight/nf108and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1357264,
+      "sha256": "d8b4ae462d2ca3499c0bace5e104ef17161b2702a5a2ddc51adee703e80ebef6"
+    },
+    {
+      "path": "train/NonFight/nf109and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1174540,
+      "sha256": "8926af1075621846bb66eb1aade6bc242e0db48af9a31696ccf1eebc1ecb6050"
+    },
+    {
+      "path": "train/NonFight/nf10tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 257006,
+      "sha256": "8673edf3cfa80b4afc20554cea18ef1d00be7fce7ac3dfde5cdd566bd483a3e9"
+    },
+    {
+      "path": "train/NonFight/nf111sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 2644084,
+      "sha256": "542e5be40d79ca641446a06eab344ad5cdaf41e5ba48715f3fe7bdcd8d2e4df2"
+    },
+    {
+      "path": "train/NonFight/nf112sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 2550562,
+      "sha256": "15befe59c683da860f6fc663a14d0ad21b81acfa872214fc3e2f61ae6958e1c3"
+    },
+    {
+      "path": "train/NonFight/nf113sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 2571556,
+      "sha256": "ec5354bc372878cd705a7325f937d3408641de893f6e73ace83e34937c019901"
+    },
+    {
+      "path": "train/NonFight/nf114sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 233542,
+      "sha256": "c9e8f5004a6e8d5cb0666b640abb3d6298707913521cef5df849352d8cff344f"
+    },
+    {
+      "path": "train/NonFight/nf115sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 279458,
+      "sha256": "2f33834fbb70aad5b28414092bf28cbc250ac5e63db2727804c7d5d9cc507db0"
+    },
+    {
+      "path": "train/NonFight/nf116sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 305086,
+      "sha256": "154b4c2e0cc5da819c272d508c210dc3c13205e5e562383a9b78e41a40ddd5c4"
+    },
+    {
+      "path": "train/NonFight/nf117sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 319452,
+      "sha256": "32806adb638d6e1f720037608c815a8dc447df110071cc444876c25d5b2559dd"
+    },
+    {
+      "path": "train/NonFight/nf118sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 2694994,
+      "sha256": "00e10967b5a919704d75cb2f118d6aa229da63c366c8013c8cc1770b45d077d0"
+    },
+    {
+      "path": "train/NonFight/nf119sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 2888738,
+      "sha256": "99e4f5afb816067526c9f2dedb158776fd563a79774f139c84b50d3989b0a440"
+    },
+    {
+      "path": "train/NonFight/nf120sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 2898392,
+      "sha256": "a30c932955a58bc511c822762d2f30ddd7aab12caaf09383ae3a80c65deef899"
+    },
+    {
+      "path": "train/NonFight/nf121sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 361568,
+      "sha256": "197a68594fb62a3c01ce95e973f80be9d43544d6280be0e87a33c37622291e20"
+    },
+    {
+      "path": "train/NonFight/nf122sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 447964,
+      "sha256": "50bc0dd54e1954a44cbad327ab40220563cd9cd8328e7026ce575420e475bf57"
+    },
+    {
+      "path": "train/NonFight/nf123sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 483354,
+      "sha256": "0110da7f68033296e0733dae41cf5dd5f5a815b5bdd2533d41c59967c2d6d9d3"
+    },
+    {
+      "path": "train/NonFight/nf124sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 483354,
+      "sha256": "0110da7f68033296e0733dae41cf5dd5f5a815b5bdd2533d41c59967c2d6d9d3"
+    },
+    {
+      "path": "train/NonFight/nf125sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 571946,
+      "sha256": "3c37482d72667f16ad33c72ebe6b50ee30c066735d53d6551572ee1691121a42"
+    },
+    {
+      "path": "train/NonFight/nf126sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 392932,
+      "sha256": "024a56f797663000169456d6a377a9088779ee5798288011cd95b80fe052e083"
+    },
+    {
+      "path": "train/NonFight/nf127sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 453906,
+      "sha256": "9e5f242356cc0e17b57124bd518ab16969f4a308fd5cc685f4ac7aeb073b1d34"
+    },
+    {
+      "path": "train/NonFight/nf128sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 426058,
+      "sha256": "de813eb9d177cde9e348126858421e0c3599f9e950d7df5c1821fc0825222d82"
+    },
+    {
+      "path": "train/NonFight/nf129sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 551346,
+      "sha256": "c87e9a54cb0f9a43095cc451ea9d40749a0b5ec19e50075356be363038e0541f"
+    },
+    {
+      "path": "train/NonFight/nf130sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 1307652,
+      "sha256": "fd85bb5cb5b369ebbbde62bc45eb4fa8d543154c68484038a9cb75f88e10cc03"
+    },
+    {
+      "path": "train/NonFight/nf131sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 889782,
+      "sha256": "9b22ea4a269af4a758b6d2aca4a2863a23b637266984b924cc5735535d519dcc"
+    },
+    {
+      "path": "train/NonFight/nf132sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 858944,
+      "sha256": "947286f0e2d6123125d5b89ab9c574dead36087dd64ddc981c2ca0dbda47a8e5"
+    },
+    {
+      "path": "train/NonFight/nf133sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 9869832,
+      "sha256": "109bb10beee58a83c8411e923b28e805f388ee078d6b264647295c128e8b1147"
+    },
+    {
+      "path": "train/NonFight/nf134sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 9689514,
+      "sha256": "fdf8c421558624258695813cb538debda51ba9c638bb66b24bf647fd09215c50"
+    },
+    {
+      "path": "train/NonFight/nf135sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 9432498,
+      "sha256": "5ee9ffdee103c945dce9761b5b580e5a95092b607c595964143ef070efcaa44a"
+    },
+    {
+      "path": "train/NonFight/nf136sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 9149868,
+      "sha256": "00b738f48db7eb1ee328bd900836af2abddcf4ea6ca7bf3b31d96fbc91e7c722"
+    },
+    {
+      "path": "train/NonFight/nf137sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 9592348,
+      "sha256": "4a70ce0a1f2b56235a66131114204d6017381861a56a99d559a282d939b9e3c4"
+    },
+    {
+      "path": "train/NonFight/nf138sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 9390090,
+      "sha256": "45f189923aa3d04650339b190070091739e56a684ecf98524927097cc50a163e"
+    },
+    {
+      "path": "train/NonFight/nf139sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 1130208,
+      "sha256": "5c5b1b1a6949691cbbf79c57689815ffac1d84031e50e688cd2b17bb4dcc0b21"
+    },
+    {
+      "path": "train/NonFight/nf140sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 1080332,
+      "sha256": "9ac539d1dc09265637e2e9c2cb9318c1779e70f8837c4154c80ec7fe7aa4d372"
+    },
+    {
+      "path": "train/NonFight/nf141sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 804934,
+      "sha256": "595ee603c79c3eecefb25b4a5e4012d795da946bd60c99c694f40d3849ce0391"
+    },
+    {
+      "path": "train/NonFight/nf142sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 726674,
+      "sha256": "87a0ad43c92334282287679e8069ee165a92e2134f0f7495403f1b879c970a27"
+    },
+    {
+      "path": "train/NonFight/nf143sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 4863072,
+      "sha256": "9ce5484882dc24f9a9798e915b1924de022a686cebb161e0dc95729f4055ea23"
+    },
+    {
+      "path": "train/NonFight/nf144sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 4463664,
+      "sha256": "fceee21f47fea510981f0015bdc2d3b7482cf180c780ee8965b7225417ae8c97"
+    },
+    {
+      "path": "train/NonFight/nf145sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 4401256,
+      "sha256": "1fdcee29db5c2e417e57c9e1d1fa7514d2ecd71201175c7c34d4e495199bbde2"
+    },
+    {
+      "path": "train/NonFight/nf146sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 5275866,
+      "sha256": "e760aff60ae5ac67f880646d14e09c10e96e5627c5725389a05d66170e9f1351"
+    },
+    {
+      "path": "train/NonFight/nf147sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 5191988,
+      "sha256": "d9aefada614757f348bc0ab53ae1029da4abfd287e7b9c94a2fec5ea5d45e6fd"
+    },
+    {
+      "path": "train/NonFight/nf148sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 5502176,
+      "sha256": "b2d3cb47c568fb369d204de124c71f10460842b1c8e311ed2e4040cdc80a55e6"
+    },
+    {
+      "path": "train/NonFight/nf16tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 354094,
+      "sha256": "91767ddfca5b2b5358ec77997952319e5b9cae0f36931edaf6650358668b88b7"
+    },
+    {
+      "path": "train/NonFight/nf17tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 451298,
+      "sha256": "0ab61f5c965062e173b01973dd8d7bfc7010768f840f7b08fcae23252bc17bdb"
+    },
+    {
+      "path": "train/NonFight/nf18tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 392912,
+      "sha256": "09a231c73fa682c38f777b236d552918c4b066f558e1140819e750c72416de5e"
+    },
+    {
+      "path": "train/NonFight/nf19tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 500206,
+      "sha256": "bc83fa43b4633e102d2248840892381433e22165da0e2e56d054fd9414b03372"
+    },
+    {
+      "path": "train/NonFight/nf20tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 450586,
+      "sha256": "d34ed83adb498897b5cec9d58b671eb07938af78c389e45b1ccb535da8b384c2"
+    },
+    {
+      "path": "train/NonFight/nf21tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 479202,
+      "sha256": "68ddcc5d535bbbcbb12d60d4b42fc5d0b6709df643e8ba35d31dea8351df7751"
+    },
+    {
+      "path": "train/NonFight/nf22tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 2068440,
+      "sha256": "6c255a8fadf152eafbfe94f595a831a5caa23683b0bc2e0d220142d0b3693cb9"
+    },
+    {
+      "path": "train/NonFight/nf23tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 2115130,
+      "sha256": "c90717e54be3139ed094b7f3e25342d7a63cb2f21e8bcd081516b8176c5eec78"
+    },
+    {
+      "path": "train/NonFight/nf24tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 2160188,
+      "sha256": "6b8a1b3c88ccb67e7fd28dd6159e06cce29bdc93aadf9f6385d5c65ed5fe004f"
+    },
+    {
+      "path": "train/NonFight/nf25tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 1928738,
+      "sha256": "ec2555e137ff088bde948b639465b952a5c4e9d712ab9f5fd4f57a18e8b544e5"
+    },
+    {
+      "path": "train/NonFight/nf26tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 2091000,
+      "sha256": "64129fc4fb9f804743dc5f33ea552990999fe69ea028bcb8507dca2c18ccd813"
+    },
+    {
+      "path": "train/NonFight/nf27tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 1544518,
+      "sha256": "c6f845cba4d2b1977bee31d5b1f5f1dced6684729dae505858f142d91051ab29"
+    },
+    {
+      "path": "train/NonFight/nf28tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 862916,
+      "sha256": "c5739f06914305c4bdd741a6301dca22b735828efbc223303cee3f54f4a9359e"
+    },
+    {
+      "path": "train/NonFight/nf29tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 1077538,
+      "sha256": "19a18e7f721363e1527b331c28be57c6a301f0565a5980fde898ca82b3f2411f"
+    },
+    {
+      "path": "train/NonFight/nf30tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 2539042,
+      "sha256": "050e0966b1be62e1cacc60dd27aa7a010a7687d2b1042ffc0c2d5f3b269394bc"
+    },
+    {
+      "path": "train/NonFight/nf31tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 2356916,
+      "sha256": "88b32edb9534fac29aaae3d84ed65a4d87978e3c168553d1c4e068913f215915"
+    },
+    {
+      "path": "train/NonFight/nf32tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 62324,
+      "sha256": "119c0c3ff4f8e7240965ff118104ecc9b0953dd873d136fa02e5f9284312a7b7"
+    },
+    {
+      "path": "train/NonFight/nf33tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 62862,
+      "sha256": "5a6c5a38427692483966a711a8760e3086933a633c6c5aa3d8c5ee57116987ab"
+    },
+    {
+      "path": "train/NonFight/nf34tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 62330,
+      "sha256": "f4de0aca27115f01c89951baf1c644db25f4286c3765edc98f9d51a2bb1637d0"
+    },
+    {
+      "path": "train/NonFight/nf35tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 63876,
+      "sha256": "59c7c6ab57ac79280d154a640c2686238152b8b6c3581d54d761e36ef902eead"
+    },
+    {
+      "path": "train/NonFight/nf36tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 56520,
+      "sha256": "51ece48fa02a16bc36b426b63c5f92acc76a616c9c78a8f39b4c97488ce254a9"
+    },
+    {
+      "path": "train/NonFight/nf37tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 215298,
+      "sha256": "0df3ab756f5f00c1806df551e50f170a08f4d8e88801019bc5969d6f61eb4320"
+    },
+    {
+      "path": "train/NonFight/nf38tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 113530,
+      "sha256": "4e84e73bd72500a79b33c9e347dae844ca6252b7e93d13df7b02c895a51556cc"
+    },
+    {
+      "path": "train/NonFight/nf39tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 91984,
+      "sha256": "5c389d32b230219c58835c1acc3fa1a335783558503375868faa97a0b43416e6"
+    },
+    {
+      "path": "train/NonFight/nf40tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 88748,
+      "sha256": "18c69d1e9c2bb1cce2fcc9aad42988b4cac4985ab145c9d7a56a14fe174912e8"
+    },
+    {
+      "path": "train/NonFight/nf41tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 938214,
+      "sha256": "143c4253207fe93686b0f962b8a2f793b58555fbc3248ecf19bf0dec64889339"
+    },
+    {
+      "path": "train/NonFight/nf42tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 1029240,
+      "sha256": "18c77c2293690d52517bfa7f8cd911f5aea64b0abeba7c01215165e3f0625324"
+    },
+    {
+      "path": "train/NonFight/nf47sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 782110,
+      "sha256": "d5a107ff55f70c28855b5a29dab5de5d1aba3cdd2788311f3622153617839d8a"
+    },
+    {
+      "path": "train/NonFight/nf48sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 975776,
+      "sha256": "2b9d4381ab2c3a733a1e3ccee73f0ed4bf04660cd448f21fc1b570b7cf8df1cd"
+    },
+    {
+      "path": "train/NonFight/nf49sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 727268,
+      "sha256": "65d4f05ca649bcf5bfc0003a966a51212e7bf610ffdeefd4c0d7b0f62f30daf1"
+    },
+    {
+      "path": "train/NonFight/nf4tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 88362,
+      "sha256": "41bcc1224ddff29fb8752b1409900fa78ca22376f11b2b4e076d3706b612ad4e"
+    },
+    {
+      "path": "train/NonFight/nf50sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 734406,
+      "sha256": "0fb275ab6fcecf30ef2a681657fb8b46ada0e7115ceb8aad2a57266a23133d8d"
+    },
+    {
+      "path": "train/NonFight/nf51sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 657066,
+      "sha256": "50a76c12f63900197e4327d647c0d4c30fc7f80150c11dc5a1e838fd1693325d"
+    },
+    {
+      "path": "train/NonFight/nf52sanj.avi",
+      "label": 0,
+      "city": "sanj",
+      "size": 907292,
+      "sha256": "95fc596ac07ba6f23d00bb3d756adc876a30135f84c2a54e39f45f0d9b493a07"
+    },
+    {
+      "path": "train/NonFight/nf57and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1347660,
+      "sha256": "af87eb9846b46a58d4f98f42db977702b7ceb81b901f7e1054224f9a041a1788"
+    },
+    {
+      "path": "train/NonFight/nf58and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 831980,
+      "sha256": "b88a2f355262e3975e186c994beab641aad48549ee073b84104c5bf5fc3b61f7"
+    },
+    {
+      "path": "train/NonFight/nf59and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 804616,
+      "sha256": "e7364b142639a59ba76e132e8f5ec85a6bd836bb0ca3b44a9a41798c16e90ec2"
+    },
+    {
+      "path": "train/NonFight/nf5tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 92880,
+      "sha256": "8781d431e14b9a17ffaa3a7e5cb58997147e76386d4467e084bdbb2a91e0b6f9"
+    },
+    {
+      "path": "train/NonFight/nf60and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 604878,
+      "sha256": "3cea5dd5231bfb08c24f66e7db7b891870400ee0642b1ca638b9583e741490aa"
+    },
+    {
+      "path": "train/NonFight/nf61and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 957120,
+      "sha256": "cc32f48c4637bef2825197c7531c292a025b08118115569421e17e9caa93f95c"
+    },
+    {
+      "path": "train/NonFight/nf62and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1513702,
+      "sha256": "0f8182b9245260c4bfca34ccd420e3d99b762ddd465a212792eda9f3ed188e22"
+    },
+    {
+      "path": "train/NonFight/nf63and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1337370,
+      "sha256": "22ffa46a2b1c044a40f056f18b853a1e01bea3dcb568f6c9c8feda7d04b0bb5d"
+    },
+    {
+      "path": "train/NonFight/nf64and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1078088,
+      "sha256": "e9633935bb05d7fe234125642849c7922b6716bdf3a09ce9775923798aff2ef7"
+    },
+    {
+      "path": "train/NonFight/nf65and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1460296,
+      "sha256": "d59c306f4568ea660c9ed263aa3f1c17be431ab8d2cd5f03288310f2dd66cb06"
+    },
+    {
+      "path": "train/NonFight/nf66and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 2058190,
+      "sha256": "cd40a8b8e1241f98e80abdfa11ef73cda8af0534f31c0983cb7c65231a715aa4"
+    },
+    {
+      "path": "train/NonFight/nf67and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 2468098,
+      "sha256": "52a0006cd579e788df5bdfc6dafbbb40643e04b1a747a29e51708911470d106b"
+    },
+    {
+      "path": "train/NonFight/nf68and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 2688528,
+      "sha256": "31d25a6bb88e3efa0d6b5bd644c5b3ede570f2e5da590122336f1d20daa2ca85"
+    },
+    {
+      "path": "train/NonFight/nf69and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 2427250,
+      "sha256": "ff6f7a81f581721346cb56a160eda3dac56ebc4e21ffb1dcda45c8ac2ea2c0d7"
+    },
+    {
+      "path": "train/NonFight/nf6tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 238406,
+      "sha256": "26f9609ebcbbe3b5428cd32079ceae06258629cc0ac760cebb243f319d20775d"
+    },
+    {
+      "path": "train/NonFight/nf70and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1915220,
+      "sha256": "b25f961809ff60c15c20a99963f22a61d0ebc06f32857afed5c9af0bc66ffd1a"
+    },
+    {
+      "path": "train/NonFight/nf76and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1471596,
+      "sha256": "694e197ad3d62c723594be9865c1a16b49e34866f1e2370cec2b89a7f7765326"
+    },
+    {
+      "path": "train/NonFight/nf77and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 2054052,
+      "sha256": "5c547c0eaf98f4dcb8b41154af3e4af616a07f6537ced0378f8c15a2ce8d01d1"
+    },
+    {
+      "path": "train/NonFight/nf78and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 2072902,
+      "sha256": "3263a201294602137e674c9fb9a19147e6c2900c9d1108618de7de702ae1c0cb"
+    },
+    {
+      "path": "train/NonFight/nf79and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 845756,
+      "sha256": "9bf8fb4641892be92346776bdb31544444f6dfb7a45e4f85faeee6fb2f91a616"
+    },
+    {
+      "path": "train/NonFight/nf7tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 224234,
+      "sha256": "46da228098a7b292e65db8a4b875deb55148cf2da0db1a4c166495aeceefb566"
+    },
+    {
+      "path": "train/NonFight/nf80and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1149740,
+      "sha256": "51e66f2cdc3346ad27fa2c3c46420d29ac6172626b0293c1236b34a8fca2b4f6"
+    },
+    {
+      "path": "train/NonFight/nf81and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1138400,
+      "sha256": "779d289527c63fdf67fa9044121a76e3ccb4b24f19b7ea6ffb8a1baea1b8d683"
+    },
+    {
+      "path": "train/NonFight/nf82and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 539082,
+      "sha256": "201c64c2560a18811864780190fcfafe8540851b7ec4f9d25c132b1dd30c3990"
+    },
+    {
+      "path": "train/NonFight/nf83and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1101248,
+      "sha256": "e2ea405ba3b12be1eae9a9492f47a0c56ed724d06268e6c49b2643d15face986"
+    },
+    {
+      "path": "train/NonFight/nf87and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1659598,
+      "sha256": "165a2c63505832cd64de960b3d260a0afd42cf58442c7517b41b15347dd66352"
+    },
+    {
+      "path": "train/NonFight/nf88and.avi",
+      "label": 0,
+      "city": "and",
+      "size": 1529598,
+      "sha256": "5404b30d177bef47e56d3db44ecdf9fc0a0a419d123baa6a3d547ce020a450e7"
+    },
+    {
+      "path": "train/NonFight/nf8tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 301136,
+      "sha256": "0a13f993c246bcce66b4d717b0b8755525b6dd009cd2725399c64f4fddb59f72"
+    },
+    {
+      "path": "train/NonFight/nf9tala.avi",
+      "label": 0,
+      "city": "tala",
+      "size": 351836,
+      "sha256": "8a022252e64dc6a121c4ecded8c26ab6fe91bc96d04a3d469fea962e2fda137a"
+    }
+  ]
+}

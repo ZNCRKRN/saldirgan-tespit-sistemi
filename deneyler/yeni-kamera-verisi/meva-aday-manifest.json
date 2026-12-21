@@ -1,0 +1,50 @@
+{
+  "license": "https://mevadata.org/resources/MEVA-data-license.txt",
+  "records": [
+    {
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "size": 120970636,
+      "sha256": "b54a6b6ff3b3da09fbabc78f41b3c40d4a93568d252e209ff9d92886c2c0b86d",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/14/2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "camera": "G421",
+      "activities": [
+        "person_talks_to_person",
+        "person_transfers_object",
+        "person_stands_up",
+        "person_sits_down"
+      ],
+      "purpose": "Check setting and complete normal-video label before evaluation."
+    },
+    {
+      "path": "2018-03-05.13-15-00.13-20-00.school.G423.r13.avi",
+      "size": 78598848,
+      "sha256": "298bcb3dfdf55f50a8656d123021099e22a0cd6012f9b0c06a8ca10bf1aa0a36",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-15-00.13-20-00.school.G423.r13.avi",
+      "camera": "G423",
+      "activities": [],
+      "purpose": "Check setting and complete normal-video label before evaluation."
+    },
+    {
+      "path": "2018-03-07.11-05-00.11-10-00.admin.G326.r13.avi",
+      "size": 109926980,
+      "sha256": "7d8ed25ce7f9226f2e2477f8001696bb298899f36c41e3eb95bd953217348fc8",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-05-00.11-10-00.admin.G326.r13.avi",
+      "camera": "G326",
+      "activities": [
+        "person_talks_to_person"
+      ],
+      "purpose": "Check setting and complete normal-video label before evaluation."
+    },
+    {
+      "path": "2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi",
+      "size": 141609670,
+      "sha256": "8f1441bc1a89e625f084e5829e286ab2d559bba50e7f6ad13ead47daabfdac34",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi",
+      "camera": "G329",
+      "activities": [
+        "person_talks_to_person"
+      ],
+      "purpose": "Check setting and complete normal-video label before evaluation."
+    }
+  ]
+}

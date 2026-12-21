@@ -1,0 +1,59 @@
+{
+  "scope": "Previously used source development clips; no event metric.",
+  "threshold": 0.82,
+  "candidate_sha": "3025e3ca63f0a975e7084c8b5f4bdd0482edd5bcf08e81a6d1cd3af3edd59cb6",
+  "results": {
+    "AIRTLab": {
+      "base": {
+        "tp": 15,
+        "tn": 11,
+        "fp": 1,
+        "fn": 1,
+        "accuracy": 0.9285714285714286,
+        "balanced_accuracy": 0.9270833333333333
+      },
+      "A_random": {
+        "tp": 16,
+        "tn": 2,
+        "fp": 10,
+        "fn": 0,
+        "accuracy": 0.6428571428571429,
+        "balanced_accuracy": 0.5833333333333334
+      },
+      "B_aligned": {
+        "tp": 16,
+        "tn": 2,
+        "fp": 10,
+        "fn": 0,
+        "accuracy": 0.6428571428571429,
+        "balanced_accuracy": 0.5833333333333334
+      }
+    },
+    "SCFD": {
+      "base": {
+        "tp": 10,
+        "tn": 7,
+        "fp": 9,
+        "fn": 1,
+        "accuracy": 0.6296296296296297,
+        "balanced_accuracy": 0.6732954545454546
+      },
+      "A_random": {
+        "tp": 11,
+        "tn": 0,
+        "fp": 16,
+        "fn": 0,
+        "accuracy": 0.4074074074074074,
+        "balanced_accuracy": 0.5
+      },
+      "B_aligned": {
+        "tp": 11,
+        "tn": 0,
+        "fp": 16,
+        "fn": 0,
+        "accuracy": 0.4074074074074074,
+        "balanced_accuracy": 0.5
+      }
+    }
+  }
+}

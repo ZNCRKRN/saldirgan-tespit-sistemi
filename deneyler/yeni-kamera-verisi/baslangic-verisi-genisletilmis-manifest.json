@@ -1,0 +1,3829 @@
+{
+  "scope": "Local verified additions plus the visually selected ADNet training additions. ADNet onset brackets are training annotations only.",
+  "local_inventory_sha256": "d12b1c844221d0f196dbe6724c540da6b3f7079352c0db035b53a8cb28e58bcb",
+  "review_sha256": "df12702a44af80bbe1994a8ace7fc27db3bde24aa9906a9569ee32ba42bffb4c",
+  "fingerprint_reference_records": 3803,
+  "additional_project_evaluation_references": 228,
+  "downloaded_adnet_sources_reviewed": 23,
+  "adnet_sources_excluded_by_review": 17,
+  "added_adnet_sources": 6,
+  "added_adnet_pairs": 11,
+  "pairs_total": 219,
+  "records_by_source": [
+    {
+      "source": "ADNet/UCF-Crime V2",
+      "label": 1,
+      "recordings": 6
+    },
+    {
+      "source": "AIRTLab",
+      "label": 0,
+      "recordings": 18
+    },
+    {
+      "source": "UBI-Fights",
+      "label": 0,
+      "recordings": 32
+    },
+    {
+      "source": "UBI-Fights",
+      "label": 1,
+      "recordings": 42
+    }
+  ],
+  "rejected": [],
+  "records": [
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_0_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_0_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_0_1_0_0_0.mp4",
+      "sha": "61a53ce546c6360d5a965d42e8679f6be9cf3fc9226d038c890ea1a6c61207e8",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 4320,
+      "span": 48,
+      "annotation_sha": "57daa98c5a4646fbe06a4e8b6c2d6447384d038856351408c949ef595c9da0d5",
+      "events_frames": [
+        [
+          3360,
+          3578
+        ],
+        [
+          4051,
+          4320
+        ]
+      ],
+      "pairs": [
+        [
+          3306,
+          3336,
+          3360
+        ],
+        [
+          3306,
+          3354,
+          3360
+        ],
+        [
+          3997,
+          4027,
+          4051
+        ],
+        [
+          3997,
+          4045,
+          4051
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_105_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_105_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_105_1_0_0_0.mp4",
+      "sha": "a46fe1234e59a5b71fcae0e3398685f21aec6c9749a33c5426ef1c8fa1fd4364",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 3360,
+      "span": 48,
+      "annotation_sha": "c25cc5826ef498c7957390edbc08704885b5dd99d0e9f00046fbdae4f7e9d6a2",
+      "events_frames": [
+        [
+          272,
+          613
+        ],
+        [
+          715,
+          1336
+        ],
+        [
+          1412,
+          1491
+        ],
+        [
+          1611,
+          1667
+        ],
+        [
+          1906,
+          1982
+        ],
+        [
+          2880,
+          3360
+        ]
+      ],
+      "pairs": [
+        [
+          218,
+          248,
+          272
+        ],
+        [
+          218,
+          266,
+          272
+        ],
+        [
+          661,
+          691,
+          715
+        ],
+        [
+          661,
+          709,
+          715
+        ],
+        [
+          1358,
+          1388,
+          1412
+        ],
+        [
+          1358,
+          1406,
+          1412
+        ],
+        [
+          1557,
+          1587,
+          1611
+        ],
+        [
+          1557,
+          1605,
+          1611
+        ],
+        [
+          1852,
+          1882,
+          1906
+        ],
+        [
+          1852,
+          1900,
+          1906
+        ],
+        [
+          2826,
+          2856,
+          2880
+        ],
+        [
+          2826,
+          2874,
+          2880
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_120_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_120_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_120_1_0_0_0.mp4",
+      "sha": "6b778caff7dbc782529e09e7a6b4453420006c45053dbdf9f2b350d7cf69c52e",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "61a95222a3a08dc3080378fe707d702108e34ed2a369639f32e0eeba0067abed",
+      "events_frames": [
+        [
+          255,
+          960
+        ]
+      ],
+      "pairs": [
+        [
+          201,
+          231,
+          255
+        ],
+        [
+          201,
+          249,
+          255
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_126_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_126_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_126_1_0_0_0.mp4",
+      "sha": "c083b058a575e73c54bb3a130d3205f9bf6649d1e9a9b7042e3f277f01d1ad08",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1920,
+      "span": 48,
+      "annotation_sha": "ebc26c156e93a6c1968e2f6ebfbe428adc63e8c2514cf853e4ed0c36d33d4377",
+      "events_frames": [
+        [
+          1388,
+          1440
+        ]
+      ],
+      "pairs": [
+        [
+          1334,
+          1364,
+          1388
+        ],
+        [
+          1334,
+          1382,
+          1388
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_12_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_12_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_12_1_0_0_0.mp4",
+      "sha": "30c426954fa9ef6a53d2f2dd60f4aab0bfe491f9e4458d3b18da1b6d89aaf391",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 4320,
+      "span": 48,
+      "annotation_sha": "3ec06d3a522d6582cba89db847fadde000ad2db118739197b9340d20b4c9da22",
+      "events_frames": [
+        [
+          1440,
+          1443
+        ],
+        [
+          3576,
+          3840
+        ]
+      ],
+      "pairs": [
+        [
+          3522,
+          3552,
+          3576
+        ],
+        [
+          3522,
+          3570,
+          3576
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_133_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_133_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_133_1_0_0_0.mp4",
+      "sha": "d132daba21db37d9042d4aaa89f6c7b8da08df8b95da430a1a2cfcc0cbe47a58",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 2400,
+      "span": 48,
+      "annotation_sha": "f45a4aede047451de87688ff08be3224990028d23521284d20a1444c73d8c50a",
+      "events_frames": [
+        [
+          422,
+          1440
+        ],
+        [
+          1920,
+          2000
+        ],
+        [
+          2200,
+          2400
+        ]
+      ],
+      "pairs": [
+        [
+          368,
+          398,
+          422
+        ],
+        [
+          368,
+          416,
+          422
+        ],
+        [
+          1866,
+          1896,
+          1920
+        ],
+        [
+          1866,
+          1914,
+          1920
+        ],
+        [
+          2146,
+          2176,
+          2200
+        ],
+        [
+          2146,
+          2194,
+          2200
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_136_1_0_0_1.mp4",
+      "id": "UBI_FIGHTS/fight/F_136_1_0_0_1.mp4",
+      "group": "UBI_FIGHTS/fight/F_136_1_0_0_1.mp4",
+      "sha": "bbfb1ce2bd5376083913c4576c3fb5509f42f5a631b603a4732c358fd93cd5aa",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1920,
+      "span": 48,
+      "annotation_sha": "18aea21c774321be8d0074ca0d0fa001a2b1a3e9cb0269f88fe50a8d06884665",
+      "events_frames": [
+        [
+          492,
+          604
+        ],
+        [
+          773,
+          932
+        ]
+      ],
+      "pairs": [
+        [
+          438,
+          468,
+          492
+        ],
+        [
+          438,
+          486,
+          492
+        ],
+        [
+          719,
+          749,
+          773
+        ],
+        [
+          719,
+          767,
+          773
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_147_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_147_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_147_1_0_1_0.mp4",
+      "sha": "45fd82b3dcd6710c7c0a6d8dbfd1509ca5ecebbdf086b4f8e64f3f4a5891adcb",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1920,
+      "span": 48,
+      "annotation_sha": "d74c06ed01c448ae7aa25e2985539e2cc497fba14764dccab54c4f50cbc74ff0",
+      "events_frames": [
+        [
+          553,
+          647
+        ],
+        [
+          707,
+          960
+        ],
+        [
+          1295,
+          1855
+        ]
+      ],
+      "pairs": [
+        [
+          499,
+          529,
+          553
+        ],
+        [
+          499,
+          547,
+          553
+        ],
+        [
+          653,
+          683,
+          707
+        ],
+        [
+          653,
+          701,
+          707
+        ],
+        [
+          1241,
+          1271,
+          1295
+        ],
+        [
+          1241,
+          1289,
+          1295
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_148_1_0_1_1.mp4",
+      "id": "UBI_FIGHTS/fight/F_148_1_0_1_1.mp4",
+      "group": "UBI_FIGHTS/fight/F_148_1_0_1_1.mp4",
+      "sha": "e23da0f8163b1f8e62f58517c1aa4286461bee5e24b764af3caccd79f21be2de",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 12960,
+      "span": 48,
+      "annotation_sha": "b392ea1042e85349a3b25c8b602ef3e871f859865c798686ae78e43cb0ef0829",
+      "events_frames": [
+        [
+          1307,
+          1437
+        ],
+        [
+          1440,
+          1506
+        ],
+        [
+          1604,
+          1653
+        ],
+        [
+          1764,
+          1839
+        ],
+        [
+          2982,
+          3400
+        ],
+        [
+          4033,
+          4320
+        ],
+        [
+          11689,
+          12265
+        ],
+        [
+          12666,
+          12943
+        ]
+      ],
+      "pairs": [
+        [
+          1253,
+          1283,
+          1307
+        ],
+        [
+          1253,
+          1301,
+          1307
+        ],
+        [
+          1550,
+          1580,
+          1604
+        ],
+        [
+          1550,
+          1598,
+          1604
+        ],
+        [
+          1710,
+          1740,
+          1764
+        ],
+        [
+          1710,
+          1758,
+          1764
+        ],
+        [
+          3979,
+          4009,
+          4033
+        ],
+        [
+          3979,
+          4027,
+          4033
+        ],
+        [
+          11635,
+          11665,
+          11689
+        ],
+        [
+          11635,
+          11683,
+          11689
+        ],
+        [
+          12612,
+          12642,
+          12666
+        ],
+        [
+          12612,
+          12660,
+          12666
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_149_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_149_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_149_1_0_1_0.mp4",
+      "sha": "fe194cd3965793cad67efec35cd238c9496eb3b5178ce785fd4011adc71a3fb0",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 4320,
+      "span": 48,
+      "annotation_sha": "81537bc91a4fd1474cd9dba60c77e16201d917e2ac78a24b1c3ea302d90149d3",
+      "events_frames": [
+        [
+          0,
+          14
+        ],
+        [
+          423,
+          469
+        ],
+        [
+          1723,
+          1920
+        ],
+        [
+          2400,
+          2880
+        ],
+        [
+          3046,
+          3118
+        ],
+        [
+          4095,
+          4253
+        ]
+      ],
+      "pairs": [
+        [
+          369,
+          399,
+          423
+        ],
+        [
+          369,
+          417,
+          423
+        ],
+        [
+          1669,
+          1699,
+          1723
+        ],
+        [
+          1669,
+          1717,
+          1723
+        ],
+        [
+          2346,
+          2376,
+          2400
+        ],
+        [
+          2346,
+          2394,
+          2400
+        ],
+        [
+          2992,
+          3022,
+          3046
+        ],
+        [
+          2992,
+          3040,
+          3046
+        ],
+        [
+          4041,
+          4071,
+          4095
+        ],
+        [
+          4041,
+          4089,
+          4095
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_152_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_152_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_152_1_0_1_0.mp4",
+      "sha": "2e49137101d4416fbaa88a6f0d3e1f6ab41da676447549da35814a2125f7616f",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 6720,
+      "span": 48,
+      "annotation_sha": "223d3a833cebd43020ca0738d769378f1cc4b5a67bc35d44d0b046dd1f0ed524",
+      "events_frames": [
+        [
+          1440,
+          1537
+        ],
+        [
+          1909,
+          1983
+        ],
+        [
+          2499,
+          2716
+        ],
+        [
+          3258,
+          3360
+        ],
+        [
+          4399,
+          4442
+        ],
+        [
+          4800,
+          5005
+        ],
+        [
+          5528,
+          5686
+        ],
+        [
+          5716,
+          5760
+        ]
+      ],
+      "pairs": [
+        [
+          1386,
+          1416,
+          1440
+        ],
+        [
+          1386,
+          1434,
+          1440
+        ],
+        [
+          1855,
+          1885,
+          1909
+        ],
+        [
+          1855,
+          1903,
+          1909
+        ],
+        [
+          2445,
+          2475,
+          2499
+        ],
+        [
+          2445,
+          2493,
+          2499
+        ],
+        [
+          4345,
+          4375,
+          4399
+        ],
+        [
+          4345,
+          4393,
+          4399
+        ],
+        [
+          4746,
+          4776,
+          4800
+        ],
+        [
+          4746,
+          4794,
+          4800
+        ],
+        [
+          5474,
+          5504,
+          5528
+        ],
+        [
+          5474,
+          5522,
+          5528
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_154_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_154_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_154_1_0_1_0.mp4",
+      "sha": "f6eadb1cf1c22a71215e6077e4a73ebe13dd8687038a7c4b83f9469de7ee1b89",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 2880,
+      "span": 48,
+      "annotation_sha": "2f7d5e429e425a9eccd4d3e88233ab6d25817826bef1a23cd89ad7559f36f052",
+      "events_frames": [
+        [
+          960,
+          1025
+        ],
+        [
+          1314,
+          1472
+        ],
+        [
+          1984,
+          2400
+        ]
+      ],
+      "pairs": [
+        [
+          906,
+          936,
+          960
+        ],
+        [
+          906,
+          954,
+          960
+        ],
+        [
+          1260,
+          1290,
+          1314
+        ],
+        [
+          1260,
+          1308,
+          1314
+        ],
+        [
+          1930,
+          1960,
+          1984
+        ],
+        [
+          1930,
+          1978,
+          1984
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_156_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_156_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_156_1_0_1_0.mp4",
+      "sha": "d788b8ed6de823f92b9211d1fd08d51985f0604d5128481a89595fdfb7a77d29",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 3360,
+      "span": 48,
+      "annotation_sha": "73eaf9f722e2bd08418a5fa43414e342366e47eb280514e3c566b246fb2eac21",
+      "events_frames": [
+        [
+          1484,
+          1671
+        ]
+      ],
+      "pairs": [
+        [
+          1430,
+          1460,
+          1484
+        ],
+        [
+          1430,
+          1478,
+          1484
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_158_1_0_1_1.mp4",
+      "id": "UBI_FIGHTS/fight/F_158_1_0_1_1.mp4",
+      "group": "UBI_FIGHTS/fight/F_158_1_0_1_1.mp4",
+      "sha": "e5d0b9fe95062412dff82614e185dc12bc89895a3c85bb3f7c6cd3f0f907b98c",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1920,
+      "span": 48,
+      "annotation_sha": "e9d703a5487fbb2e3c239cb14b411e2b317c301b46fd9b5c44ea8bd6c1f63252",
+      "events_frames": [
+        [
+          0,
+          960
+        ],
+        [
+          1669,
+          1920
+        ]
+      ],
+      "pairs": [
+        [
+          1615,
+          1645,
+          1669
+        ],
+        [
+          1615,
+          1663,
+          1669
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_159_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_159_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_159_1_0_1_0.mp4",
+      "sha": "0d3ff74b919b9912718b0f9c3c05a3625494aa9a0ecd121a33277b6bdd39960b",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 8640,
+      "span": 48,
+      "annotation_sha": "816a9ff4495e52f3a5400ca54231db491791e0a3619a8828939b0914f56bd565",
+      "events_frames": [
+        [
+          860,
+          960
+        ],
+        [
+          4266,
+          4320
+        ],
+        [
+          5280,
+          5323
+        ],
+        [
+          5760,
+          6226
+        ],
+        [
+          6240,
+          6357
+        ],
+        [
+          6395,
+          6424
+        ],
+        [
+          6684,
+          6720
+        ],
+        [
+          6808,
+          6900
+        ]
+      ],
+      "pairs": [
+        [
+          806,
+          836,
+          860
+        ],
+        [
+          806,
+          854,
+          860
+        ],
+        [
+          4212,
+          4242,
+          4266
+        ],
+        [
+          4212,
+          4260,
+          4266
+        ],
+        [
+          5226,
+          5256,
+          5280
+        ],
+        [
+          5226,
+          5274,
+          5280
+        ],
+        [
+          5706,
+          5736,
+          5760
+        ],
+        [
+          5706,
+          5754,
+          5760
+        ],
+        [
+          6630,
+          6660,
+          6684
+        ],
+        [
+          6754,
+          6784,
+          6808
+        ],
+        [
+          6754,
+          6802,
+          6808
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_162_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_162_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_162_1_0_1_0.mp4",
+      "sha": "d6c798d640242db66e8f6fbd7a0e35379118b0b426183f930bdc66eab480a391",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "5706b6e932296e47c4e83a2b962cc983730096f409e4ba76cef5a9b4c01d15e8",
+      "events_frames": [
+        [
+          56,
+          480
+        ]
+      ],
+      "pairs": [
+        [
+          2,
+          32,
+          56
+        ],
+        [
+          2,
+          50,
+          56
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_168_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_168_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_168_1_0_1_0.mp4",
+      "sha": "c251fde90bc7c2b408ffb930be45e61b068152918e7b383bda81c33c9ddfe49c",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 6240,
+      "span": 48,
+      "annotation_sha": "04777e39fdc79a7a0a1fb5c31356f3eb30a3190f5a638875572305bfdd2558e9",
+      "events_frames": [
+        [
+          0,
+          96
+        ],
+        [
+          236,
+          480
+        ],
+        [
+          1440,
+          2400
+        ],
+        [
+          2880,
+          3840
+        ],
+        [
+          4320,
+          4746
+        ],
+        [
+          5170,
+          5280
+        ],
+        [
+          5512,
+          5654
+        ]
+      ],
+      "pairs": [
+        [
+          182,
+          212,
+          236
+        ],
+        [
+          182,
+          230,
+          236
+        ],
+        [
+          1386,
+          1416,
+          1440
+        ],
+        [
+          1386,
+          1434,
+          1440
+        ],
+        [
+          2826,
+          2856,
+          2880
+        ],
+        [
+          2826,
+          2874,
+          2880
+        ],
+        [
+          4266,
+          4296,
+          4320
+        ],
+        [
+          4266,
+          4314,
+          4320
+        ],
+        [
+          5116,
+          5146,
+          5170
+        ],
+        [
+          5116,
+          5164,
+          5170
+        ],
+        [
+          5458,
+          5488,
+          5512
+        ],
+        [
+          5458,
+          5506,
+          5512
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_172_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_172_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_172_1_0_1_0.mp4",
+      "sha": "5ce9e93c00a9c681007da513067feb049b0b8399730cab8c8e5467ee55d8ed6f",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1440,
+      "span": 48,
+      "annotation_sha": "f1042ec0845d77741fe23b22d6841e36b7942112b3b5b1e6993b08fb4b69b3f2",
+      "events_frames": [
+        [
+          797,
+          960
+        ]
+      ],
+      "pairs": [
+        [
+          743,
+          773,
+          797
+        ],
+        [
+          743,
+          791,
+          797
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_176_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_176_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_176_1_0_0_0.mp4",
+      "sha": "1afbb8d2671861d6c92c91c5a8382ff17e307592d04defebf061a6708514e397",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1920,
+      "span": 48,
+      "annotation_sha": "d813d2c91d6bb9ed02d34318f440b2bf13ee4f58f751049fff06ad56534e3535",
+      "events_frames": [
+        [
+          105,
+          192
+        ],
+        [
+          1128,
+          1186
+        ],
+        [
+          1645,
+          1891
+        ]
+      ],
+      "pairs": [
+        [
+          51,
+          81,
+          105
+        ],
+        [
+          51,
+          99,
+          105
+        ],
+        [
+          1074,
+          1104,
+          1128
+        ],
+        [
+          1074,
+          1122,
+          1128
+        ],
+        [
+          1591,
+          1621,
+          1645
+        ],
+        [
+          1591,
+          1639,
+          1645
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_178_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_178_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_178_1_0_1_0.mp4",
+      "sha": "b5a3b37c45c90e028a203953d4044f2ed8e3f2daddb95b4d270de81a702a00f8",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 3840,
+      "span": 48,
+      "annotation_sha": "aa6b74ceb02131961b57b44a768fb33f58957dba9be2ce91eacb4af28bdfab64",
+      "events_frames": [
+        [
+          691,
+          960
+        ],
+        [
+          1440,
+          1920
+        ],
+        [
+          2400,
+          2775
+        ]
+      ],
+      "pairs": [
+        [
+          637,
+          667,
+          691
+        ],
+        [
+          637,
+          685,
+          691
+        ],
+        [
+          1386,
+          1416,
+          1440
+        ],
+        [
+          1386,
+          1434,
+          1440
+        ],
+        [
+          2346,
+          2376,
+          2400
+        ],
+        [
+          2346,
+          2394,
+          2400
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_17_1_0_0_1.mp4",
+      "id": "UBI_FIGHTS/fight/F_17_1_0_0_1.mp4",
+      "group": "UBI_FIGHTS/fight/F_17_1_0_0_1.mp4",
+      "sha": "27c05b17912cfeccfbfdab037dca2aa5ebe1aabc1f976bb5362cb5fa4ae27648",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 5280,
+      "span": 48,
+      "annotation_sha": "01bd08bf9ff191bc4f2404bae6b2098d2692928f25e047868477016254066a72",
+      "events_frames": [
+        [
+          3406,
+          3992
+        ]
+      ],
+      "pairs": [
+        [
+          3352,
+          3382,
+          3406
+        ],
+        [
+          3352,
+          3400,
+          3406
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_189_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_189_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_189_1_0_1_0.mp4",
+      "sha": "0d229a4df2537af3082bfa9a4fe26b664cbc8bf25b6af3b4af8d68cd5ce71fe8",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 4320,
+      "span": 48,
+      "annotation_sha": "b71df6a508a95aae93839f4353b1347d4ea986828ebae64a76304c80e0ec0446",
+      "events_frames": [
+        [
+          2767,
+          2832
+        ]
+      ],
+      "pairs": [
+        [
+          2713,
+          2743,
+          2767
+        ],
+        [
+          2713,
+          2761,
+          2767
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_194_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_194_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_194_1_0_0_0.mp4",
+      "sha": "22d9f724e101b20daa0bced00e4b35d1e872691519fcbaada721d2fe39fd8149",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 2400,
+      "span": 48,
+      "annotation_sha": "e7bb0127a9e2ace0d5bbbbde8db7f3b667871bc73a02aa70c01b6a7f2448dcd8",
+      "events_frames": [
+        [
+          11,
+          81
+        ],
+        [
+          161,
+          480
+        ],
+        [
+          960,
+          1303
+        ],
+        [
+          2180,
+          2400
+        ]
+      ],
+      "pairs": [
+        [
+          107,
+          137,
+          161
+        ],
+        [
+          107,
+          155,
+          161
+        ],
+        [
+          906,
+          936,
+          960
+        ],
+        [
+          906,
+          954,
+          960
+        ],
+        [
+          2126,
+          2156,
+          2180
+        ],
+        [
+          2126,
+          2174,
+          2180
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_195_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_195_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_195_1_0_1_0.mp4",
+      "sha": "5a89c337227357f766ff66f00a9c466c1822b7c04410e2bc6c15a3699c56f3b2",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 480,
+      "span": 48,
+      "annotation_sha": "f0d94415491b4bd71a582ebf07bb3b997aa5e0341697ab083ed75a01bcc6ac96",
+      "events_frames": [
+        [
+          344,
+          425
+        ]
+      ],
+      "pairs": [
+        [
+          290,
+          320,
+          344
+        ],
+        [
+          290,
+          338,
+          344
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_206_1_0_0_1.mp4",
+      "id": "UBI_FIGHTS/fight/F_206_1_0_0_1.mp4",
+      "group": "UBI_FIGHTS/fight/F_206_1_0_0_1.mp4",
+      "sha": "85fe56ab1af4f36a4516b0570882bea848883b976fb615a718fe4975e7e4e14a",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1440,
+      "span": 48,
+      "annotation_sha": "cae4f1007f12257e207de2b3549483307ae7d1b62641f10139d7905e439e8f1c",
+      "events_frames": [
+        [
+          311,
+          428
+        ],
+        [
+          465,
+          1432
+        ]
+      ],
+      "pairs": [
+        [
+          257,
+          287,
+          311
+        ],
+        [
+          257,
+          305,
+          311
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_209_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_209_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_209_1_0_0_0.mp4",
+      "sha": "04905dda1f35bc86bd1a166ec27e33ee39c9f59978d450cc3a6aef2e29695672",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 2880,
+      "span": 48,
+      "annotation_sha": "ed88711ecdc2067a6368350baa42626478ecdc56cbf19b4a8f73d46e890f9316",
+      "events_frames": [
+        [
+          480,
+          543
+        ],
+        [
+          1025,
+          1376
+        ],
+        [
+          1422,
+          1487
+        ],
+        [
+          1920,
+          1943
+        ],
+        [
+          2073,
+          2131
+        ],
+        [
+          2193,
+          2249
+        ],
+        [
+          2297,
+          2400
+        ],
+        [
+          2501,
+          2689
+        ],
+        [
+          2745,
+          2880
+        ]
+      ],
+      "pairs": [
+        [
+          426,
+          456,
+          480
+        ],
+        [
+          426,
+          474,
+          480
+        ],
+        [
+          971,
+          1001,
+          1025
+        ],
+        [
+          971,
+          1019,
+          1025
+        ],
+        [
+          2019,
+          2049,
+          2073
+        ],
+        [
+          2019,
+          2067,
+          2073
+        ],
+        [
+          2139,
+          2169,
+          2193
+        ],
+        [
+          2139,
+          2187,
+          2193
+        ],
+        [
+          2447,
+          2477,
+          2501
+        ],
+        [
+          2447,
+          2495,
+          2501
+        ],
+        [
+          2691,
+          2721,
+          2745
+        ],
+        [
+          2691,
+          2739,
+          2745
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_214_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_214_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_214_1_0_0_0.mp4",
+      "sha": "f23f0198d5bf3840245af3a7377797a5dec72ec46ce82f8aa4ff28e640f324af",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1440,
+      "span": 48,
+      "annotation_sha": "0e70081f9d898e7b961ec8d27be7e3d706bdc4dd01c309b5c95684619d8d3799",
+      "events_frames": [
+        [
+          1099,
+          1439
+        ]
+      ],
+      "pairs": [
+        [
+          1045,
+          1075,
+          1099
+        ],
+        [
+          1045,
+          1093,
+          1099
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_215_1_0_0_1.mp4",
+      "id": "UBI_FIGHTS/fight/F_215_1_0_0_1.mp4",
+      "group": "UBI_FIGHTS/fight/F_215_1_0_0_1.mp4",
+      "sha": "e101bc99c6330e8d89fa8c79d668a6f12f16e328005f5b958b4c56861ee64921",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1440,
+      "span": 48,
+      "annotation_sha": "a679b080f8bf0a69008a4ed7be891d570f7864d43190d343afdd3a78ba906004",
+      "events_frames": [
+        [
+          682,
+          1246
+        ]
+      ],
+      "pairs": [
+        [
+          628,
+          658,
+          682
+        ],
+        [
+          628,
+          676,
+          682
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_24_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_24_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_24_1_0_0_0.mp4",
+      "sha": "3066dbed0aaaaf6af026ec555ef3b6889e2d90dda92e3f168684ab7355b2e1c5",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "48252a2f11908005525e55e1bb7f063b5a6bc2a78ccbf2ea6bac817971e627c1",
+      "events_frames": [
+        [
+          53,
+          269
+        ],
+        [
+          684,
+          832
+        ]
+      ],
+      "pairs": [
+        [
+          630,
+          660,
+          684
+        ],
+        [
+          630,
+          678,
+          684
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_32_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_32_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_32_1_0_0_0.mp4",
+      "sha": "b8779ce209350f2d0de2a73fd29bde8ca0f11ff04630bc8567cd4d0945bbabdf",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 5760,
+      "span": 48,
+      "annotation_sha": "c71954cb3f724476014b702dec3982bc01d9324c7794e9e0950b23a1acf8bf59",
+      "events_frames": [
+        [
+          0,
+          1440
+        ],
+        [
+          1466,
+          2099
+        ],
+        [
+          2400,
+          3360
+        ],
+        [
+          3840,
+          4320
+        ],
+        [
+          4864,
+          5280
+        ]
+      ],
+      "pairs": [
+        [
+          2346,
+          2376,
+          2400
+        ],
+        [
+          2346,
+          2394,
+          2400
+        ],
+        [
+          3786,
+          3816,
+          3840
+        ],
+        [
+          3786,
+          3834,
+          3840
+        ],
+        [
+          4810,
+          4840,
+          4864
+        ],
+        [
+          4810,
+          4858,
+          4864
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_39_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_39_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_39_1_0_0_0.mp4",
+      "sha": "a527a4e824061b163fbfa4ab453be38c90405e7204c903e01a5390c9033aa83f",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 3360,
+      "span": 48,
+      "annotation_sha": "f839fde22aa1433f19229caf74421345898787c9c6aaac9d0dee1f9974242413",
+      "events_frames": [
+        [
+          1217,
+          1920
+        ],
+        [
+          2400,
+          2574
+        ]
+      ],
+      "pairs": [
+        [
+          1163,
+          1193,
+          1217
+        ],
+        [
+          1163,
+          1211,
+          1217
+        ],
+        [
+          2346,
+          2376,
+          2400
+        ],
+        [
+          2346,
+          2394,
+          2400
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_3_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_3_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_3_1_0_0_0.mp4",
+      "sha": "33cc4dbaa93339b35322e6572efcf811f00e45d4ee22a3f05c0ebda309865c9d",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 6240,
+      "span": 48,
+      "annotation_sha": "f8bc128b7e1ed5e7ffd7b8e759962f421bd69ca4068fe962a39a93c1389b5635",
+      "events_frames": [
+        [
+          2108,
+          2400
+        ],
+        [
+          3360,
+          3378
+        ],
+        [
+          3379,
+          3613
+        ],
+        [
+          4320,
+          4701
+        ],
+        [
+          4702,
+          5276
+        ],
+        [
+          5277,
+          5280
+        ]
+      ],
+      "pairs": [
+        [
+          2054,
+          2084,
+          2108
+        ],
+        [
+          2054,
+          2102,
+          2108
+        ],
+        [
+          4266,
+          4296,
+          4320
+        ],
+        [
+          4266,
+          4314,
+          4320
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_43_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_43_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_43_1_0_0_0.mp4",
+      "sha": "f4cb2c51ef813f3cd084f1f8a0f9b5ba868115d44d956cd336cc16169612c1cc",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 5280,
+      "span": 48,
+      "annotation_sha": "f8ae02199f44201c7aa307535315da23245462dc5d49f61e10dc65f9cdc07320",
+      "events_frames": [
+        [
+          480,
+          2880
+        ],
+        [
+          2927,
+          3003
+        ],
+        [
+          3138,
+          5026
+        ],
+        [
+          5195,
+          5280
+        ]
+      ],
+      "pairs": [
+        [
+          426,
+          456,
+          480
+        ],
+        [
+          426,
+          474,
+          480
+        ],
+        [
+          3084,
+          3114,
+          3138
+        ],
+        [
+          3084,
+          3132,
+          3138
+        ],
+        [
+          5141,
+          5171,
+          5195
+        ],
+        [
+          5141,
+          5189,
+          5195
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_55_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_55_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_55_1_0_0_0.mp4",
+      "sha": "93c6b42110845ec1c69fb40ccfa6a72a12b49b7b98a4182ce862957612ca6f43",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 8640,
+      "span": 48,
+      "annotation_sha": "932d1d82bb9570571d2c61e430b088f18fcce5837a8efc50c717df8c2307935f",
+      "events_frames": [
+        [
+          3259,
+          3360
+        ],
+        [
+          7680,
+          8136
+        ]
+      ],
+      "pairs": [
+        [
+          3205,
+          3235,
+          3259
+        ],
+        [
+          3205,
+          3253,
+          3259
+        ],
+        [
+          7626,
+          7656,
+          7680
+        ],
+        [
+          7626,
+          7674,
+          7680
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_62_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_62_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_62_1_0_0_0.mp4",
+      "sha": "e50ac9800bfad17e43e1ab77ff4b7e72fccb054f05bde3fe0de22d95eb25ddb4",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "ee7b9ef269eb04acece16804f533cea39dbd3056bf5c647f2426400e5d6ad2d6",
+      "events_frames": [
+        [
+          487,
+          885
+        ]
+      ],
+      "pairs": [
+        [
+          433,
+          463,
+          487
+        ],
+        [
+          433,
+          481,
+          487
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_65_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_65_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_65_1_0_0_0.mp4",
+      "sha": "43ed2a4e13e6e8d6be85643e1cdbc7d1a94bda61a5fb8ab03e7858e186d6444a",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 2400,
+      "span": 48,
+      "annotation_sha": "f4a1ec6358eaacc5780ec675d5d19b0ca9fbaff036ddc59eff3e4a0f1626070d",
+      "events_frames": [
+        [
+          1183,
+          1280
+        ],
+        [
+          1397,
+          1440
+        ],
+        [
+          1920,
+          2014
+        ]
+      ],
+      "pairs": [
+        [
+          1129,
+          1159,
+          1183
+        ],
+        [
+          1129,
+          1177,
+          1183
+        ],
+        [
+          1343,
+          1373,
+          1397
+        ],
+        [
+          1343,
+          1391,
+          1397
+        ],
+        [
+          1866,
+          1896,
+          1920
+        ],
+        [
+          1866,
+          1914,
+          1920
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_67_1_0_0_1.mp4",
+      "id": "UBI_FIGHTS/fight/F_67_1_0_0_1.mp4",
+      "group": "UBI_FIGHTS/fight/F_67_1_0_0_1.mp4",
+      "sha": "67d0740c6e7bf76fc5af862a8fd318017cafbf6682160f309adc0f76ea685599",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1440,
+      "span": 48,
+      "annotation_sha": "23d7f6114c107218176c1cad4ed1d329dd9e95c9e34c2a9e32513b7b82128e6c",
+      "events_frames": [
+        [
+          480,
+          850
+        ],
+        [
+          1304,
+          1440
+        ]
+      ],
+      "pairs": [
+        [
+          426,
+          456,
+          480
+        ],
+        [
+          426,
+          474,
+          480
+        ],
+        [
+          1250,
+          1280,
+          1304
+        ],
+        [
+          1250,
+          1298,
+          1304
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_71_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_71_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_71_1_0_0_0.mp4",
+      "sha": "fd94cad6a1862197386f2bc4fc0780e2a6bd2776053a2a0dee3a7da75b4985e7",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 3840,
+      "span": 48,
+      "annotation_sha": "9b09d3a2ee6b12980d13d9d7919a104a91d8d53fb81043b6fc14e2f66a4459c0",
+      "events_frames": [
+        [
+          637,
+          1920
+        ],
+        [
+          2880,
+          3827
+        ]
+      ],
+      "pairs": [
+        [
+          583,
+          613,
+          637
+        ],
+        [
+          583,
+          631,
+          637
+        ],
+        [
+          2826,
+          2856,
+          2880
+        ],
+        [
+          2826,
+          2874,
+          2880
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_77_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_77_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_77_1_0_0_0.mp4",
+      "sha": "9af7e09357a53b2b90f32ea26f72dbeb97f0699913784f999f481e847314abc1",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 6240,
+      "span": 48,
+      "annotation_sha": "2a1b706658cfa5a5a4f944ef548b640255479b0471c1f5fba5b11bf96b6c06f1",
+      "events_frames": [
+        [
+          0,
+          114
+        ],
+        [
+          379,
+          419
+        ],
+        [
+          480,
+          960
+        ],
+        [
+          2923,
+          3840
+        ],
+        [
+          3866,
+          3966
+        ],
+        [
+          4320,
+          5280
+        ]
+      ],
+      "pairs": [
+        [
+          325,
+          355,
+          379
+        ],
+        [
+          426,
+          456,
+          480
+        ],
+        [
+          426,
+          474,
+          480
+        ],
+        [
+          2869,
+          2899,
+          2923
+        ],
+        [
+          2869,
+          2917,
+          2923
+        ],
+        [
+          4266,
+          4296,
+          4320
+        ],
+        [
+          4266,
+          4314,
+          4320
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_79_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_79_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_79_1_0_0_0.mp4",
+      "sha": "9e818ed542af2b83e8a87cd441c4b2c056ace82a467766b55b866810800c5d37",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 3360,
+      "span": 48,
+      "annotation_sha": "c2484739420d562eba69145e80bbe8d37141838adccc116520e37e3046552d38",
+      "events_frames": [
+        [
+          480,
+          1440
+        ],
+        [
+          3179,
+          3360
+        ]
+      ],
+      "pairs": [
+        [
+          426,
+          456,
+          480
+        ],
+        [
+          426,
+          474,
+          480
+        ],
+        [
+          3125,
+          3155,
+          3179
+        ],
+        [
+          3125,
+          3173,
+          3179
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_89_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_89_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_89_1_0_0_0.mp4",
+      "sha": "47eaa89fd356fb48ee7844014dfac4070be58c7cb88381c835ff992da9e2b418",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 480,
+      "span": 48,
+      "annotation_sha": "6d632cdd8ef8ffdd3c7596023b5221b46356cd720dba54c018159179377a1de5",
+      "events_frames": [
+        [
+          128,
+          480
+        ]
+      ],
+      "pairs": [
+        [
+          74,
+          104,
+          128
+        ],
+        [
+          74,
+          122,
+          128
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/fight/F_8_1_0_0_0.mp4",
+      "id": "UBI_FIGHTS/fight/F_8_1_0_0_0.mp4",
+      "group": "UBI_FIGHTS/fight/F_8_1_0_0_0.mp4",
+      "sha": "06c957b24affaabd4532fc1f38b739416edf5eb908ac7a73020b788bed5d27ff",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 1,
+      "fps": 30.0,
+      "frames": 1440,
+      "span": 48,
+      "annotation_sha": "96e1e7473d72171964d0da6b8ebf783aa0d5f4d3dea4bb00647f02a66172d4e1",
+      "events_frames": [
+        [
+          1269,
+          1440
+        ]
+      ],
+      "pairs": [
+        [
+          1215,
+          1245,
+          1269
+        ],
+        [
+          1215,
+          1263,
+          1269
+        ]
+      ],
+      "replay_starts": []
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_592_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_592_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_592_1_0_1_0.mp4",
+      "sha": "03e1fbdcb2b6d646672545cf4611f636f76b0718ef248d396a72d21bb9aadecf",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 480,
+      "span": 48,
+      "annotation_sha": "e07cd10708ac0c7a675f8cfb160010e703987008f7e7ba0133575a7a95a5584f",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        86,
+        173,
+        259,
+        346,
+        432
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_569_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_569_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_569_1_0_1_0.mp4",
+      "sha": "043c7693fba4ba849f2b5577c8bfd83286934c607228123a7e4d4e87106c2531",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_724_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_724_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_724_1_0_1_0.mp4",
+      "sha": "05f04f52c7142c8a156e3a006e3107dc330a726b7c4a12956c123fcde5c20edb",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 480,
+      "span": 48,
+      "annotation_sha": "e07cd10708ac0c7a675f8cfb160010e703987008f7e7ba0133575a7a95a5584f",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        86,
+        173,
+        259,
+        346,
+        432
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_638_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_638_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_638_1_0_1_0.mp4",
+      "sha": "0818d2f3602de918bf2e6b2cf3dee15f5f70718c32ee2c324b2dbe2a47388bdb",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 480,
+      "span": 48,
+      "annotation_sha": "e07cd10708ac0c7a675f8cfb160010e703987008f7e7ba0133575a7a95a5584f",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        86,
+        173,
+        259,
+        346,
+        432
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_687_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_687_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_687_1_0_1_0.mp4",
+      "sha": "0949bad299d441a96e134b002d2d06c9f9089f85c93e379ccfffaea8aed77a56",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_680_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_680_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_680_1_0_1_0.mp4",
+      "sha": "09d7483f45fa31054bf4a61b83e1b7ff58f98598a61bfffd91b3799b8ded00ca",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 8160,
+      "span": 48,
+      "annotation_sha": "4710ccf485cdee0b093ed23b5daaaf44948257df2608ce684399eb4c8be8db35",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        1622,
+        3245,
+        4867,
+        6490,
+        8112
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_694_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_694_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_694_1_0_1_0.mp4",
+      "sha": "0b517512d4dea47a78fed58fd5c296d4985337353d1b3dbb16e9ad261265347f",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 25440,
+      "span": 48,
+      "annotation_sha": "3d54814f76f1a93e90ddbd9432ce51b98e005f91ba074046e35ea534d866bd94",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        5078,
+        10157,
+        15235,
+        20314,
+        25392
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_683_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_683_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_683_1_0_1_0.mp4",
+      "sha": "0c9c2d3713db8de3cdee5f433a670e388ab9f2a872e14ed300985ae62090d39f",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_559_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_559_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_559_1_0_1_0.mp4",
+      "sha": "0e4e1dadadeceeabf97d58238fa38b4ca0ab795534786a3d658eb13fefdc21d0",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_599_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_599_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_599_1_0_1_0.mp4",
+      "sha": "0e63029ee50b16f63330d1f6e975e7c54388f1b9b05e2c56bad2c30b90e9231a",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 6720,
+      "span": 48,
+      "annotation_sha": "d06e30bb0d62e805dbbb8f1c86a130694bf82515b51a30363dc5466952545eeb",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        1334,
+        2669,
+        4003,
+        5338,
+        6672
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_659_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_659_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_659_1_0_1_0.mp4",
+      "sha": "0e84b11cab14656ecd8a31e381a8e3cda545c37a53b70e37a22f00bcddc8a86f",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 7200,
+      "span": 48,
+      "annotation_sha": "693e05e062649cb01887916094c8c4dafed2a9b6e55babad1b7513b40340eb79",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        1430,
+        2861,
+        4291,
+        5722,
+        7152
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_89_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_89_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_89_1_0_1_0.mp4",
+      "sha": "10417493536371f49ea16fd1e47995ca5b8b4c039a0c4fcdd96caf5f8e2a8ac5",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_543_1_0_1_1.mp4",
+      "id": "UBI_FIGHTS/normal/N_543_1_0_1_1.mp4",
+      "group": "UBI_FIGHTS/normal/N_543_1_0_1_1.mp4",
+      "sha": "10a6abe57d5cec0508b294f6bdfd0f157c2a90f921b2e99e55a163076d56a899",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 1920,
+      "span": 48,
+      "annotation_sha": "22e84233f1c5dfff739ab26229a7137abbe8daead7f357726f714a62443ea701",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        374,
+        749,
+        1123,
+        1498,
+        1872
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_579_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_579_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_579_1_0_1_0.mp4",
+      "sha": "110e44cb7a9948dfd863a3c6fa36266a0c6f28b18a8ae089657cf0b722e1c419",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 87360,
+      "span": 48,
+      "annotation_sha": "b2799735f1ff73f78ff342e5eafa59cdde221954e0c0e591b935b4d6da160def",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        17462,
+        34925,
+        52387,
+        69850,
+        87312
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_16_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_16_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_16_1_0_1_0.mp4",
+      "sha": "11e80d5d526df7ceafe352e958347c0ae98bb076b5ebc924bef073ee4bf51764",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 1920,
+      "span": 48,
+      "annotation_sha": "22e84233f1c5dfff739ab26229a7137abbe8daead7f357726f714a62443ea701",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        374,
+        749,
+        1123,
+        1498,
+        1872
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_79_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_79_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_79_1_0_1_0.mp4",
+      "sha": "13bf58da654e541e6f2a0b22c4d0d7b07de6503b9a57863312a9136eb3e16e46",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 2400,
+      "span": 48,
+      "annotation_sha": "6adfecf3168578c3ab1184075b27ad1df5dc25d53050a69163f3492c6c8cd210",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        470,
+        941,
+        1411,
+        1882,
+        2352
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_723_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_723_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_723_1_0_1_0.mp4",
+      "sha": "1804ccfcd586005bfab3a7253f4331206bb565e98241d81a3038792ce569c64c",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 4320,
+      "span": 48,
+      "annotation_sha": "15cf3ad345a4232b840493326b399c662875dcdaa6f27e9b71c16d4eba23bef6",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        854,
+        1709,
+        2563,
+        3418,
+        4272
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_619_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_619_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_619_1_0_1_0.mp4",
+      "sha": "18d1ea1f2e0845a365d83f5d8f3b6f95769ae6c43f8f9fa193ac9b25c7f50676",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 13440,
+      "span": 48,
+      "annotation_sha": "c44ac0c52a72e2e2475b9de38638c1399aa2cf48f0328a37bfcf36cdcc8ceab2",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        2678,
+        5357,
+        8035,
+        10714,
+        13392
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_691_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_691_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_691_1_0_1_0.mp4",
+      "sha": "18e42974b9c387692126196e880a1e1e569d0d87ea8c4602a776de4c9e919a89",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 8640,
+      "span": 48,
+      "annotation_sha": "44b9f7da89c187ba184980a46999e3cd495e5489da2bcb26de3e468e52fd1aba",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        1718,
+        3437,
+        5155,
+        6874,
+        8592
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_655_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_655_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_655_1_0_1_0.mp4",
+      "sha": "1997a73cdedd4b0ba9776f14aad5962ce36199452eb82ee9b1fd8a2120f98f87",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 2880,
+      "span": 48,
+      "annotation_sha": "c00e648f3df3a710c0f51f4137567abad796db10bd9271c708458e1e809de3cc",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        566,
+        1133,
+        1699,
+        2266,
+        2832
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_135_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_135_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_135_1_0_1_0.mp4",
+      "sha": "1a998a3a4c04324e7f07f9b3977bc2563a9432c0aa62883e9479948358e386d9",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 15360,
+      "span": 48,
+      "annotation_sha": "0c591fbff7f74422c8a60fc19de76ae3f91b490e2fb0617d87b1b8e3a6074b1d",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        3062,
+        6125,
+        9187,
+        12250,
+        15312
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_548_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_548_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_548_1_0_1_0.mp4",
+      "sha": "1aa969419b0998f6dbf384aae3619610616587cf1fcfb58e70bb046b5a8a968a",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_678_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_678_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_678_1_0_1_0.mp4",
+      "sha": "1b6285e52a8bc88be74bac403710383b7641460f496c53b6b5f28237c46d2b32",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 2880,
+      "span": 48,
+      "annotation_sha": "c00e648f3df3a710c0f51f4137567abad796db10bd9271c708458e1e809de3cc",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        566,
+        1133,
+        1699,
+        2266,
+        2832
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_716_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_716_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_613_1_0_1_0.mp4",
+      "sha": "1ce2d0783b1c4c9b1bd41d17cfa1784f126ba63b8c91456c65345ba80a385623",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 1440,
+      "span": 48,
+      "annotation_sha": "7ddb7827f25b672ab99cd51a342eb28ea31ee7c32ff6223ca8c134527e419dee",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        278,
+        557,
+        835,
+        1114,
+        1392
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_582_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_582_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_566_1_0_1_0.mp4",
+      "sha": "1df79a7f71820dbff33e9cc4b533ea1c991e5da5fe62a930b5b636280814a379",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_597_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_597_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_597_1_0_1_0.mp4",
+      "sha": "1e73a758f52b6e18bd4f94305a4fc7ae628df35f3037acc8a2d191c95c685d47",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 79680,
+      "span": 48,
+      "annotation_sha": "b2dcda8f85d2a4870ee66de78100c5d1d59fcc17f770d2d78df9f416c1505fbd",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        15926,
+        31853,
+        47779,
+        63706,
+        79632
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_625_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_625_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_625_1_0_1_0.mp4",
+      "sha": "1e9dab0fa8f7272e73ce9e610d626b435186413287a48fb32235ef1c91567d44",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 3840,
+      "span": 48,
+      "annotation_sha": "d58dced5ac48ddc9d859910b7965020e7ccdcbbc5d12a2694db0b907401226e4",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        758,
+        1517,
+        2275,
+        3034,
+        3792
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_150_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_150_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_150_1_0_1_0.mp4",
+      "sha": "1f77c28a9518d149c12cc767e27a707695a9037f235b112a321aadc82f64e3be",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_575_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_575_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_575_1_0_1_0.mp4",
+      "sha": "205ce0b12726aff78d6948d61a90963f76de36568933e7971723bfc4875720c2",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 3840,
+      "span": 48,
+      "annotation_sha": "d58dced5ac48ddc9d859910b7965020e7ccdcbbc5d12a2694db0b907401226e4",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        758,
+        1517,
+        2275,
+        3034,
+        3792
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_151_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_151_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_151_1_0_1_0.mp4",
+      "sha": "214df549f0b5db6e9d475056ac87df892f7bd4cac977d7ebe59b735b82ee69de",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 8640,
+      "span": 48,
+      "annotation_sha": "44b9f7da89c187ba184980a46999e3cd495e5489da2bcb26de3e468e52fd1aba",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        1718,
+        3437,
+        5155,
+        6874,
+        8592
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_107_1_0_1_1.mp4",
+      "id": "UBI_FIGHTS/normal/N_107_1_0_1_1.mp4",
+      "group": "UBI_FIGHTS/normal/N_107_1_0_1_1.mp4",
+      "sha": "279d3cd94a072178fd54dbd47e09ed763acf7c5a9aadf34f503557870ba4e341",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 960,
+      "span": 48,
+      "annotation_sha": "320984a8a1c5b94122f760d6ae2233b84f24a4123d767c0ffebcb8302d4623f5",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        182,
+        365,
+        547,
+        730,
+        912
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/veri/ubi-fights/UBI_FIGHTS/normal/N_584_1_0_1_0.mp4",
+      "id": "UBI_FIGHTS/normal/N_584_1_0_1_0.mp4",
+      "group": "UBI_FIGHTS/normal/N_584_1_0_1_0.mp4",
+      "sha": "27ad14dca3f0df6f8fad30257bae64f030c6b5aa8d9dd87d239c6177389ce83f",
+      "source": "UBI-Fights",
+      "setting": "outdoor_fixed",
+      "staged": false,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 4320,
+      "span": 48,
+      "annotation_sha": "15cf3ad345a4232b840493326b399c662875dcdaa6f27e9b71c16d4eba23bef6",
+      "events_frames": [],
+      "pairs": [],
+      "replay_starts": [
+        0,
+        854,
+        1709,
+        2563,
+        3418,
+        4272
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-19.mp4",
+      "id": "AIRTLab/non-violent-cam1-19",
+      "group": "airtlab/non-violent-scene-19",
+      "sha": "0a68def5d2f36c0916c6a394a561bcc2789c57d597deafa6e9a752fa613acfad",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 74,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        26
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-52.mp4",
+      "id": "AIRTLab/non-violent-cam2-52",
+      "group": "airtlab/non-violent-scene-52",
+      "sha": "0cd5e68b8ca15214b36a2573235d2f14be87755c5d04f79156a4a6da784825f0",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 119,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        36,
+        71
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-32.mp4",
+      "id": "AIRTLab/non-violent-cam2-32",
+      "group": "airtlab/non-violent-scene-32",
+      "sha": "163e95b20f52b886d09e136b2b8a12154630a17ca0fdb4aa83a3e4d46e18ca16",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 192,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        72,
+        144
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-6.mp4",
+      "id": "AIRTLab/non-violent-cam1-6",
+      "group": "airtlab/non-violent-scene-6",
+      "sha": "18a18720e3f73838ca4de8a61bd00e0f8e984032ec4bb33ff93487cf304fe310",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 109,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        30,
+        61
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-28.mp4",
+      "id": "AIRTLab/non-violent-cam1-28",
+      "group": "airtlab/non-violent-scene-28",
+      "sha": "18d8222a2640af12b7e5fcec5154b72c80db8fa244607c5bdb4ac460ee7151bc",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 141,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        46,
+        93
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-44.mp4",
+      "id": "AIRTLab/non-violent-cam2-44",
+      "group": "airtlab/non-violent-scene-44",
+      "sha": "1e62f20a93087be73761e8e30990511dc26d2cbcfb86cce0bc852839de374dba",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 116,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        34,
+        68
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-13.mp4",
+      "id": "AIRTLab/non-violent-cam1-13",
+      "group": "airtlab/non-violent-scene-13",
+      "sha": "1fc8e8393400567ef3fb56f3d6084aa04b745d1ea2b5dfb0e9fc1ca4da7713d5",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 261,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        106,
+        213
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/clips/non-violent-cam1-1.mp4",
+      "id": "AIRTLab/non-violent-cam1-1",
+      "group": "airtlab/non-violent-scene-1",
+      "sha": "3a4506ecff9513682c7e03d42982d57ccda7f85d51519790ca6835acfe681525",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 158,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        55,
+        110
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-16.mp4",
+      "id": "AIRTLab/non-violent-cam2-16",
+      "group": "airtlab/non-violent-scene-16",
+      "sha": "3d81161832093c208a5f1d74f823483e5ee8b6619d729ee63cd7370598f27e5c",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 159,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        56,
+        111
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-11.mp4",
+      "id": "AIRTLab/non-violent-cam1-11",
+      "group": "airtlab/non-violent-scene-11",
+      "sha": "3e5bffc42d78f5efafa7a4da3be8fa10a0e607e1ca8707469ffc6e7577da37a8",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 159,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        56,
+        111
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-10.mp4",
+      "id": "AIRTLab/non-violent-cam1-10",
+      "group": "airtlab/non-violent-scene-10",
+      "sha": "43271cea16f552fcd30695718cdd9c0feb0a5ff2694ac1b43de6fe09ff05220f",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 159,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        56,
+        111
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/clips/non-violent-cam1-2.mp4",
+      "id": "AIRTLab/non-violent-cam1-2",
+      "group": "airtlab/non-violent-scene-2",
+      "sha": "5211939c5e4dc36ad2a2703b9cd89c91d755810b3645ae735ab04524252fe542",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 138,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        45,
+        90
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-31.mp4",
+      "id": "AIRTLab/non-violent-cam2-31",
+      "group": "airtlab/non-violent-scene-31",
+      "sha": "57b7ae5cb1e7bb99c58c04e70be620a5afbeb1308d5fadf3afd565209f28f4a3",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 230,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        91,
+        182
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-56.mp4",
+      "id": "AIRTLab/non-violent-cam2-56",
+      "group": "airtlab/non-violent-scene-56",
+      "sha": "5e43bef060a90f850ce84ca64291f60e1686af25009332fbc13de252eb199470",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 234,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        93,
+        186
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-18.mp4",
+      "id": "AIRTLab/non-violent-cam2-18",
+      "group": "airtlab/non-violent-scene-18",
+      "sha": "6596ad1973a0f80bcc0db212836742ec639da575160bccf0b1fe7fe813d9702f",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 192,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        72,
+        144
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam2-4.mp4",
+      "id": "AIRTLab/non-violent-cam2-4",
+      "group": "airtlab/non-violent-scene-4",
+      "sha": "733db733ea4b604cdee0acafb74ba00ef52dff742338c977b6cc57da8bb4cb1a",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 106,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        29,
+        58
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-15.mp4",
+      "id": "AIRTLab/non-violent-cam1-15",
+      "group": "airtlab/non-violent-scene-15",
+      "sha": "946c26f4e2403ef079ebaebcb9ecd4f7d4724783aed6e25873e3a1e3001eece8",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 369,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        160,
+        321
+      ]
+    },
+    {
+      "root": "project",
+      "path": "work/nov23/tani/dev-clips/non-violent-cam1-12.mp4",
+      "id": "AIRTLab/non-violent-cam1-12",
+      "group": "airtlab/non-violent-scene-12",
+      "sha": "b7c9675b601cfdc3b7da5acce9cd4cdca65d5655d0b68cc79bc6120391c6908a",
+      "source": "AIRTLab",
+      "setting": "controlled_indoor",
+      "staged": true,
+      "label": 0,
+      "fps": 30.0,
+      "frames": 128,
+      "span": 48,
+      "pairs": [],
+      "replay_starts": [
+        0,
+        40,
+        80
+      ]
+    },
+    {
+      "root": "workspace",
+      "path": "adnet-adaylar/Fighting063_x264.mp4",
+      "id": "ADNet/Fighting063_x264",
+      "group": "ADNet/Fighting063_x264",
+      "sha": "722d8155c0012ff75a82f7336d782ce08fd538dce907bf0a4e2ef84a66641815",
+      "source": "ADNet/UCF-Crime V2",
+      "label": 1,
+      "setting": "outdoor_stationary_vehicle_camera",
+      "staged": false,
+      "fps": 30.0,
+      "frames": 1046,
+      "span": 48,
+      "onset_bracket_frames": [
+        212,
+        234
+      ],
+      "pairs": [
+        [
+          160,
+          208,
+          234
+        ],
+        [
+          160,
+          216,
+          234
+        ]
+      ],
+      "replay_starts": [],
+      "source_intervals_s": [
+        [
+          6,
+          32
+        ]
+      ],
+      "fingerprint_frames": 70,
+      "review": "The vehicle camera remains stationary over the selected windows. Physical interaction becomes clearly visible between the tagged frames."
+    },
+    {
+      "root": "workspace",
+      "path": "adnet-adaylar/Fighting069_x264.mp4",
+      "id": "ADNet/Fighting069_x264",
+      "group": "ADNet/Fighting069_x264",
+      "sha": "67f807430d66872d83c5d68b2429df6fa586c03541eb63493224c532ce95d7ad",
+      "source": "ADNet/UCF-Crime V2",
+      "label": 1,
+      "setting": "covered_dining_area",
+      "staged": false,
+      "fps": 25.0,
+      "frames": 1044,
+      "span": 40,
+      "onset_bracket_frames": [
+        359,
+        365
+      ],
+      "pairs": [
+        [
+          306,
+          339,
+          365
+        ]
+      ],
+      "replay_starts": [],
+      "source_intervals_s": [
+        [
+          13,
+          24
+        ]
+      ],
+      "fingerprint_frames": 87,
+      "review": "A fixed wide view covers a visible transition from standing interaction to physical contact in the dining area."
+    },
+    {
+      "root": "workspace",
+      "path": "adnet-adaylar/Fighting071_x264.mp4",
+      "id": "ADNet/Fighting071_x264",
+      "group": "ADNet/Fighting071_x264",
+      "sha": "40298439d02758c4b2df3101028819adf85cd48c32cd1cccca7919ab0917405b",
+      "source": "ADNet/UCF-Crime V2",
+      "label": 1,
+      "setting": "outdoor_street_fixed",
+      "staged": false,
+      "fps": 29.97002997002997,
+      "frames": 1560,
+      "span": 48,
+      "onset_bracket_frames": [
+        390,
+        402
+      ],
+      "pairs": [
+        [
+          330,
+          378,
+          402
+        ],
+        [
+          330,
+          384,
+          402
+        ]
+      ],
+      "replay_starts": [],
+      "source_intervals_s": [
+        [
+          12,
+          20
+        ]
+      ],
+      "fingerprint_frames": 104,
+      "review": "Fixed street view. Visible contact starts near the parked vehicle after the normal approach."
+    },
+    {
+      "root": "workspace",
+      "path": "adnet-adaylar/Fighting084_x264.mp4",
+      "id": "ADNet/Fighting084_x264",
+      "group": "ADNet/Fighting084_x264",
+      "sha": "efb45e63f95872c65c0782eae3105fed4e804cb593703dcaa666a3e91eec66da",
+      "source": "ADNet/UCF-Crime V2",
+      "label": 1,
+      "setting": "outdoor_dining_fixed",
+      "staged": false,
+      "fps": 12.058,
+      "frames": 1142,
+      "span": 19,
+      "onset_bracket_frames": [
+        446,
+        451
+      ],
+      "pairs": [
+        [
+          414,
+          442,
+          451
+        ],
+        [
+          414,
+          448,
+          451
+        ]
+      ],
+      "replay_starts": [],
+      "source_intervals_s": [
+        [
+          36,
+          50
+        ]
+      ],
+      "fingerprint_frames": 191,
+      "review": "Fixed dining-area view. The onset becomes visible as the interaction enters the near edge of the frame."
+    },
+    {
+      "root": "workspace",
+      "path": "adnet-adaylar/Fighting061_x264.mp4",
+      "id": "ADNet/Fighting061_x264",
+      "group": "ADNet/Fighting061_x264",
+      "sha": "87a6c51fc6a6f9caaf6769aa52f543ef5604b91786db0aff80b7fe054e046946",
+      "source": "ADNet/UCF-Crime V2",
+      "label": 1,
+      "setting": "outdoor_stationary_vehicle_camera",
+      "staged": false,
+      "fps": 30.0,
+      "frames": 977,
+      "span": 48,
+      "onset_bracket_frames": [
+        342,
+        354
+      ],
+      "pairs": [
+        [
+          285,
+          328,
+          354
+        ],
+        [
+          285,
+          340,
+          354
+        ]
+      ],
+      "replay_starts": [],
+      "source_intervals_s": [
+        [
+          8,
+          29
+        ]
+      ],
+      "fingerprint_frames": 66,
+      "review": "In the stationary storefront view, the two people are separated before the selected transition. The wiper is below the visible interaction in both selected windows."
+    },
+    {
+      "root": "workspace",
+      "path": "adnet-adaylar/Fighting076_x264.mp4",
+      "id": "ADNet/Fighting076_x264",
+      "group": "ADNet/Fighting076_x264",
+      "sha": "33792e7f0b2903853a7d8a185ecefc348c8eb476e554bd77513a264e5035ec8f",
+      "source": "ADNet/UCF-Crime V2",
+      "label": 1,
+      "setting": "retail_entrance_fixed",
+      "staged": false,
+      "fps": 25.0,
+      "frames": 1902,
+      "span": 40,
+      "onset_bracket_frames": [
+        1032,
+        1044
+      ],
+      "pairs": [
+        [
+          982,
+          1034,
+          1044
+        ],
+        [
+          982,
+          1040,
+          1044
+        ]
+      ],
+      "replay_starts": [],
+      "source_intervals_s": [
+        [
+          34,
+          36
+        ],
+        [
+          41,
+          44
+        ]
+      ],
+      "fingerprint_frames": 159,
+      "review": "The selected later interval covers renewed physical contact after a visible separation. The earlier doorway interval remains ambiguous."
+    }
+  ]
+}

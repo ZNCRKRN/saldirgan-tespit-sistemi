@@ -1,0 +1,85 @@
+{
+  "scope": "Ten provisionally verified, fitting-only windows from the same cameras as selected UCA positive training windows.",
+  "records": [
+    {
+      "path": "uca-adaylar/Fighting024_x264.mp4",
+      "sha256": "9ced07b25a34171ccbc866d5bd4274a3feb083201dcfd11c3736fd468d1206d9",
+      "source": "UCA_same_camera",
+      "camera_group": "Fighting024_x264.mp4",
+      "label": 0,
+      "intervals_frames": [
+        [
+          1956,
+          2004
+        ],
+        [
+          2556,
+          2604
+        ],
+        [
+          4086,
+          4134
+        ],
+        [
+          4776,
+          4824
+        ],
+        [
+          5736,
+          5784
+        ]
+      ],
+      "review": "Sampled frames and publisher description indicate nonviolent activity in this window."
+    },
+    {
+      "path": "uca-adaylar/Fighting026_x264.mp4",
+      "sha256": "830ca909f4b555dac8c34177452903853cb4cffccd63371bdf5c934642274656",
+      "source": "UCA_same_camera",
+      "camera_group": "Fighting026_x264.mp4",
+      "label": 0,
+      "intervals_frames": [
+        [
+          234,
+          282
+        ]
+      ],
+      "review": "Sampled frames and publisher description indicate nonviolent activity in this window."
+    },
+    {
+      "path": "uca-adaylar/Fighting032_x264.mp4",
+      "sha256": "e1b5fd021d5f59053c475dc0f25be706068cbb9678076d71fe30d56d7eee614e",
+      "source": "UCA_same_camera",
+      "camera_group": "Fighting032_x264.mp4",
+      "label": 0,
+      "intervals_frames": [
+        [
+          135,
+          183
+        ],
+        [
+          234,
+          282
+        ]
+      ],
+      "review": "Sampled frames and publisher description indicate nonviolent activity in this window."
+    },
+    {
+      "path": "uca-adaylar/Fighting038_x264.mp4",
+      "sha256": "923e7eb1a6b598ddc67970fd20187b87de8d33cf4014f0bd7e33699a632572d9",
+      "source": "UCA_same_camera",
+      "camera_group": "Fighting038_x264.mp4",
+      "label": 0,
+      "intervals_frames": [
+        [
+          129,
+          177
+        ],
+        [
+          228,
+          276
+        ]
+      ],
+      "review": "Sampled frames and publisher description indicate nonviolent activity in this window."
+    }
+  ]
+}

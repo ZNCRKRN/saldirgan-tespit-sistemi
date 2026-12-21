@@ -1,0 +1,96 @@
+{
+  "reference_fingerprints": 3575,
+  "records": [
+    {
+      "path": "indirilen/uca-yeme/Assault013_x264.mp4",
+      "sha256": "6f8de30b1fdaf10ff1b82ae2c9017d4b78b2ac58563da85fbc285029b7a911ef",
+      "probes": 159,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos007_x264.mp4",
+      "sha256": "60c25cc7d40276b2ed18042808046d75e918f6ea2f6b87badc4276c9f5240510",
+      "probes": 66,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos156_x264.mp4",
+      "sha256": "57b7b5e7718f0f86d7f642ea98a02c992877546ea2cf13d75b8d3d191d9fe804",
+      "probes": 50,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos218_x264.mp4",
+      "sha256": "7f914b25fdbb0dcae04733ed4b9709c12123b956ecdf1b3c70a96b1889399a5f",
+      "probes": 83,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos219_x264.mp4",
+      "sha256": "b271be82aed734e1e7e79e71dd3ffe8d046870753e1d6ff8a21966e952bd896a",
+      "probes": 178,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos221_x264.mp4",
+      "sha256": "29f926b752ed9bdf2108def4542aabd43d18587fa600bb100ac0cea794f40e0a",
+      "probes": 149,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos233_x264.mp4",
+      "sha256": "1fe2458ae3eadba3986d88653f2856c35e698f1e172d293f51e3ad01ccc92ebb",
+      "probes": 62,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos341_x264.mp4",
+      "sha256": "7a6d07d55c9cc0ae141100d47c0796c13a7c3050c496c787514ad09c540249c1",
+      "probes": 60,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos344_x264.mp4",
+      "sha256": "cf0627fe9102a4268019a22e38b9ce2a074c8493f3ded9ed1490a4c91085b149",
+      "probes": 14,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos409_x264.mp4",
+      "sha256": "ec2b708d765a379a909ababcf39418022aee8e2d9aba22100ba84f9b2b04a790",
+      "probes": 246,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos410_x264.mp4",
+      "sha256": "6874b5239fb0b55c90f967401054f6121b6975aa18c84d7a4fce94ad0f1298e9",
+      "probes": 266,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos436_x264.mp4",
+      "sha256": "ec6cda6e0c9e0d4344b205580fea1ed6ccc3ce2efdf2c17d2a2878df022fa20a",
+      "probes": 141,
+      "exact_split": null,
+      "matches": []
+    },
+    {
+      "path": "indirilen/uca-yeme/Normal_Videos476_x264.mp4",
+      "sha256": "b14b30833401209b13c14df363f8ea3a0292ced680d9e49e91924796f0b66581",
+      "probes": 310,
+      "exact_split": null,
+      "matches": []
+    }
+  ]
+}

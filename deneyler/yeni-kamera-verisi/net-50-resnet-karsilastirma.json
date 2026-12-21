@@ -1,0 +1,1693 @@
+{
+  "scope": "Offline comparison on the same visually clear 50 clips. ResNet50 BiLSTM uses the previously fixed 0.80 threshold and up to five seconds of context at the same completed scan times. Standard application and live filters are not applied.",
+  "manifest_sha256": "c5369671b9595bd0600f7aee6c4ced3354fcfdfa7179b1244957240d4a59066f",
+  "weights_sha256": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+  "thresholds": {
+    "r3d18": 0.82,
+    "resnet_bilstm": 0.8
+  },
+  "summary": {
+    "r3d18": {
+      "tp": 23,
+      "tn": 20,
+      "fp": 5,
+      "fn": 2,
+      "accuracy": 0.86,
+      "timed_positive_hits": 21,
+      "positive_videos": 25,
+      "median_timed_delay_seconds": 1.0666666666666667,
+      "normal_alarm_seconds": 12.855
+    },
+    "resnet_bilstm": {
+      "tp": 19,
+      "tn": 12,
+      "fp": 13,
+      "fn": 6,
+      "accuracy": 0.62,
+      "timed_positive_hits": 18,
+      "positive_videos": 25,
+      "median_timed_delay_seconds": 0.6499999999999999,
+      "normal_alarm_seconds": 43.428
+    }
+  },
+  "by_source": {
+    "AIRTLab": {
+      "r3d18": {
+        "tp": 12,
+        "tn": 9,
+        "fp": 2,
+        "fn": 1,
+        "accuracy": 0.875,
+        "timed_positive_hits": 10,
+        "positive_videos": 13,
+        "median_timed_delay_seconds": 1.0833333333333335,
+        "normal_alarm_seconds": 5.333
+      },
+      "resnet_bilstm": {
+        "tp": 9,
+        "tn": 4,
+        "fp": 7,
+        "fn": 4,
+        "accuracy": 0.5416666666666666,
+        "timed_positive_hits": 8,
+        "positive_videos": 13,
+        "median_timed_delay_seconds": 0.8333333333333334,
+        "normal_alarm_seconds": 29.9
+      }
+    },
+    "SCFD": {
+      "r3d18": {
+        "tp": 5,
+        "tn": 11,
+        "fp": 3,
+        "fn": 0,
+        "accuracy": 0.8421052631578947,
+        "timed_positive_hits": 5,
+        "positive_videos": 5,
+        "median_timed_delay_seconds": 1.6,
+        "normal_alarm_seconds": 7.522
+      },
+      "resnet_bilstm": {
+        "tp": 3,
+        "tn": 8,
+        "fp": 6,
+        "fn": 2,
+        "accuracy": 0.5789473684210527,
+        "timed_positive_hits": 3,
+        "positive_videos": 5,
+        "median_timed_delay_seconds": 1.6,
+        "normal_alarm_seconds": 13.528
+      }
+    },
+    "UBI": {
+      "r3d18": {
+        "tp": 3,
+        "tn": 0,
+        "fp": 0,
+        "fn": 1,
+        "accuracy": 0.75,
+        "timed_positive_hits": 3,
+        "positive_videos": 4,
+        "median_timed_delay_seconds": 0.5,
+        "normal_alarm_seconds": 0
+      },
+      "resnet_bilstm": {
+        "tp": 4,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "accuracy": 1.0,
+        "timed_positive_hits": 4,
+        "positive_videos": 4,
+        "median_timed_delay_seconds": 0.5,
+        "normal_alarm_seconds": 0
+      }
+    },
+    "UCF": {
+      "r3d18": {
+        "tp": 3,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "accuracy": 1.0,
+        "timed_positive_hits": 3,
+        "positive_videos": 3,
+        "median_timed_delay_seconds": 0.2,
+        "normal_alarm_seconds": 0
+      },
+      "resnet_bilstm": {
+        "tp": 3,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "accuracy": 1.0,
+        "timed_positive_hits": 3,
+        "positive_videos": 3,
+        "median_timed_delay_seconds": 0.2,
+        "normal_alarm_seconds": 0
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "K01",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        46,
+        96
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.959472119808197,
+        "delay_seconds": null,
+        "first_output_seconds": 4.0,
+        "alarm_seconds": 2.8670000000000004,
+        "intervals": [
+          {
+            "start_s": 2.4,
+            "end_s": 5.267,
+            "peak_score": 0.9595
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8835529685020447,
+        "delay_seconds": 0.8666666666666667,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 4.4670000000000005,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 5.267,
+            "peak_score": 0.8836
+          }
+        ]
+      }
+    },
+    {
+      "id": "K02",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        15,
+        147
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9951747059822083,
+        "delay_seconds": 1.1,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 5.2,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 5.2,
+            "peak_score": 0.9952
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9288313984870911,
+        "delay_seconds": 1.1,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 5.2,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 5.2,
+            "peak_score": 0.9288
+          }
+        ]
+      }
+    },
+    {
+      "id": "K03",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        22,
+        177
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9097117185592651,
+        "delay_seconds": 0.8666666666666667,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 1.6,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 1.6,
+            "peak_score": 0.9097
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8954904675483704,
+        "delay_seconds": 0.8666666666666667,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 5.933,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 5.933,
+            "peak_score": 0.8955
+          }
+        ]
+      }
+    },
+    {
+      "id": "K04",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        32,
+        106
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9978343844413757,
+        "delay_seconds": 1.3333333333333333,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 4.5,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 5.3,
+            "peak_score": 0.9978
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.7596176266670227,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "K05",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        42,
+        142
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.8631669878959656,
+        "delay_seconds": 1.0,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 4.2,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 2.4,
+            "peak_score": 0.8314
+          },
+          {
+            "start_s": 3.8,
+            "end_s": 6.4,
+            "peak_score": 0.8632
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8779289722442627,
+        "delay_seconds": null,
+        "first_output_seconds": 5.4,
+        "alarm_seconds": 2.867,
+        "intervals": [
+          {
+            "start_s": 3.8,
+            "end_s": 6.667,
+            "peak_score": 0.8779
+          }
+        ]
+      }
+    },
+    {
+      "id": "K06",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        36,
+        132
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.999563992023468,
+        "delay_seconds": 0.4,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 5.5,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 5.5,
+            "peak_score": 0.9996
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9416301250457764,
+        "delay_seconds": 0.4,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 5.5,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 5.5,
+            "peak_score": 0.9416
+          }
+        ]
+      }
+    },
+    {
+      "id": "K07",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        40,
+        83
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9382062554359436,
+        "delay_seconds": 1.0666666666666667,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 1.9999999999999998,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 2.8,
+            "peak_score": 0.9382
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.908656895160675,
+        "delay_seconds": 0.26666666666666666,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 2.8,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.8,
+            "peak_score": 0.9087
+          }
+        ]
+      }
+    },
+    {
+      "id": "K08",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        0,
+        182
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9986056685447693,
+        "delay_seconds": 1.6,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 6.067,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 6.067,
+            "peak_score": 0.9986
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.942326009273529,
+        "delay_seconds": 1.6,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 6.067,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 6.067,
+            "peak_score": 0.9423
+          }
+        ]
+      }
+    },
+    {
+      "id": "K09",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        54,
+        106
+      ],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.6052846312522888,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.6618974804878235,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "K10",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        24,
+        174
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9459554553031921,
+        "delay_seconds": 1.6,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 7.200000000000001,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 3.2,
+            "peak_score": 0.8859
+          },
+          {
+            "start_s": 4.0,
+            "end_s": 8.8,
+            "peak_score": 0.946
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9259693026542664,
+        "delay_seconds": 0.8,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 9.833,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 9.833,
+            "peak_score": 0.926
+          }
+        ]
+      }
+    },
+    {
+      "id": "K11",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        51,
+        194
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9960338473320007,
+        "delay_seconds": 0.7,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 6.867,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 7.667,
+            "peak_score": 0.996
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9115715026855469,
+        "delay_seconds": 0.7,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 7.667,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 7.667,
+            "peak_score": 0.9116
+          }
+        ]
+      }
+    },
+    {
+      "id": "K12",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        34,
+        267
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9981719255447388,
+        "delay_seconds": 3.466666666666667,
+        "first_output_seconds": 4.6,
+        "alarm_seconds": 6.132999999999999,
+        "intervals": [
+          {
+            "start_s": 3.0,
+            "end_s": 9.133,
+            "peak_score": 0.9982
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.4575522243976593,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "K13",
+      "source": "AIRTLab",
+      "label": 1,
+      "event_frames": [
+        20,
+        190
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9070515632629395,
+        "delay_seconds": null,
+        "first_output_seconds": 6.766666666666667,
+        "alarm_seconds": 1.6000000000000005,
+        "intervals": [
+          {
+            "start_s": 5.167,
+            "end_s": 6.767,
+            "peak_score": 0.9071
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.744667649269104,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "K14",
+      "source": "SCFD",
+      "label": 1,
+      "event_frames": [
+        0,
+        53
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9994959831237793,
+        "delay_seconds": 1.6,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 2.12,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.12,
+            "peak_score": 0.9995
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9551002383232117,
+        "delay_seconds": 1.6,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 2.12,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.12,
+            "peak_score": 0.9551
+          }
+        ]
+      }
+    },
+    {
+      "id": "K15",
+      "source": "SCFD",
+      "label": 1,
+      "event_frames": [
+        0,
+        60
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9987536668777466,
+        "delay_seconds": 1.6,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 2.4,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.4,
+            "peak_score": 0.9988
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9559609293937683,
+        "delay_seconds": 1.6,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 2.4,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.4,
+            "peak_score": 0.956
+          }
+        ]
+      }
+    },
+    {
+      "id": "K16",
+      "source": "SCFD",
+      "label": 1,
+      "event_frames": [
+        0,
+        48
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9933485388755798,
+        "delay_seconds": 1.5849166666666665,
+        "first_output_seconds": 1.5849166666666665,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.9933
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8661767244338989,
+        "delay_seconds": 1.5849166666666665,
+        "first_output_seconds": 1.5849166666666665,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.8662
+          }
+        ]
+      }
+    },
+    {
+      "id": "K17",
+      "source": "SCFD",
+      "label": 1,
+      "event_frames": [
+        0,
+        60
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9798479676246643,
+        "delay_seconds": 1.6016000000000001,
+        "first_output_seconds": 1.6016000000000001,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.9798
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.06278304010629654,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "K18",
+      "source": "SCFD",
+      "label": 1,
+      "event_frames": [
+        0,
+        60
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9496159553527832,
+        "delay_seconds": 1.6016000000000001,
+        "first_output_seconds": 1.6016000000000001,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.9496
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.7379721999168396,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "K19",
+      "source": "UBI",
+      "label": 1,
+      "event_frames": [
+        54,
+        267
+      ],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.36098358035087585,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9393201470375061,
+        "delay_seconds": 0.6,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 10.4,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 10.4,
+            "peak_score": 0.9393
+          }
+        ]
+      }
+    },
+    {
+      "id": "K20",
+      "source": "UBI",
+      "label": 1,
+      "event_frames": [
+        57,
+        274
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9922675490379333,
+        "delay_seconds": 0.5,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 7.2,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 8.0,
+            "peak_score": 0.9923
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9523041248321533,
+        "delay_seconds": 0.5,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 10.7,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 10.7,
+            "peak_score": 0.9523
+          }
+        ]
+      }
+    },
+    {
+      "id": "K21",
+      "source": "UBI",
+      "label": 1,
+      "event_frames": [
+        38,
+        161
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.991393506526947,
+        "delay_seconds": 0.3333333333333333,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 6.833,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 6.833,
+            "peak_score": 0.9914
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9469643831253052,
+        "delay_seconds": 0.3333333333333333,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 6.833,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 6.833,
+            "peak_score": 0.947
+          }
+        ]
+      }
+    },
+    {
+      "id": "K22",
+      "source": "UBI",
+      "label": 1,
+      "event_frames": [
+        33,
+        258
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9932014346122742,
+        "delay_seconds": 0.5,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 9.6,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 8.0,
+            "peak_score": 0.9932
+          },
+          {
+            "start_s": 8.067,
+            "end_s": 9.667,
+            "peak_score": 0.8656
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9201464653015137,
+        "delay_seconds": 0.5,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 4.8,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 4.8,
+            "peak_score": 0.9201
+          }
+        ]
+      }
+    },
+    {
+      "id": "K23",
+      "source": "UCF",
+      "label": 1,
+      "event_frames": [
+        42,
+        211
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9989306330680847,
+        "delay_seconds": 0.2,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 8.533,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 8.533,
+            "peak_score": 0.9989
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9437071084976196,
+        "delay_seconds": 0.2,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 8.533,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 8.533,
+            "peak_score": 0.9437
+          }
+        ]
+      }
+    },
+    {
+      "id": "K24",
+      "source": "UCF",
+      "label": 1,
+      "event_frames": [
+        43,
+        252
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9954961538314819,
+        "delay_seconds": 0.16666666666666666,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 9.9,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 9.9,
+            "peak_score": 0.9955
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9525747895240784,
+        "delay_seconds": 0.16666666666666666,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 9.9,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 9.9,
+            "peak_score": 0.9526
+          }
+        ]
+      }
+    },
+    {
+      "id": "K25",
+      "source": "UCF",
+      "label": 1,
+      "event_frames": [
+        57,
+        276
+      ],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9986340403556824,
+        "delay_seconds": 0.5,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 10.8,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 10.8,
+            "peak_score": 0.9986
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.959282398223877,
+        "delay_seconds": 0.5,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 10.8,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 10.8,
+            "peak_score": 0.9593
+          }
+        ]
+      }
+    },
+    {
+      "id": "N01",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.5108850002288818,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.7342928647994995,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N02",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.2821052372455597,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.6729897260665894,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N03",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.34006357192993164,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8195773959159851,
+        "delay_seconds": null,
+        "first_output_seconds": 3.2,
+        "alarm_seconds": 3.1999999999999997,
+        "intervals": [
+          {
+            "start_s": 1.6,
+            "end_s": 4.8,
+            "peak_score": 0.8196
+          }
+        ]
+      }
+    },
+    {
+      "id": "N04",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.4563458561897278,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8258392214775085,
+        "delay_seconds": null,
+        "first_output_seconds": 3.9,
+        "alarm_seconds": 1.6,
+        "intervals": [
+          {
+            "start_s": 2.3,
+            "end_s": 3.9,
+            "peak_score": 0.8258
+          }
+        ]
+      }
+    },
+    {
+      "id": "N05",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9069013595581055,
+        "delay_seconds": null,
+        "first_output_seconds": 4.8,
+        "alarm_seconds": 1.7999999999999998,
+        "intervals": [
+          {
+            "start_s": 3.2,
+            "end_s": 5.0,
+            "peak_score": 0.9069
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8223759531974792,
+        "delay_seconds": null,
+        "first_output_seconds": 2.4,
+        "alarm_seconds": 3.2,
+        "intervals": [
+          {
+            "start_s": 0.8,
+            "end_s": 4.0,
+            "peak_score": 0.8224
+          }
+        ]
+      }
+    },
+    {
+      "id": "N06",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.34454119205474854,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9078015089035034,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 6.6,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 6.6,
+            "peak_score": 0.9078
+          }
+        ]
+      }
+    },
+    {
+      "id": "N07",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.3070323169231415,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.6907737851142883,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N08",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.2145310789346695,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9263015389442444,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 4.367,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 4.367,
+            "peak_score": 0.9263
+          }
+        ]
+      }
+    },
+    {
+      "id": "N09",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.30455443263053894,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8383622169494629,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 7.8,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.4,
+            "peak_score": 0.8384
+          },
+          {
+            "start_s": 2.6,
+            "end_s": 6.4,
+            "peak_score": 0.8319
+          },
+          {
+            "start_s": 6.5,
+            "end_s": 8.1,
+            "peak_score": 0.8076
+          }
+        ]
+      }
+    },
+    {
+      "id": "N10",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.8240771293640137,
+        "delay_seconds": null,
+        "first_output_seconds": 3.2,
+        "alarm_seconds": 3.533,
+        "intervals": [
+          {
+            "start_s": 1.6,
+            "end_s": 5.133,
+            "peak_score": 0.8241
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.7864633798599243,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N11",
+      "source": "AIRTLab",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.33589640259742737,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8540053963661194,
+        "delay_seconds": null,
+        "first_output_seconds": 4.666666666666667,
+        "alarm_seconds": 3.133,
+        "intervals": [
+          {
+            "start_s": 3.067,
+            "end_s": 6.2,
+            "peak_score": 0.854
+          }
+        ]
+      }
+    },
+    {
+      "id": "N12",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9958761930465698,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 3.12,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 3.12,
+            "peak_score": 0.9959
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9456104636192322,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 3.12,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 3.12,
+            "peak_score": 0.9456
+          }
+        ]
+      }
+    },
+    {
+      "id": "N13",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9930874705314636,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 2.4,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.4,
+            "peak_score": 0.9931
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9525694847106934,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6,
+        "alarm_seconds": 2.4,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.4,
+            "peak_score": 0.9526
+          }
+        ]
+      }
+    },
+    {
+      "id": "N14",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.6873926520347595,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.06076003983616829,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N15",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": true,
+        "peak": 0.9297180771827698,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6016000000000001,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.9297
+          }
+        ]
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8977342844009399,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6016000000000001,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.8977
+          }
+        ]
+      }
+    },
+    {
+      "id": "N16",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.7852578163146973,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.05812319368124008,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N17",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.5575867891311646,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.0889582708477974,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N18",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.4866199791431427,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.8710694909095764,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6016000000000001,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.8711
+          }
+        ]
+      }
+    },
+    {
+      "id": "N19",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.19863806664943695,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.15338455140590668,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N20",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.25168219208717346,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9581728577613831,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6016000000000001,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.9582
+          }
+        ]
+      }
+    },
+    {
+      "id": "N21",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.013362985104322433,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.06270784884691238,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N22",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.04578375071287155,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": true,
+        "peak": 0.9292604923248291,
+        "delay_seconds": null,
+        "first_output_seconds": 1.6016000000000001,
+        "alarm_seconds": 2.002,
+        "intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 2.002,
+            "peak_score": 0.9293
+          }
+        ]
+      }
+    },
+    {
+      "id": "N23",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.08072017878293991,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.06441855430603027,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N24",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.0851120874285698,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.06898517161607742,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    },
+    {
+      "id": "N25",
+      "source": "SCFD",
+      "label": 0,
+      "event_frames": [],
+      "r3d18": {
+        "alarm": false,
+        "peak": 0.1869460791349411,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      },
+      "resnet_bilstm": {
+        "alarm": false,
+        "peak": 0.06848771125078201,
+        "delay_seconds": null,
+        "first_output_seconds": null,
+        "alarm_seconds": 0,
+        "intervals": []
+      }
+    }
+  ]
+}

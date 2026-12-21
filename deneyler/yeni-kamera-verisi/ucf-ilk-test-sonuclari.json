@@ -1,0 +1,294 @@
+{
+  "scope": "Publisher-timed positive videos only; no thresholds or heads fitted here. No false-alarm rate can be inferred from this positive cohort.",
+  "evaluated": 5,
+  "excluded_by_overlap_screen": 0,
+  "base_timed_events": 5,
+  "candidate_timed_events": 5,
+  "records": [
+    {
+      "path": "Fighting003_x264.mp4",
+      "truth": [
+        [
+          1820,
+          3102
+        ]
+      ],
+      "base": {
+        "threshold": 0.82,
+        "highest_score": 0.9985941052436829,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.13333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 12.0,
+            "end_s": 13.6,
+            "peak_score": 0.8312
+          },
+          {
+            "start_s": 16.0,
+            "end_s": 21.6,
+            "peak_score": 0.9723
+          },
+          {
+            "start_s": 22.4,
+            "end_s": 25.6,
+            "peak_score": 0.9026
+          },
+          {
+            "start_s": 28.8,
+            "end_s": 32.8,
+            "peak_score": 0.9053
+          },
+          {
+            "start_s": 35.2,
+            "end_s": 39.2,
+            "peak_score": 0.9705
+          },
+          {
+            "start_s": 40.0,
+            "end_s": 66.367,
+            "peak_score": 0.9986
+          },
+          {
+            "start_s": 66.4,
+            "end_s": 76.0,
+            "peak_score": 0.9767
+          },
+          {
+            "start_s": 80.8,
+            "end_s": 100.8,
+            "peak_score": 0.9942
+          }
+        ]
+      },
+      "candidate": {
+        "threshold": 0.46618058641614,
+        "highest_score": 0.9974643100853162,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.13333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 12.0,
+            "end_s": 103.4,
+            "peak_score": 0.9975
+          }
+        ]
+      }
+    },
+    {
+      "path": "Fighting018_x264.mp4",
+      "truth": [
+        [
+          80,
+          420
+        ]
+      ],
+      "base": {
+        "threshold": 0.82,
+        "highest_score": 0.968031644821167,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          5.333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 6.4,
+            "end_s": 11.2,
+            "peak_score": 0.9271
+          },
+          {
+            "start_s": 12.0,
+            "end_s": 13.8,
+            "peak_score": 0.968
+          }
+        ]
+      },
+      "candidate": {
+        "threshold": 0.46618058641614,
+        "highest_score": 0.9553874983580581,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.5333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 1.6,
+            "end_s": 16.8,
+            "peak_score": 0.9554
+          },
+          {
+            "start_s": 36.567,
+            "end_s": 38.167,
+            "peak_score": 0.6215
+          }
+        ]
+      }
+    },
+    {
+      "path": "Fighting033_x264.mp4",
+      "truth": [
+        [
+          570,
+          840
+        ]
+      ],
+      "base": {
+        "threshold": 0.82,
+        "highest_score": 0.998840868473053,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          1.8
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 5.6,
+            "end_s": 16.8,
+            "peak_score": 0.9857
+          },
+          {
+            "start_s": 19.2,
+            "end_s": 36.833,
+            "peak_score": 0.9988
+          }
+        ]
+      },
+      "candidate": {
+        "threshold": 0.46618058641614,
+        "highest_score": 0.9924738250158484,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.2
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 1.6,
+            "peak_score": 0.4899
+          },
+          {
+            "start_s": 4.8,
+            "end_s": 36.833,
+            "peak_score": 0.9925
+          }
+        ]
+      }
+    },
+    {
+      "path": "Fighting042_x264.mp4",
+      "truth": [
+        [
+          290,
+          1200
+        ]
+      ],
+      "base": {
+        "threshold": 0.82,
+        "highest_score": 0.9929643869400024,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          4.733333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 12.8,
+            "end_s": 20.0,
+            "peak_score": 0.9636
+          },
+          {
+            "start_s": 21.6,
+            "end_s": 44.8,
+            "peak_score": 0.993
+          },
+          {
+            "start_s": 50.4,
+            "end_s": 68.0,
+            "peak_score": 0.9917
+          },
+          {
+            "start_s": 70.4,
+            "end_s": 72.0,
+            "peak_score": 0.829
+          }
+        ]
+      },
+      "candidate": {
+        "threshold": 0.46618058641614,
+        "highest_score": 0.98773691406511,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.7333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 6.4,
+            "peak_score": 0.7834
+          },
+          {
+            "start_s": 8.8,
+            "end_s": 74.567,
+            "peak_score": 0.9877
+          }
+        ]
+      }
+    },
+    {
+      "path": "Fighting047_x264.mp4",
+      "truth": [
+        [
+          200,
+          1830
+        ]
+      ],
+      "base": {
+        "threshold": 0.82,
+        "highest_score": 0.9999334812164307,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.5333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 2.4,
+            "end_s": 64.8,
+            "peak_score": 0.9999
+          },
+          {
+            "start_s": 65.6,
+            "end_s": 132.8,
+            "peak_score": 0.9995
+          },
+          {
+            "start_s": 134.4,
+            "end_s": 136.0,
+            "peak_score": 0.8534
+          },
+          {
+            "start_s": 136.8,
+            "end_s": 148.633,
+            "peak_score": 0.9916
+          }
+        ]
+      },
+      "candidate": {
+        "threshold": 0.46618058641614,
+        "highest_score": 0.999353987475449,
+        "timed_events": 1,
+        "first_timed_delay_seconds": [
+          0.5333333333333333
+        ],
+        "alarm_intervals": [
+          {
+            "start_s": 0.0,
+            "end_s": 148.633,
+            "peak_score": 0.9994
+          }
+        ]
+      }
+    }
+  ]
+}

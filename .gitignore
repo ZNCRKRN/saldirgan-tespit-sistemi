@@ -43,3 +43,21 @@ frontend/build.err
 # Kisisel bilgiler iceren rapor taslaklari (public repoya girmesin)
 SONUC_RAPORU*.docx
 *.docx
+
+# Yerel raporlar, özel ayarlar ve deneylerin ürettiği çalışma dosyaları
+/.claude/
+/reports/
+/research_notes/
+/deneyler/**/*.pt
+/deneyler/**/skorlar-*/
+/deneyler/kisi-bolgesi/dogrulayici-kesitler-*/
+/deneyler/ortam-testi/ornekler/*.png
+/deneyler/ortam-testi/ornekler/*.pdf
+/deneyler/model-karsilastirma/meva-ornek-liste.xml
+/deneyler/yeni-kamera-verisi/r3d-son-blok-calisma/
+/deneyler/yeni-kamera-verisi/adnet-etiketler/test.json
+/deneyler/yeni-kamera-verisi/adnet-etiketler/train.json
+/deneyler/yeni-kamera-verisi/meva-adaylar/
+/deneyler/yeni-kamera-verisi/ucf-zaman-etiketleri.zip
+/deneyler/yeni-kamera-verisi/belirsiz-kesit-inceleme.html
+/deneyler/yeni-kamera-verisi/ortak-100-alarm/inceleme/

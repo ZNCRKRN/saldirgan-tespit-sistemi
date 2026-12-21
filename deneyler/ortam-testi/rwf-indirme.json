@@ -1,0 +1,3607 @@
+{
+  "repository": "A1mal/RWF-2000-Dataset",
+  "revision": "643fe417947d4265fcfaef407332468709728aa8",
+  "records": [
+    {
+      "path": "indirilen/rwf/Fight/0Ow4cotKOuw_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/0Ow4cotKOuw",
+      "label": 1,
+      "sha256": "84f79edf5fe2d002ea24fd134d27bd8c75dfb916ae46e01fb5150a014b4a3b4a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/0Ow4cotKOuw_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/0Ow4cotKOuw_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/0Ow4cotKOuw",
+      "label": 1,
+      "sha256": "665f2625999e37e8ec8fdc43a4af0d17526e28e0352051c5b4059defd7cc0296",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/0Ow4cotKOuw_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/0Ow4cotKOuw_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/0Ow4cotKOuw",
+      "label": 1,
+      "sha256": "e7ee3c5777994aa03fa6abe0d98e7c70ea54935535dccb2ebf45bb353d7aaea3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/0Ow4cotKOuw_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/0Ow4cotKOuw_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/0Ow4cotKOuw",
+      "label": 1,
+      "sha256": "8838324dcd16a3fce89a190c4b05fdd6ced606dc904d101864f01eafec55e976",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/0Ow4cotKOuw_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/0Ow4cotKOuw_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/0Ow4cotKOuw",
+      "label": 1,
+      "sha256": "8384eb7dcedfa32cb1732a0abda16937a505cded53cafaeb02621419917e165a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/0Ow4cotKOuw_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1Kbw1bUw_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1Kbw1bUw",
+      "label": 1,
+      "sha256": "53cae86a8a76226bfc495b0c172e59e7199ce032e774bcd310378bf9feaa29fc",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1Kbw1bUw_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1Kbw1bUw_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1Kbw1bUw",
+      "label": 1,
+      "sha256": "a7ec736dc57bd90eadaff3e7e55193037a3d227ce37ae457f8d323904f4bf5d3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1Kbw1bUw_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1Kbw1bUw_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1Kbw1bUw",
+      "label": 1,
+      "sha256": "d000ffbcc11ee9de91db570e9e2d31219c3b1fe34a2ac155d64c6859f8cca6b3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1Kbw1bUw_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1Kbw1bUw_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1Kbw1bUw",
+      "label": 1,
+      "sha256": "d1a70836a84530cc7d45b65c2182935ff21799076b88bb83f44d40941424e68d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1Kbw1bUw_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1MVS2QPWbHc_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 1,
+      "sha256": "2c8269c16bb5f3c053845d555129355a643d439ce620751c8af35619fa52f336",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1MVS2QPWbHc_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1MVS2QPWbHc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 1,
+      "sha256": "9f5e921c873294772082dc61798271036f2f18378c3353eff7d802787ced2681",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1MVS2QPWbHc_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1MVS2QPWbHc_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 1,
+      "sha256": "85b8b2cf29c0c78b08f2fe9e3ab3c71645d90c973a96f2f4a5865d50f2d56917",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1MVS2QPWbHc_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1MVS2QPWbHc_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 1,
+      "sha256": "53a15d70b9f33c3a0f989bd4d356f2d3f1d28e316bb8b68ff7729a2db3c67682",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1MVS2QPWbHc_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1MVS2QPWbHc_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 1,
+      "sha256": "bea6a4b6207e8796721d207be494a10ff3284972aefc0c68a2d0dcd1359e1c26",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1MVS2QPWbHc_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/1MVS2QPWbHc_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 1,
+      "sha256": "c0a1c641e27bb50f2687143b284a33c53ac8c9ccf167699f37f2a56bd3d08d54",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/1MVS2QPWbHc_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "031237787d238ee645891cab9aa399fe303c2f6b2da069654b2260c5aa731ebf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "ecae09d4543ac66fc970771f00ee084aee918f9d2aa26e5d159e04926954e614",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "639338740b2bd2cc83d0bbcc386f8018b4f6a2524872967da34000c997631198",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "313b63ebce93fff4c42ed71d13ac63868ba03d1868e358a334552f937d5cef4e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "ca0418b406859a474d5ea18102fb4e36d9e3de14a4c8f6d2f8d2692af3e97b83",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "14222fd94895367f8ae2f1cbd698a93d82d579ffc570282a91d06de5e52196a6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_6.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "bdf927ea8d64d00de2618e0cbabf89395f5fe9eb9f592bbf50f1d35da5d5d077",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_6.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_7.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "85992d9f24ed112ee19a24b48ec2a83e996d28501150b8ef28af3f31249c8595",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_7.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/39BFeYnbu-I_8.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 1,
+      "sha256": "d729d1507013595727df9868f46eb12a91d365b90e9b5bd1d3698185c904e22f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/39BFeYnbu-I_8.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/48J5lk4QcpE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/48J5lk4QcpE",
+      "label": 1,
+      "sha256": "27cf78bf05e9d04b8feb6db32c74a571a2383da8e6a6432331bc0bbc7e94b23b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/48J5lk4QcpE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/48J5lk4QcpE_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/48J5lk4QcpE",
+      "label": 1,
+      "sha256": "3b90b418eb08bed6f9170ed4831da4c42cdd39bb26d8c119b9f0e5352da29ccc",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/48J5lk4QcpE_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/48J5lk4QcpE_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/48J5lk4QcpE",
+      "label": 1,
+      "sha256": "c4d9e47bd38cc524fa309d8ac8e607ed7d662283f73e132839f3a52c68d5373d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/48J5lk4QcpE_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/48J5lk4QcpE_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/48J5lk4QcpE",
+      "label": 1,
+      "sha256": "f53a696018249c355a00a90c31836fcde777b76c9048c1bba7ea28b1d21219e5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/48J5lk4QcpE_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/6Rl7q_kXYbg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6Rl7q_kXYbg",
+      "label": 1,
+      "sha256": "362eeb5a6801a0c6700bae4be7156def9664960f9a10c99a0b0e4dfb6916d836",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/6Rl7q_kXYbg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/6Rl7q_kXYbg_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6Rl7q_kXYbg",
+      "label": 1,
+      "sha256": "7aade96bf399eff7aee956136d9b2387b8882bf21f4ba9f6fe284e906e838d06",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/6Rl7q_kXYbg_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/6Rl7q_kXYbg_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6Rl7q_kXYbg",
+      "label": 1,
+      "sha256": "749f3b5a4111d700a79d9981b3a3ec37b01bc2b657a8b46dc6af003ab3fb1d9d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/6Rl7q_kXYbg_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/6Rl7q_kXYbg_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6Rl7q_kXYbg",
+      "label": 1,
+      "sha256": "798865276807d43b4bb15443251460b0ed67b13a16393d9b31a1af3ec586f5d9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/6Rl7q_kXYbg_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/6Rl7q_kXYbg_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6Rl7q_kXYbg",
+      "label": 1,
+      "sha256": "b476b94f2ecba6d410f6e3a8d42368006ffb1525f68ed359ae67685f5e3f1d87",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/6Rl7q_kXYbg_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/6Rl7q_kXYbg_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6Rl7q_kXYbg",
+      "label": 1,
+      "sha256": "bdb57be87f23387e9ef8802a353a4f076eacda6205d8b376263825d22c858cd0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/6Rl7q_kXYbg_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/7gLKFV5voOg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/7gLKFV5voOg",
+      "label": 1,
+      "sha256": "3845ff22181f23127f0ac4f942a59c08bd56af29d37601bf2081c3e1a497c625",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/7gLKFV5voOg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/7gLKFV5voOg_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/7gLKFV5voOg",
+      "label": 1,
+      "sha256": "721a0b2b45a05027105b2e13d4b03b66ac73d693815b2ceb406bfacd4d7c32e3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/7gLKFV5voOg_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/83d-16REC40_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/83d-16REC40",
+      "label": 1,
+      "sha256": "84e5af4319d5b528597e18e1cef34e87fe1757ede07696c7560faa3b84c9c577",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/83d-16REC40_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/83d-16REC40_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/83d-16REC40",
+      "label": 1,
+      "sha256": "1423a649a8409b897e92fa82ea37f3777a0d928fbf317f71981073498403262d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/83d-16REC40_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/A7FCl8G35Cs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/A7FCl8G35Cs",
+      "label": 1,
+      "sha256": "4fdd791274a233b9bc28059443eb8cd4760fa40c6bb885ce1da81fc04c0d3078",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/A7FCl8G35Cs_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/A7FCl8G35Cs_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/A7FCl8G35Cs",
+      "label": 1,
+      "sha256": "46b89aecc3d7b0ab80b3961797eab05572a871f56f187840cead834e955acea0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/A7FCl8G35Cs_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/ASGGSDG_183.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ASGGSDG",
+      "label": 1,
+      "sha256": "f32edc555be1c6fd83ecc2ec0b37632891513a6a334007602c476bd53b9e12b1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/ASGGSDG_183.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/EFv961C5RgY_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/EFv961C5RgY",
+      "label": 1,
+      "sha256": "bad639c11478613b5650aaf4fb0cfacb29108b3497f8966fa0084638fcd55c2e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/EFv961C5RgY_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/EFv961C5RgY_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/EFv961C5RgY",
+      "label": 1,
+      "sha256": "b15dea69cfff47e0943c7399d597d5e0e2c7a648964913b8a81b9bedb43a4809",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/EFv961C5RgY_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/FXC43fACfPc_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/FXC43fACfPc",
+      "label": 1,
+      "sha256": "511a08e133f485c23b8867177dd94bc43bc5c21e652ecadb601229adb551913c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/FXC43fACfPc_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/FXC43fACfPc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/FXC43fACfPc",
+      "label": 1,
+      "sha256": "d36a5edd0872a6563cf326f49e75dc6be0cdcf42d2bfc252ba37a5856e20fde9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/FXC43fACfPc_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/FXC43fACfPc_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/FXC43fACfPc",
+      "label": 1,
+      "sha256": "443c1e0eaf5d3672359e7458e5917948aefb8b40c4474877e5860b97477aff63",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/FXC43fACfPc_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/FXC43fACfPc_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/FXC43fACfPc",
+      "label": 1,
+      "sha256": "cdc7f51b9c95e94137a98dba1332a385df6c41de98adc20bbef8a48af00e57d5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/FXC43fACfPc_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "27b383f0c851b9cfe5750d980ab35014ce43900efd3d4f3b0c7f3bc40a4696e2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "9b7a2bb0629a30158cfe79e49e089ace75b9fb7fa1448b83fe38627493d07769",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "cf4b648406c1cb721e311bd2f7e92e06ef78a3914e233335c3a050c9c8701412",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "d8631de0504be88c006a2b705fcac64e5fb1d8e4ae32d8de279dd428f9cb3d34",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "6da0fb7745ad422959755d77b8ba9bc87e5a2e84de8fc37a3408bae3942e16a1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "8676282ca7357d8677482cf7620979d59b61030e2a8dfc5f67c7220db390c9bb",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_6.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "9762aff33195f5adf815f3b90ec3f77c0957b25ff253efe00d224fadf6514a3c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_6.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_7.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "1f738ec630fee1f8692f620d6575fb0331f0beca2bf3a30a8ce737ad13cf988f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_7.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/I-QiUMPTWNE_8.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 1,
+      "sha256": "7492e9c00511d9b0549cde06568357926d2823c789e58d2ffa16d33b2ba60aa8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/I-QiUMPTWNE_8.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/JECBfnp2ZXc_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 1,
+      "sha256": "a78535f05231f291feff54413f284754de35b1046daceb1e35b6a98def76c605",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/JECBfnp2ZXc_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/JECBfnp2ZXc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 1,
+      "sha256": "8b468130d64b90a1e3e59ea9ae7a7b65b941f01af4dfc190760fb8d5ae705a65",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/JECBfnp2ZXc_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/JECBfnp2ZXc_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 1,
+      "sha256": "fdad03f2aa598a6d15e32c4fb70cf39f33f8beac9e8e9039157836dd479f6923",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/JECBfnp2ZXc_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/JECBfnp2ZXc_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 1,
+      "sha256": "5192bc627f9c5b61f4f87875ff5deb1d2cb914cc0fe9a48cd96f15ff453cf003",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/JECBfnp2ZXc_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/JECBfnp2ZXc_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 1,
+      "sha256": "104663fdcec6a2206e4efd3dfd7d03234cecfc6c5d5e7f1a7fed8c5e6c03e102",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/JECBfnp2ZXc_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/JECBfnp2ZXc_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 1,
+      "sha256": "d7b9271884ddb7c97645be06ef7317e19af0a33afccb1d70fa9629b0b1774862",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/JECBfnp2ZXc_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/JECBfnp2ZXc_6.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 1,
+      "sha256": "6f493e0d18a2b5974ea9d8f41f84c1cebf5ce2b49bf8364a8fe420f18b666033",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/JECBfnp2ZXc_6.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/MxkTo5F-nvU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/MxkTo5F-nvU",
+      "label": 1,
+      "sha256": "bf4a03896ba3d54c1e3527a5e957bb5b069c009909fa80f21d4bd72206dc6a2c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/MxkTo5F-nvU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/MxkTo5F-nvU_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/MxkTo5F-nvU",
+      "label": 1,
+      "sha256": "3e0d11e184321bfdfaec1ae908e4527475c21e8b3da39e45de638f6d8a60d408",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/MxkTo5F-nvU_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/MxkTo5F-nvU_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/MxkTo5F-nvU",
+      "label": 1,
+      "sha256": "62c744e254cbcd11fc752cb6f25dff4b20f2389849fb12d0edcedd6e27a58041",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/MxkTo5F-nvU_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/MxkTo5F-nvU_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/MxkTo5F-nvU",
+      "label": 1,
+      "sha256": "15c333194752ca753a43dda2675d72b1897c12a52efd73a34700a48ae02afc68",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/MxkTo5F-nvU_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/MxkTo5F-nvU_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/MxkTo5F-nvU",
+      "label": 1,
+      "sha256": "be270570ca12f870b0954735a9faf646c6bb50b7e476bb67167608772b996e42",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/MxkTo5F-nvU_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/OvDMIkTb4XU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "label": 1,
+      "sha256": "b49ea1ce0ddc25e252c5f63bedd0abfcef220ebbf2a5e0f8bed9253bce255009",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/OvDMIkTb4XU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/OvDMIkTb4XU_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "label": 1,
+      "sha256": "42c7d7ab01aa044b0fddc44524728a7d213c18c660066de96839120f63babb84",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/OvDMIkTb4XU_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/OvDMIkTb4XU_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "label": 1,
+      "sha256": "b642111f4e82c6646ff0a001a5b3d85a2be277a031a3e65641812cbde64ab93b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/OvDMIkTb4XU_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/OvDMIkTb4XU_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "label": 1,
+      "sha256": "de985293f22a20d1b5e41e39843ad29a6184b3c23a1f9e83be5f059a9d427636",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/OvDMIkTb4XU_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/OvDMIkTb4XU_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/OvDMIkTb4XU",
+      "label": 1,
+      "sha256": "d28493646661a1d0caf34cb3abf86a71a98548a07706ece91d68ecd41f6a7352",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/OvDMIkTb4XU_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Q0v2MB0b_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Q0v2MB0b",
+      "label": 1,
+      "sha256": "41574be625ab2775dc5d9137d87375d50a5e742cd3fb0efb128ae7efafcf4876",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Q0v2MB0b_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Qj3oZsaqNGE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Qj3oZsaqNGE",
+      "label": 1,
+      "sha256": "9f86f4ef47e7b8417d845fc5e49b21de97018226947f4885f46bb792482ff48c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Qj3oZsaqNGE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Qj3oZsaqNGE_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Qj3oZsaqNGE",
+      "label": 1,
+      "sha256": "857f096dea103ef6bab1e3a3fec196090152c42179f14f4e40f183a97c82da4a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Qj3oZsaqNGE_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Qtcwz_K2Gvo_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Qtcwz_K2Gvo",
+      "label": 1,
+      "sha256": "04522a9c041329e05661313c834f5c71fc9c598e237de74cc9196ab7e9add53b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Qtcwz_K2Gvo_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Qtcwz_K2Gvo_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Qtcwz_K2Gvo",
+      "label": 1,
+      "sha256": "e0ced8f87d4b22a936bb99eef7699887ffbcdddbc2b2ee5007377226481fed77",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Qtcwz_K2Gvo_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RETYTDF_523.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RETYTDF",
+      "label": 1,
+      "sha256": "1a84729d34a0353a9561a3fb196dbfecd3b2943897b7f3d7adb4f5d8b8338a6f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RETYTDF_523.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RETYTDF_524.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RETYTDF",
+      "label": 1,
+      "sha256": "cb1c7634912d015a9e8fb490272774f7510e94acf24742e563fa415ed79f7a99",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RETYTDF_524.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RIXaF_TkLlU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 1,
+      "sha256": "2c1db68249c3155c73d434d99b98d0ca3e3b6b657f44ed89f3dfafb55dfc702c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RIXaF_TkLlU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RIXaF_TkLlU_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 1,
+      "sha256": "41113833928f05cf6a3944f72ecd0628b6dc855b2eb93e0b39a4f9c7a200869f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RIXaF_TkLlU_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RIXaF_TkLlU_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 1,
+      "sha256": "3d41537f1c31f7a62c4f5ed31951420029636592f12629a10eb0ede6c6900bc6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RIXaF_TkLlU_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RIXaF_TkLlU_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 1,
+      "sha256": "9be1339244214b4cd67fc0f5972444b7bf530b217f276094b9c66eb0e4562def",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RIXaF_TkLlU_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RIXaF_TkLlU_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 1,
+      "sha256": "b0b49e93b432ca364b94db88a4dbf6cd91603fa26fbd43249b212b3fe21475bb",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RIXaF_TkLlU_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RIXaF_TkLlU_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 1,
+      "sha256": "fa050c30179c068ad74d4c625c33cfaf1b7fcf2cc4b9f6957c5f81a22d90e780",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RIXaF_TkLlU_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_697.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "e64fa2b8595f70342e096bf4f5658c0c84454db8a658a23a50757b8fb74f552a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_697.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_698.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "846be154770d828fd988c789a87b16e90f767904d145f46b646b368eb6b73ac5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_698.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_699.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "5d259eb68fb28bdc3d3a4196a2eb31ce836b6e68fbdbf47e49d0d3662220ec15",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_699.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_705.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "26e02ed7ddd39ae413d5eacc1f1219971cb199ce211dbd607781bbc4c7c83f9f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_705.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_706.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "c72ce9cdcca26d4961930db49095c0ead908c5922fc2c9983c78e045b322eaea",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_706.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_707.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "48dd865467fd0e68595271122743c1f87d26faf19418430cf9052e8816e66a20",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_707.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_717.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "725bef47bb145d06465db5369728eaf00a063eaea622dc2b5e33f59114a03348",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_717.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_718.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "035e048a4791a0bb2b6209d44d4ce3a0d8b7c53728f1cf830f5d46c81c79cbee",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_718.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_719.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "cbd3e8bfdb693ba0f2d879e44f9091c093a594c56fc18eb908af5d67378a5c7b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_719.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/RTHTRS_720.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RTHTRS",
+      "label": 1,
+      "sha256": "5a5ad1d8308c6eab9ec1db2aa3c31b8bcdcae5bc899ab5f47b16b64e4aa05b59",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/RTHTRS_720.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Ry5c1PbcIa0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Ry5c1PbcIa0",
+      "label": 1,
+      "sha256": "10afa3c9bf7a1c6c61d4a342cafa1d14c1779d3b2fcf053ef8609a883bd56632",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Ry5c1PbcIa0_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SDFDSSDF_972.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SDFDSSDF",
+      "label": 1,
+      "sha256": "ba208fda22c312f950993e860ba9cc55aaae7cb4e4dd62f2f585399f6d0d481b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SDFDSSDF_972.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SDFDSSDF_973.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SDFDSSDF",
+      "label": 1,
+      "sha256": "2c3a9d42fb244e08d142350c737d752f38e68b641486330a7992e53cb0119d70",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SDFDSSDF_973.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SDFDSSDF_974.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SDFDSSDF",
+      "label": 1,
+      "sha256": "31a015a3b83dd64ed2438ab971fe207202481834e37187024ad28317a375cb4c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SDFDSSDF_974.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SDFDSSDF_976.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SDFDSSDF",
+      "label": 1,
+      "sha256": "4e79a76a8b455cb6dfb49e9fdd5e1d33b21f8c4131562b809284dde813af613c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SDFDSSDF_976.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SDFDSSDF_977.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SDFDSSDF",
+      "label": 1,
+      "sha256": "976c0a6df19f7c9fc1b38d9aeb36b0239876b4f6c4e6cd64d040e696486d928a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SDFDSSDF_977.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SDFDSSDF_978.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SDFDSSDF",
+      "label": 1,
+      "sha256": "a39b5ebe0de9ea9d37a55d98f04091a19c962f31876f2b50a15c992ccc1d6883",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SDFDSSDF_978.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SJRnWfHAx_E_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SJRnWfHAx_E",
+      "label": 1,
+      "sha256": "eba97e6bc2644b6080596366b98803c7b13752d9b2144c22256e4db5de982a7b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SJRnWfHAx_E_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SJRnWfHAx_E_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SJRnWfHAx_E",
+      "label": 1,
+      "sha256": "c99583c5886764ef3ad889a36c78b5f9cbece768d0db5600a51ec9bae2ed7301",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SJRnWfHAx_E_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SJRnWfHAx_E_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SJRnWfHAx_E",
+      "label": 1,
+      "sha256": "d2b3c589527f54e909c8110b690c1d5b343c318ada84965cd28ff794736f8df5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SJRnWfHAx_E_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/SJRnWfHAx_E_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SJRnWfHAx_E",
+      "label": 1,
+      "sha256": "b4659cf7acb0c70faa9f6ac405bf143c891fd2f82df029ea3168ceea3f7b157b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/SJRnWfHAx_E_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1104.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "ff167461072dab161715294dc206db2f2b08deb046e847cc166609570f5f6e25",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1104.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1105.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "523c69517cb561182dd2dec7464f8073480a500528a7ee7e355ab99fd70c2b2c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1105.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1106.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "419a1037de5cbd2a5afd2ef9a9144ec27ee62cee0dfb3517e59cc87135745391",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1106.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1109.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "6eccdf0bc147087b8cb5e3058c176c9aa7d12f676a6b284c7b8f11f0436ca549",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1109.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1110.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "cddcaef9c8215627b5959bc6843346c11a52612a45fac78ca0a1d7b5605999db",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1110.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1112.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "af29e7cee07413f390aa7ce5b0986e22e88d7c414d3687e3ae56a262b9e0fe47",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1112.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/TYRFDVD_1113.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TYRFDVD",
+      "label": 1,
+      "sha256": "805d2cba73a8ad501e399ae83c72d52742107456a63703c79d7443b4c0ac531c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/TYRFDVD_1113.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Wq0BuA8GM84_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Wq0BuA8GM84",
+      "label": 1,
+      "sha256": "3ea4dc6468b08fb74533169fa19503771710b720df854027fce30aeeb696ade7",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Wq0BuA8GM84_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/XM0NI7ZmwWM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/XM0NI7ZmwWM",
+      "label": 1,
+      "sha256": "dd77c342f6b3aac71c2b91154ae64e4f3d9c01552f758879c2fec6fed6691950",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/XM0NI7ZmwWM_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/XM0NI7ZmwWM_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/XM0NI7ZmwWM",
+      "label": 1,
+      "sha256": "b93aee0d4061ce4bc3a45814eb7b3bd8626c352f25a3d1e5ad5b2944f10985e5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/XM0NI7ZmwWM_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/XM0NI7ZmwWM_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/XM0NI7ZmwWM",
+      "label": 1,
+      "sha256": "5899fcad26e511fc142d54962320d32dc9d701205f4b8c8e3f6668cbb217dcd0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/XM0NI7ZmwWM_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/XM0NI7ZmwWM_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/XM0NI7ZmwWM",
+      "label": 1,
+      "sha256": "e23a43659fc95de818a56660ea93cb92a0380e8073c52446b350ed25ff640448",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/XM0NI7ZmwWM_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/Xcd0v-KhKL4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Xcd0v-KhKL4",
+      "label": 1,
+      "sha256": "93f73d601cfda85fb8ecddc56b0c69a58dc55d148b6b8205f824cf1123294cbc",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/Xcd0v-KhKL4_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/YDOJvzChqSg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YDOJvzChqSg",
+      "label": 1,
+      "sha256": "d15c48492009dff60421488217a3e471ef22e9d0b92044415197b77a0d2343a0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/YDOJvzChqSg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/YDOJvzChqSg_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YDOJvzChqSg",
+      "label": 1,
+      "sha256": "5254c9608770994bf3eb05195fff09e68bc403850afab5dc16364a7fbfdf56f3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/YDOJvzChqSg_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/YDOJvzChqSg_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YDOJvzChqSg",
+      "label": 1,
+      "sha256": "2191bdaebe7b74b6b7ef1c71d7df93bd2992fbe159f789080d09a50091cd3ebc",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/YDOJvzChqSg_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/YDOJvzChqSg_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YDOJvzChqSg",
+      "label": 1,
+      "sha256": "0d84980f41e8edc34bb5b76f54c1891a03c8729415899b5aa0e0a90aaa46dc38",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/YDOJvzChqSg_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/YDOJvzChqSg_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YDOJvzChqSg",
+      "label": 1,
+      "sha256": "88553feb54228416891ab30b8f03a074506b144dcbec3c49993c15ec10959d42",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/YDOJvzChqSg_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/bW2vHhYbzHM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/bW2vHhYbzHM",
+      "label": 1,
+      "sha256": "df53cc19dc319bfec9903a2d31166b6ab99a9b3ee4f108dc5ad52cbcff889997",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/bW2vHhYbzHM_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/e5Dmmply_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/e5Dmmply",
+      "label": 1,
+      "sha256": "e3358338d61dfd689a8731cbd32b9188c99d306daa04e26456a145175900089c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/e5Dmmply_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/e5Dmmply_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/e5Dmmply",
+      "label": 1,
+      "sha256": "f03142e17b62bfe28a7f05eeca5594f24afc32de85302b534e5ae406c74df721",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/e5Dmmply_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/e5Dmmply_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/e5Dmmply",
+      "label": 1,
+      "sha256": "c04672c83cb39a13963f56aa58bc1361870e864dd888e9ddc88615f504e7afb8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/e5Dmmply_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "cfddf41ad271ea5b96cc85616b3c76cff9a79b3f55a070d550ee3ce2de72cb22",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "7fea53ea51c9a04cc0407aea4b1f2f72afa8c8094d28ecbeec06022db47262ae",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "0401d1fd779017aa62c005a18800bf5d65e8f3086cc9299233e6b30aff3cc67b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "f58435ba945933a56c93aeb59725ae773c17944b52ce2ab1be2d3cf79dcbcc5a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "a9f122bac5455935f65e79d82c84addf16d493ca40516243cc7eb59accd59d03",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "2c0e48a6fced2bd520bc62f388ad70f370de32e2d92d79119fde828ea215e2cb",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/etyiEs3j8x8_8.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 1,
+      "sha256": "1c9e35dadfe3fe143ee153a9e1212a652d5a46ad72a903e3990fd97a97dbfb80",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/etyiEs3j8x8_8.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/fbtEhNq5a6E_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/fbtEhNq5a6E",
+      "label": 1,
+      "sha256": "cd35d96277ee1d7e8b5c74f96c3d9bef26f4fdf0ff286af00f49429fbf2b63a7",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/fbtEhNq5a6E_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g-qjkePEXQA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g-qjkePEXQA",
+      "label": 1,
+      "sha256": "0fa95a8b13a9f897c38b3501d6ad3879ceff0f434a2c43f91c8c50c61af3008d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g-qjkePEXQA_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g-qjkePEXQA_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g-qjkePEXQA",
+      "label": 1,
+      "sha256": "f2a1a5c16850a56fcca885649864d04e8789fe2bf7e4969292f70eec7b575e1b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g-qjkePEXQA_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g-qjkePEXQA_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g-qjkePEXQA",
+      "label": 1,
+      "sha256": "5aaad08f2e7e409d5713a58331d30c52932c431f023e657650fd679efd207216",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g-qjkePEXQA_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g-qjkePEXQA_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g-qjkePEXQA",
+      "label": 1,
+      "sha256": "c073d94939e08ec10f039419c009160eac51b8a6942432c505d54d9ee15120e1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g-qjkePEXQA_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g6jdqkcdgqk_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "label": 1,
+      "sha256": "253c8824c74313748562219faabdf88a0bea81b0ad10b742196798d0984f778c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g6jdqkcdgqk_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g6jdqkcdgqk_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "label": 1,
+      "sha256": "be7f097174d2b7e2cbfacd71e68c201d9a809c9fd0f1e758718153eb282cdf1f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g6jdqkcdgqk_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g6jdqkcdgqk_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "label": 1,
+      "sha256": "9cdfec9a44628533be2b55c3fafcf724b590831c8de272daea5bd4087eacba09",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g6jdqkcdgqk_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g6jdqkcdgqk_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "label": 1,
+      "sha256": "8072f8b0b086547eb9471ef950420c74d4999c482846946bfb048a6de6f428a1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g6jdqkcdgqk_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/g6jdqkcdgqk_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g6jdqkcdgqk",
+      "label": 1,
+      "sha256": "4833e4ee7cfeeb621ae9bfc66cff7609ed3dd2e39f36198b67c5c7e872a3239f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/g6jdqkcdgqk_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/hytjfg_354.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/hytjfg",
+      "label": 1,
+      "sha256": "d3ed34ab0b1f3babd6f64b9433c02c4166665cb0d8a7df926747d50dffe61aff",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/hytjfg_354.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/mwuiYEBdkJs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 1,
+      "sha256": "0506a5380a5b390b059beaa82e1528a83a2571284aede2a2d23db86925eec2e6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/mwuiYEBdkJs_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/mwuiYEBdkJs_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 1,
+      "sha256": "bbc975eda2cd54569424a7a79aa4f3ae55654a39598b381e32fe6887d7a89f2e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/mwuiYEBdkJs_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/mwuiYEBdkJs_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 1,
+      "sha256": "54e399aa71cdbb632629385a8eb589a5c300ca6fed7ad2d2a522225e8dc2540a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/mwuiYEBdkJs_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/mwuiYEBdkJs_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 1,
+      "sha256": "4b5742ca1e95b589d70bd2e31422ce424ec9274c2a08fe4a417d919818df82f9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/mwuiYEBdkJs_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/mwuiYEBdkJs_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 1,
+      "sha256": "65c9f7d02b7407248aead070fc07a364c79c9b065977082aed533e079c0becd1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/mwuiYEBdkJs_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/mwuiYEBdkJs_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 1,
+      "sha256": "c3fd5f05d9c2c5dd31f5142b3e4de760e60c865ac687f61c579186ab22fe5d24",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/mwuiYEBdkJs_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nVdn1krnTCQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 1,
+      "sha256": "cd534f708fef697264e14650d86f8e273e7f3ca4a3e2ac9956720a35efdbf359",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nVdn1krnTCQ_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nVdn1krnTCQ_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 1,
+      "sha256": "775a96be60847fb75fb6066d28465d0832cee3e6f6415d10090c129b8c998b7a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nVdn1krnTCQ_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nVdn1krnTCQ_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 1,
+      "sha256": "edb3c4582af19485ea7f07dc11c5b32341f4ed34b14ce30978c343ce636869ac",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nVdn1krnTCQ_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nVdn1krnTCQ_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 1,
+      "sha256": "aed34d09b59222425e8bea7d62d91693ba4c9673e41452fbc3ca67199931cf97",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nVdn1krnTCQ_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nVdn1krnTCQ_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 1,
+      "sha256": "10bf24dac8dba73b650f362dfcaec2e8fb518c388961ad7a9b0e6ba53da70440",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nVdn1krnTCQ_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nVdn1krnTCQ_6.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 1,
+      "sha256": "c6f6ca81376ff0c13266d55f521c4536724dfacb89a198154fc6bc5f083ac54d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nVdn1krnTCQ_6.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "91ee81cfe0a2f3133cc35f8bfcb276aa03dab46f9d6bae03d0d0e7a2da8ee27e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "fbbc3c2d460722c263dff78c4b898805290428da1c247eaa8a20a3e74088ab2c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_10.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "dae06b35cc289f40c7fa3bb78cc864a60e7cc6e66b5f61cdd81f584881672d13",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_10.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "9ee2d80dad3c7ed95deb0a767bef35a20ec212e2934e83914373a01e90452279",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "4abdda1dfc03f06ad663a0064c94b3705de7b5a7aecb7d87dd32159bf6a36ab0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "196aef99b4c12adaafb9c29706af5de953ad2e6ca4846007c767f66498a1e9e9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "accc01543166fd7837f4a6a977d312e85fbde925ef2eb97e7f97f7f4bcf4f13e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_6.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "1517384d630739bb52cdd2c8ef3387ed1c92f975be5277f0418c696a77dde22c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_6.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_7.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "a15e08033072fbddd1e30bc3c294feaa17b20116fa2cafd9a4b2e1466385344c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_7.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/nuf-d5GugL0_9.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 1,
+      "sha256": "c242801dc561024d8fe174d57aaea0fb2d3b0fda6932ecba7be5fadd007a2277",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/nuf-d5GugL0_9.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/qaAclucigpY_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qaAclucigpY",
+      "label": 1,
+      "sha256": "94226ad9faf5a823f5e32c83939a8e99c40edbc540871ce748ab0766cc09cc50",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/qaAclucigpY_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/qaAclucigpY_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qaAclucigpY",
+      "label": 1,
+      "sha256": "a3ff69ba4d80a0c10c7eb1b1f965c9e9439dadbdc70e652c3e7dad5b1c2240dd",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/qaAclucigpY_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/qaAclucigpY_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qaAclucigpY",
+      "label": 1,
+      "sha256": "62dead374231d1bacccb6291d74acd4835d1247099ec5501b4d80d1de5ed9252",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/qaAclucigpY_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/qaAclucigpY_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qaAclucigpY",
+      "label": 1,
+      "sha256": "c7090e829ec4411bbac086f8b0f260346d91d89f9cb3398f21c0f5353d6c2433",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/qaAclucigpY_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/tf_X7GtOGyE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tf_X7GtOGyE",
+      "label": 1,
+      "sha256": "9c4553091165067d69c3985e504f18ca89237d2086f3ac9e3fb44a96986f728b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/tf_X7GtOGyE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/tf_X7GtOGyE_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tf_X7GtOGyE",
+      "label": 1,
+      "sha256": "aa4c3f71cd98df18f3520d76368ec334d941a9ab09e2f013a38c2fedb1229deb",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/tf_X7GtOGyE_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/tf_X7GtOGyE_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tf_X7GtOGyE",
+      "label": 1,
+      "sha256": "50ae9f6a7be17cc6b57efc5d89fcf016db0b4dc917749f5b41ec7e1a5e3a4904",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/tf_X7GtOGyE_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/tf_X7GtOGyE_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tf_X7GtOGyE",
+      "label": 1,
+      "sha256": "23429671d9292422d22e6891ad74f109e9fede2c69cac86bbc1dc97f9f4b9ce6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/tf_X7GtOGyE_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/trtrhrt_1039.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/trtrhrt",
+      "label": 1,
+      "sha256": "9b555697a177d10802ccea71ddbc4e391f977b7a950891fa5c00a384b993f903",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/trtrhrt_1039.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/trtrhrt_1040.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/trtrhrt",
+      "label": 1,
+      "sha256": "97c4b913bf17ab80076fea8bbc89778fdf777ef51020140d0e95ed98d95c53db",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/trtrhrt_1040.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/trtrhrt_1048.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/trtrhrt",
+      "label": 1,
+      "sha256": "bf9f18a2870d364b604a83820d440ee37faf16049e177c3883312b67de555b93",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/trtrhrt_1048.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/trtrhrt_1049.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/trtrhrt",
+      "label": 1,
+      "sha256": "ddd37b5c5f47e8b6f46eadae8529572e7f9348a75a123833a71d2ed9f905ce13",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/trtrhrt_1049.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/trtrhrt_1050.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/trtrhrt",
+      "label": 1,
+      "sha256": "ebdb2ee85b608c3b0e3212bc815ce6da817cc02eac16c61702ac05bb52a6fa18",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/trtrhrt_1050.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/trtrhrt_1053.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/trtrhrt",
+      "label": 1,
+      "sha256": "179efea46209966618e773aa7f05a3a29a34dae7700cbb5545cec7a0de846ea9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/trtrhrt_1053.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/trtrhrt_1054.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/trtrhrt",
+      "label": 1,
+      "sha256": "460ca0d8868b5b858afb0e0c200bf3a16caefc872e25252ddea49afd73106297",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/trtrhrt_1054.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/v4dhdnsxiX4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 1,
+      "sha256": "3ef13ec0b48bd835c294db4106224eaa21511ee90f463ba05c07d7e3cf0da9f5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/v4dhdnsxiX4_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/v4dhdnsxiX4_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 1,
+      "sha256": "20716ab09997668ad01a45982116c53a7cec1fc69c5bc86e40b7bf51a308d882",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/v4dhdnsxiX4_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/v4dhdnsxiX4_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 1,
+      "sha256": "802debac04ad3976abe5817e7ab3fff654f2e339fe912a7727352156316db292",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/v4dhdnsxiX4_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/v4dhdnsxiX4_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 1,
+      "sha256": "62209bae3cd045edd9735a206b94716c57e80a7dffa9ea9cff4682828a60ad64",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/v4dhdnsxiX4_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/xDjgfhGt-YA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/xDjgfhGt-YA",
+      "label": 1,
+      "sha256": "a8610bde261a3a0a99deda542ebc09210bfb674e343ea169613e121239ea1bd5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/xDjgfhGt-YA_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/y_vX9FtjLaQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y_vX9FtjLaQ",
+      "label": 1,
+      "sha256": "8be8098b178287b3bc0ed05ea009159ae6ad71c2e6c7055da5380f976ccdc8c3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/y_vX9FtjLaQ_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/y_vX9FtjLaQ_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y_vX9FtjLaQ",
+      "label": 1,
+      "sha256": "c7130072d1c5e3f1711fda8e3ff05b90e3a23079f8e4e0cfda586206f7a8bf7d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/y_vX9FtjLaQ_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/y_vX9FtjLaQ_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y_vX9FtjLaQ",
+      "label": 1,
+      "sha256": "cb1e1fa1a19b15948aaa5b45a4c3ee0ad509474d492a37536da75bbb90f2c925",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/y_vX9FtjLaQ_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/y_vX9FtjLaQ_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y_vX9FtjLaQ",
+      "label": 1,
+      "sha256": "239a654621b6a3e2571cd2193468b41d9b6715614ad0165bc6a69ec557785e66",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/y_vX9FtjLaQ_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/y_vX9FtjLaQ_4.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y_vX9FtjLaQ",
+      "label": 1,
+      "sha256": "6b125518154dfbc94eeea6b27eff7fd0261f14d45543940a4aa6b3124decb507",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/y_vX9FtjLaQ_4.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/y_vX9FtjLaQ_5.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y_vX9FtjLaQ",
+      "label": 1,
+      "sha256": "9989c748dc16e0dc1636e1910e6a16fce0719f87b408dd9bc7559aba9eb40fa8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/y_vX9FtjLaQ_5.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/y_vX9FtjLaQ_6.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y_vX9FtjLaQ",
+      "label": 1,
+      "sha256": "134bfa1a1bfab3f965b820f51b974ec64d65092e0f166546fe2bb119e7f7a469",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/y_vX9FtjLaQ_6.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/zOqs7Oh9oDM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zOqs7Oh9oDM",
+      "label": 1,
+      "sha256": "3357dd3033b9cc0f23509d7d5e7423c9347a14d5678c96a173c93e22a413ae6d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/zOqs7Oh9oDM_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/zOqs7Oh9oDM_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zOqs7Oh9oDM",
+      "label": 1,
+      "sha256": "9d2dac8b2300934d5b81095215159569759024983f36d9635ffa57a6ccd3b9b8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/zOqs7Oh9oDM_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/zOqs7Oh9oDM_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zOqs7Oh9oDM",
+      "label": 1,
+      "sha256": "d3f19925cdbc0910f81415e6d12389ec64ceaf2b929abc94aab3fa9ada9c3776",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/zOqs7Oh9oDM_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/Fight/zOqs7Oh9oDM_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zOqs7Oh9oDM",
+      "label": 1,
+      "sha256": "b310982b28d954b95ca63d78f0028127339f000dcadb10b3f033f1cc72ba0032",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/Fight/zOqs7Oh9oDM_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/10uSOcwS_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/10uSOcwS",
+      "label": 0,
+      "sha256": "767d87ec3020ad2dae54c0f26bd175812bf306949fc0b8a3a894f82ec932880c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/10uSOcwS_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/1AURh0Wj_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1AURh0Wj",
+      "label": 0,
+      "sha256": "8fd818f1f4356e4fe032b885995795bed76787e7f6adc504dd90d38ad1b3b3f3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/1AURh0Wj_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/1MVS2QPWbHc_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 0,
+      "sha256": "7179445dc367d680e9796c6f37cc8dab18cc9358e488aa08c92a592733e5206a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/1MVS2QPWbHc_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/1MVS2QPWbHc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1MVS2QPWbHc",
+      "label": 0,
+      "sha256": "ed93d0d590317f957056f76733bd1d96ddc04ee729930c8fd1e40c3684aa1465",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/1MVS2QPWbHc_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/1W8hsVvyKt4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1W8hsVvyKt4",
+      "label": 0,
+      "sha256": "37ed9b43f7f06aad03ac09f204c713d4a7ebb1722502fe2a50ecd7b7c98e2d10",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/1W8hsVvyKt4_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/1W8hsVvyKt4_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1W8hsVvyKt4",
+      "label": 0,
+      "sha256": "e9e1ce51ed6a4867608e42d3db76802e1eaf28acc44c3e493313771450928f15",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/1W8hsVvyKt4_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/1W8hsVvyKt4_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1W8hsVvyKt4",
+      "label": 0,
+      "sha256": "7ef88f45f37df3db397b79dc5ced8b8a954967eb7b1f9bd2ff73ee1f913dcb35",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/1W8hsVvyKt4_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/1W8hsVvyKt4_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/1W8hsVvyKt4",
+      "label": 0,
+      "sha256": "b79be83ddff1b73ab12b6192f7b3f37831b48995c5daf1fbedf4a77fde4e3114",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/1W8hsVvyKt4_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/2lrARl7utL4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/2lrARl7utL4",
+      "label": 0,
+      "sha256": "a6651f97556bd9ad3acabc8f635bd95520289402195afda613bb97a8aad500ab",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/2lrARl7utL4_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/2lrARl7utL4_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/2lrARl7utL4",
+      "label": 0,
+      "sha256": "bc673a720441bf3d03b6244dd7998084a078dcef0e13f62a84866ae21473b3b3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/2lrARl7utL4_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/2lrARl7utL4_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/2lrARl7utL4",
+      "label": 0,
+      "sha256": "81e035d64d11b0f44f8cd89d8e43c4421a9a44303ab3cfec73a066a22bd7300e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/2lrARl7utL4_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/2qFnVnnZ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/2qFnVnnZ",
+      "label": 0,
+      "sha256": "b71c0e3512697d2c0d9988056ff064d3c80d2307ac526ebf17c85d090a812162",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/2qFnVnnZ_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/32wXo9Dt_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/32wXo9Dt",
+      "label": 0,
+      "sha256": "9b54e3e5a3de90ffe84c91c0b4c83615c0f4018b30978623438b06b7b5b79530",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/32wXo9Dt_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/39BFeYnbu-I_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/39BFeYnbu-I",
+      "label": 0,
+      "sha256": "e22725cf9e37f596bc99f6438aecfe5034b9c7f41b8f682f2a82092ec5dc872a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/39BFeYnbu-I_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/4I1DGWsh_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/4I1DGWsh",
+      "label": 0,
+      "sha256": "1adfa7c4a9eebdd5ba21144678d28acc6469c96d7227b22fd42cf50dced7e4ae",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/4I1DGWsh_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/4p2iGvo8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/4p2iGvo8",
+      "label": 0,
+      "sha256": "78fd8bb24e09ac1e3d1a70c2c90acae0b7dcd3f0bff36bf714c14a9ad8839d35",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/4p2iGvo8_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/66U2c3YMjOI_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/66U2c3YMjOI",
+      "label": 0,
+      "sha256": "a4ce8c30e51199e63bef3be1e3edf6ed8dde1452e7915d7a2bb5a6c45ba1f1d3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/66U2c3YMjOI_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/66U2c3YMjOI_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/66U2c3YMjOI",
+      "label": 0,
+      "sha256": "89d83176ab38f864338afd6a8c0ead3b833aeabf36f5ab349fe7af2ad78aae5f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/66U2c3YMjOI_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/6Rl7q_kXYbg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6Rl7q_kXYbg",
+      "label": 0,
+      "sha256": "aeac65cd143f2b6cb50efbfb22812062fcb34b9d9f3a14f68140bef3e528fd41",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/6Rl7q_kXYbg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/6doZoiaG9PM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6doZoiaG9PM",
+      "label": 0,
+      "sha256": "df27dbecd3d0c6a92e89e692c21ed46989da00b3349bca25d01cdff7d984f343",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/6doZoiaG9PM_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/6doZoiaG9PM_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6doZoiaG9PM",
+      "label": 0,
+      "sha256": "6e84e1898b0272e1deaa0b39b661cec37cab174b44f44601816e2a34ac78939e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/6doZoiaG9PM_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/6doZoiaG9PM_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6doZoiaG9PM",
+      "label": 0,
+      "sha256": "387eba1105ff3b6f1b96d48e96802092b749b4ff2c34bc16e57c8cec2ad2ca74",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/6doZoiaG9PM_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/6doZoiaG9PM_3.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/6doZoiaG9PM",
+      "label": 0,
+      "sha256": "ffca5df374ef6722e9a7672413e9402a8d3f131fa9f7cabf8cf8b817f40063a8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/6doZoiaG9PM_3.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/7emxm3za_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/7emxm3za",
+      "label": 0,
+      "sha256": "01bd5774132a320fc22026755183f7472cf5dd64df66db4cf7372f56df0f2c58",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/7emxm3za_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/7gLKFV5voOg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/7gLKFV5voOg",
+      "label": 0,
+      "sha256": "a421f68b22ec2622bd8e6ff0a4377d7686b42e86526abd4dbb014d781fc4f90b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/7gLKFV5voOg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/8SmT9rE9_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/8SmT9rE9",
+      "label": 0,
+      "sha256": "b4a4604309d5fdcc888f81caee9441b8c8f99ad3a367e2383a102a5a1b306508",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/8SmT9rE9_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/8m3onRfr_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/8m3onRfr",
+      "label": 0,
+      "sha256": "fd25846448421c4e04f1bb0f4f891eddb26f8e9d2b1c02fc7ede402d0c5eb7d5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/8m3onRfr_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/8s3rES1a_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/8s3rES1a",
+      "label": 0,
+      "sha256": "98d97c91b80ec105d50e7583a7a305ccb19d987f29c3f2d1097f6ede9694e4ea",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/8s3rES1a_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/8tWVjrUW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/8tWVjrUW",
+      "label": 0,
+      "sha256": "0a33992023637c30eb7d5316bd5ec74eed9e24ab35a8f7d02903d98865ceff7f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/8tWVjrUW_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/9JxNZtUK_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/9JxNZtUK",
+      "label": 0,
+      "sha256": "257376209b0b1b7674937786c8d38daa1f4246c26186fbd1bd6469376ddfea48",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/9JxNZtUK_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/9kly-mpQczg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/9kly-mpQczg",
+      "label": 0,
+      "sha256": "409b8a8223c1b7d006545ea6b0cdf48190c1b5aad2a5c920142a472f62d2dd1e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/9kly-mpQczg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/9kly-mpQczg_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/9kly-mpQczg",
+      "label": 0,
+      "sha256": "df7465895b54ad96e6eda0e1d8a8a6feba397dafb814f11c6c9bed5f999d43af",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/9kly-mpQczg_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/A7FCl8G35Cs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/A7FCl8G35Cs",
+      "label": 0,
+      "sha256": "120b6dd5e3e6cff4e3fefacfbe3684b265158b82006e51769ad446c281492d5d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/A7FCl8G35Cs_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/A7FCl8G35Cs_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/A7FCl8G35Cs",
+      "label": 0,
+      "sha256": "02073d5ebb484c83675e910281786a351659fbd5f395e9fae6de961f5a881128",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/A7FCl8G35Cs_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Assault006_x264_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Assault006_x264",
+      "label": 0,
+      "sha256": "69a0b74c69c5de900d577f39796050b26a79fd139c94eb9d4c830322811ebee3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Assault006_x264_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Assault006_x264_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Assault006_x264",
+      "label": 0,
+      "sha256": "19cc565d176bcba8b80676b0e6f8578101744a23fc0b522bf8671fc2ab1ac8a1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Assault006_x264_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/BOnEkkm1_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/BOnEkkm1",
+      "label": 0,
+      "sha256": "50252d5d974a1ab20c3f4a9bf3264abf4b0e9f222abc517e108b2611bafa3005",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/BOnEkkm1_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Bp3wCVsS_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Bp3wCVsS",
+      "label": 0,
+      "sha256": "98da52b67ab35189b434b9bedef85657058a018e078841dc1a0d85c88f4ae033",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Bp3wCVsS_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/BySljls4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/BySljls4",
+      "label": 0,
+      "sha256": "e5718bd1e86f8ac868d5cb3f29368788ce3a5d9f638ac242b4366bf87114f3c2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/BySljls4_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/CrBTbDcb_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/CrBTbDcb",
+      "label": 0,
+      "sha256": "b3a83bed3aea9411a11577e25b7adfbefe81b02e84b8ed2aab8f73d048a7f59f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/CrBTbDcb_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Cw0HuNI5_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Cw0HuNI5",
+      "label": 0,
+      "sha256": "d20c82d8a2e7745232bec69649c8013392d627e415cbee7fd0505ad74e49c082",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Cw0HuNI5_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/DeCoZoey_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/DeCoZoey",
+      "label": 0,
+      "sha256": "d0e1ee0d373dc6588936c5f12fb87381ae86affbcf639ae5657d57242d57f95b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/DeCoZoey_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/E9SvEiNt_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/E9SvEiNt",
+      "label": 0,
+      "sha256": "eda491abd97d141f965cc801dee52a6a7571192d78db5d528565c69b996d337d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/E9SvEiNt_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/EB08Cq4t_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/EB08Cq4t",
+      "label": 0,
+      "sha256": "d177565a3b04ebd7b73c641bc2e87669c4d9a3d14301bab8bbcae2fac7783a93",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/EB08Cq4t_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/EFv961C5RgY_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/EFv961C5RgY",
+      "label": 0,
+      "sha256": "0ee63be1975b8f4e69f5949884ed1f7045dda05248ad7125e15ba0ed4671188e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/EFv961C5RgY_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/F6kgeh23_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/F6kgeh23",
+      "label": 0,
+      "sha256": "7a8c293c30d0d9ea65872de9036d69ee58f296a539d7ee105864c0551109ef02",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/F6kgeh23_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Fds7C6sp_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Fds7C6sp",
+      "label": 0,
+      "sha256": "bed46bea1d9fb24c84e116ed3cf825f677605405ef0d5c44c55bc2c665d89da2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Fds7C6sp_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/FpDZIe2z_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/FpDZIe2z",
+      "label": 0,
+      "sha256": "0c348a091397c573c2dcb8ecdddd86e7352e9d1f9e12786ed30195c836f56e9c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/FpDZIe2z_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Fwhi4UNI_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Fwhi4UNI",
+      "label": 0,
+      "sha256": "14bb7d6ade3984ba04c8d0c4c82a4b6582f12e18ec3ad9d467e499d5986ca46b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Fwhi4UNI_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/GCgD8AkV_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/GCgD8AkV",
+      "label": 0,
+      "sha256": "21d1bb7049f11325fe15a6ea4dcc339bba440a6cd40350cdb259be9a8ae04ec8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/GCgD8AkV_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/GXvqyqYi_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/GXvqyqYi",
+      "label": 0,
+      "sha256": "170bcd18776b4ea46c0983989706cdc3774d56daf98575d89685931f9bab9753",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/GXvqyqYi_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/GYvqfFzN_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/GYvqfFzN",
+      "label": 0,
+      "sha256": "f177068f03b65d5c98224cc7ef5700cd59bacdf10afe114057d5d8b5704172ef",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/GYvqfFzN_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/I-QiUMPTWNE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 0,
+      "sha256": "d34a7424b97ac02d32c4ee674913c8b1b7934ec3579574a6c2e6a52d9aa38502",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/I-QiUMPTWNE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/I-QiUMPTWNE_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 0,
+      "sha256": "93b4ad78df61d4519c99d432393a861f8cc1255718c974facd80c987f3bfda23",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/I-QiUMPTWNE_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/I-QiUMPTWNE_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I-QiUMPTWNE",
+      "label": 0,
+      "sha256": "1bf9a455bd6a35904b799217620fba50e2c11822a3b959189df2a74cc24eb237",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/I-QiUMPTWNE_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/I3rTHE3L_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I3rTHE3L",
+      "label": 0,
+      "sha256": "5f5c98f73b86538e42241bfa2f5dad7335e3f9cfa6e8aa9b7615cec75a438630",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/I3rTHE3L_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/I9OYGpUd_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/I9OYGpUd",
+      "label": 0,
+      "sha256": "2b172fa833214009ea9a98018c811949036c33f5cde22175d2e35e18c2c69e26",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/I9OYGpUd_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/IMA4zYs83Lo_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/IMA4zYs83Lo",
+      "label": 0,
+      "sha256": "779378e3558f1c14c956bc6cdd4101565a59f76b7c01e89184a68359827f3dd5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/IMA4zYs83Lo_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/IvimSdBV_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/IvimSdBV",
+      "label": 0,
+      "sha256": "9aebef3b0e80a9ae2a5f0f0f74e11d4ce5675b5150877dc436deab73d308625e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/IvimSdBV_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/JECBfnp2ZXc_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 0,
+      "sha256": "cf97d7371f3e62a7c68b54edb2fbe6adccef6b61fa3a11b1e0980d359c35d795",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/JECBfnp2ZXc_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/JECBfnp2ZXc_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 0,
+      "sha256": "5f9921c1b8d9bfc24c221da58bc5cb0b2d96d301d2de7add715e45670ed8fb00",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/JECBfnp2ZXc_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/JECBfnp2ZXc_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JECBfnp2ZXc",
+      "label": 0,
+      "sha256": "5aab4499028711ddbef80097e417a2ad3915939bcb25b8cf76816651a6bb930f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/JECBfnp2ZXc_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/JOMXfA1R_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/JOMXfA1R",
+      "label": 0,
+      "sha256": "8dcb609fc023676af06a9c41e4e96498c76dd165d47c608caea051395a0a482f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/JOMXfA1R_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/K4qpMWJS_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/K4qpMWJS",
+      "label": 0,
+      "sha256": "e0b7f4a027d367a8dcccfb1cfc1837bb8f43582cb9b3c5271dde923fc6572da2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/K4qpMWJS_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/LKdiIccO_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/LKdiIccO",
+      "label": 0,
+      "sha256": "cc8648d3490c6d82a75bcf643698f9b0cd13775da2b9b654afb0f1ccab0b48a4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/LKdiIccO_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/LoQZojhn_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/LoQZojhn",
+      "label": 0,
+      "sha256": "0d3bffd42e51daf85a64ebe850dd18fa27bee04e7a7580bc967e7ffe0098e044",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/LoQZojhn_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/LruY67tu_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/LruY67tu",
+      "label": 0,
+      "sha256": "b243bf72a452048d84ef03e488bed44479fdbb2a413f9d2e11791a17f0a92ce1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/LruY67tu_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/LtfqEsod_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/LtfqEsod",
+      "label": 0,
+      "sha256": "2b38f92365668fe8134fbc72077909158773289b2d6c8673764ca37a6b61aea0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/LtfqEsod_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/MrEU15Ug_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/MrEU15Ug",
+      "label": 0,
+      "sha256": "37a921f06db239ce74b6f673fb3406374bdcca3b611937751945b156461c06e8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/MrEU15Ug_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/MxkTo5F-nvU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/MxkTo5F-nvU",
+      "label": 0,
+      "sha256": "d011e658634721e92f592f88cf1f4332f657ebdbc68e519b12c1b8da3d2a22c0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/MxkTo5F-nvU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/N8M1mmW9_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/N8M1mmW9",
+      "label": 0,
+      "sha256": "1a5167006b9d162c47f74288631b41bc373b60479628e144dbdc4b4397983dc7",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/N8M1mmW9_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NQpYodM6_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NQpYodM6",
+      "label": 0,
+      "sha256": "6bcb404ecebc0106b294f60128683223b835e65ad1a6ad9ed8952e0a64f97d51",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NQpYodM6_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NW4ndzCa_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NW4ndzCa",
+      "label": 0,
+      "sha256": "85d07c6ba1ebc48f8064274d65d56159eabbcb4379a0ac9c138dd81608d79367",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NW4ndzCa_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NWIc3Yat_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NWIc3Yat",
+      "label": 0,
+      "sha256": "ba46ff1471b7933f81fcbbc05377cb2f7e49ddc42eb13f651cea9a25c3794184",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NWIc3Yat_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NWqRgoGh_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NWqRgoGh",
+      "label": 0,
+      "sha256": "6898a568477deb1ac25872edfd255a631670046b9f4d49ffae9abdd7a0d09187",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NWqRgoGh_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NYvOWjLU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NYvOWjLU",
+      "label": 0,
+      "sha256": "fffda0aa7e5bf678448a56bbfab1e261ab6f163c465e0ac3fc6e5305c5afddbf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NYvOWjLU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NeyOxUHJ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NeyOxUHJ",
+      "label": 0,
+      "sha256": "6bacc3fc32aec068f1ae8095b3bb6c27d5eb60e8b2b81b4949c3145a235937f1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NeyOxUHJ_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Nlopikk0zhE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Nlopikk0zhE",
+      "label": 0,
+      "sha256": "2014d9bf19c03cc650b9eddd71e4208f7ad4383039bef39da0e04256f3b22908",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Nlopikk0zhE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NnUOjff0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NnUOjff0",
+      "label": 0,
+      "sha256": "62606229fb9b8fe04a2361ae5ac4f9c81b7a0752b3fa1b240223e32866a3ca24",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NnUOjff0_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/NoUdd8wq_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/NoUdd8wq",
+      "label": 0,
+      "sha256": "cf10d69a2f46e4c3f5f4413b21ea3aba494c1a5dfbf0a208eadbae90e27a0742",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/NoUdd8wq_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/O2rd3LTv_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/O2rd3LTv",
+      "label": 0,
+      "sha256": "d1cd4ead81b7ee16bbe4321dd69932598612d2deb5b2b9931537f5da93f2fd7e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/O2rd3LTv_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Ob0YCDgS_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Ob0YCDgS",
+      "label": 0,
+      "sha256": "aa03aaa9dd2315081c87d0d3ed755a66f140f9b2026360c3b31171e119fcf7fe",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Ob0YCDgS_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/PL8idmS7_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/PL8idmS7",
+      "label": 0,
+      "sha256": "40a43605828d7ccc25b0cdcbc0e4e19db82a610d4def4ae7a2753916b4b55ca1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/PL8idmS7_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/PNgE-OKjhgU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/PNgE-OKjhgU",
+      "label": 0,
+      "sha256": "f5fc9c6d8017da3d953b2bb198bed506c46ef1901de71a1aef6a40d1d96c028d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/PNgE-OKjhgU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/PNgE-OKjhgU_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/PNgE-OKjhgU",
+      "label": 0,
+      "sha256": "095ca1132b14bee40048eade46635bfd9f50c24ee6465afff7ddb773af5c129f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/PNgE-OKjhgU_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/PaTrwJbs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/PaTrwJbs",
+      "label": 0,
+      "sha256": "d79b1b1d6cb9452a76e1e672dd79dbe1785c4d8850de85956790b2ca5d658657",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/PaTrwJbs_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/QRJFLxqK_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/QRJFLxqK",
+      "label": 0,
+      "sha256": "2b7286f4f32b0b6297d76bc3ff87c42697bb8bf99be0e0f7de2c7d489a001b9d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/QRJFLxqK_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Qj3oZsaqNGE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Qj3oZsaqNGE",
+      "label": 0,
+      "sha256": "da30fa0bb24b08905a2856ac547569762b3eb4d42d4831fa205c85ac086ed570",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Qj3oZsaqNGE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/RIXaF_TkLlU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 0,
+      "sha256": "48f08db030bb14a69c7dcb065ba69aa835c81289b2ac69ef4d11616e406a4d47",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/RIXaF_TkLlU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/RIXaF_TkLlU_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 0,
+      "sha256": "6781ea04b8fab0bdfaf83deb22031f98612c6f547f54635a0af30cc546758665",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/RIXaF_TkLlU_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/RIXaF_TkLlU_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RIXaF_TkLlU",
+      "label": 0,
+      "sha256": "fa0481f1147e170e4ca3fdc67490669acc1d10cb28476f94a5af228bde17993c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/RIXaF_TkLlU_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/RQt37bnC_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/RQt37bnC",
+      "label": 0,
+      "sha256": "a5316978722a5511be612c12402f34ea3c0a707635118e893dbf359ae0ed570d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/RQt37bnC_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Ry5c1PbcIa0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Ry5c1PbcIa0",
+      "label": 0,
+      "sha256": "ce7c8c685cdea2d7031761b273ed0fed9e237f8f765ecc8b82cd9762cd4b71b1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Ry5c1PbcIa0_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/S8jXc3sP_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/S8jXc3sP",
+      "label": 0,
+      "sha256": "637ac41b5f6e4c36b0b4b1f4a1ef54166e0cd6f5f6d6fdc5f85720463f9c1db6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/S8jXc3sP_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/SJRnWfHAx_E_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SJRnWfHAx_E",
+      "label": 0,
+      "sha256": "3c2810642d6fb27441e48a500283edfabf64f1d9e846738ee59b45d3088c09c0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/SJRnWfHAx_E_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/SJRnWfHAx_E_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SJRnWfHAx_E",
+      "label": 0,
+      "sha256": "4bd7b548346af53b978aa9dc6c4aed852503deb107a5160f6a7bce8927bae185",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/SJRnWfHAx_E_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/SJRnWfHAx_E_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/SJRnWfHAx_E",
+      "label": 0,
+      "sha256": "cbab8a4b893bc2040661860c9fa19ae08d62affc6574f6d1449ea99cea0ab9e5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/SJRnWfHAx_E_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/TP6mtOzL_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/TP6mtOzL",
+      "label": 0,
+      "sha256": "be0da3f8b52af8637c3df18d25f3257968164d365a85403fa4bedd6b611e5e24",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/TP6mtOzL_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/UoS3KEYq_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/UoS3KEYq",
+      "label": 0,
+      "sha256": "aa4c84ecaa95337045cb2ae7076e156476e50e98c7891a6efb4182020cd1a422",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/UoS3KEYq_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/VF8M3gXp_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/VF8M3gXp",
+      "label": 0,
+      "sha256": "4897fe1431adc3da3c5575906299ea917e77c06e9ba987a27a6e1cfaa920d66f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/VF8M3gXp_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/VGKvz9qZ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/VGKvz9qZ",
+      "label": 0,
+      "sha256": "f32f7e839f69b1e9468dab836e6356c1a82541c361f2c58ff6d9f845628dd3d0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/VGKvz9qZ_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/VIPpAkyG_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/VIPpAkyG",
+      "label": 0,
+      "sha256": "e2b2288ae97774ffa7e2e58c9d741a0c8481121220a9c97c3aeb3ce95e3d8d1e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/VIPpAkyG_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/VTOPSZvF_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/VTOPSZvF",
+      "label": 0,
+      "sha256": "99958c760766bb6c612636981f0e3cd18a19eeb437c2129a8a60af0e28c02354",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/VTOPSZvF_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/VVQBImyG_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/VVQBImyG",
+      "label": 0,
+      "sha256": "5c15a414a01945c68c37932e1eeb4da542ec4001d0a88f6f6ecb67f8ad420830",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/VVQBImyG_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/VtIQbKvy_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/VtIQbKvy",
+      "label": 0,
+      "sha256": "a88daf11350ff61430d2c9666aec6c364ae82454d6f5437666205fef0abe5165",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/VtIQbKvy_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/VzHfmJeI_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/VzHfmJeI",
+      "label": 0,
+      "sha256": "112a12fca674427f9b88b6412ad38e30f2019714488ae330436772e0de7bfc9a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/VzHfmJeI_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/WPXtCPPS_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/WPXtCPPS",
+      "label": 0,
+      "sha256": "4721724758d84a178ec5e5ff4370d90aff8eeaf8994558c7cae341775ab5f3a0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/WPXtCPPS_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Wq0BuA8GM84_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Wq0BuA8GM84",
+      "label": 0,
+      "sha256": "a3696ed38d24916856cfeb2c784e02498f4bd31d450f397f2efbe9125d33520b",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Wq0BuA8GM84_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Wq0BuA8GM84_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Wq0BuA8GM84",
+      "label": 0,
+      "sha256": "20317c23d72a20b6871e9cd1832c5c8d8d1f388b6de8ff5a0bf5618a85f414a1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Wq0BuA8GM84_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Xcd0v-KhKL4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Xcd0v-KhKL4",
+      "label": 0,
+      "sha256": "8b6aa9cacf57f90f1dbe06687327eea5e0eaea35f1909b8b5473c5b8d7ff85db",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Xcd0v-KhKL4_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/YDOJvzChqSg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YDOJvzChqSg",
+      "label": 0,
+      "sha256": "e320fcc9ca810d09afa4ff6a96c51d8be45b03d4eaab3ed19c981143d1c310a8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/YDOJvzChqSg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/YL1qlr23_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YL1qlr23",
+      "label": 0,
+      "sha256": "3a70bf80383851deaedc1660a8896c5f969ad7ff9bbfbf4c0033681dce3f2c10",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/YL1qlr23_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/YYCGcBuE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YYCGcBuE",
+      "label": 0,
+      "sha256": "fed186619e83a3afd03a602b1f9daf88b9048f0498eefa4811e4d0991df8fd33",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/YYCGcBuE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Yf55ftZR_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Yf55ftZR",
+      "label": 0,
+      "sha256": "ad97e91bc75643a8903f309b055179a6e1920c8ccc6712bcb42fd8efb619ed05",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Yf55ftZR_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/Yma07mlW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/Yma07mlW",
+      "label": 0,
+      "sha256": "42512adfb9db046eedd516c65b261cebd4feff31ee11db16e63605cafc80e14d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/Yma07mlW_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/YukOkfIj_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/YukOkfIj",
+      "label": 0,
+      "sha256": "208ea48f5f12d213c161caef2d50f8257203a3f37fd05688d30a0d9fac02b595",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/YukOkfIj_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/ZCUy99AN_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ZCUy99AN",
+      "label": 0,
+      "sha256": "1fe0659892865e619a787024f78f63efa910039f89d77d5eee69dc15f238c4f9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/ZCUy99AN_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/ZCa5f4yq_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ZCa5f4yq",
+      "label": 0,
+      "sha256": "61995a12373478afae61e1c5ba94338f4d30c8ccef047645bc20f59c48d87e37",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/ZCa5f4yq_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/ZwhC7Kyg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ZwhC7Kyg",
+      "label": 0,
+      "sha256": "dc229675e1627cd269b2558b0ce514d94957cf95c69c8c9d2eb82af46cf72742",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/ZwhC7Kyg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/aZxUVVqk_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/aZxUVVqk",
+      "label": 0,
+      "sha256": "ecceb3d496b93572df2af3cd5c167b8e6dcbd7491686c8731863a137ef087cfb",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/aZxUVVqk_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/bW2vHhYbzHM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/bW2vHhYbzHM",
+      "label": 0,
+      "sha256": "60453b83ed6221330e2d5e2da5573e6933712a5189fbafceb22ae34471ab3a2c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/bW2vHhYbzHM_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/bW2vHhYbzHM_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/bW2vHhYbzHM",
+      "label": 0,
+      "sha256": "69728c00a9cac7be841e510d1328d86b6f78000cb37529293950fca168866d8e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/bW2vHhYbzHM_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/cpFWuHXF_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/cpFWuHXF",
+      "label": 0,
+      "sha256": "651994792324cb0f80720bf4ea5a71212567ae01f95478a104e4bdbbd052baba",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/cpFWuHXF_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/cw8fPfUL_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/cw8fPfUL",
+      "label": 0,
+      "sha256": "36a0155e4bea4dfcb22a695e9e296cc795bea4dcca2680d2ca82ac3e8d9431ab",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/cw8fPfUL_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/e8jli13nLaM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/e8jli13nLaM",
+      "label": 0,
+      "sha256": "a488c138a266bc2601651388620bb2749cce2246334a63e386f8bb6dfd2cb73a",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/e8jli13nLaM_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/eb4Oant1_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/eb4Oant1",
+      "label": 0,
+      "sha256": "8563cd5a3cc5feac6b85948f15b3e089f0f83413a0f2f9cce4374f3498e5b6fb",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/eb4Oant1_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/egQvmVL2_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/egQvmVL2",
+      "label": 0,
+      "sha256": "07fc3fc735c6e69d4c22ba9db0e7b9749a36f66a28a7d3be509ec78c44af8e69",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/egQvmVL2_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/etyiEs3j8x8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 0,
+      "sha256": "96e14ea46e12bb0d888e556563965162b2beb224c13af1d64724bec6cda8e7c3",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/etyiEs3j8x8_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/etyiEs3j8x8_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 0,
+      "sha256": "0cdcaa03f2da7d7d5172d30474a9d32d34324af5beea6117fe2afb8903aec4fb",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/etyiEs3j8x8_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/etyiEs3j8x8_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/etyiEs3j8x8",
+      "label": 0,
+      "sha256": "fc79130554cf00801dc1f671aed426a912eaa6fda838aca06880c51e33841bea",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/etyiEs3j8x8_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/fGyFpyjd_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/fGyFpyjd",
+      "label": 0,
+      "sha256": "7db5b96c66113beb87d8e8176992a45ac67326e15ae12bb29abcced60da8d1bc",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/fGyFpyjd_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/fO2vb61DcUk_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/fO2vb61DcUk",
+      "label": 0,
+      "sha256": "ff1a2d61a4222360439d2c858cb576bae973edad5fef29e44c55bb3bc1727949",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/fO2vb61DcUk_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/fO2vb61DcUk_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/fO2vb61DcUk",
+      "label": 0,
+      "sha256": "8867dd8af36e1c3aba8f967338f8f296d4b2ef708ffca586b54471aaed52409c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/fO2vb61DcUk_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/g7fqR4gn_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g7fqR4gn",
+      "label": 0,
+      "sha256": "a822952040187fb1c90dc0c83d15f11a9e1388d4ce83d8bc21cfa00a4096e425",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/g7fqR4gn_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/g8SVNUCm_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/g8SVNUCm",
+      "label": 0,
+      "sha256": "7d0689b6966c0b5e69d1a8341df23bf901de6a18df532c6a4f16015c2ca38c00",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/g8SVNUCm_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/gJV3TuKF_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/gJV3TuKF",
+      "label": 0,
+      "sha256": "e729e5b61a7109e79156e1bda90b977148a1be910747f107f9e2134b61043a88",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/gJV3TuKF_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/iE9hzgQD_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/iE9hzgQD",
+      "label": 0,
+      "sha256": "c712aba1efc5d8af17071da92426efe253d5b50cd07ff143cc55486a57296282",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/iE9hzgQD_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/iJ5Q1tar_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/iJ5Q1tar",
+      "label": 0,
+      "sha256": "aaecfc4798ce1f1e1b1bbe6e51d83ca205dfb9242a892f6037089fa725d175c9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/iJ5Q1tar_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/jpYrguiW_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/jpYrguiW",
+      "label": 0,
+      "sha256": "dd6d6b81e74e1ae34d20d087daba8cb2e83c7c2ca2e666a56039023562144800",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/jpYrguiW_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/kApoSGPK_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/kApoSGPK",
+      "label": 0,
+      "sha256": "f75bf944ae108c1196055567a693f45678abc1985c381fcc4bf7d88506179451",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/kApoSGPK_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/kMgCk8Ku_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/kMgCk8Ku",
+      "label": 0,
+      "sha256": "acfe7b5d558c719d3af668d65664a130716db6e8dfa13eabd75b3dbcc46f383e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/kMgCk8Ku_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/l82NDOvk_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/l82NDOvk",
+      "label": 0,
+      "sha256": "ca96bc60d2519a9f5e58947cd46d10d2b3488500701088e928f2fc47472bb115",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/l82NDOvk_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/mwuiYEBdkJs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 0,
+      "sha256": "68672eebd5d31756e009f4c4e91d39d0d2d3722da485139d7c9df4d3ab35b57d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/mwuiYEBdkJs_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/mwuiYEBdkJs_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/mwuiYEBdkJs",
+      "label": 0,
+      "sha256": "765458bd131791587d028e0d51b3a9ec47b9a4d7db4bbc3f384cbc76954d810f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/mwuiYEBdkJs_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/myaBOqJ3_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/myaBOqJ3",
+      "label": 0,
+      "sha256": "7d3da2c1a2b764d27430cd434376b0a463de86e3d5754d45b30b9e8231deb8c4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/myaBOqJ3_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/nTsOksk7_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nTsOksk7",
+      "label": 0,
+      "sha256": "88d2fde7e7940cd7b9806ea10ed76b94217dee32793a6bb5d654b4d2e897905f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/nTsOksk7_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/nVdn1krnTCQ_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 0,
+      "sha256": "89c3692893c47abc038627d21ca406e3e6ca2438727d433f5bbed3642f97039c",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/nVdn1krnTCQ_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/nVdn1krnTCQ_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 0,
+      "sha256": "42a1bdef9817d666eff633aa9e46d96648d04b4fd5ab46f65643011a0ff3edcf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/nVdn1krnTCQ_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/nVdn1krnTCQ_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nVdn1krnTCQ",
+      "label": 0,
+      "sha256": "9eb9f59ba5099420eb43096078e5e04de232d258eb44832ad07151a65f8d500e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/nVdn1krnTCQ_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/ngv36FBY_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ngv36FBY",
+      "label": 0,
+      "sha256": "39b52acfdb3b3b069c3cbdb70685e29e4649d25a23d57154584678b5cc993321",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/ngv36FBY_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/nuf-d5GugL0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 0,
+      "sha256": "d82c584c2b05ce2cd6991e7369b209f91328e6bcd53e5c3aaaae517dda0a6410",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/nuf-d5GugL0_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/nuf-d5GugL0_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 0,
+      "sha256": "016de49be25e527a2b667118d3e53920bef8bc1a2346faa7b45ab550f7d95463",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/nuf-d5GugL0_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/nuf-d5GugL0_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/nuf-d5GugL0",
+      "label": 0,
+      "sha256": "f552e486fcdec70132b84d069f15c1565e9d614c3c90362cc0f348565d00cd68",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/nuf-d5GugL0_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/oXeSTCLT_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/oXeSTCLT",
+      "label": 0,
+      "sha256": "8b8a80018eeb288727d78381a4b3210e41b04dd391b314e379f29b2569d6bc88",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/oXeSTCLT_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/ojZVUz7i_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/ojZVUz7i",
+      "label": 0,
+      "sha256": "4ba069709f7ac87d0a4f7c327c03125e60ff518f96d5f20982187b9d301c8e5f",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/ojZVUz7i_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/q4jlVJRb_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/q4jlVJRb",
+      "label": 0,
+      "sha256": "032579eacfbe22bde20b56c54deaee308052b309dd2d8107687fc11857c0b385",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/q4jlVJRb_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/qFfqTQm0_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qFfqTQm0",
+      "label": 0,
+      "sha256": "4e27abc73750ba9ee265848db029916ff8e0f6c2e9a9c3c05419b869ae046722",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/qFfqTQm0_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/qaAclucigpY_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qaAclucigpY",
+      "label": 0,
+      "sha256": "f4c7d4b59e68b26009b7bd43d0bcd922ebb261cdaf9435a67a5a24b0c2410fc9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/qaAclucigpY_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/qaAclucigpY_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qaAclucigpY",
+      "label": 0,
+      "sha256": "3e52e307c95b9bd7d1c9473bfd19a3f401e2d553874892496ce37868cee3c66d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/qaAclucigpY_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/qaAclucigpY_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qaAclucigpY",
+      "label": 0,
+      "sha256": "040b827df0d2bf57fc10d7d52337e4f61ddead03aaeca0da3e4e26965cf59c4e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/qaAclucigpY_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/qyRJeYN5_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/qyRJeYN5",
+      "label": 0,
+      "sha256": "4150e499982adb81f236393249fb9e9d79b4dc99b317e7d9e9f8e0147884a0f2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/qyRJeYN5_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/r0mVR4J6_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/r0mVR4J6",
+      "label": 0,
+      "sha256": "04a832f0c0995833c88eb4c20fae565a4aba338470608f26e93f07b33e145b76",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/r0mVR4J6_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/rJbh1niy_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/rJbh1niy",
+      "label": 0,
+      "sha256": "89f3d6fd3ff2530ff759858745df22d7a1d00b4f35e57fc519c78edbe8ea8808",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/rJbh1niy_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/rtSWit6k_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/rtSWit6k",
+      "label": 0,
+      "sha256": "c37ec08e6c904f0d1ce96b6eb05c91a8b030a2e843821a7a0236205e73ae5936",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/rtSWit6k_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/rwg8hp5X_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/rwg8hp5X",
+      "label": 0,
+      "sha256": "cbf761378e18f4bfcff4af08cf7682350f698df64ee2b334eb22a7ca84f977c8",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/rwg8hp5X_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/scznszmE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/scznszmE",
+      "label": 0,
+      "sha256": "9ba1336a9194e2eddbcade88953cc039f79ef5c620fea921b5693b39d909f2c1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/scznszmE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/tSk5CEXB_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tSk5CEXB",
+      "label": 0,
+      "sha256": "2c9935772dc2b529e3ddf0b1ea64d05e2cdaff1075c7a57bd74e1e7174b4c259",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/tSk5CEXB_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/tf_X7GtOGyE_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tf_X7GtOGyE",
+      "label": 0,
+      "sha256": "af0c1490182563e0d4523d1a7d0147ef3c9ead10d8e3cba8639ba183b473af42",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/tf_X7GtOGyE_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/tf_X7GtOGyE_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tf_X7GtOGyE",
+      "label": 0,
+      "sha256": "9257e25071f29adf055f707d0fc6c2c26680fdce268adb165f0fb772cc40940e",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/tf_X7GtOGyE_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/tf_X7GtOGyE_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tf_X7GtOGyE",
+      "label": 0,
+      "sha256": "8569e2080aff4d2faeb06dc3bbde5ae2b7e594b7ab53b1527ee00ba80d507cd6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/tf_X7GtOGyE_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/tivF4CAg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/tivF4CAg",
+      "label": 0,
+      "sha256": "906b52fd15caecf1b815da38c2d1ab87055ae911aed75b761ddd3e42286a9853",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/tivF4CAg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/twBrsDhF_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/twBrsDhF",
+      "label": 0,
+      "sha256": "6da502a9d6f6902ce136534f7d4d4f3ae36413cd9ce91ee387e0d0f5fd608482",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/twBrsDhF_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/u-VcErKk6Qs_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/u-VcErKk6Qs",
+      "label": 0,
+      "sha256": "2af3ad275a5e11bb7e74f401fbf930da8edc35d6d35b2c330b3dd6371c2c4ac6",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/u-VcErKk6Qs_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/uZLLdl2P_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/uZLLdl2P",
+      "label": 0,
+      "sha256": "4735174b850b94ac2fd34d14bc6eb2b479d398a9fa40095710ebf6cdbc6543e0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/uZLLdl2P_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/utRmPckr_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/utRmPckr",
+      "label": 0,
+      "sha256": "96b6b6725b33ba09a22ab5e808ad12ab83d10f725638e8f6ee556e1ef807ed75",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/utRmPckr_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/v1Sb6NhU_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v1Sb6NhU",
+      "label": 0,
+      "sha256": "ac437e5c21ecd3567d0d682aa7994a86badd92fe2d3a36a6b94c8969d03c8774",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/v1Sb6NhU_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/v4dhdnsxiX4_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 0,
+      "sha256": "8ae45ac2c572075ce18bd9f5f61b48a50eadac987352abe839fea8859561884d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/v4dhdnsxiX4_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/v4dhdnsxiX4_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 0,
+      "sha256": "ae1b084dee36f007992344194154011658167b9cfa3a9facae3b08ea5af27ed2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/v4dhdnsxiX4_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/v4dhdnsxiX4_2.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/v4dhdnsxiX4",
+      "label": 0,
+      "sha256": "4e2537d923b373a4d39f2229ed97fb1afededa37f2e8fb2aef5a819728b60b47",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/v4dhdnsxiX4_2.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/vAV3vIGr_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/vAV3vIGr",
+      "label": 0,
+      "sha256": "69a36ca00b17b37f29047fe997c9ffaee84e215e4bb46c2bfb35a01856b6b0ac",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/vAV3vIGr_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/vDeu44Su_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/vDeu44Su",
+      "label": 0,
+      "sha256": "cb06b70db1118d6f9fcede2203772826e3e95883ea2f49e7477b44272bdf436d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/vDeu44Su_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/vKUjLaXO_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/vKUjLaXO",
+      "label": 0,
+      "sha256": "891706a2990cea2a3764dce3c5ed7f2d072cec263a6ee35ed1eec81bec4bb8d0",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/vKUjLaXO_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/vXGRa5D6_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/vXGRa5D6",
+      "label": 0,
+      "sha256": "4d4379876d7c812099eb6df383585cc0189bca809867d2578e083dce57a615bf",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/vXGRa5D6_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/w6VytllR_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/w6VytllR",
+      "label": 0,
+      "sha256": "d157257c64f1e52503864071e7054f394d46212881e76c564050c90fc926adab",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/w6VytllR_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/wMcODEtzJIA_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/wMcODEtzJIA",
+      "label": 0,
+      "sha256": "2ba226bc358cf7a9d43e1f990c0bbe20a68da2b6b43b1fa9182d92c9079e1da5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/wMcODEtzJIA_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/wMcODEtzJIA_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/wMcODEtzJIA",
+      "label": 0,
+      "sha256": "1dd351b53c74958ab50aafd69810c12e917d9deed1993e72a4b9bb2fc3d870d4",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/wMcODEtzJIA_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/wyLoweAn_9Q_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/wyLoweAn_9Q",
+      "label": 0,
+      "sha256": "6dc1008da1f5a7cf50fc056d7a9f7ba65851dbac431c24817b0386eb7d20804d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/wyLoweAn_9Q_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/wyLoweAn_9Q_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/wyLoweAn_9Q",
+      "label": 0,
+      "sha256": "c7f96ca3216e6296dd62d2d6063490c36111cfbfa0cf80ab7e44824657a70b67",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/wyLoweAn_9Q_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/xRbCHA5YTi8_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/xRbCHA5YTi8",
+      "label": 0,
+      "sha256": "28b4e7c97cdd38607157fa18b0018bcf5b3784cc53c5b27356452133cf20f8d9",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/xRbCHA5YTi8_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/xV69l7Vj_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/xV69l7Vj",
+      "label": 0,
+      "sha256": "e41b606b76a4ec44a38c405a54dd3b42187cb101fe96e97ce6747e340d9dfc23",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/xV69l7Vj_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/y2pGPMqikJg_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y2pGPMqikJg",
+      "label": 0,
+      "sha256": "bc8ecef106437b8b1a7495afac6d2e8316c560f423e7217276f4eb3d9b9b3225",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/y2pGPMqikJg_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/y2pGPMqikJg_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/y2pGPMqikJg",
+      "label": 0,
+      "sha256": "fd598fb21db33d8c0737d4a25df57693597e8672713d14e74f74f6726f0132a2",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/y2pGPMqikJg_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/yFaADLZw_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/yFaADLZw",
+      "label": 0,
+      "sha256": "4c92bced1b47c0157a5a7aa950e90cdba86590dffee4b1a52697f50f9a9f9ee1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/yFaADLZw_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/yN11pFfP_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/yN11pFfP",
+      "label": 0,
+      "sha256": "8ec0d0f50df802d393397b2d88b386ac67295758d5ac113beb6f8f66842f5b85",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/yN11pFfP_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/zGBzk5SeJOw_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zGBzk5SeJOw",
+      "label": 0,
+      "sha256": "745b89cae896bc07bb4e398cd2fb77f2d69e79e46dc0160d463ee93c27ac8f51",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/zGBzk5SeJOw_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/zGBzk5SeJOw_1.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zGBzk5SeJOw",
+      "label": 0,
+      "sha256": "5b6fcab084e9bcac4821502569d840e5d312e22e54879e91b1c191e87d193d6d",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/zGBzk5SeJOw_1.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/zMbmPG71_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zMbmPG71",
+      "label": 0,
+      "sha256": "453d907ced776bcba3c312ab183dc2e53a9e9b55c0a9a1dd532cce31a277dbbe",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/zMbmPG71_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/zOqs7Oh9oDM_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zOqs7Oh9oDM",
+      "label": 0,
+      "sha256": "b2e54b87eee0e798c729616160bba564618c58d6cd16198c2e22a372421b8ec5",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/zOqs7Oh9oDM_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/zWevuNTR_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zWevuNTR",
+      "label": 0,
+      "sha256": "7c616415dedaea6641e94dd463037a1d9aae3bc162fa4963ad1c4645217e4c42",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/zWevuNTR_0.avi"
+    },
+    {
+      "path": "indirilen/rwf/NonFight/zsvJyWXp_0.avi",
+      "source": "RWF-2000",
+      "split": "publisher_validation",
+      "source_group": "RWF-2000/zsvJyWXp",
+      "label": 0,
+      "sha256": "e2aabcc6c22544bfd8263d87d4135756733a99f4626cd8f828ecedf4e8e957b1",
+      "url": "https://huggingface.co/datasets/A1mal/RWF-2000-Dataset/resolve/643fe417947d4265fcfaef407332468709728aa8/data/RWF-2000%20Sliced/val/NonFight/zsvJyWXp_0.avi"
+    }
+  ],
+  "failures": []
+}

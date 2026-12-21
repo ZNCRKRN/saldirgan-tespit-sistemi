@@ -1,0 +1,65 @@
+{
+  "source": "https://www.crcv.ucf.edu/data1/chenchen/UCF_Crimes.zip",
+  "records": [
+    {
+      "path": "Fighting003_x264.mp4",
+      "bytes": 28076150,
+      "sha256": "7685eae43e2d5f080dea79c530a4f461ab8ff9aa538729011a22bdcc2d488612",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting003_x264.mp4",
+      "source_intervals_frames": [
+        [
+          1820,
+          3103
+        ]
+      ]
+    },
+    {
+      "path": "Fighting018_x264.mp4",
+      "bytes": 5519077,
+      "sha256": "a135cc99b9b7d1f314375cc5e29b6a38aa1131544bf0d9ca133a95644668abf6",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting018_x264.mp4",
+      "source_intervals_frames": [
+        [
+          80,
+          420
+        ]
+      ]
+    },
+    {
+      "path": "Fighting033_x264.mp4",
+      "bytes": 8078251,
+      "sha256": "622f028b78acc1de0092a24eaaf54d4462e868f0c6ce4a8be327fa5c3e4f3964",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting033_x264.mp4",
+      "source_intervals_frames": [
+        [
+          570,
+          840
+        ]
+      ]
+    },
+    {
+      "path": "Fighting042_x264.mp4",
+      "bytes": 17918073,
+      "sha256": "b9bb7d2063b499c45901e671a241e8dd618537bd40c03a9991f698e9fcc45080",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting042_x264.mp4",
+      "source_intervals_frames": [
+        [
+          290,
+          1200
+        ]
+      ]
+    },
+    {
+      "path": "Fighting047_x264.mp4",
+      "bytes": 26575252,
+      "sha256": "47878448207828dd1e08359df09e44e93294656331dc622ffc027f7511f2139c",
+      "archive_member": "UCF_Crimes/Videos/Fighting/Fighting047_x264.mp4",
+      "source_intervals_frames": [
+        [
+          200,
+          1830
+        ]
+      ]
+    }
+  ]
+}

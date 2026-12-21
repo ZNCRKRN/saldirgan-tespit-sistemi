@@ -1,0 +1,941 @@
+{
+  "scope": "Paired offline file analysis, using the exact standard application upload route and the fixed R3D-18 indoor route. The standard route does not expose comparable timestamp intervals.",
+  "manifest_sha256": "f326d4370c7d385e79761c221ed237b8d2c28ee939ae979dd11a9fd3e268cb7a",
+  "standard_checkpoint_sha256": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+  "indoor_checkpoint_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "thresholds": {
+    "standard": 0.8,
+    "indoor": 0.82
+  },
+  "aggregate": {
+    "videos": 50,
+    "standard": {
+      "tp": 4,
+      "tn": 27,
+      "fp": 8,
+      "fn": 11,
+      "accuracy": 0.62,
+      "sensitivity": 0.26666666666666666,
+      "specificity": 0.7714285714285715,
+      "balanced_accuracy": 0.5190476190476191
+    },
+    "r3d": {
+      "tp": 2,
+      "tn": 35,
+      "fp": 0,
+      "fn": 13,
+      "accuracy": 0.74,
+      "sensitivity": 0.13333333333333333,
+      "specificity": 1.0,
+      "balanced_accuracy": 0.5666666666666667
+    },
+    "corrected_from_standard": 9,
+    "worsened_from_standard": 3
+  },
+  "by_environment": {
+    "otobus_ici": {
+      "videos": 50,
+      "standard": {
+        "tp": 4,
+        "tn": 27,
+        "fp": 8,
+        "fn": 11,
+        "accuracy": 0.62,
+        "sensitivity": 0.26666666666666666,
+        "specificity": 0.7714285714285715,
+        "balanced_accuracy": 0.5190476190476191
+      },
+      "r3d": {
+        "tp": 2,
+        "tn": 35,
+        "fp": 0,
+        "fn": 13,
+        "accuracy": 0.74,
+        "sensitivity": 0.13333333333333333,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5666666666666667
+      },
+      "corrected_from_standard": 9,
+      "worsened_from_standard": 3
+    }
+  },
+  "by_staging": {
+    "staged": {
+      "videos": 50,
+      "standard": {
+        "tp": 4,
+        "tn": 27,
+        "fp": 8,
+        "fn": 11,
+        "accuracy": 0.62,
+        "sensitivity": 0.26666666666666666,
+        "specificity": 0.7714285714285715,
+        "balanced_accuracy": 0.5190476190476191
+      },
+      "r3d": {
+        "tp": 2,
+        "tn": 35,
+        "fp": 0,
+        "fn": 13,
+        "accuracy": 0.74,
+        "sensitivity": 0.13333333333333333,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5666666666666667
+      },
+      "corrected_from_standard": 9,
+      "worsened_from_standard": 3
+    }
+  },
+  "records": [
+    {
+      "id": "otobus_ici-01",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "e5229ae97dd476d96d723e8d01ec52449577346fda1884891c41a155bde00759",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-01.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.947,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-02",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "f440cf1e1e2f682d155d4a174259e12fbdf48edc581e11953eee799ffc8bbf10",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-02.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.955,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-03",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "1ce34262e627c686ffcae2ee34ab208685536bd15c505716e9fda58b92ff168b",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-03.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.943,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-04",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "ed22fedd42f2b3f538162dedc142219d59ea772932ac21c67f371a1001601dd7",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "otobus_ici-04.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.296,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-05",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "df4b2739247a04144c8201af93808d9d4c5b302d06da2d014050016f5ad3266a",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "otobus_ici-05.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.823,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-06",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "2ff266917ed45581b91e729a8758af06364aeb926a1625e03e01e5cf504d5439",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-06.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.226,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-07",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "0cdb2755c0407a71f1829fbbdbb0058b9cba09f5479d3e3af0b74f13c2635a52",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-07.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.105,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-08",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "db80a3d5771be9d6cab984c769bebc20837c3de00dfec51ace4d960295662774",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-08.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.109,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-09",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "1f8832c7f42b44705101b76041a8c414d9d3dbbd72f12cfd29c880723158cdcf",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-09.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.084,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-10",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "82f8746091dc209f577e97b2115a6146867ba838bf87dbc12c9da9fa2efefef3",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-10.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.125,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-11",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "3efb4a3165379a26b14c7293092984ba92354b85b2ab918ec51386c965ad2a0d",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-11.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.286,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-12",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "d8405a6809c85e2fd372ff5dd072a26af96259777e679e119310616e5d07f92b",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-12.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.14,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-13",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "37b34ed084e05c3ed6717a7a84e9d1228bbeb62880b75af7047d9d224fee142e",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-13.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.316,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-14",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "1872b545e28404019a4ddf032fbbb2c01a451274412cd60e8fba42856361103a",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-14.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.093,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-15",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 1,
+      "sha256": "503e3784d3c73148ce1329011bae1b0303e475b257388b703a8d2d6816912c30",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-15.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.103,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-16",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "4b4b2e6f81611b122cb77b636ec7c7c0d36c9f67a0855cd952ae3a1a01d5b3fe",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-16.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.951,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-17",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "4153398905ee4c371780cf5b1ebc9fd543002a6b53e6ad5cf918edd6bcbaf2dc",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-17.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.941,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-18",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "c2131a5ae00866237061f75b5497b53c2d226255239691912b67c87f7781103f",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-18.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.942,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-19",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "94c0f5793c2fc37be07ccb38654d8d2b0e7faa0b6bbf911d49d3848b8066516c",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-19.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.936,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-20",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "48873e7799be2024ce0ed81282c68defd28686fd13d973809125584c54ed4c3b",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-20.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.948,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-21",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "02a77c451f6be2d10a4c5c122b34708dc0067b7b2a62a5b2c37340b04d78910d",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-21.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.942,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-22",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "482381afb7b4358b9d13dbbafb36011a4ce9573bc6fb94adbef917034e54d796",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-22.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.951,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-23",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "a13914798447c7c9abc9dbeeec863efaf54aa57a26503eb44eba82dc2ec31d2c",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-23.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.124,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-24",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "89f2326ab66cbe339476c1cc604043784963edd92f91cab294c5bc8c3c325ee5",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-24.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.077,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-25",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "1e757040ec6b8b45dfb30819682cc209d101471d5c56057d94d59ad596e44589",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-25.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.123,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-26",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "263be780c6d05d066a70c209cb60e41fdb0db95a92b4f12081eee8a7458e0f18",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-26.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.08,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-27",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "54a95bd13ec8b50b5326d9c36b23dcdfa1249db84cfa672b57461964a95cbef9",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-27.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.096,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-28",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "75de0a50c3cd83d7b9d1cbc80c6aaea9957eaab50926b232fecff22e35ae468f",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-28.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.17,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-29",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "900d3cc498989f8561fc641419a743f7564a9fd63d2eface6becc8aaee91d8e1",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-29.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.146,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-30",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "b28ac58dd6f19d26be089dcbb8ee3948748026c02fcb94ab7b23a83154228904",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-30.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.169,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-31",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "807b325f7a458de2d1c6758c6c21f5d1468367ae39d5bce4b3dab81afb38db46",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-31.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.176,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-32",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "dbdc2d97b68813ac6abfef45db71bb2c5568968ded6e46479d59dc65c645f06f",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-32.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.205,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-33",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "b4526eb20e3e4c98d2a96cde4648539c2cff8e1b11cdcde711e4d620d0603ac2",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-33.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.292,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-34",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "11289fef5ac9753854d633a3e553b0e0f92c809ecc00bca654eedf7a13d0ebb6",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-34.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.153,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-35",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "5f10648d109214b88a27c37cf157a1ad370fad34648ffa062677fd529d20aec3",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-35.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.24,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-36",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "e415672d796f475ea24db82c50e1495d28904def825a6924032aef7d593bd9b1",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-36.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.156,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-37",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "7bbad63d63e5f22825f824f96993ee59872d0833d1c5175e0f03fae4712d1989",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-37.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.092,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-38",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "a59c1404c40b7fe2f71fc875c0c1297493da49396219bea1a4b80aa6e6c99873",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-38.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.084,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-39",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "967ab6afaff99fbd554d4c012f3236074798862d6322cc2ec1546134f3f14e5f",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-39.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.215,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-40",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "3b508a6f6f3ba20e0c5fda6a87b828446f594eba12b59bba1b4a9bd57bfeeb9c",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-40.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.82,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "otobus_ici-41",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "885c7dab755c21d1a7d115c24ba51a0ee35275df207d1cf35c390eac229e6848",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-41.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.148,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-42",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "1e6221b63951736466948f3b83b5a3c13f1c7c1d70d3ebc74674db60c98d0116",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-42.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.329,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-43",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "33d1eb90d984cbaf78a97fb330cf48788b39a70e497550d2d754a5fd029e121d",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-43.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.532,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-44",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "6c37d9f389bdcc68e90bf729d9c4c9ee6d4f18b729857052b7210b39b5c9155c",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-44.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.081,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-45",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "6b0168a43c2fda133e9f26438b4ed9fb3f0b4cf6299116015c3cad93ef538f78",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-45.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.08,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-46",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "00a0a180356e9aec253e69f9aaccda81374dd421cab3ecf46a7d1dfc8c2260d7",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-46.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.129,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-47",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "74e05733600b074b0d5fa66f4ff55fd7b4ebab02e78d2a09fec300fac4e3efd1",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-47.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.087,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-48",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "dbb8013b42e6883dc8027e4995218ac566a5378eda918682002445b19f091cdb",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-48.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.3,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-49",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "2c4d2ab60fafd2f8763164aa24e5d33c0bc3b2f9d37470315588d4ebbb96c844",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-49.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.074,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "otobus_ici-50",
+      "environment": "otobus_ici",
+      "staged": true,
+      "label": 0,
+      "sha256": "c44446b3f9e2bdc60a671658f6103c07fca421f6bffe3421465a2ed1712df97d",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "otobus_ici-50.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.08,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    }
+  ]
+}

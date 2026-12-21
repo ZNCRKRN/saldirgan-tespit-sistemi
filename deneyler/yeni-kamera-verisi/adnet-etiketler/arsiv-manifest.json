@@ -1,0 +1,152 @@
+{
+  "source": "https://drive.usercontent.google.com/download?id=1TnzMzk3TiHJHVsJmqQhzJXvNqml4MijB&export=download&confirm=t",
+  "archive_bytes": 7831302047,
+  "annotations": [
+    {
+      "path": "test.json",
+      "member": "public_ucfcrimev2/annotations/test.json",
+      "bytes": 27400,
+      "sha256": "d04644712e93bb19ad1d9a06a569020a47625c7ad3a04839f44a55761ca3e113"
+    },
+    {
+      "path": "train.json",
+      "member": "public_ucfcrimev2/annotations/train.json",
+      "bytes": 200796,
+      "sha256": "84bddbd78d040238b3110d617bfb55bccca4b303b617c4a54a052df8b2b47643"
+    }
+  ],
+  "fighting_members": [
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting068_x264.mp4",
+      "bytes": 16844288
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting081_x264.mp4",
+      "bytes": 25917692
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting064_x264.mp4",
+      "bytes": 4119894
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting066_x264.mp4",
+      "bytes": 16237066
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting061_x264.mp4",
+      "bytes": 4839353
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting083_x264.mp4",
+      "bytes": 19818605
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting074_x264.mp4",
+      "bytes": 15029873
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting067_x264.mp4",
+      "bytes": 7599872
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting056_x264.mp4",
+      "bytes": 7911682
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting084_x264.mp4",
+      "bytes": 5017250
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting055_x264.mp4",
+      "bytes": 2076145
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting070_x264.mp4",
+      "bytes": 7726720
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting073_x264.mp4",
+      "bytes": 10187387
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting078_x264.mp4",
+      "bytes": 5445684
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting075_x264.mp4",
+      "bytes": 20614087
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting060_x264.mp4",
+      "bytes": 3922094
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting053_x264.mp4",
+      "bytes": 915319
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting080_x264.mp4",
+      "bytes": 5684892
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting058_x264.mp4",
+      "bytes": 3860733
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting082_x264.mp4",
+      "bytes": 11627397
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting077_x264.mp4",
+      "bytes": 7333533
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting076_x264.mp4",
+      "bytes": 5433732
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting059_x264.mp4",
+      "bytes": 2304857
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting063_x264.mp4",
+      "bytes": 3666200
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting071_x264.mp4",
+      "bytes": 3859396
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting057_x264.mp4",
+      "bytes": 9876848
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting051_x264.mp4",
+      "bytes": 54988600
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting054_x264.mp4",
+      "bytes": 3057165
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting072_x264.mp4",
+      "bytes": 2544590
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting052_x264.mp4",
+      "bytes": 1802678
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting079_x264.mp4",
+      "bytes": 7228380
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting069_x264.mp4",
+      "bytes": 3707567
+    },
+    {
+      "member": "public_ucfcrimev2/videos/Fighting/Fighting062_x264.mp4",
+      "bytes": 8080607
+    }
+  ]
+}

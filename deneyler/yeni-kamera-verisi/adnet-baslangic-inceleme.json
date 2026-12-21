@@ -1,0 +1,72 @@
+{
+  "protocol": "Select only sampled, visually supported local transitions with a verified non-fight prefix and an early positive window. All frame bounds use decoded frame indices; window ends are exclusive.",
+  "records": [
+    {
+      "path": "Fighting063_x264.mp4",
+      "setting": "outdoor_stationary_vehicle_camera",
+      "onset_bracket_frames": [212, 234],
+      "pre_end_frame": 208,
+      "early_end_frames": [256, 264],
+      "review": "The vehicle camera remains stationary over the selected windows. Physical interaction becomes clearly visible between the tagged frames."
+    },
+    {
+      "path": "Fighting069_x264.mp4",
+      "setting": "covered_dining_area",
+      "onset_bracket_frames": [359, 365],
+      "pre_end_frame": 346,
+      "early_end_frames": [379],
+      "review": "A fixed wide view covers a visible transition from standing interaction to physical contact in the dining area."
+    },
+    {
+      "path": "Fighting071_x264.mp4",
+      "setting": "outdoor_street_fixed",
+      "onset_bracket_frames": [390, 402],
+      "pre_end_frame": 378,
+      "early_end_frames": [426, 432],
+      "review": "Fixed street view. Visible contact starts near the parked vehicle after the normal approach."
+    },
+    {
+      "path": "Fighting084_x264.mp4",
+      "setting": "outdoor_dining_fixed",
+      "onset_bracket_frames": [446, 451],
+      "pre_end_frame": 433,
+      "early_end_frames": [461, 467],
+      "review": "Fixed dining-area view. The onset becomes visible as the interaction enters the near edge of the frame."
+    },
+    {
+      "path": "Fighting061_x264.mp4",
+      "setting": "outdoor_stationary_vehicle_camera",
+      "onset_bracket_frames": [342, 354],
+      "pre_end_frame": 333,
+      "early_end_frames": [376, 388],
+      "review": "In the stationary storefront view, the two people are separated before the selected transition. The wiper is below the visible interaction in both selected windows."
+    },
+    {
+      "path": "Fighting076_x264.mp4",
+      "setting": "retail_entrance_fixed",
+      "onset_bracket_frames": [1032, 1044],
+      "pre_end_frame": 1022,
+      "early_end_frames": [1074, 1080],
+      "review": "The selected later interval covers renewed physical contact after a visible separation. The earlier doorway interval remains ambiguous."
+    }
+  ],
+  "excluded": {
+    "Fighting055_x264.mp4": "Handheld portrait footage with moving view.",
+    "Fighting056_x264.mp4": "Sports ring and mobile camera framing.",
+    "Fighting057_x264.mp4": "Edited, moving-camera street footage.",
+    "Fighting059_x264.mp4": "Handheld sports audience footage.",
+    "Fighting060_x264.mp4": "Potential onset near the far counter is too occluded.",
+    "Fighting062_x264.mp4": "Handheld indoor footage with a moving viewpoint.",
+    "Fighting064_x264.mp4": "Portrait view with handheld apparent camera motion.",
+    "Fighting067_x264.mp4": "Sports venue footage filmed from the floor.",
+    "Fighting070_x264.mp4": "Edited courtroom footage changes viewpoint near the event.",
+    "Fighting072_x264.mp4": "Earliest interaction is off-frame or occluded.",
+    "Fighting073_x264.mp4": "The view pans between portions of the street and the onset is unclear.",
+    "Fighting074_x264.mp4": "Edited changing viewpoints around an already active scene.",
+    "Fighting077_x264.mp4": "The annotated transitions are obscured by blur or ongoing contact.",
+    "Fighting078_x264.mp4": "Handheld shopping-center footage with a moving view.",
+    "Fighting079_x264.mp4": "News footage with a handheld view and edits.",
+    "Fighting080_x264.mp4": "The initiating contact is obscured near the edge of the dining-area frame.",
+    "Fighting082_x264.mp4": "The initiating interaction is masked by the doorway and crowd, including before the annotation."
+  }
+}

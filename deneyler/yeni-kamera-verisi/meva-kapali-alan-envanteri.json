@@ -1,0 +1,1675 @@
+{
+  "scope": "Fixed indoor camera views verified on downloaded samples. Whole clips require normal-event review; catalog may contain overlapping time across viewpoints.",
+  "license": "CC-BY-4.0",
+  "source": "https://mevadata.org/",
+  "downloaded_indoor": [
+    {
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "size": 120970636,
+      "sha256": "b54a6b6ff3b3da09fbabc78f41b3c40d4a93568d252e209ff9d92886c2c0b86d",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/14/2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "camera": "G421",
+      "activities": [
+        "person_talks_to_person",
+        "person_transfers_object",
+        "person_stands_up",
+        "person_sits_down"
+      ],
+      "purpose": "Check setting and complete normal-video label before evaluation.",
+      "verified_indoor": true,
+      "view": "Giri? ve oturma alan?"
+    },
+    {
+      "path": "2018-03-05.13-15-00.13-20-00.school.G423.r13.avi",
+      "size": 78598848,
+      "sha256": "298bcb3dfdf55f50a8656d123021099e22a0cd6012f9b0c06a8ca10bf1aa0a36",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-15-00.13-20-00.school.G423.r13.avi",
+      "camera": "G423",
+      "activities": [],
+      "purpose": "Check setting and complete normal-video label before evaluation.",
+      "verified_indoor": true,
+      "view": "Dolapl? okul koridoru"
+    },
+    {
+      "path": "2018-03-07.11-05-00.11-10-00.admin.G326.r13.avi",
+      "size": 109926980,
+      "sha256": "7d8ed25ce7f9226f2e2477f8001696bb298899f36c41e3eb95bd953217348fc8",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-05-00.11-10-00.admin.G326.r13.avi",
+      "camera": "G326",
+      "activities": [
+        "person_talks_to_person"
+      ],
+      "purpose": "Check setting and complete normal-video label before evaluation.",
+      "verified_indoor": true,
+      "view": "?dari bina merdiven giri?i"
+    },
+    {
+      "path": "2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi",
+      "size": 141609670,
+      "sha256": "8f1441bc1a89e625f084e5829e286ab2d559bba50e7f6ad13ead47daabfdac34",
+      "source": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi",
+      "camera": "G329",
+      "activities": [
+        "person_talks_to_person"
+      ],
+      "purpose": "Check setting and complete normal-video label before evaluation.",
+      "verified_indoor": true,
+      "view": "?dari bina merdiven koridoru"
+    }
+  ],
+  "annotated_normal_intervals": [
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_sits_down",
+      "start_frame": 300,
+      "end_frame": 333
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_sits_down",
+      "start_frame": 2417,
+      "end_frame": 2457
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_sits_down",
+      "start_frame": 3274,
+      "end_frame": 3318
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_sits_down",
+      "start_frame": 5306,
+      "end_frame": 5365
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_stands_up",
+      "start_frame": 1809,
+      "end_frame": 1850
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_stands_up",
+      "start_frame": 1417,
+      "end_frame": 1443
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_stands_up",
+      "start_frame": 4079,
+      "end_frame": 4120
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_stands_up",
+      "start_frame": 8504,
+      "end_frame": 8525
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 4249,
+      "end_frame": 5010
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 5354,
+      "end_frame": 8999
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 0,
+      "end_frame": 1467
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 0,
+      "end_frame": 8999
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 301,
+      "end_frame": 8588
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 8766,
+      "end_frame": 8999
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 3274,
+      "end_frame": 4120
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_transfers_object",
+      "start_frame": 2887,
+      "end_frame": 2955
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_transfers_object",
+      "start_frame": 4222,
+      "end_frame": 4285
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_transfers_object",
+      "start_frame": 1958,
+      "end_frame": 2029
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_transfers_object",
+      "start_frame": 2086,
+      "end_frame": 2159
+    },
+    {
+      "camera": "G421",
+      "path": "2018-03-05.14-10-00.14-15-00.school.G421.r13.avi",
+      "label": "person_transfers_object",
+      "start_frame": 2239,
+      "end_frame": 2298
+    },
+    {
+      "camera": "G326",
+      "path": "2018-03-07.11-05-00.11-10-00.admin.G326.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 3057,
+      "end_frame": 3218
+    },
+    {
+      "camera": "G329",
+      "path": "2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi",
+      "label": "person_talks_to_person",
+      "start_frame": 3821,
+      "end_frame": 4114
+    }
+  ],
+  "catalog_by_camera": {
+    "G423": 44,
+    "G419": 35,
+    "G420": 36,
+    "G421": 44,
+    "G329": 25,
+    "G326": 23
+  },
+  "candidate_archive_paths": [
+    {
+      "stem": "2018-03-05.13-15-00.13-20-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-15-00.13-20-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-05.13-20-00.13-25-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-20-00.13-25-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-05.13-20-01.13-25-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-20-01.13-25-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-05.13-20-01.13-25-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/13/2018-03-05.13-20-01.13-25-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-05.14-00-00.14-05-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/14/2018-03-05.14-00-00.14-05-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-05.14-10-00.14-15-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/14/2018-03-05.14-10-00.14-15-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-05.14-10-00.14-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-05/14/2018-03-05.14-10-00.14-15-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.10-55-01.11-00-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/10/2018-03-07.10-55-01.11-00-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.10-55-01.11-00-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/10/2018-03-07.10-55-01.11-00-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-00-00.11-05-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-00.11-05-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-00-00.11-05-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-00.11-05-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-00-01.11-05-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-01.11-05-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-00-01.11-05-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-00-01.11-05-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-05-00.11-10-00.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-05-00.11-10-00.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-05-01.11-10-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-05-01.11-10-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-10-00.11-15-00.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-10-00.11-15-00.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-10-00.11-15-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-10-00.11-15-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-10-01.11-15-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-10-01.11-15-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-10-01.11-15-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-10-01.11-15-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.11-10-01.11-15-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/11/2018-03-07.11-10-01.11-15-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-50-00.16-55-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-50-00.16-55-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-50-00.16-55-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-50-00.16-55-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-50-00.16-55-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-50-00.16-55-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-50-01.16-55-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-50-01.16-55-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-50-01.16-55-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-50-01.16-55-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-55-00.17-00-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-55-00.17-00-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-55-00.17-00-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-55-00.17-00-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-55-00.17-00-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-55-00.17-00-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-55-01.17-00-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-55-01.17-00-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-55-01.17-00-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-55-01.17-00-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.16-55-01.17-00-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/16/2018-03-07.16-55-01.17-00-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-00-00.17-05-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-00-00.17-05-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-00-01.17-05-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-00-01.17-05-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-05-00.17-10-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-05-00.17-10-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-05-00.17-10-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-05-00.17-10-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-05-01.17-10-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-05-01.17-10-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-05-01.17-10-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-05-01.17-10-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-05-01.17-10-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-05-01.17-10-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-20-00.17-25-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-20-00.17-25-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-20-01.17-25-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-20-01.17-25-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-20-01.17-25-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-20-01.17-25-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-20-01.17-25-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-20-01.17-25-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-25-00.17-30-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-25-00.17-30-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-25-01.17-30-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-25-01.17-30-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-30-00.17-35-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-30-00.17-35-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-30-00.17-35-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-30-00.17-35-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-30-01.17-35-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-30-01.17-35-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-30-01.17-35-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-30-01.17-35-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-30-01.17-35-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-30-01.17-35-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-30-01.17-35-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-30-01.17-35-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-35-00.17-40-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-35-00.17-40-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-35-00.17-40-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-35-00.17-40-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-35-01.17-40-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-35-01.17-40-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-35-01.17-40-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-35-01.17-40-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-35-01.17-40-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-35-01.17-40-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-07.17-35-01.17-40-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-07/17/2018-03-07.17-35-01.17-40-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-10-00.10-15-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-10-00.10-15-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-10-00.10-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-10-00.10-15-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-10-00.10-15-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-10-00.10-15-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-10-01.10-15-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-10-01.10-15-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-10-01.10-15-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-10-01.10-15-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-15-00.10-20-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-15-00.10-20-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-15-01.10-20-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-15-01.10-20-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-15-01.10-20-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-15-01.10-20-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-20-00.10-25-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-20-00.10-25-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-20-00.10-25-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-20-00.10-25-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-20-01.10-25-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-20-01.10-25-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-25-00.10-30-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-25-00.10-30-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-25-00.10-30-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-25-00.10-30-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-25-00.10-30-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-25-00.10-30-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-25-01.10-30-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-25-01.10-30-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-30-00.10-35-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-30-00.10-35-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-30-00.10-35-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-30-00.10-35-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-30-01.10-35-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-30-01.10-35-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-30-01.10-35-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-30-01.10-35-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-30-01.10-35-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-30-01.10-35-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-35-00.10-40-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-35-00.10-40-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-35-01.10-40-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-35-01.10-40-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-35-01.10-40-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-35-01.10-40-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-40-00.10-45-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-40-00.10-45-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-09.10-40-01.10-45-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-09/10/2018-03-09.10-40-01.10-45-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-15-00.11-20-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-15-00.11-20-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-15-00.11-20-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-15-00.11-20-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-15-00.11-20-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-15-00.11-20-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-20-00.11-25-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-20-00.11-25-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-20-00.11-25-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-20-00.11-25-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-20-00.11-25-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-20-00.11-25-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-20-00.11-25-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-20-00.11-25-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-25-00.11-30-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-25-00.11-30-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-25-00.11-30-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-25-00.11-30-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-25-00.11-30-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-25-00.11-30-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-30-00.11-35-00.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-30-00.11-35-00.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-30-00.11-35-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-30-00.11-35-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-30-00.11-35-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-30-00.11-35-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-30-00.11-35-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-30-00.11-35-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-30-01.11-35-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-30-01.11-35-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-35-00.11-40-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-35-00.11-40-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-35-00.11-40-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-35-00.11-40-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-35-00.11-40-02.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-35-00.11-40-02.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-35-01.11-40-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-35-01.11-40-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-40-00.11-45-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-40-00.11-45-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-40-00.11-45-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-40-00.11-45-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-40-02.11-45-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-40-02.11-45-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-45-00.11-49-59.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-45-00.11-49-59.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-45-00.11-50-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-45-00.11-50-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-45-00.11-50-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-45-00.11-50-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-45-01.11-50-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-45-01.11-50-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-50-00.11-54-59.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-50-00.11-54-59.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-50-00.11-55-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-50-00.11-55-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-50-00.11-55-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-50-00.11-55-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-50-01.11-55-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-50-01.11-55-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-55-00.12-00-00.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-55-00.12-00-00.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-55-00.12-00-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-55-00.12-00-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-55-00.12-00-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-55-00.12-00-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.11-55-01.12-00-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/11/2018-03-11.11-55-01.12-00-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.12-00-00.12-05-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/12/2018-03-11.12-00-00.12-05-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.13-50-01.13-55-01.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/13/2018-03-11.13-50-01.13-55-01.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.13-50-01.13-55-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/13/2018-03-11.13-50-01.13-55-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.13-55-00.14-00-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/13/2018-03-11.13-55-00.14-00-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.14-00-01.14-05-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/14/2018-03-11.14-00-01.14-05-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.14-05-00.14-10-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/14/2018-03-11.14-05-00.14-10-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.14-05-01.14-10-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/14/2018-03-11.14-05-01.14-10-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.14-15-01.14-20-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/14/2018-03-11.14-15-01.14-20-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.14-20-00.14-25-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/14/2018-03-11.14-20-00.14-25-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.14-20-01.14-25-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/14/2018-03-11.14-20-01.14-25-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-10-01.16-15-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-10-01.16-15-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-10-01.16-15-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-10-01.16-15-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-15-00.16-20-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-00.16-20-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-15-01.16-20-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-15-01.16-20-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-20-00.16-25-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-00.16-25-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-20-00.16-25-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-00.16-25-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-20-01.16-25-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-01.16-25-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-20-01.16-25-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-01.16-25-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-20-01.16-25-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-01.16-25-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-20-01.16-25-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-20-01.16-25-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-25-00.16-30-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-25-00.16-30-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-25-01.16-30-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-25-01.16-30-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-25-01.16-30-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-25-01.16-30-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-25-01.16-30-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-25-01.16-30-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-25-01.16-30-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-25-01.16-30-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-25-01.16-30-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-25-01.16-30-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-30-00.16-35-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-30-00.16-35-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-30-01.16-35-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-30-01.16-35-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-30-01.16-35-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-30-01.16-35-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-30-01.16-35-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-30-01.16-35-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-30-01.16-35-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-30-01.16-35-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-30-01.16-35-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-30-01.16-35-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-35-00.16-40-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-35-00.16-40-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-35-01.16-40-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-35-01.16-40-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-35-01.16-40-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-35-01.16-40-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-35-01.16-40-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-35-01.16-40-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-35-01.16-40-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-35-01.16-40-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-35-01.16-40-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-35-01.16-40-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-40-00.16-45-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-40-00.16-45-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-40-00.16-45-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-40-00.16-45-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-40-01.16-45-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-40-01.16-45-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-40-01.16-45-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-40-01.16-45-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-40-01.16-45-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-40-01.16-45-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-40-01.16-45-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-40-01.16-45-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-45-00.16-50-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-45-00.16-50-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.16-45-00.16-50-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/16/2018-03-11.16-45-00.16-50-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-10-00.17-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-10-00.17-15-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-10-00.17-15-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-10-00.17-15-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-10-01.17-15-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-10-01.17-15-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-15-00.17-20-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-15-00.17-20-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-20-00.17-25-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-20-00.17-25-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-20-01.17-25-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-20-01.17-25-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-25-00.17-30-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-25-00.17-30-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-11.17-25-01.17-30-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-11/17/2018-03-11.17-25-01.17-30-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-00-00.10-05-00.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-00-00.10-05-00.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-10-01.10-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-10-01.10-15-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-10-01.10-15-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-10-01.10-15-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-25-01.10-30-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-25-01.10-30-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-30-00.10-35-00.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-30-00.10-35-00.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-30-00.10-35-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-30-00.10-35-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-30-01.10-35-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-30-01.10-35-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-40-00.10-45-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-40-00.10-45-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-40-01.10-45-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-40-01.10-45-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-45-00.10-50-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-45-00.10-50-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-50-01.10-55-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-50-01.10-55-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.10-55-00.11-00-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/10/2018-03-12.10-55-00.11-00-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.11-00-01.11-05-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/11/2018-03-12.11-00-01.11-05-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.11-05-00.11-10-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/11/2018-03-12.11-05-00.11-10-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-12.11-05-01.11-10-01.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-12/11/2018-03-12.11-05-01.11-10-01.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.15-50-00.15-55-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/15/2018-03-13.15-50-00.15-55-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.15-50-01.15-55-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/15/2018-03-13.15-50-01.15-55-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.16-05-00.16-10-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/16/2018-03-13.16-05-00.16-10-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.16-10-00.16-15-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/16/2018-03-13.16-10-00.16-15-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.16-30-00.16-35-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/16/2018-03-13.16-30-00.16-35-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.17-05-00.17-10-00.school.G423",
+      "camera": "G423",
+      "site": "school",
+      "view_group": "G423",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-05-00.17-10-00.school.G423.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.17-10-00.17-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-10-00.17-15-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.17-25-00.17-29-46.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-25-00.17-29-46.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-13.17-35-01.17-40-01.school.G419",
+      "camera": "G419",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-13/17/2018-03-13.17-35-01.17-40-01.school.G419.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.14-50-00.14-55-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/14/2018-03-15.14-50-00.14-55-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.14-50-01.14-55-01.admin.G329",
+      "camera": "G329",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/14/2018-03-15.14-50-01.14-55-01.admin.G329.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.14-50-01.14-55-01.school.G420",
+      "camera": "G420",
+      "site": "school",
+      "view_group": "school-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/14/2018-03-15.14-50-01.14-55-01.school.G420.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.14-55-00.15-00-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/14/2018-03-15.14-55-00.15-00-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.15-10-00.15-15-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-10-00.15-15-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.15-15-00.15-20-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-15-00.15-20-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.15-30-00.15-35-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-30-00.15-35-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.15-35-00.15-40-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-35-00.15-40-00.school.G421.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.15-40-01.15-45-01.admin.G326",
+      "camera": "G326",
+      "site": "admin",
+      "view_group": "admin-stair",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-40-01.15-45-01.admin.G326.r13.avi"
+    },
+    {
+      "stem": "2018-03-15.15-55-00.16-00-00.school.G421",
+      "camera": "G421",
+      "site": "school",
+      "view_group": "G421",
+      "url": "https://mevadata-public-01.s3.amazonaws.com/drops-123-r13/2018-03-15/15/2018-03-15.15-55-00.16-00-00.school.G421.r13.avi"
+    }
+  ]
+}

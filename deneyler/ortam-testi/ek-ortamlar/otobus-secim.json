@@ -1,0 +1,310 @@
+{
+  "environment": "otobus_ici",
+  "target": {
+    "1": 15,
+    "0": 35
+  },
+  "protocol": "Bus Violence publisher test split, scored at clip level. Physical fighting/aggression and nonviolent activities were selected using sampled frames across each clip. Scenes are reenacted in one moving bus, and several clips can share an underlying recording or performance. Publisher does not provide original event IDs. The camera views are visually classified.",
+  "clips": [
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 20,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 104,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 118,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 50,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 54,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 98,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 2,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 40,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 75,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 97,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 106,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 110,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 114,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 136,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 1,
+      "number": 140,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 5,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 8,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 13,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 18,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 38,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 51,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 96,
+      "view_group": "Bus Violence/door"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 9,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 16,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 25,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 28,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 45,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 70,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 105,
+      "view_group": "Bus Violence/side"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 3,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 4,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 11,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 22,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 27,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 41,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 54,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 59,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 64,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 72,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 76,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 83,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 102,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 112,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 117,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 120,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 122,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 128,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 134,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 138,
+      "view_group": "Bus Violence/ceiling"
+    },
+    {
+      "catalog": "otobus",
+      "label": 0,
+      "number": 140,
+      "view_group": "Bus Violence/ceiling"
+    }
+  ]
+}

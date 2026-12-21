@@ -1,0 +1,4375 @@
+{
+  "scope": "Locked corrected head and baseline; all RWF/UCA clips in the two previously examined environment manifests. These curated excerpts are development evidence. UCA timing covers reviewed event subintervals in the excerpts. RWF supplies video classes only. Score time excludes hardware and transport latency.",
+  "base_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "head_sha256": "c00cc8ef5f5a94f42f163974e21c4058f6b70c515791142298241785467d7893",
+  "threshold": 0.82,
+  "manifest_sha256": {
+    "ortam-manifest.json": "d4231fe9870b07bf839761c471e3f88523efeebe8d215594f25e8ebdfb88d321",
+    "yeme_icme_servis-manifest.json": "64ff262bb88cae966e8ebd4b8d8fc85b0463f2496e0fdac90fd0c5f02198da12"
+  },
+  "temporal": {
+    "base": {
+      "positives": 4,
+      "positive_clips_with_alarm": 4,
+      "labelled_events": 7,
+      "events_with_timely_alarm": 4,
+      "events_within_2s": 4,
+      "events_within_5s": 4,
+      "timely_median_delay_s": 0.40000000000000013,
+      "pre_event_alarm_onsets": 0,
+      "normal_clips": 96,
+      "normals_with_alarm": 6,
+      "normal_alarm_onsets": 8,
+      "normal_alarm_seconds": 12.0,
+      "normal_camera_seconds": 491.06666666666666
+    },
+    "candidate": {
+      "positives": 4,
+      "positive_clips_with_alarm": 4,
+      "labelled_events": 7,
+      "events_with_timely_alarm": 4,
+      "events_within_2s": 4,
+      "events_within_5s": 4,
+      "timely_median_delay_s": 0.40000000000000013,
+      "pre_event_alarm_onsets": 0,
+      "normal_clips": 96,
+      "normals_with_alarm": 1,
+      "normal_alarm_onsets": 1,
+      "normal_alarm_seconds": 1.0,
+      "normal_camera_seconds": 491.06666666666666
+    }
+  },
+  "clip_level": {
+    "base": {
+      "tp": 35,
+      "fn": 1,
+      "tn": 90,
+      "fp": 6,
+      "correct": 125,
+      "n": 132
+    },
+    "candidate": {
+      "tp": 33,
+      "fn": 3,
+      "tn": 95,
+      "fp": 1,
+      "correct": 128,
+      "n": 132
+    }
+  },
+  "records": [
+    {
+      "id": "magaza_kasa-01",
+      "group": "RWF-2000/1MVS2QPWbHc",
+      "source": "RWF-2000",
+      "source_sha": "bea6a4b6207e8796721d207be494a10ff3284972aefc0c68a2d0dcd1359e1c26",
+      "sha": "bea6a4b6207e8796721d207be494a10ff3284972aefc0c68a2d0dcd1359e1c26",
+      "environment": "magaza_kasa",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9803040264905803,
+        0.9606300762607131,
+        0.9842908287909269,
+        0.9620603566547353,
+        0.9912464604372312
+      ],
+      "candidate_scores": [
+        0.8966603915916791,
+        0.8500020322710468,
+        0.8745956581400788,
+        0.793368101147665,
+        0.9053713122581647
+      ]
+    },
+    {
+      "id": "magaza_kasa-02",
+      "group": "RWF-2000/A7FCl8G35Cs",
+      "source": "RWF-2000",
+      "source_sha": "4fdd791274a233b9bc28059443eb8cd4760fa40c6bb885ce1da81fc04c0d3078",
+      "sha": "4fdd791274a233b9bc28059443eb8cd4760fa40c6bb885ce1da81fc04c0d3078",
+      "environment": "magaza_kasa",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.8173463059625937,
+        0.9244169917849183,
+        0.9927270007562351,
+        0.9983044325190148,
+        0.9990729441105558
+      ],
+      "candidate_scores": [
+        0.5579243305971957,
+        0.7469005868228634,
+        0.9447909893370404,
+        0.9552822753195497,
+        0.9652996673470348
+      ]
+    },
+    {
+      "id": "magaza_kasa-03",
+      "group": "RWF-2000/I-QiUMPTWNE",
+      "source": "RWF-2000",
+      "source_sha": "1f738ec630fee1f8692f620d6575fb0331f0beca2bf3a30a8ce737ad13cf988f",
+      "sha": "1f738ec630fee1f8692f620d6575fb0331f0beca2bf3a30a8ce737ad13cf988f",
+      "environment": "magaza_kasa",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.3786385994696457,
+        0.8615285249925468,
+        0.8680946974571171,
+        0.9022630733648369,
+        0.8211031144269204
+      ],
+      "candidate_scores": [
+        0.74745612977836,
+        0.942765567684938,
+        0.9486034624129954,
+        0.9509770057224576,
+        0.8928414994889708
+      ]
+    },
+    {
+      "id": "magaza_kasa-06",
+      "group": "UCF/Fighting016_x264.mp4",
+      "source": "UCA",
+      "source_sha": "af6605c605841a59f884089136612805238a6fe400e9d3308c8120f2c8e289a4",
+      "sha": "b75113ac03e43054bfa850eb69ebdc56fa4bc2e3330a61288ec3bd66704447de",
+      "environment": "magaza_kasa",
+      "label": 1,
+      "duration": 4.0,
+      "events": [
+        [
+          1.2,
+          2.8
+        ]
+      ],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0
+      ],
+      "base_scores": [
+        0.9994793130193984,
+        0.9953293209923348,
+        0.944627475201662,
+        0.9737905646404024
+      ],
+      "candidate_scores": [
+        0.9853692688450694,
+        0.92125511538552,
+        0.7623486127567288,
+        0.7710731527331611
+      ]
+    },
+    {
+      "id": "magaza_kasa-07",
+      "group": "UCF/Fighting024_x264.mp4",
+      "source": "UCA",
+      "source_sha": "9ced07b25a34171ccbc866d5bd4274a3feb083201dcfd11c3736fd468d1206d9",
+      "sha": "c3f3103b1840d6ddea19ff1ce0d41f671b869ddfb103fe837d6a9cd24a3720e7",
+      "environment": "magaza_kasa",
+      "label": 1,
+      "duration": 4.0,
+      "events": [
+        [
+          1.2,
+          2.8
+        ]
+      ],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0
+      ],
+      "base_scores": [
+        0.9758529143818678,
+        0.986993792212377,
+        0.9790812104711143,
+        0.9713457181972981
+      ],
+      "candidate_scores": [
+        0.9517205106550116,
+        0.9192094125477827,
+        0.9022494904998961,
+        0.8903727699135083
+      ]
+    },
+    {
+      "id": "magaza_kasa-08",
+      "group": "UCF/Fighting038_x264.mp4",
+      "source": "UCA",
+      "source_sha": "923e7eb1a6b598ddc67970fd20187b87de8d33cf4014f0bd7e33699a632572d9",
+      "sha": "0a99859723d3a6e66433974343caae7eb22aa64a81af7ce2e2798fea8595ec40",
+      "environment": "magaza_kasa",
+      "label": 1,
+      "duration": 4.0,
+      "events": [
+        [
+          1.2,
+          2.8
+        ]
+      ],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0
+      ],
+      "base_scores": [
+        0.9997333683676861,
+        0.9943120897079598,
+        0.9981130791906958,
+        0.9988382321370821
+      ],
+      "candidate_scores": [
+        0.988841158498509,
+        0.9655350597156822,
+        0.9748679081793133,
+        0.9790074757896005
+      ]
+    },
+    {
+      "id": "magaza_kasa-15",
+      "group": "RWF-2000/4I1DGWsh",
+      "source": "RWF-2000",
+      "source_sha": "1adfa7c4a9eebdd5ba21144678d28acc6469c96d7227b22fd42cf50dced7e4ae",
+      "sha": "1adfa7c4a9eebdd5ba21144678d28acc6469c96d7227b22fd42cf50dced7e4ae",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.19677385671712333,
+        0.2317089879484274,
+        0.11013278218948558,
+        0.026027018013649945,
+        0.0774844685922224
+      ],
+      "candidate_scores": [
+        0.5043062099017126,
+        0.5131762136154693,
+        0.4575221980710375,
+        0.25346540403727713,
+        0.438163713289501
+      ]
+    },
+    {
+      "id": "magaza_kasa-16",
+      "group": "RWF-2000/9kly-mpQczg",
+      "source": "RWF-2000",
+      "source_sha": "409b8a8223c1b7d006545ea6b0cdf48190c1b5aad2a5c920142a472f62d2dd1e",
+      "sha": "409b8a8223c1b7d006545ea6b0cdf48190c1b5aad2a5c920142a472f62d2dd1e",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.021783294841567206,
+        0.010487176121044803,
+        0.010216236171433994,
+        0.006343912457137773,
+        0.010576120565113444
+      ],
+      "candidate_scores": [
+        0.2657496563858055,
+        0.18844792050035797,
+        0.1780545698068223,
+        0.12608207333325894,
+        0.1977293018631626
+      ]
+    },
+    {
+      "id": "magaza_kasa-17",
+      "group": "RWF-2000/DeCoZoey",
+      "source": "RWF-2000",
+      "source_sha": "d0e1ee0d373dc6588936c5f12fb87381ae86affbcf639ae5657d57242d57f95b",
+      "sha": "d0e1ee0d373dc6588936c5f12fb87381ae86affbcf639ae5657d57242d57f95b",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.30278115885134155,
+        0.31724216136863914,
+        0.2784734139178053,
+        0.24363512227342393,
+        0.2545487552928229
+      ],
+      "candidate_scores": [
+        0.5976801460816791,
+        0.5923631224502435,
+        0.5844069927836362,
+        0.5762126442138065,
+        0.6023111674741014
+      ]
+    },
+    {
+      "id": "magaza_kasa-18",
+      "group": "RWF-2000/GCgD8AkV",
+      "source": "RWF-2000",
+      "source_sha": "21d1bb7049f11325fe15a6ea4dcc339bba440a6cd40350cdb259be9a8ae04ec8",
+      "sha": "21d1bb7049f11325fe15a6ea4dcc339bba440a6cd40350cdb259be9a8ae04ec8",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.07695277419151743,
+        0.04108973379611438,
+        0.04976352643600865,
+        0.07524165544334357,
+        0.08064242552521698
+      ],
+      "candidate_scores": [
+        0.31298963507439764,
+        0.2519521292505557,
+        0.2720234415814237,
+        0.2704498320900729,
+        0.2576670625369975
+      ]
+    },
+    {
+      "id": "magaza_kasa-19",
+      "group": "RWF-2000/I9OYGpUd",
+      "source": "RWF-2000",
+      "source_sha": "2b172fa833214009ea9a98018c811949036c33f5cde22175d2e35e18c2c69e26",
+      "sha": "2b172fa833214009ea9a98018c811949036c33f5cde22175d2e35e18c2c69e26",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.6459415921072318,
+        0.4949571840511488,
+        0.528956138924497,
+        0.6562586911883095,
+        0.7494124534276644
+      ],
+      "candidate_scores": [
+        0.22416858704878456,
+        0.1788230361630021,
+        0.13518478645204465,
+        0.18219231746304454,
+        0.25319450156571116
+      ]
+    },
+    {
+      "id": "magaza_kasa-20",
+      "group": "RWF-2000/LKdiIccO",
+      "source": "RWF-2000",
+      "source_sha": "cc8648d3490c6d82a75bcf643698f9b0cd13775da2b9b654afb0f1ccab0b48a4",
+      "sha": "cc8648d3490c6d82a75bcf643698f9b0cd13775da2b9b654afb0f1ccab0b48a4",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.048197491650897026,
+        0.056917666771749344,
+        0.08358732556811982,
+        0.07737272787657289,
+        0.10081482506015896
+      ],
+      "candidate_scores": [
+        0.08510925499381715,
+        0.08165760362046529,
+        0.09398341886537366,
+        0.09888334422686339,
+        0.12886021039699883
+      ]
+    },
+    {
+      "id": "magaza_kasa-21",
+      "group": "rwf-2012-05-05-store",
+      "source": "RWF-2000",
+      "source_sha": "0d3bffd42e51daf85a64ebe850dd18fa27bee04e7a7580bc967e7ffe0098e044",
+      "sha": "0d3bffd42e51daf85a64ebe850dd18fa27bee04e7a7580bc967e7ffe0098e044",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.26404689652885627,
+        0.2964422679418589,
+        0.29468549458940585,
+        0.29347504623013826,
+        0.31024785664648863
+      ],
+      "candidate_scores": [
+        0.11188757422202071,
+        0.11415570441245465,
+        0.11457622697335457,
+        0.13917173495913226,
+        0.15324754906340896
+      ]
+    },
+    {
+      "id": "magaza_kasa-22",
+      "group": "RWF-2000/N8M1mmW9",
+      "source": "RWF-2000",
+      "source_sha": "1a5167006b9d162c47f74288631b41bc373b60479628e144dbdc4b4397983dc7",
+      "sha": "1a5167006b9d162c47f74288631b41bc373b60479628e144dbdc4b4397983dc7",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.7580418564614652,
+        0.8179606165426437,
+        0.7759682386485625,
+        0.7796404933422804,
+        0.7922571716659192
+      ],
+      "candidate_scores": [
+        0.34478615647825994,
+        0.4072886356089286,
+        0.36764093083151284,
+        0.3671812083862671,
+        0.3788978121532496
+      ]
+    },
+    {
+      "id": "magaza_kasa-23",
+      "group": "RWF-2000/NeyOxUHJ",
+      "source": "RWF-2000",
+      "source_sha": "6bacc3fc32aec068f1ae8095b3bb6c27d5eb60e8b2b81b4949c3145a235937f1",
+      "sha": "6bacc3fc32aec068f1ae8095b3bb6c27d5eb60e8b2b81b4949c3145a235937f1",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.2768131763737615,
+        0.2891276634056027,
+        0.3918956966469046,
+        0.30978474562715475,
+        0.38652232020115895
+      ],
+      "candidate_scores": [
+        0.10147608772275755,
+        0.08797984123931084,
+        0.0894633414564602,
+        0.07532798157904957,
+        0.07767099748534656
+      ]
+    },
+    {
+      "id": "magaza_kasa-24",
+      "group": "RWF-2000/NnUOjff0",
+      "source": "RWF-2000",
+      "source_sha": "62606229fb9b8fe04a2361ae5ac4f9c81b7a0752b3fa1b240223e32866a3ca24",
+      "sha": "62606229fb9b8fe04a2361ae5ac4f9c81b7a0752b3fa1b240223e32866a3ca24",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.04782216088069264,
+        0.10990741044031627,
+        0.03584397022561107,
+        0.016382711570445335,
+        0.019210755101341605
+      ],
+      "candidate_scores": [
+        0.21194300110053102,
+        0.2739871810116212,
+        0.16015983821707713,
+        0.09087859105731404,
+        0.06392658872525657
+      ]
+    },
+    {
+      "id": "magaza_kasa-25",
+      "group": "RWF-2000/Ob0YCDgS",
+      "source": "RWF-2000",
+      "source_sha": "aa03aaa9dd2315081c87d0d3ed755a66f140f9b2026360c3b31171e119fcf7fe",
+      "sha": "aa03aaa9dd2315081c87d0d3ed755a66f140f9b2026360c3b31171e119fcf7fe",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.16018956875103277,
+        0.1025705241546147,
+        0.17174822240406806,
+        0.19729302263743545,
+        0.14132747114954655
+      ],
+      "candidate_scores": [
+        0.08677396449663623,
+        0.0643658127012859,
+        0.09448255702545379,
+        0.11818458132340882,
+        0.1494458210108926
+      ]
+    },
+    {
+      "id": "magaza_kasa-26",
+      "group": "RWF-2000/VF8M3gXp",
+      "source": "RWF-2000",
+      "source_sha": "4897fe1431adc3da3c5575906299ea917e77c06e9ba987a27a6e1cfaa920d66f",
+      "sha": "4897fe1431adc3da3c5575906299ea917e77c06e9ba987a27a6e1cfaa920d66f",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.81625620349494,
+        0.8694003241882314,
+        0.7993443847199514,
+        0.7713422833380483,
+        0.861348441704921
+      ],
+      "candidate_scores": [
+        0.6315540279586493,
+        0.6057202489010305,
+        0.4649160729271514,
+        0.48360612239266587,
+        0.6166895828674593
+      ]
+    },
+    {
+      "id": "magaza_kasa-27",
+      "group": "RWF-2000/VGKvz9qZ",
+      "source": "RWF-2000",
+      "source_sha": "f32f7e839f69b1e9468dab836e6356c1a82541c361f2c58ff6d9f845628dd3d0",
+      "sha": "f32f7e839f69b1e9468dab836e6356c1a82541c361f2c58ff6d9f845628dd3d0",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.001875034839793091,
+        0.0013386084168050848,
+        0.001155201833351784,
+        0.0012865945484961656,
+        0.0017614512341674793
+      ],
+      "candidate_scores": [
+        0.024570950326584334,
+        0.021700172222553438,
+        0.019706255521578335,
+        0.02185994752679847,
+        0.025863484867639022
+      ]
+    },
+    {
+      "id": "magaza_kasa-28",
+      "group": "RWF-2000/VzHfmJeI",
+      "source": "RWF-2000",
+      "source_sha": "112a12fca674427f9b88b6412ad38e30f2019714488ae330436772e0de7bfc9a",
+      "sha": "112a12fca674427f9b88b6412ad38e30f2019714488ae330436772e0de7bfc9a",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.10806755543137238,
+        0.1148780418290987,
+        0.1173499667646917,
+        0.1327634595651912,
+        0.09702691718801626
+      ],
+      "candidate_scores": [
+        0.1374605785627202,
+        0.14404145281525835,
+        0.15514907100869546,
+        0.1808583361854107,
+        0.13570991701261914
+      ]
+    },
+    {
+      "id": "magaza_kasa-29",
+      "group": "RWF-2000/YYCGcBuE",
+      "source": "RWF-2000",
+      "source_sha": "fed186619e83a3afd03a602b1f9daf88b9048f0498eefa4811e4d0991df8fd33",
+      "sha": "fed186619e83a3afd03a602b1f9daf88b9048f0498eefa4811e4d0991df8fd33",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.011026266509997195,
+        0.00963562701221511,
+        0.006963900952675606,
+        0.006843437252596261,
+        0.004102250678711318
+      ],
+      "candidate_scores": [
+        0.06844373230863206,
+        0.0614918658580465,
+        0.04710453761349987,
+        0.04832631062242259,
+        0.03728631698987574
+      ]
+    },
+    {
+      "id": "magaza_kasa-30",
+      "group": "RWF-2000/Yf55ftZR",
+      "source": "RWF-2000",
+      "source_sha": "ad97e91bc75643a8903f309b055179a6e1920c8ccc6712bcb42fd8efb619ed05",
+      "sha": "ad97e91bc75643a8903f309b055179a6e1920c8ccc6712bcb42fd8efb619ed05",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.8715887924234521,
+        0.8606710070383383,
+        0.8910939224006736,
+        0.904628239771104,
+        0.867679628779707
+      ],
+      "candidate_scores": [
+        0.5378502933084248,
+        0.5239325725565701,
+        0.5398873662243443,
+        0.5521796795329073,
+        0.5099764187901848
+      ]
+    },
+    {
+      "id": "magaza_kasa-31",
+      "group": "RWF-2000/ZCa5f4yq",
+      "source": "RWF-2000",
+      "source_sha": "61995a12373478afae61e1c5ba94338f4d30c8ccef047645bc20f59c48d87e37",
+      "sha": "61995a12373478afae61e1c5ba94338f4d30c8ccef047645bc20f59c48d87e37",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.023240257804437045,
+        0.04979299399549929,
+        0.05726782547531501,
+        0.13007446716104987,
+        0.06690803098588395
+      ],
+      "candidate_scores": [
+        0.05563847821779993,
+        0.09180849520188747,
+        0.12333877269599187,
+        0.16062956935754907,
+        0.15609589916521496
+      ]
+    },
+    {
+      "id": "magaza_kasa-32",
+      "group": "RWF-2000/fGyFpyjd",
+      "source": "RWF-2000",
+      "source_sha": "7db5b96c66113beb87d8e8176992a45ac67326e15ae12bb29abcced60da8d1bc",
+      "sha": "7db5b96c66113beb87d8e8176992a45ac67326e15ae12bb29abcced60da8d1bc",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.027597922389100454,
+        0.038594588602292444,
+        0.05023712123926432,
+        0.06100636762020179,
+        0.05128421409946179
+      ],
+      "candidate_scores": [
+        0.12508707690200788,
+        0.1586174521284794,
+        0.16354448536790178,
+        0.1639669304110032,
+        0.14578822514841233
+      ]
+    },
+    {
+      "id": "magaza_kasa-33",
+      "group": "RWF-2000/fO2vb61DcUk",
+      "source": "RWF-2000",
+      "source_sha": "ff1a2d61a4222360439d2c858cb576bae973edad5fef29e44c55bb3bc1727949",
+      "sha": "ff1a2d61a4222360439d2c858cb576bae973edad5fef29e44c55bb3bc1727949",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.45430848673857,
+        0.19653827503660334,
+        0.08821023484449922,
+        0.08739850398065978,
+        0.1782337103595664
+      ],
+      "candidate_scores": [
+        0.787952827251637,
+        0.691081520719195,
+        0.5165251336545796,
+        0.5876454033638354,
+        0.5877888756085017
+      ]
+    },
+    {
+      "id": "magaza_kasa-34",
+      "group": "RWF-2000/g7fqR4gn",
+      "source": "RWF-2000",
+      "source_sha": "a822952040187fb1c90dc0c83d15f11a9e1388d4ce83d8bc21cfa00a4096e425",
+      "sha": "a822952040187fb1c90dc0c83d15f11a9e1388d4ce83d8bc21cfa00a4096e425",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.7988695127497137,
+        0.17980494514116216,
+        0.17786204298252958,
+        0.5415138328641094,
+        0.5628928600580754
+      ],
+      "candidate_scores": [
+        0.6710225282347038,
+        0.19250758991101516,
+        0.2237229458585799,
+        0.28289821916103974,
+        0.22412212888218572
+      ]
+    },
+    {
+      "id": "magaza_kasa-35",
+      "group": "RWF-2000/qyRJeYN5",
+      "source": "RWF-2000",
+      "source_sha": "4150e499982adb81f236393249fb9e9d79b4dc99b317e7d9e9f8e0147884a0f2",
+      "sha": "4150e499982adb81f236393249fb9e9d79b4dc99b317e7d9e9f8e0147884a0f2",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.5127335051060061,
+        0.5451883045495342,
+        0.6734986597719613,
+        0.6277469231292679,
+        0.4480778520534517
+      ],
+      "candidate_scores": [
+        0.3759167960533021,
+        0.3936475326286121,
+        0.4451345162334889,
+        0.36342620037181655,
+        0.3600643897858109
+      ]
+    },
+    {
+      "id": "magaza_kasa-36",
+      "group": "RWF-2000/rtSWit6k",
+      "source": "RWF-2000",
+      "source_sha": "c37ec08e6c904f0d1ce96b6eb05c91a8b030a2e843821a7a0236205e73ae5936",
+      "sha": "c37ec08e6c904f0d1ce96b6eb05c91a8b030a2e843821a7a0236205e73ae5936",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.04342883724726393,
+        0.02218861412286693,
+        0.03447097054242257,
+        0.03212604339163921,
+        0.009440596281089505
+      ],
+      "candidate_scores": [
+        0.07491720045425987,
+        0.05291964942820578,
+        0.08884765724153151,
+        0.08255320257581196,
+        0.030511417055436994
+      ]
+    },
+    {
+      "id": "magaza_kasa-37",
+      "group": "RWF-2000/vAV3vIGr",
+      "source": "RWF-2000",
+      "source_sha": "69a36ca00b17b37f29047fe997c9ffaee84e215e4bb46c2bfb35a01856b6b0ac",
+      "sha": "69a36ca00b17b37f29047fe997c9ffaee84e215e4bb46c2bfb35a01856b6b0ac",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.20401746586612443,
+        0.14514890698794364,
+        0.15042514963334633,
+        0.1261293936372897,
+        0.116156097414069
+      ],
+      "candidate_scores": [
+        0.307794569900772,
+        0.24828297591937626,
+        0.23882586385870128,
+        0.21008451752493784,
+        0.18853701483955493
+      ]
+    },
+    {
+      "id": "magaza_kasa-38",
+      "group": "RWF-2000/xV69l7Vj",
+      "source": "RWF-2000",
+      "source_sha": "e41b606b76a4ec44a38c405a54dd3b42187cb101fe96e97ce6747e340d9dfc23",
+      "sha": "e41b606b76a4ec44a38c405a54dd3b42187cb101fe96e97ce6747e340d9dfc23",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.4500764852148382,
+        0.5365304276953143,
+        0.4536407205311677,
+        0.4559107953911533,
+        0.28876002357227987
+      ],
+      "candidate_scores": [
+        0.4158512115969598,
+        0.4705085891792658,
+        0.40202052133514027,
+        0.3762476183963718,
+        0.26886818402207546
+      ]
+    },
+    {
+      "id": "magaza_kasa-39",
+      "group": "RWF-2000/y2pGPMqikJg",
+      "source": "RWF-2000",
+      "source_sha": "bc8ecef106437b8b1a7495afac6d2e8316c560f423e7217276f4eb3d9b9b3225",
+      "sha": "bc8ecef106437b8b1a7495afac6d2e8316c560f423e7217276f4eb3d9b9b3225",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.2989944535531174,
+        0.2906905680901568,
+        0.2541619818074568,
+        0.22617222131830886,
+        0.19977798113958103
+      ],
+      "candidate_scores": [
+        0.43352793034639836,
+        0.43443894682959683,
+        0.4414443111986465,
+        0.39141697119443936,
+        0.37603713129497063
+      ]
+    },
+    {
+      "id": "magaza_kasa-40",
+      "group": "RWF-2000/yN11pFfP",
+      "source": "RWF-2000",
+      "source_sha": "8ec0d0f50df802d393397b2d88b386ac67295758d5ac113beb6f8f66842f5b85",
+      "sha": "8ec0d0f50df802d393397b2d88b386ac67295758d5ac113beb6f8f66842f5b85",
+      "environment": "magaza_kasa",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.760837121807736,
+        0.6082084748851189,
+        0.6064227393488917,
+        0.6558414010914608,
+        0.6177263587207009
+      ],
+      "candidate_scores": [
+        0.6245970117883722,
+        0.5533883396995968,
+        0.5362006974146412,
+        0.5400764817264385,
+        0.5091172333697651
+      ]
+    },
+    {
+      "id": "kapali_gecis-01",
+      "group": "RWF-2000/JECBfnp2ZXc",
+      "source": "RWF-2000",
+      "source_sha": "fdad03f2aa598a6d15e32c4fb70cf39f33f8beac9e8e9039157836dd479f6923",
+      "sha": "fdad03f2aa598a6d15e32c4fb70cf39f33f8beac9e8e9039157836dd479f6923",
+      "environment": "kapali_gecis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9563280218862039,
+        0.9732250217208381,
+        0.9780355880054094,
+        0.8902108095816881,
+        0.7517901494869988
+      ],
+      "candidate_scores": [
+        0.7618658734169078,
+        0.8144423479173426,
+        0.827181903456119,
+        0.6374031415450138,
+        0.4665733415154896
+      ]
+    },
+    {
+      "id": "kapali_gecis-02",
+      "group": "RWF-2000/RETYTDF",
+      "source": "RWF-2000",
+      "source_sha": "cb1c7634912d015a9e8fb490272774f7510e94acf24742e563fa415ed79f7a99",
+      "sha": "cb1c7634912d015a9e8fb490272774f7510e94acf24742e563fa415ed79f7a99",
+      "environment": "kapali_gecis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9935343632542776,
+        0.9925449969100861,
+        0.9744478020059287,
+        0.9299270553274469,
+        0.9674124425455279
+      ],
+      "candidate_scores": [
+        0.95556567282044,
+        0.9146600192174643,
+        0.8884853046293705,
+        0.8476795945296959,
+        0.8814666649907935
+      ]
+    },
+    {
+      "id": "kapali_gecis-03",
+      "group": "RWF-2000/RIXaF_TkLlU",
+      "source": "RWF-2000",
+      "source_sha": "3d41537f1c31f7a62c4f5ed31951420029636592f12629a10eb0ede6c6900bc6",
+      "sha": "3d41537f1c31f7a62c4f5ed31951420029636592f12629a10eb0ede6c6900bc6",
+      "environment": "kapali_gecis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.995268802511238,
+        0.9983153212801061,
+        0.9935538888746768,
+        0.9959380109605186,
+        0.9961953864849471
+      ],
+      "candidate_scores": [
+        0.9618335780999674,
+        0.9850550063618944,
+        0.9721393215843191,
+        0.9832949754101499,
+        0.9810828658775489
+      ]
+    },
+    {
+      "id": "kapali_gecis-04",
+      "group": "RWF-2000/SJRnWfHAx_E",
+      "source": "RWF-2000",
+      "source_sha": "c99583c5886764ef3ad889a36c78b5f9cbece768d0db5600a51ec9bae2ed7301",
+      "sha": "c99583c5886764ef3ad889a36c78b5f9cbece768d0db5600a51ec9bae2ed7301",
+      "environment": "kapali_gecis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9757606849157455,
+        0.9775725207228252,
+        0.9526242619619113,
+        0.965525712381952,
+        0.9923889351221264
+      ],
+      "candidate_scores": [
+        0.8965594096527145,
+        0.9520435072566726,
+        0.9513664236819419,
+        0.9566048951071485,
+        0.9868099516783407
+      ]
+    },
+    {
+      "id": "kapali_gecis-05",
+      "group": "RWF-2000/y_vX9FtjLaQ",
+      "source": "RWF-2000",
+      "source_sha": "cb1e1fa1a19b15948aaa5b45a4c3ee0ad509474d492a37536da75bbb90f2c925",
+      "sha": "cb1e1fa1a19b15948aaa5b45a4c3ee0ad509474d492a37536da75bbb90f2c925",
+      "environment": "kapali_gecis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9807388359530631,
+        0.9807031156649764,
+        0.9832546136199367,
+        0.9880260295774674,
+        0.9924898702359563
+      ],
+      "candidate_scores": [
+        0.881480464841071,
+        0.8776203222086937,
+        0.9046036354535948,
+        0.9217885893688735,
+        0.9467814925270571
+      ]
+    },
+    {
+      "id": "kapali_gecis-16",
+      "group": "RWF-2000/1W8hsVvyKt4",
+      "source": "RWF-2000",
+      "source_sha": "b79be83ddff1b73ab12b6192f7b3f37831b48995c5daf1fbedf4a77fde4e3114",
+      "sha": "b79be83ddff1b73ab12b6192f7b3f37831b48995c5daf1fbedf4a77fde4e3114",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.537267107942632,
+        0.6354285224670123,
+        0.7883012998807126,
+        0.652342117625128,
+        0.3175547256081451
+      ],
+      "candidate_scores": [
+        0.37472396632500016,
+        0.36232685388641356,
+        0.44701210547729553,
+        0.3548518159101247,
+        0.17120186017585703
+      ]
+    },
+    {
+      "id": "kapali_gecis-17",
+      "group": "RWF-2000/BySljls4",
+      "source": "RWF-2000",
+      "source_sha": "e5718bd1e86f8ac868d5cb3f29368788ce3a5d9f638ac242b4366bf87114f3c2",
+      "sha": "e5718bd1e86f8ac868d5cb3f29368788ce3a5d9f638ac242b4366bf87114f3c2",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.0010918160272962113,
+        0.00040082768595041613,
+        0.0009349167127556721,
+        0.002843267960482095,
+        0.0009009349951599002
+      ],
+      "candidate_scores": [
+        0.009312014111166495,
+        0.006612259818416612,
+        0.011014396579584609,
+        0.01843205468213638,
+        0.0036234926624828055
+      ]
+    },
+    {
+      "id": "kapali_gecis-18",
+      "group": "RWF-2000/F6kgeh23",
+      "source": "RWF-2000",
+      "source_sha": "7a8c293c30d0d9ea65872de9036d69ee58f296a539d7ee105864c0551109ef02",
+      "sha": "7a8c293c30d0d9ea65872de9036d69ee58f296a539d7ee105864c0551109ef02",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.3944469603517598,
+        0.5178352199377227,
+        0.4252787708707169,
+        0.5300807890677524,
+        0.45650826591091825
+      ],
+      "candidate_scores": [
+        0.1435124975989419,
+        0.20533730314307522,
+        0.2859559711861632,
+        0.33271280674921283,
+        0.28016415295681896
+      ]
+    },
+    {
+      "id": "kapali_gecis-19",
+      "group": "RWF-2000/MrEU15Ug",
+      "source": "RWF-2000",
+      "source_sha": "37a921f06db239ce74b6f673fb3406374bdcca3b611937751945b156461c06e8",
+      "sha": "37a921f06db239ce74b6f673fb3406374bdcca3b611937751945b156461c06e8",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.03816704331716204,
+        0.16601937095904593,
+        0.0631562381923176,
+        0.1260277827468351,
+        0.1765406698708432
+      ],
+      "candidate_scores": [
+        0.12948662408516481,
+        0.295247578906368,
+        0.1286620745515136,
+        0.15500867914191183,
+        0.22434009166059177
+      ]
+    },
+    {
+      "id": "kapali_gecis-20",
+      "group": "RWF-2000/NW4ndzCa",
+      "source": "RWF-2000",
+      "source_sha": "85d07c6ba1ebc48f8064274d65d56159eabbcb4379a0ac9c138dd81608d79367",
+      "sha": "85d07c6ba1ebc48f8064274d65d56159eabbcb4379a0ac9c138dd81608d79367",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.017920290097335218,
+        0.0206917437698189,
+        0.035870445071340365,
+        0.0009960604593128937,
+        0.0014560782712198655
+      ],
+      "candidate_scores": [
+        0.023784047294466096,
+        0.02947583415281268,
+        0.04278816025230353,
+        0.009304727849655558,
+        0.009658423640667576
+      ]
+    },
+    {
+      "id": "kapali_gecis-21",
+      "group": "RWF-2000/NYvOWjLU",
+      "source": "RWF-2000",
+      "source_sha": "fffda0aa7e5bf678448a56bbfab1e261ab6f163c465e0ac3fc6e5305c5afddbf",
+      "sha": "fffda0aa7e5bf678448a56bbfab1e261ab6f163c465e0ac3fc6e5305c5afddbf",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.6923896647254765,
+        0.7234522583985382,
+        0.586856632947367,
+        0.6146716178331966,
+        0.29236977727563546
+      ],
+      "candidate_scores": [
+        0.6662978773569058,
+        0.6428387662448657,
+        0.5157558517230765,
+        0.5353774385029013,
+        0.38751691550469597
+      ]
+    },
+    {
+      "id": "kapali_gecis-22",
+      "group": "RWF-2000/NoUdd8wq",
+      "source": "RWF-2000",
+      "source_sha": "cf10d69a2f46e4c3f5f4413b21ea3aba494c1a5dfbf0a208eadbae90e27a0742",
+      "sha": "cf10d69a2f46e4c3f5f4413b21ea3aba494c1a5dfbf0a208eadbae90e27a0742",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.7806881519318781,
+        0.44559826917079987,
+        0.3461260687681116,
+        0.28674277673017967,
+        0.32455980998193407
+      ],
+      "candidate_scores": [
+        0.6444636794695829,
+        0.5079489358050758,
+        0.2474535272456241,
+        0.2099192020090749,
+        0.19870945853681715
+      ]
+    },
+    {
+      "id": "kapali_gecis-23",
+      "group": "RWF-2000/O2rd3LTv",
+      "source": "RWF-2000",
+      "source_sha": "d1cd4ead81b7ee16bbe4321dd69932598612d2deb5b2b9931537f5da93f2fd7e",
+      "sha": "d1cd4ead81b7ee16bbe4321dd69932598612d2deb5b2b9931537f5da93f2fd7e",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.001442960744848958,
+        0.001879070182999766,
+        0.0010549934716763806,
+        0.0007307024767373749,
+        0.0014022338831951094
+      ],
+      "candidate_scores": [
+        0.019875785196855445,
+        0.020711517523943977,
+        0.01601605143676411,
+        0.012300624293063559,
+        0.01447008539380513
+      ]
+    },
+    {
+      "id": "kapali_gecis-24",
+      "group": "RWF-2000/PL8idmS7",
+      "source": "RWF-2000",
+      "source_sha": "40a43605828d7ccc25b0cdcbc0e4e19db82a610d4def4ae7a2753916b4b55ca1",
+      "sha": "40a43605828d7ccc25b0cdcbc0e4e19db82a610d4def4ae7a2753916b4b55ca1",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.4579844979261955,
+        0.5339119245776843,
+        0.6538570012239582,
+        0.5201799323140117,
+        0.778843864987727
+      ],
+      "candidate_scores": [
+        0.20984435791757397,
+        0.2516667177410843,
+        0.3011721070051393,
+        0.26022486181655774,
+        0.5469702821732347
+      ]
+    },
+    {
+      "id": "kapali_gecis-25",
+      "group": "RWF-2000/RQt37bnC",
+      "source": "RWF-2000",
+      "source_sha": "a5316978722a5511be612c12402f34ea3c0a707635118e893dbf359ae0ed570d",
+      "sha": "a5316978722a5511be612c12402f34ea3c0a707635118e893dbf359ae0ed570d",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.025202629122791514,
+        0.04745771150000839,
+        0.046115973769382715,
+        0.05635620842328093,
+        0.07181287815827779
+      ],
+      "candidate_scores": [
+        0.08958845585403978,
+        0.09221651471872797,
+        0.06356294953544613,
+        0.08774489581376799,
+        0.08406987076015038
+      ]
+    },
+    {
+      "id": "kapali_gecis-26",
+      "group": "RWF-2000/VtIQbKvy",
+      "source": "RWF-2000",
+      "source_sha": "a88daf11350ff61430d2c9666aec6c364ae82454d6f5437666205fef0abe5165",
+      "sha": "a88daf11350ff61430d2c9666aec6c364ae82454d6f5437666205fef0abe5165",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.19706257394821752,
+        0.21117663791599034,
+        0.17381906329332647,
+        0.21964228623791254,
+        0.2644316461996626
+      ],
+      "candidate_scores": [
+        0.11545140950805874,
+        0.13029437664207683,
+        0.1050945971994896,
+        0.1349309210245091,
+        0.11494618127646189
+      ]
+    },
+    {
+      "id": "kapali_gecis-27",
+      "group": "RWF-2000/aZxUVVqk",
+      "source": "RWF-2000",
+      "source_sha": "ecceb3d496b93572df2af3cd5c167b8e6dcbd7491686c8731863a137ef087cfb",
+      "sha": "ecceb3d496b93572df2af3cd5c167b8e6dcbd7491686c8731863a137ef087cfb",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.3173511346596406,
+        0.27452056969894845,
+        0.2146828371480699,
+        0.24215635855830486,
+        0.31807524301347645
+      ],
+      "candidate_scores": [
+        0.15878568712882063,
+        0.16375525552717074,
+        0.13272791470996245,
+        0.1760575117004369,
+        0.22099523666423732
+      ]
+    },
+    {
+      "id": "kapali_gecis-28",
+      "group": "RWF-2000/ojZVUz7i",
+      "source": "RWF-2000",
+      "source_sha": "4ba069709f7ac87d0a4f7c327c03125e60ff518f96d5f20982187b9d301c8e5f",
+      "sha": "4ba069709f7ac87d0a4f7c327c03125e60ff518f96d5f20982187b9d301c8e5f",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.06210564909681731,
+        0.09440215818803117,
+        0.06605070447641044,
+        0.04871446593424727,
+        0.05472920892829251
+      ],
+      "candidate_scores": [
+        0.15745267923226838,
+        0.21343574751176614,
+        0.1974657280198137,
+        0.15169249981827956,
+        0.1785388564008103
+      ]
+    },
+    {
+      "id": "kapali_gecis-29",
+      "group": "RWF-2000/tSk5CEXB",
+      "source": "RWF-2000",
+      "source_sha": "2c9935772dc2b529e3ddf0b1ea64d05e2cdaff1075c7a57bd74e1e7174b4c259",
+      "sha": "2c9935772dc2b529e3ddf0b1ea64d05e2cdaff1075c7a57bd74e1e7174b4c259",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.40639355596744947,
+        0.43717791641483794,
+        0.5472864446991667,
+        0.6214897259769735,
+        0.6588228552978876
+      ],
+      "candidate_scores": [
+        0.21296172432004273,
+        0.30921177533299715,
+        0.31925961416836146,
+        0.39772087110229515,
+        0.4061535226874389
+      ]
+    },
+    {
+      "id": "kapali_gecis-30",
+      "group": "RWF-2000/wyLoweAn_9Q",
+      "source": "RWF-2000",
+      "source_sha": "6dc1008da1f5a7cf50fc056d7a9f7ba65851dbac431c24817b0386eb7d20804d",
+      "sha": "6dc1008da1f5a7cf50fc056d7a9f7ba65851dbac431c24817b0386eb7d20804d",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.011477449747381884,
+        0.00795743898389632,
+        0.007400971595280082,
+        0.009790623039323846,
+        0.013178242480027703
+      ],
+      "candidate_scores": [
+        0.08238509980848788,
+        0.06770787709936306,
+        0.06718793073819647,
+        0.07442513497255597,
+        0.07972475934541888
+      ]
+    },
+    {
+      "id": "kapali_gecis-31",
+      "group": "RWF-2000/zsvJyWXp",
+      "source": "RWF-2000",
+      "source_sha": "e2aabcc6c22544bfd8263d87d4135756733a99f4626cd8f828ecedf4e8e957b1",
+      "sha": "e2aabcc6c22544bfd8263d87d4135756733a99f4626cd8f828ecedf4e8e957b1",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.2398976791264225,
+        0.28463458377553225,
+        0.2420660403429807,
+        0.0986909307165965,
+        0.13938262272430577
+      ],
+      "candidate_scores": [
+        0.18792889629499088,
+        0.3482854151532769,
+        0.3259522660012141,
+        0.2096632594338547,
+        0.23131155418647403
+      ]
+    },
+    {
+      "id": "kapali_gecis-32",
+      "group": "RWF-2000/S8jXc3sP",
+      "source": "RWF-2000",
+      "source_sha": "637ac41b5f6e4c36b0b4b1f4a1ef54166e0cd6f5f6d6fdc5f85720463f9c1db6",
+      "sha": "637ac41b5f6e4c36b0b4b1f4a1ef54166e0cd6f5f6d6fdc5f85720463f9c1db6",
+      "environment": "kapali_gecis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.03097955870529692,
+        0.007668036893113588,
+        0.0030122116594384716,
+        0.00330345984313281,
+        0.0066886741060451565
+      ],
+      "candidate_scores": [
+        0.06847423256146232,
+        0.07221836534179375,
+        0.03902782872617566,
+        0.027811669629950145,
+        0.029361860514569873
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-01",
+      "group": "RWF-2000/83d-16REC40",
+      "source": "RWF-2000",
+      "source_sha": "1423a649a8409b897e92fa82ea37f3777a0d928fbf317f71981073498403262d",
+      "sha": "1423a649a8409b897e92fa82ea37f3777a0d928fbf317f71981073498403262d",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.998326357750372,
+        0.9994721295270397,
+        0.9998809878786916,
+        0.9993718613716435,
+        0.9988012460125019
+      ],
+      "candidate_scores": [
+        0.9802089308680194,
+        0.9906659608979252,
+        0.9946662744936116,
+        0.9767851115913013,
+        0.9623712183475256
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-02",
+      "group": "RWF-2000/EFv961C5RgY",
+      "source": "RWF-2000",
+      "source_sha": "b15dea69cfff47e0943c7399d597d5e0e2c7a648964913b8a81b9bedb43a4809",
+      "sha": "b15dea69cfff47e0943c7399d597d5e0e2c7a648964913b8a81b9bedb43a4809",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9869443200328165,
+        0.9981735928473298,
+        0.9990682814728752,
+        0.9990861476402225,
+        0.9965589361650544
+      ],
+      "candidate_scores": [
+        0.9465288951863046,
+        0.9763612835194582,
+        0.9571448409240443,
+        0.9542064363318342,
+        0.8288277556389462
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-03",
+      "group": "RWF-2000/Q0v2MB0b",
+      "source": "RWF-2000",
+      "source_sha": "41574be625ab2775dc5d9137d87375d50a5e742cd3fb0efb128ae7efafcf4876",
+      "sha": "41574be625ab2775dc5d9137d87375d50a5e742cd3fb0efb128ae7efafcf4876",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.4417502911793588,
+        0.9338238028686585,
+        0.991342408906944,
+        0.9660688694076613,
+        0.6180542049630893
+      ],
+      "candidate_scores": [
+        0.32647221724328224,
+        0.8395009142861597,
+        0.9233562633425328,
+        0.8441834023828417,
+        0.5573158321984829
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-04",
+      "group": "RWF-2000/SDFDSSDF",
+      "source": "RWF-2000",
+      "source_sha": "31a015a3b83dd64ed2438ab971fe207202481834e37187024ad28317a375cb4c",
+      "sha": "31a015a3b83dd64ed2438ab971fe207202481834e37187024ad28317a375cb4c",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9963164685582097,
+        0.9962436513352382,
+        0.9916637722758535,
+        0.9901339047894273,
+        0.9490541428843368
+      ],
+      "candidate_scores": [
+        0.8684932089328864,
+        0.9067793599737961,
+        0.8581245050749113,
+        0.7577448316919395,
+        0.5863383278379873
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-05",
+      "group": "RWF-2000/YDOJvzChqSg",
+      "source": "RWF-2000",
+      "source_sha": "2191bdaebe7b74b6b7ef1c71d7df93bd2992fbe159f789080d09a50091cd3ebc",
+      "sha": "2191bdaebe7b74b6b7ef1c71d7df93bd2992fbe159f789080d09a50091cd3ebc",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.8455363292181752,
+        0.9421595012856535,
+        0.9699070817293854,
+        0.942319258889534,
+        0.9661796875280344
+      ],
+      "candidate_scores": [
+        0.5598866470153862,
+        0.7827006797698377,
+        0.7334528254456724,
+        0.5880940474947163,
+        0.6955908398146917
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-06",
+      "group": "RWF-2000/e5Dmmply",
+      "source": "RWF-2000",
+      "source_sha": "f03142e17b62bfe28a7f05eeca5594f24afc32de85302b534e5ae406c74df721",
+      "sha": "f03142e17b62bfe28a7f05eeca5594f24afc32de85302b534e5ae406c74df721",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9595115335336186,
+        0.9693161437889016,
+        0.9923099220572217,
+        0.9654874485493915,
+        0.9933930219763508
+      ],
+      "candidate_scores": [
+        0.7946184598301458,
+        0.7684087499753643,
+        0.918180625113914,
+        0.8771189807877329,
+        0.9478927407136961
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-07",
+      "group": "RWF-2000/hytjfg",
+      "source": "RWF-2000",
+      "source_sha": "d3ed34ab0b1f3babd6f64b9433c02c4166665cb0d8a7df926747d50dffe61aff",
+      "sha": "d3ed34ab0b1f3babd6f64b9433c02c4166665cb0d8a7df926747d50dffe61aff",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9651790990663185,
+        0.9963362252957579,
+        0.998856265023784,
+        0.9866235729793787,
+        0.9668878499139223
+      ],
+      "candidate_scores": [
+        0.882322798124918,
+        0.957522766219254,
+        0.9573868176442494,
+        0.9287592643432421,
+        0.9217518321522438
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-08",
+      "group": "RWF-2000/xDjgfhGt-YA",
+      "source": "RWF-2000",
+      "source_sha": "a8610bde261a3a0a99deda542ebc09210bfb674e343ea169613e121239ea1bd5",
+      "sha": "a8610bde261a3a0a99deda542ebc09210bfb674e343ea169613e121239ea1bd5",
+      "environment": "acik_sokak_arac",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9998125909260839,
+        0.9999319098711879,
+        0.9998390595073163,
+        0.9998377974401313,
+        0.9995267577737554
+      ],
+      "candidate_scores": [
+        0.9920302237546997,
+        0.9962070851197321,
+        0.9892035733730734,
+        0.986583306971302,
+        0.9828510729237342
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-18",
+      "group": "RWF-2000/10uSOcwS",
+      "source": "RWF-2000",
+      "source_sha": "767d87ec3020ad2dae54c0f26bd175812bf306949fc0b8a3a894f82ec932880c",
+      "sha": "767d87ec3020ad2dae54c0f26bd175812bf306949fc0b8a3a894f82ec932880c",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        5.76813470898447e-05,
+        8.841321191474631e-05,
+        6.419294758256595e-05,
+        4.603484719879352e-05,
+        3.8637478807885074e-05
+      ],
+      "candidate_scores": [
+        0.01486867013153716,
+        0.016203669831275046,
+        0.012902739654470053,
+        0.010470987982932932,
+        0.01112140973287316
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-19",
+      "group": "RWF-2000/4p2iGvo8",
+      "source": "RWF-2000",
+      "source_sha": "78fd8bb24e09ac1e3d1a70c2c90acae0b7dcd3f0bff36bf714c14a9ad8839d35",
+      "sha": "78fd8bb24e09ac1e3d1a70c2c90acae0b7dcd3f0bff36bf714c14a9ad8839d35",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.7925323862203124,
+        0.7545078714481475,
+        0.6868276991537632,
+        0.8069534771281438,
+        0.8065006810107788
+      ],
+      "candidate_scores": [
+        0.23153342544065764,
+        0.18607431800847832,
+        0.15987270527087322,
+        0.22338432068707284,
+        0.22342309972797422
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-20",
+      "group": "RWF-2000/9JxNZtUK",
+      "source": "RWF-2000",
+      "source_sha": "257376209b0b1b7674937786c8d38daa1f4246c26186fbd1bd6469376ddfea48",
+      "sha": "257376209b0b1b7674937786c8d38daa1f4246c26186fbd1bd6469376ddfea48",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.044980686220579276,
+        0.12388074620016229,
+        0.13875845460188446,
+        0.08644877793072671,
+        0.09602194985948677
+      ],
+      "candidate_scores": [
+        0.13602558468336182,
+        0.1969933959885988,
+        0.16841885336989873,
+        0.13391176567296179,
+        0.11540739585004074
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-21",
+      "group": "RWF-2000/IMA4zYs83Lo",
+      "source": "RWF-2000",
+      "source_sha": "779378e3558f1c14c956bc6cdd4101565a59f76b7c01e89184a68359827f3dd5",
+      "sha": "779378e3558f1c14c956bc6cdd4101565a59f76b7c01e89184a68359827f3dd5",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.4026349285853263,
+        0.511875740573954,
+        0.7383307743880985,
+        0.7824860312801795,
+        0.49233334440247734
+      ],
+      "candidate_scores": [
+        0.3917233445439474,
+        0.4326010353315364,
+        0.4830501679783302,
+        0.536640780279601,
+        0.3575475597382244
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-22",
+      "group": "RWF-2000/JOMXfA1R",
+      "source": "RWF-2000",
+      "source_sha": "8dcb609fc023676af06a9c41e4e96498c76dd165d47c608caea051395a0a482f",
+      "sha": "8dcb609fc023676af06a9c41e4e96498c76dd165d47c608caea051395a0a482f",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.14298400632972563,
+        0.16126150623770957,
+        0.2224183206209185,
+        0.21562558533295317,
+        0.15498524374861808
+      ],
+      "candidate_scores": [
+        0.1354944809280353,
+        0.16098148733862574,
+        0.2393011474184582,
+        0.2621787157673193,
+        0.1880346734674258
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-23",
+      "group": "RWF-2000/PaTrwJbs",
+      "source": "RWF-2000",
+      "source_sha": "d79b1b1d6cb9452a76e1e672dd79dbe1785c4d8850de85956790b2ca5d658657",
+      "sha": "d79b1b1d6cb9452a76e1e672dd79dbe1785c4d8850de85956790b2ca5d658657",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.011520881573934216,
+        0.020390991740392484,
+        0.007551728469464136,
+        0.007906610730662192,
+        0.014920353018595992
+      ],
+      "candidate_scores": [
+        0.12880350866750642,
+        0.20823896775905457,
+        0.15116478978190712,
+        0.11705160839340788,
+        0.16671579244239712
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-24",
+      "group": "RWF-2000/QRJFLxqK",
+      "source": "RWF-2000",
+      "source_sha": "2b7286f4f32b0b6297d76bc3ff87c42697bb8bf99be0e0f7de2c7d489a001b9d",
+      "sha": "2b7286f4f32b0b6297d76bc3ff87c42697bb8bf99be0e0f7de2c7d489a001b9d",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.06503264532268198,
+        0.06924944758752986,
+        0.13524837848106727,
+        0.15898579961662154,
+        0.2114422219830884
+      ],
+      "candidate_scores": [
+        0.41486598595889884,
+        0.38383894838564675,
+        0.4093431990179272,
+        0.39089988796510805,
+        0.3421296468830685
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-25",
+      "group": "RWF-2000/ZwhC7Kyg",
+      "source": "RWF-2000",
+      "source_sha": "dc229675e1627cd269b2558b0ce514d94957cf95c69c8c9d2eb82af46cf72742",
+      "sha": "dc229675e1627cd269b2558b0ce514d94957cf95c69c8c9d2eb82af46cf72742",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.2320094098956091,
+        0.35331872310629914,
+        0.3995803428250458,
+        0.4395921048400743,
+        0.46480470311067584
+      ],
+      "candidate_scores": [
+        0.19584694528913407,
+        0.2420834503533315,
+        0.24762538898928482,
+        0.25316984257939146,
+        0.2752410728877059
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-26",
+      "group": "RWF-2000/nTsOksk7",
+      "source": "RWF-2000",
+      "source_sha": "88d2fde7e7940cd7b9806ea10ed76b94217dee32793a6bb5d654b4d2e897905f",
+      "sha": "88d2fde7e7940cd7b9806ea10ed76b94217dee32793a6bb5d654b4d2e897905f",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.31213867924289607,
+        0.5032119514036322,
+        0.6906738455313133,
+        0.6758619410406491,
+        0.6070509151965606
+      ],
+      "candidate_scores": [
+        0.38924421430620315,
+        0.5214830019001292,
+        0.6256418918378965,
+        0.6619526731617124,
+        0.4958935111243165
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-27",
+      "group": "RWF-2000/zMbmPG71",
+      "source": "RWF-2000",
+      "source_sha": "453d907ced776bcba3c312ab183dc2e53a9e9b55c0a9a1dd532cce31a277dbbe",
+      "sha": "453d907ced776bcba3c312ab183dc2e53a9e9b55c0a9a1dd532cce31a277dbbe",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.3697838996018468,
+        0.34807555225552766,
+        0.4446152964520631,
+        0.3581527781648598,
+        0.3363809466275414
+      ],
+      "candidate_scores": [
+        0.04768472175422364,
+        0.041530113523297295,
+        0.05887819932045954,
+        0.05898932396204406,
+        0.059174906706224314
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-28",
+      "group": "RWF-2000/zWevuNTR",
+      "source": "RWF-2000",
+      "source_sha": "7c616415dedaea6641e94dd463037a1d9aae3bc162fa4963ad1c4645217e4c42",
+      "sha": "7c616415dedaea6641e94dd463037a1d9aae3bc162fa4963ad1c4645217e4c42",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.8655971699240125,
+        0.8968243094936543,
+        0.9234016050112323,
+        0.9384068843236976,
+        0.928139892450983
+      ],
+      "candidate_scores": [
+        0.4203359344001505,
+        0.541960231319486,
+        0.6009527029857371,
+        0.5417371107544843,
+        0.5906265369272795
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-29",
+      "group": "RWF-2000/6doZoiaG9PM",
+      "source": "RWF-2000",
+      "source_sha": "6e84e1898b0272e1deaa0b39b661cec37cab174b44f44601816e2a34ac78939e",
+      "sha": "6e84e1898b0272e1deaa0b39b661cec37cab174b44f44601816e2a34ac78939e",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.16810062237927847,
+        0.11689747044963876,
+        0.1426900270388793,
+        0.17105005236943238,
+        0.22282352340917386
+      ],
+      "candidate_scores": [
+        0.07125158967712351,
+        0.11040074674656257,
+        0.10254585904459995,
+        0.16303655387610155,
+        0.1674187527947052
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-30",
+      "group": "RWF-2000/7emxm3za",
+      "source": "RWF-2000",
+      "source_sha": "01bd5774132a320fc22026755183f7472cf5dd64df66db4cf7372f56df0f2c58",
+      "sha": "01bd5774132a320fc22026755183f7472cf5dd64df66db4cf7372f56df0f2c58",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.6003891546689722,
+        0.7363114100581549,
+        0.6891657319403528,
+        0.7151245533613217,
+        0.7128793787010601
+      ],
+      "candidate_scores": [
+        0.6031531354991783,
+        0.576841301852841,
+        0.4850074306739595,
+        0.5540411591940342,
+        0.6398936380877333
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-31",
+      "group": "RWF-2000/EB08Cq4t",
+      "source": "RWF-2000",
+      "source_sha": "d177565a3b04ebd7b73c641bc2e87669c4d9a3d14301bab8bbcae2fac7783a93",
+      "sha": "d177565a3b04ebd7b73c641bc2e87669c4d9a3d14301bab8bbcae2fac7783a93",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.7862973381373785,
+        0.587524941035979,
+        0.5550409011537161,
+        0.6894400176562843,
+        0.2980589866403268
+      ],
+      "candidate_scores": [
+        0.3631022117070556,
+        0.2132906694383391,
+        0.12460011633209822,
+        0.15416210108866768,
+        0.1650156943893854
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-32",
+      "group": "RWF-2000/LtfqEsod",
+      "source": "RWF-2000",
+      "source_sha": "2b38f92365668fe8134fbc72077909158773289b2d6c8673764ca37a6b61aea0",
+      "sha": "2b38f92365668fe8134fbc72077909158773289b2d6c8673764ca37a6b61aea0",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.43795975824800715,
+        0.5330467631180517,
+        0.7401764253634944,
+        0.7244002946728557,
+        0.6131880488636805
+      ],
+      "candidate_scores": [
+        0.3316438517553008,
+        0.35369324678583014,
+        0.5673632222507465,
+        0.4674416791630533,
+        0.38861476951768115
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-33",
+      "group": "RWF-2000/NQpYodM6",
+      "source": "RWF-2000",
+      "source_sha": "6bcb404ecebc0106b294f60128683223b835e65ad1a6ad9ed8952e0a64f97d51",
+      "sha": "6bcb404ecebc0106b294f60128683223b835e65ad1a6ad9ed8952e0a64f97d51",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.8317688400471176,
+        0.7143654376121721,
+        0.7444956896905419,
+        0.3509007654672636,
+        0.12986872097064112
+      ],
+      "candidate_scores": [
+        0.7795123008983462,
+        0.7430871347124927,
+        0.7127512248167156,
+        0.7015065346784276,
+        0.5545760652679321
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-34",
+      "group": "RWF-2000/PNgE-OKjhgU",
+      "source": "RWF-2000",
+      "source_sha": "f5fc9c6d8017da3d953b2bb198bed506c46ef1901de71a1aef6a40d1d96c028d",
+      "sha": "f5fc9c6d8017da3d953b2bb198bed506c46ef1901de71a1aef6a40d1d96c028d",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.46712638518270955,
+        0.5761645248083136,
+        0.2548649593793454,
+        0.35963803264594113,
+        0.3510865092954814
+      ],
+      "candidate_scores": [
+        0.4142879737230833,
+        0.2789312283243664,
+        0.2746741096015342,
+        0.4903776755351862,
+        0.6043484141876121
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-35",
+      "group": "RWF-2000/YL1qlr23",
+      "source": "RWF-2000",
+      "source_sha": "3a70bf80383851deaedc1660a8896c5f969ad7ff9bbfbf4c0033681dce3f2c10",
+      "sha": "3a70bf80383851deaedc1660a8896c5f969ad7ff9bbfbf4c0033681dce3f2c10",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.1758198294509735,
+        0.21367510023409667,
+        0.1060952392225927,
+        0.14770789170529988,
+        0.15322679091925878
+      ],
+      "candidate_scores": [
+        0.15404064495289232,
+        0.17024842298972168,
+        0.07382547248619623,
+        0.09974652404537972,
+        0.11416578273116564
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-36",
+      "group": "RWF-2000/Yma07mlW",
+      "source": "RWF-2000",
+      "source_sha": "42512adfb9db046eedd516c65b261cebd4feff31ee11db16e63605cafc80e14d",
+      "sha": "42512adfb9db046eedd516c65b261cebd4feff31ee11db16e63605cafc80e14d",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.02049696321194385,
+        0.021206342895367672,
+        0.037291169840818414,
+        0.014213136188062563,
+        0.008607381606148991
+      ],
+      "candidate_scores": [
+        0.1044640735890901,
+        0.10233716231571947,
+        0.18357825671860833,
+        0.09784378468881882,
+        0.07551075932818571
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-37",
+      "group": "RWF-2000/YukOkfIj",
+      "source": "RWF-2000",
+      "source_sha": "208ea48f5f12d213c161caef2d50f8257203a3f37fd05688d30a0d9fac02b595",
+      "sha": "208ea48f5f12d213c161caef2d50f8257203a3f37fd05688d30a0d9fac02b595",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.024460781453434374,
+        0.053047533512538346,
+        0.028490966465801532,
+        0.052636522463045815,
+        0.07190792249127409
+      ],
+      "candidate_scores": [
+        0.08652715838031506,
+        0.14001422331616792,
+        0.1105141764054593,
+        0.15973595119006279,
+        0.13592796598428067
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-38",
+      "group": "RWF-2000/e8jli13nLaM",
+      "source": "RWF-2000",
+      "source_sha": "a488c138a266bc2601651388620bb2749cce2246334a63e386f8bb6dfd2cb73a",
+      "sha": "a488c138a266bc2601651388620bb2749cce2246334a63e386f8bb6dfd2cb73a",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.08589200951837582,
+        0.06060149011323251,
+        0.06728247432516024,
+        0.0991759667441626,
+        0.1256615889835766
+      ],
+      "candidate_scores": [
+        0.12611544031904076,
+        0.11989966333320766,
+        0.12686080232281896,
+        0.12708399346133234,
+        0.14139488412219903
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-39",
+      "group": "RWF-2000/egQvmVL2",
+      "source": "RWF-2000",
+      "source_sha": "07fc3fc735c6e69d4c22ba9db0e7b9749a36f66a28a7d3be509ec78c44af8e69",
+      "sha": "07fc3fc735c6e69d4c22ba9db0e7b9749a36f66a28a7d3be509ec78c44af8e69",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.08089270244136344,
+        0.03969350379037734,
+        0.0449597769992964,
+        0.023035257149010425,
+        0.0428758281198234
+      ],
+      "candidate_scores": [
+        0.10321264850845943,
+        0.08045428647714109,
+        0.09841043440130395,
+        0.05564456674502547,
+        0.06581118448514263
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-40",
+      "group": "RWF-2000/g8SVNUCm",
+      "source": "RWF-2000",
+      "source_sha": "7d0689b6966c0b5e69d1a8341df23bf901de6a18df532c6a4f16015c2ca38c00",
+      "sha": "7d0689b6966c0b5e69d1a8341df23bf901de6a18df532c6a4f16015c2ca38c00",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.20498362246458704,
+        0.24308771345795413,
+        0.26216199763374815,
+        0.22272310720295618,
+        0.26247048281544066
+      ],
+      "candidate_scores": [
+        0.17601755195210825,
+        0.1779951027577576,
+        0.17163155153508988,
+        0.2038230744972988,
+        0.2003125870239785
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-41",
+      "group": "RWF-2000/myaBOqJ3",
+      "source": "RWF-2000",
+      "source_sha": "7d3da2c1a2b764d27430cd434376b0a463de86e3d5754d45b30b9e8231deb8c4",
+      "sha": "7d3da2c1a2b764d27430cd434376b0a463de86e3d5754d45b30b9e8231deb8c4",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.039650249236601764,
+        0.1077216974487387,
+        0.13118682384861144,
+        0.10963118635900691,
+        0.07690409983579304
+      ],
+      "candidate_scores": [
+        0.03856771297630667,
+        0.04548658971886588,
+        0.036352286490111435,
+        0.03723187319578323,
+        0.040161020447209914
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-42",
+      "group": "RWF-2000/oXeSTCLT",
+      "source": "RWF-2000",
+      "source_sha": "8b8a80018eeb288727d78381a4b3210e41b04dd391b314e379f29b2569d6bc88",
+      "sha": "8b8a80018eeb288727d78381a4b3210e41b04dd391b314e379f29b2569d6bc88",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.07374209884229097,
+        0.2008010648395049,
+        0.16832257434802259,
+        0.1592912447310997,
+        0.13962476507194266
+      ],
+      "candidate_scores": [
+        0.03995779624967947,
+        0.060345726154803096,
+        0.05374464194564893,
+        0.050496403190632734,
+        0.03830124268322527
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-43",
+      "group": "RWF-2000/q4jlVJRb",
+      "source": "RWF-2000",
+      "source_sha": "032579eacfbe22bde20b56c54deaee308052b309dd2d8107687fc11857c0b385",
+      "sha": "032579eacfbe22bde20b56c54deaee308052b309dd2d8107687fc11857c0b385",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.743993087401629,
+        0.7776705056113699,
+        0.7268167090107701,
+        0.7351123829488085,
+        0.7666058540025975
+      ],
+      "candidate_scores": [
+        0.5929867375489445,
+        0.5336974832132114,
+        0.4814985267159287,
+        0.5385811696140624,
+        0.6223724399074866
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-44",
+      "group": "RWF-2000/scznszmE",
+      "source": "RWF-2000",
+      "source_sha": "9ba1336a9194e2eddbcade88953cc039f79ef5c620fea921b5693b39d909f2c1",
+      "sha": "9ba1336a9194e2eddbcade88953cc039f79ef5c620fea921b5693b39d909f2c1",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.000267261804401339,
+        0.0002701204339225794,
+        5.032681912268255e-05,
+        0.0006376125245089339,
+        0.0008393747116560735
+      ],
+      "candidate_scores": [
+        0.007938977993951572,
+        0.006739765239383091,
+        0.0021941054153996656,
+        0.006738000231888699,
+        0.008412396821738945
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-45",
+      "group": "RWF-2000/uZLLdl2P",
+      "source": "RWF-2000",
+      "source_sha": "4735174b850b94ac2fd34d14bc6eb2b479d398a9fa40095710ebf6cdbc6543e0",
+      "sha": "4735174b850b94ac2fd34d14bc6eb2b479d398a9fa40095710ebf6cdbc6543e0",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.3066082410177182,
+        0.3397515360811837,
+        0.3062962961286863,
+        0.31603912322644717,
+        0.21193139338730696
+      ],
+      "candidate_scores": [
+        0.3162376870016523,
+        0.2940854010429549,
+        0.2671864390329383,
+        0.25558742750564206,
+        0.2053462900408933
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-46",
+      "group": "RWF-2000/vXGRa5D6",
+      "source": "RWF-2000",
+      "source_sha": "4d4379876d7c812099eb6df383585cc0189bca809867d2578e083dce57a615bf",
+      "sha": "4d4379876d7c812099eb6df383585cc0189bca809867d2578e083dce57a615bf",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.15322276948850394,
+        0.14049063555088928,
+        0.024411191804231274,
+        0.01995742872161371,
+        0.06498382313417586
+      ],
+      "candidate_scores": [
+        0.20190883064507706,
+        0.17508265940012457,
+        0.10074168885985386,
+        0.08793172064236822,
+        0.15833377040374647
+      ]
+    },
+    {
+      "id": "acik_sokak_arac-47",
+      "group": "RWF-2000/yFaADLZw",
+      "source": "RWF-2000",
+      "source_sha": "4c92bced1b47c0157a5a7aa950e90cdba86590dffee4b1a52697f50f9a9f9ee1",
+      "sha": "4c92bced1b47c0157a5a7aa950e90cdba86590dffee4b1a52697f50f9a9f9ee1",
+      "environment": "acik_sokak_arac",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.6707585156002832,
+        0.6751734181937163,
+        0.3946789844480684,
+        0.31583665960716034,
+        0.20483823036444868
+      ],
+      "candidate_scores": [
+        0.405947211847012,
+        0.46919051982352383,
+        0.35390566657421024,
+        0.309064872606402,
+        0.195831438115194
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-04",
+      "group": "UCF/Fighting026_x264.mp4",
+      "source": "UCA",
+      "source_sha": "830ca909f4b555dac8c34177452903853cb4cffccd63371bdf5c934642274656",
+      "sha": "6d9d29c9aa6851104e4b4235eaf98190fda931dea395d93c12e2148f565ca6ea",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 14.0,
+      "events": [
+        [
+          1.4,
+          3.0
+        ],
+        [
+          5.4,
+          7.0
+        ],
+        [
+          9.5,
+          11.1
+        ],
+        [
+          13.5,
+          14.0
+        ]
+      ],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8,
+        5.6,
+        6.4,
+        7.2,
+        8.0,
+        8.8,
+        9.6,
+        10.4,
+        11.2,
+        12.0,
+        12.8,
+        13.6
+      ],
+      "base_scores": [
+        0.9897996439666878,
+        0.992326594887699,
+        0.9919590532811269,
+        0.9881091717945139,
+        0.9804115539575801,
+        0.9874887098043952,
+        0.9952463546854593,
+        0.9685746884010697,
+        0.9813217073421027,
+        0.9790013744967788,
+        0.9768115232472091,
+        0.9889568110412577,
+        0.9637529187745416,
+        0.9723356179640575,
+        0.9785453318916149,
+        0.9905163072021937
+      ],
+      "candidate_scores": [
+        0.9117239891525483,
+        0.9133690077538222,
+        0.8983214765928998,
+        0.8955530326294857,
+        0.8806611224915635,
+        0.904267928388522,
+        0.9196277650771912,
+        0.7983184383436885,
+        0.8429108381759354,
+        0.8527730135602294,
+        0.9086451131055839,
+        0.951429880151916,
+        0.8865206576226953,
+        0.8520028791367,
+        0.9290088631975255,
+        0.9169657602892349
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-05",
+      "group": "RWF-2000/24E0xYYUz44",
+      "source": "RWF-2000",
+      "source_sha": "a9a5ebb50d3a0534d383f8081fdae75630487aa6fd23b1069208397ebfad001c",
+      "sha": "a9a5ebb50d3a0534d383f8081fdae75630487aa6fd23b1069208397ebfad001c",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9977975513234499,
+        0.9978123085468973,
+        0.9996231794840749,
+        0.9998483143515866,
+        0.9998399341469592
+      ],
+      "candidate_scores": [
+        0.9711293069611592,
+        0.9634561022677318,
+        0.9782300118565336,
+        0.9915053078949917,
+        0.9583284974590927
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-06",
+      "group": "RWF-2000/4RqDG4I4iAk",
+      "source": "RWF-2000",
+      "source_sha": "e3d0c22c0d2bf2db568cb03a275c7c619a19943b2e688ae1b95c860a1b8b091d",
+      "sha": "e3d0c22c0d2bf2db568cb03a275c7c619a19943b2e688ae1b95c860a1b8b091d",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9544974765840399,
+        0.9152602681373844,
+        0.8830536648107742,
+        0.9349717325316239,
+        0.9582179491130083
+      ],
+      "candidate_scores": [
+        0.743425697170539,
+        0.756456141248646,
+        0.8003279389842396,
+        0.8691890806335087,
+        0.9111010855881118
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-07",
+      "group": "RWF-2000/PlHzsigAFas",
+      "source": "RWF-2000",
+      "source_sha": "395e1403bb8ab3a9c0a3433dffbc1444c7e4ad71dfd7c6b9bae79a274f604872",
+      "sha": "395e1403bb8ab3a9c0a3433dffbc1444c7e4ad71dfd7c6b9bae79a274f604872",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9666735158329594,
+        0.9749999810162536,
+        0.9567749273045143,
+        0.896302506598946,
+        0.8988588055514256
+      ],
+      "candidate_scores": [
+        0.7795089407097061,
+        0.7995260617997828,
+        0.7456262191346261,
+        0.6584458924548187,
+        0.7170129943759954
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-08",
+      "group": "RWF-2000/ZnRk8nWJ548",
+      "source": "RWF-2000",
+      "source_sha": "e438e89f04355ecd6003ec61b47b74e8e5de74ce1fcf899749b972e52e4ca9e7",
+      "sha": "e438e89f04355ecd6003ec61b47b74e8e5de74ce1fcf899749b972e52e4ca9e7",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.27767048078601997,
+        0.5205513226125063,
+        0.11533466411881495,
+        0.041333266601499837,
+        0.033039856554608574
+      ],
+      "candidate_scores": [
+        0.3547272431522402,
+        0.3803955027285142,
+        0.26345685508663447,
+        0.09504790865741083,
+        0.06950192244546682
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-09",
+      "group": "RWF-2000/_2RYnSFPD_U",
+      "source": "RWF-2000",
+      "source_sha": "d56c33224fd7bae45f272c4b6877569bf61b9233a86ac687d83184b8b982c9d8",
+      "sha": "d56c33224fd7bae45f272c4b6877569bf61b9233a86ac687d83184b8b982c9d8",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9977025177411979,
+        0.9912300939877451,
+        0.9967219517423201,
+        0.9983563151718201,
+        0.9965719619131131
+      ],
+      "candidate_scores": [
+        0.9837834941528898,
+        0.9560375402348513,
+        0.9624400728738595,
+        0.9769593445174313,
+        0.9815678590467893
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-10",
+      "group": "RWF-2000/asdasda",
+      "source": "RWF-2000",
+      "source_sha": "2bef9d521ebb279cc1006b8d4788081024fe06bdc6004db761985a3cf6ef38f5",
+      "sha": "2bef9d521ebb279cc1006b8d4788081024fe06bdc6004db761985a3cf6ef38f5",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9739531992984076,
+        0.9515316693375837,
+        0.9802318448448314,
+        0.9779708385230963,
+        0.8931832952787108
+      ],
+      "candidate_scores": [
+        0.9570505645139369,
+        0.9269789104765715,
+        0.9554010828063679,
+        0.976061506963912,
+        0.931305354349316
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-11",
+      "group": "RWF-2000/dfsafsghg",
+      "source": "RWF-2000",
+      "source_sha": "e55c39257650efd7e11ccb75ced9c287912c491c6bb29cd3748519cef7a6436e",
+      "sha": "e55c39257650efd7e11ccb75ced9c287912c491c6bb29cd3748519cef7a6436e",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.955101566004396,
+        0.9190732212576944,
+        0.8910535409618779,
+        0.6233844730129506,
+        0.8784338443957582
+      ],
+      "candidate_scores": [
+        0.8643455275706968,
+        0.8165347057457925,
+        0.8222269977587408,
+        0.6328676380911454,
+        0.7636953670035446
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-12",
+      "group": "RWF-2000/fSE4L50n",
+      "source": "RWF-2000",
+      "source_sha": "f2d28bfca080caf1797b6f6dc2b1e45995957049fb54407948e4f6353be0d0ea",
+      "sha": "f2d28bfca080caf1797b6f6dc2b1e45995957049fb54407948e4f6353be0d0ea",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9118351437583011,
+        0.9059058390914001,
+        0.9766677262830294,
+        0.950421527172204,
+        0.9704823550903251
+      ],
+      "candidate_scores": [
+        0.9033848484824778,
+        0.8703553793458237,
+        0.9265488889583737,
+        0.8833057003296751,
+        0.9526996442180932
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-13",
+      "group": "RWF-2000/truutrdf",
+      "source": "RWF-2000",
+      "source_sha": "80e205eca1231fd98b301bc8140f795fb56452e936d01292ed5d3e60add096bc",
+      "sha": "80e205eca1231fd98b301bc8140f795fb56452e936d01292ed5d3e60add096bc",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9680525155605223,
+        0.9822043306618345,
+        0.9803305981262511,
+        0.9766277654070349,
+        0.9734437186844029
+      ],
+      "candidate_scores": [
+        0.8405402126869826,
+        0.8910868884132447,
+        0.910962780299334,
+        0.8971298280321541,
+        0.8506924722205794
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-14",
+      "group": "RWF-2000/uKFI67bUzfg",
+      "source": "RWF-2000",
+      "source_sha": "9c0901c2b5de5923fb2ec3dce246cd40c5e85ed9079e8c3b933c9cadfda31eab",
+      "sha": "9c0901c2b5de5923fb2ec3dce246cd40c5e85ed9079e8c3b933c9cadfda31eab",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9930717401209547,
+        0.9947909755367945,
+        0.9953807823513982,
+        0.991235116474963,
+        0.9874668404660593
+      ],
+      "candidate_scores": [
+        0.9455757555996694,
+        0.941037483456334,
+        0.9490910762574967,
+        0.8924030867007814,
+        0.8227919014894777
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-15",
+      "group": "RWF-2000/uXf4C-YwbtM",
+      "source": "RWF-2000",
+      "source_sha": "1ea81d5c169faccc6f085502c79a4e9b920e064fd5748342fa74e688511b93ee",
+      "sha": "1ea81d5c169faccc6f085502c79a4e9b920e064fd5748342fa74e688511b93ee",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9950438820595109,
+        0.9860740354430765,
+        0.992733611416401,
+        0.9939368855854117,
+        0.9750526774226032
+      ],
+      "candidate_scores": [
+        0.9899996894497347,
+        0.9795091293591381,
+        0.9744178889985023,
+        0.9807334396982209,
+        0.9477745953319631
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-16",
+      "group": "RWF-2000/0Ow4cotKOuw",
+      "source": "RWF-2000",
+      "source_sha": "e7ee3c5777994aa03fa6abe0d98e7c70ea54935535dccb2ebf45bb353d7aaea3",
+      "sha": "e7ee3c5777994aa03fa6abe0d98e7c70ea54935535dccb2ebf45bb353d7aaea3",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9788746947082734,
+        0.9887990454060058,
+        0.9954316120929084,
+        0.9830760450377831,
+        0.9776620809676518
+      ],
+      "candidate_scores": [
+        0.9287887265716291,
+        0.9533593097078545,
+        0.9639757334947427,
+        0.9563203738955451,
+        0.9062461015666907
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-17",
+      "group": "RWF-2000/39BFeYnbu-I",
+      "source": "RWF-2000",
+      "source_sha": "313b63ebce93fff4c42ed71d13ac63868ba03d1868e358a334552f937d5cef4e",
+      "sha": "313b63ebce93fff4c42ed71d13ac63868ba03d1868e358a334552f937d5cef4e",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9465121198128398,
+        0.983148443308529,
+        0.9889151086163949,
+        0.995568726197516,
+        0.9830599088909406
+      ],
+      "candidate_scores": [
+        0.8528291454321866,
+        0.9245655666799406,
+        0.9417831563441418,
+        0.935457873292049,
+        0.861645709739704
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-18",
+      "group": "RWF-2000/48J5lk4QcpE",
+      "source": "RWF-2000",
+      "source_sha": "c4d9e47bd38cc524fa309d8ac8e607ed7d662283f73e132839f3a52c68d5373d",
+      "sha": "c4d9e47bd38cc524fa309d8ac8e607ed7d662283f73e132839f3a52c68d5373d",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9921468941984557,
+        0.9792820644800493,
+        0.9938277591892125,
+        0.9900367412448986,
+        0.914009588075674
+      ],
+      "candidate_scores": [
+        0.971999202760561,
+        0.9373864437290024,
+        0.9569745884936728,
+        0.9317166198989107,
+        0.8305006185971967
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-19",
+      "group": "RWF-2000/7gLKFV5voOg",
+      "source": "RWF-2000",
+      "source_sha": "3845ff22181f23127f0ac4f942a59c08bd56af29d37601bf2081c3e1a497c625",
+      "sha": "3845ff22181f23127f0ac4f942a59c08bd56af29d37601bf2081c3e1a497c625",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.918277955465118,
+        0.9520130407273832,
+        0.9891073711535854,
+        0.9920018951749967,
+        0.9937429456911729
+      ],
+      "candidate_scores": [
+        0.8375543995265268,
+        0.9051818316904817,
+        0.9152554602275105,
+        0.9280056626646475,
+        0.9316207845381363
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-20",
+      "group": "RWF-2000/nVdn1krnTCQ",
+      "source": "RWF-2000",
+      "source_sha": "775a96be60847fb75fb6066d28465d0832cee3e6f6415d10090c129b8c998b7a",
+      "sha": "775a96be60847fb75fb6066d28465d0832cee3e6f6415d10090c129b8c998b7a",
+      "environment": "yeme_icme_servis",
+      "label": 1,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.9989620099407723,
+        0.9991440357478503,
+        0.9996798473500135,
+        0.9998468648637925,
+        0.9999049584856584
+      ],
+      "candidate_scores": [
+        0.9749638664753938,
+        0.9876556121331529,
+        0.9783728958370973,
+        0.9786451678771761,
+        0.9887779802379891
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-21",
+      "group": "RWF-2000/2bBn7MLg",
+      "source": "RWF-2000",
+      "source_sha": "58f385533396bb4229105866f605ae2f985a5b1ff4b7e206d7ff5961c19a2e78",
+      "sha": "58f385533396bb4229105866f605ae2f985a5b1ff4b7e206d7ff5961c19a2e78",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.23717046493377006,
+        0.34675080764733923,
+        0.2021753411881123,
+        0.06314340236843308,
+        0.03917606715864595
+      ],
+      "candidate_scores": [
+        0.41116989006299287,
+        0.4957915942288675,
+        0.2428406459764751,
+        0.04566262052530878,
+        0.038971820072920105
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-22",
+      "group": "RWF-2000/B3UdlWcs",
+      "source": "RWF-2000",
+      "source_sha": "f9f66181dc56b792c2c4db4548ebfb93b0c338232ac38e8ff6574427fc8f5ef0",
+      "sha": "f9f66181dc56b792c2c4db4548ebfb93b0c338232ac38e8ff6574427fc8f5ef0",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.453244425728224,
+        0.5510427984452766,
+        0.4743129030686558,
+        0.6083822733826176,
+        0.6273239296577316
+      ],
+      "candidate_scores": [
+        0.2798294774265855,
+        0.3066853170700362,
+        0.2828953171369606,
+        0.35379541584461854,
+        0.38693634054294007
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-23",
+      "group": "RWF-2000/JPMLt2ZH",
+      "source": "RWF-2000",
+      "source_sha": "7adcec4eb23921faaf311a680223f46c459a78c0cbd2230ab840372366b873db",
+      "sha": "7adcec4eb23921faaf311a680223f46c459a78c0cbd2230ab840372366b873db",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.0024555379610735045,
+        0.01238775680494685,
+        0.04520414770541144,
+        0.020355460808865272,
+        0.028592956359144682
+      ],
+      "candidate_scores": [
+        0.013755070962041522,
+        0.021883573414941807,
+        0.03139127268638995,
+        0.022321018776382054,
+        0.03661099417107043
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-24",
+      "group": "RWF-2000/aRvWjteA",
+      "source": "RWF-2000",
+      "source_sha": "a4f2a7e1a428c625eb72e6e8b0f1a1b974dfc61d86f4e565a17ac0cc105e8b6a",
+      "sha": "a4f2a7e1a428c625eb72e6e8b0f1a1b974dfc61d86f4e565a17ac0cc105e8b6a",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.2527232355671949,
+        0.28556234886449405,
+        0.21111623617511358,
+        0.20291969741742186,
+        0.22308618227376734
+      ],
+      "candidate_scores": [
+        0.12181769716545814,
+        0.1394134987783888,
+        0.0937318611166818,
+        0.10256091203678064,
+        0.12120734386776431
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-25",
+      "group": "RWF-2000/c7j3qEqO",
+      "source": "RWF-2000",
+      "source_sha": "c66095056d98d1ae66faf71ee240cad1c45575ce501b489b6d3bb3a34bb4e0fa",
+      "sha": "c66095056d98d1ae66faf71ee240cad1c45575ce501b489b6d3bb3a34bb4e0fa",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.26377634317526993,
+        0.3281712979304567,
+        0.41977856063940994,
+        0.08248809295820238,
+        0.2653566161339566
+      ],
+      "candidate_scores": [
+        0.4423547968087036,
+        0.5046834916940002,
+        0.5326502335834444,
+        0.29743215165796727,
+        0.44044140735732873
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-26",
+      "group": "RWF-2000/fNy9LoED",
+      "source": "RWF-2000",
+      "source_sha": "487cd6bed9db93711f6611ab8f27389ae41a4676e0314309ca7ddc1532e26d9d",
+      "sha": "487cd6bed9db93711f6611ab8f27389ae41a4676e0314309ca7ddc1532e26d9d",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.27791339755833966,
+        0.33442372839919954,
+        0.19875773158036678,
+        0.4550246681810707,
+        0.6861393560930183
+      ],
+      "candidate_scores": [
+        0.2817660131213929,
+        0.3358359861857811,
+        0.22076913961162287,
+        0.2960428662535405,
+        0.3532997660459295
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-27",
+      "group": "RWF-2000/mE9Cp4na",
+      "source": "RWF-2000",
+      "source_sha": "f76b3981dbb8dcd3ac5dcdc31103d6865cc3ee26526d84d68ef61a50957ee0a4",
+      "sha": "f76b3981dbb8dcd3ac5dcdc31103d6865cc3ee26526d84d68ef61a50957ee0a4",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.17007975295771668,
+        0.24423417002980355,
+        0.2651026223516672,
+        0.181564457355474,
+        0.31648210173141045
+      ],
+      "candidate_scores": [
+        0.30204956617825723,
+        0.3320894493750057,
+        0.33101775505697884,
+        0.2596052204243523,
+        0.3580288541588442
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-28",
+      "group": "RWF-2000/xTCvMktQ",
+      "source": "RWF-2000",
+      "source_sha": "bc1460742a85f9288e864685d1ed75dd65706cebd645e1e10125e8589f1a463c",
+      "sha": "bc1460742a85f9288e864685d1ed75dd65706cebd645e1e10125e8589f1a463c",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.012128348144758567,
+        0.013500390727227427,
+        0.006106871563713294,
+        0.007154617569188314,
+        0.005346969914292877
+      ],
+      "candidate_scores": [
+        0.07441577399903025,
+        0.07332925091334727,
+        0.05707914723159948,
+        0.058560748007617645,
+        0.03569195689398261
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-29",
+      "group": "RWF-2000/yvNawsRf",
+      "source": "RWF-2000",
+      "source_sha": "e849507d0aa74c8876e155f1bbb7a273d714d462576a919e143591e170458ff7",
+      "sha": "e849507d0aa74c8876e155f1bbb7a273d714d462576a919e143591e170458ff7",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.6067598185251161,
+        0.6416712843348503,
+        0.4773157444263487,
+        0.7678193448880921,
+        0.6086639780300536
+      ],
+      "candidate_scores": [
+        0.4110987046208624,
+        0.44839698987967536,
+        0.4699419625152886,
+        0.6177062030166726,
+        0.5419085032905866
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-30",
+      "group": "RWF-2000/S5dmvVF4",
+      "source": "RWF-2000",
+      "source_sha": "071fd17b3ec402cceabc6c651001b75eb5aae7268300dcaeb265e54fae002efc",
+      "sha": "071fd17b3ec402cceabc6c651001b75eb5aae7268300dcaeb265e54fae002efc",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.06213697285863388,
+        0.06704143270932221,
+        0.08745227792031644,
+        0.39673142935079814,
+        0.15509365474705805
+      ],
+      "candidate_scores": [
+        0.11120641953459987,
+        0.1094016506548384,
+        0.17085987712315562,
+        0.31077108132862097,
+        0.1866378364913533
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-31",
+      "group": "RWF-2000/eUtGwBik",
+      "source": "RWF-2000",
+      "source_sha": "12daccdaea3d8b3eaf0b005143f3e16679fdcd7c5cde87b5a5cb4a786de34e9d",
+      "sha": "12daccdaea3d8b3eaf0b005143f3e16679fdcd7c5cde87b5a5cb4a786de34e9d",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.013489928972582362,
+        0.016936597498598813,
+        0.01354803930711867,
+        0.006537861704403087,
+        0.01326346780841805
+      ],
+      "candidate_scores": [
+        0.029372679876888835,
+        0.02101886284362363,
+        0.021934623451113494,
+        0.02824429977808329,
+        0.02456650504749175
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-32",
+      "group": "RWF-2000/1AURh0Wj",
+      "source": "RWF-2000",
+      "source_sha": "8fd818f1f4356e4fe032b885995795bed76787e7f6adc504dd90d38ad1b3b3f3",
+      "sha": "8fd818f1f4356e4fe032b885995795bed76787e7f6adc504dd90d38ad1b3b3f3",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.8901605371564328,
+        0.8066922991418511,
+        0.8246948513970003,
+        0.9749458775042038,
+        0.9743898815197226
+      ],
+      "candidate_scores": [
+        0.7416667483251892,
+        0.6399229061804875,
+        0.581185940720942,
+        0.830511257493778,
+        0.8966686978856023
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-33",
+      "group": "RWF-2000/Fds7C6sp",
+      "source": "RWF-2000",
+      "source_sha": "bed46bea1d9fb24c84e116ed3cf825f677605405ef0d5c44c55bc2c665d89da2",
+      "sha": "bed46bea1d9fb24c84e116ed3cf825f677605405ef0d5c44c55bc2c665d89da2",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.006258477634856435,
+        0.007687280275212672,
+        0.025292930774340968,
+        0.006824546215275479,
+        0.0005745175229778989
+      ],
+      "candidate_scores": [
+        0.04202680974216095,
+        0.03885086301119072,
+        0.091083382524219,
+        0.029890439923927273,
+        0.0066644376961596365
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-34",
+      "group": "RWF-2000/TP6mtOzL",
+      "source": "RWF-2000",
+      "source_sha": "be0da3f8b52af8637c3df18d25f3257968164d365a85403fa4bedd6b611e5e24",
+      "sha": "be0da3f8b52af8637c3df18d25f3257968164d365a85403fa4bedd6b611e5e24",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.014565122821835252,
+        0.029349333370373494,
+        0.01840994353962387,
+        0.03564582743498063,
+        0.043995068556360026
+      ],
+      "candidate_scores": [
+        0.07380301156454809,
+        0.1315349090497249,
+        0.061359250120178135,
+        0.08052666945760331,
+        0.06011746545606487
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-35",
+      "group": "RWF-2000/kMgCk8Ku",
+      "source": "RWF-2000",
+      "source_sha": "acfe7b5d558c719d3af668d65664a130716db6e8dfa13eabd75b3dbcc46f383e",
+      "sha": "acfe7b5d558c719d3af668d65664a130716db6e8dfa13eabd75b3dbcc46f383e",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.03441373206914281,
+        0.05313351933923256,
+        0.09776689107583769,
+        0.08855620244272423,
+        0.06825779550172988
+      ],
+      "candidate_scores": [
+        0.06518389290804094,
+        0.0679609408601122,
+        0.0698492773295644,
+        0.17498168598527147,
+        0.17574856710956943
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-36",
+      "group": "RWF-2000/rwg8hp5X",
+      "source": "RWF-2000",
+      "source_sha": "cbf761378e18f4bfcff4af08cf7682350f698df64ee2b334eb22a7ca84f977c8",
+      "sha": "cbf761378e18f4bfcff4af08cf7682350f698df64ee2b334eb22a7ca84f977c8",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 5.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8
+      ],
+      "base_scores": [
+        0.05655224354409329,
+        0.019629321219370287,
+        0.019657930266921034,
+        0.06429501974591328,
+        0.04310262704728025
+      ],
+      "candidate_scores": [
+        0.08701045965023932,
+        0.042639939172482655,
+        0.039472538699038634,
+        0.10016615846412771,
+        0.11478343241345237
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-44",
+      "group": "UCF/Normal_Videos156_x264",
+      "source": "UCA",
+      "source_sha": "57b7b5e7718f0f86d7f642ea98a02c992877546ea2cf13d75b8d3d191d9fe804",
+      "sha": "0c4e7280a4fc2c9a57f91da08579fb3eec14df8c0204547f14df125114130073",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 7.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8,
+        5.6,
+        6.4
+      ],
+      "base_scores": [
+        0.4516313979930499,
+        0.4386113416158801,
+        0.46255915108351947,
+        0.36691674710155386,
+        0.37230947492969085,
+        0.6452858406200853,
+        0.5049152187844732
+      ],
+      "candidate_scores": [
+        0.2238496956631037,
+        0.26584424604249535,
+        0.3069132881422965,
+        0.26247705967155716,
+        0.32319936811410727,
+        0.38201643829380955,
+        0.2819222237155478
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-45",
+      "group": "UCF/Normal_Videos218_x264",
+      "source": "UCA",
+      "source_sha": "7f914b25fdbb0dcae04733ed4b9709c12123b956ecdf1b3c70a96b1889399a5f",
+      "sha": "3c330fe1f81c5d8e827539260e850714ddb980f015347bbeea49215673826a50",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 7.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8,
+        5.6,
+        6.4
+      ],
+      "base_scores": [
+        0.2959777310292823,
+        0.282210364289507,
+        0.22904468691682572,
+        0.14275652303876163,
+        0.14027687818759305,
+        0.07504042666529169,
+        0.10117724571959205
+      ],
+      "candidate_scores": [
+        0.36708688326424804,
+        0.36429311298997297,
+        0.3235190644609894,
+        0.2476563059521779,
+        0.1973707023520121,
+        0.18487378178207972,
+        0.19892188409298026
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-46",
+      "group": "UCF/Normal_Videos219_x264",
+      "source": "UCA",
+      "source_sha": "b271be82aed734e1e7e79e71dd3ffe8d046870753e1d6ff8a21966e952bd896a",
+      "sha": "d4891dae73e5387021f0410d6da61f723294bdb2fbbc8405ca37db8e50c18e92",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 7.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8,
+        5.6,
+        6.4
+      ],
+      "base_scores": [
+        0.32288372023105527,
+        0.2927539184735181,
+        0.3998432504934601,
+        0.45923767390332587,
+        0.24367475389345908,
+        0.3138531220670275,
+        0.35291968731790396
+      ],
+      "candidate_scores": [
+        0.315032751774894,
+        0.29407946161782283,
+        0.377238480644515,
+        0.40244470304227337,
+        0.32871864394149586,
+        0.3632740894722378,
+        0.3958370355413754
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-47",
+      "group": "UCF/Normal_Videos221_x264",
+      "source": "UCA",
+      "source_sha": "29f926b752ed9bdf2108def4542aabd43d18587fa600bb100ac0cea794f40e0a",
+      "sha": "e13978950323e17c845c5b13b2f9404755de7aad641f8b4f3c5fd281348f3ce6",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 6.966666666666667,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8,
+        5.6,
+        6.4
+      ],
+      "base_scores": [
+        0.7943239889446381,
+        0.7188692889193161,
+        0.7527677100262866,
+        0.5060085723252081,
+        0.374935333448567,
+        0.4869510087582926,
+        0.22122252641869466
+      ],
+      "candidate_scores": [
+        0.3730787513669908,
+        0.32764400891447076,
+        0.546775788117199,
+        0.40548327761729774,
+        0.2875742976193737,
+        0.2735206876435588,
+        0.1860815398471089
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-48",
+      "group": "UCF/Normal_Videos233_x264",
+      "source": "UCA",
+      "source_sha": "1fe2458ae3eadba3986d88653f2856c35e698f1e172d293f51e3ad01ccc92ebb",
+      "sha": "c94d9134ee02c1764ce721146a5a2f59b7006ede216fb5e1b316697c63cb5459",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 4.1,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0
+      ],
+      "base_scores": [
+        0.2314398583869569,
+        0.16869952794359014,
+        0.31344513835764215,
+        0.39093057084530236
+      ],
+      "candidate_scores": [
+        0.3354550367996003,
+        0.36459311487885104,
+        0.3939784725186914,
+        0.49921394204287717
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-49",
+      "group": "UCF/Normal_Videos341_x264",
+      "source": "UCA",
+      "source_sha": "7a6d07d55c9cc0ae141100d47c0796c13a7c3050c496c787514ad09c540249c1",
+      "sha": "dc7dfc2235a3654759dc33e2392cf666e8ce784fda2f4b70b9cac673ef5521a2",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 7.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8,
+        5.6,
+        6.4
+      ],
+      "base_scores": [
+        0.06737324622363346,
+        0.06468447951939249,
+        0.0317844023280642,
+        0.11404961567704207,
+        0.28620280170361856,
+        0.22655553137222945,
+        0.15905720515533228
+      ],
+      "candidate_scores": [
+        0.1621645546790337,
+        0.17538435510031758,
+        0.1558583907883504,
+        0.23653416838373567,
+        0.3461884216866246,
+        0.3500765980091618,
+        0.32891293597124033
+      ]
+    },
+    {
+      "id": "yeme_icme_servis-50",
+      "group": "UCF/Normal_Videos409_x264",
+      "source": "UCA",
+      "source_sha": "ec2b708d765a379a909ababcf39418022aee8e2d9aba22100ba84f9b2b04a790",
+      "sha": "f325a7ab664045ce48c9967d12333e95100248a977d8231923198fe5bb6faeeb",
+      "environment": "yeme_icme_servis",
+      "label": 0,
+      "duration": 7.0,
+      "events": [],
+      "times": [
+        1.6,
+        2.4,
+        3.2,
+        4.0,
+        4.8,
+        5.6,
+        6.4
+      ],
+      "base_scores": [
+        0.8573412502579889,
+        0.6920743462522274,
+        0.6203630063227236,
+        0.7226156401446077,
+        0.6789505300127262,
+        0.7092599504661706,
+        0.6075623789608403
+      ],
+      "candidate_scores": [
+        0.45061510211477507,
+        0.29268364093469434,
+        0.3853352573562573,
+        0.5655027213654675,
+        0.5106614982254181,
+        0.45686567252299326,
+        0.3501988234205849
+      ]
+    }
+  ]
+}

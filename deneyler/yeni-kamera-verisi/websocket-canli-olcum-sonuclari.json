@@ -1,0 +1,35 @@
+{
+  "scope": "Local in-process TestClient WebSocket benchmark; one stream at a time; prerecorded 50-clip cohort as source; snapshots disabled; no browser, physical camera, or network hop.",
+  "device": "CUDA",
+  "target_fps": 12,
+  "runs": [
+    {
+      "source": "K02_violent-cam1-32.mp4",
+      "label": "violence",
+      "messages": 96,
+      "elapsed_seconds": 23.976,
+      "observed_fps": 4.004,
+      "message_interval_median_ms": 240.32,
+      "message_interval_p95_ms": 316.21,
+      "after_warmup_median_ms": 255.34,
+      "first_alert_seconds_from_connect": 18.608,
+      "mean_reported_person_count": 4.31,
+      "mean_scene_score": 0.4386,
+      "errors": []
+    },
+    {
+      "source": "N01_non-violent-cam1-26.mp4",
+      "label": "normal",
+      "messages": 96,
+      "elapsed_seconds": 16.021,
+      "observed_fps": 5.992,
+      "message_interval_median_ms": 211.11,
+      "message_interval_p95_ms": 260.76,
+      "after_warmup_median_ms": 211.13,
+      "first_alert_seconds_from_connect": null,
+      "mean_reported_person_count": 2.06,
+      "mean_scene_score": 0.1732,
+      "errors": []
+    }
+  ]
+}

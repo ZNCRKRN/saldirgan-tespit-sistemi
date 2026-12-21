@@ -1,0 +1,456 @@
+{
+  "scope": "Video-level blend and cutoff fitted on publisher train only, excluding the test municipality.",
+  "aggregate": {
+    "tp": 15,
+    "fp": 3,
+    "tn": 22,
+    "fn": 10,
+    "accuracy": 0.74,
+    "balanced_accuracy": 0.74
+  },
+  "folds": {
+    "and": {
+      "threshold": 0.40875735813305175,
+      "measured": {
+        "tp": 11,
+        "fp": 3,
+        "tn": 13,
+        "fn": 7,
+        "accuracy": 0.7058823529411765,
+        "balanced_accuracy": 0.7118055555555556
+      },
+      "center": [
+        2.758418146758439,
+        -0.4218965920552149
+      ],
+      "scale": [
+        3.979550269775089,
+        2.563631683215865
+      ],
+      "weights": [
+        0.06876308337003971,
+        0.9792924604457277,
+        -0.0516122169141338
+      ],
+      "records": [
+        {
+          "path": "val/NonFight/nf95and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.3286734007781389,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf71and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.20964238300926133,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf94and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.509290741390985,
+          "alarm": true
+        },
+        {
+          "path": "val/NonFight/nf98and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.3759455263406555,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf93and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.3552322855799929,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf99and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.46808507965400636,
+          "alarm": true
+        },
+        {
+          "path": "val/NonFight/nf74and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.2850837791273117,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf110and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.0700850345754375,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf92and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.21559426409716978,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf89and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.21424319004126913,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf75and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.09038569031142803,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf91and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.29518688053978975,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf96and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.42408105830387316,
+          "alarm": true
+        },
+        {
+          "path": "val/NonFight/nf72and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.32739961933306444,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf97and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.3374278451898645,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf73and.avi",
+          "city": "and",
+          "label": 0,
+          "score": 0.2576345321041057,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f137and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.09903500208881372,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f98and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.20322815626940813,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f138and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.8434379838114157,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f97and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.2900013875460401,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f139and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.6356588230581641,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f82and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.40205029935500386,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f117and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.5918732991857024,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f118and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.6597583526036749,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f135and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.4265848114734089,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f133and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.5286662512159612,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f79and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.5335036279806535,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f81and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.3536065717219236,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f115and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.39094106662318895,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f96and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.19679118759086134,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f134and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.6747235908664598,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f136and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.4298018322386074,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f114and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.4811028437289068,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f78and.avi",
+          "city": "and",
+          "label": 1,
+          "score": 0.41639951199612535,
+          "alarm": true
+        }
+      ]
+    },
+    "sanj": {
+      "threshold": 0.5067265774284916,
+      "measured": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 2,
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.5
+      },
+      "center": [
+        2.254118154037913,
+        0.6999587981337345
+      ],
+      "scale": [
+        3.360843318163993,
+        2.4063526681858933
+      ],
+      "weights": [
+        0.13957203927379483,
+        0.7850428215684456,
+        0.12339780385262783
+      ],
+      "records": [
+        {
+          "path": "val/NonFight/nf43sanj.avi",
+          "city": "sanj",
+          "label": 0,
+          "score": 0.32980477090901567,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf56sanj.avi",
+          "city": "sanj",
+          "label": 0,
+          "score": 0.3092918914497561,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf45sanj.avi",
+          "city": "sanj",
+          "label": 0,
+          "score": 0.2700675589681968,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf54sanj.avi",
+          "city": "sanj",
+          "label": 0,
+          "score": 0.3520769969868177,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf46sanj.avi",
+          "city": "sanj",
+          "label": 0,
+          "score": 0.34466207791915116,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf55sanj.avi",
+          "city": "sanj",
+          "label": 0,
+          "score": 0.44474711393398253,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f67sanj.avi",
+          "city": "sanj",
+          "label": 1,
+          "score": 0.3295962221724516,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f66sanj.avi",
+          "city": "sanj",
+          "label": 1,
+          "score": 0.4628055360404986,
+          "alarm": false
+        }
+      ]
+    },
+    "tala": {
+      "threshold": 0.45367939507303573,
+      "measured": {
+        "tp": 4,
+        "fp": 0,
+        "tn": 3,
+        "fn": 1,
+        "accuracy": 0.875,
+        "balanced_accuracy": 0.9
+      },
+      "center": [
+        0.32004819171251836,
+        -1.2530046052540464
+      ],
+      "scale": [
+        3.405988666587801,
+        2.5953231925021734
+      ],
+      "weights": [
+        -0.10865025745805365,
+        0.6907818879321591,
+        -0.06763701289187066
+      ],
+      "records": [
+        {
+          "path": "val/NonFight/nf3tala.avi",
+          "city": "tala",
+          "label": 0,
+          "score": 0.41262358368468816,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf2tala.avi",
+          "city": "tala",
+          "label": 0,
+          "score": 0.3695330203791831,
+          "alarm": false
+        },
+        {
+          "path": "val/NonFight/nf1tala.avi",
+          "city": "tala",
+          "label": 0,
+          "score": 0.2915432184108502,
+          "alarm": false
+        },
+        {
+          "path": "val/Fight/f16tala.avi",
+          "city": "tala",
+          "label": 1,
+          "score": 0.47618975633682054,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f19tala.avi",
+          "city": "tala",
+          "label": 1,
+          "score": 0.4643109221991584,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f15tala.avi",
+          "city": "tala",
+          "label": 1,
+          "score": 0.49023898146621386,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f21tala.avi",
+          "city": "tala",
+          "label": 1,
+          "score": 0.6382123526162454,
+          "alarm": true
+        },
+        {
+          "path": "val/Fight/f18tala.avi",
+          "city": "tala",
+          "label": 1,
+          "score": 0.395454892402121,
+          "alarm": false
+        }
+      ]
+    }
+  },
+  "base": {
+    "tp": 13,
+    "fp": 5,
+    "tn": 20,
+    "fn": 12,
+    "accuracy": 0.66
+  },
+  "previous_mixed": {
+    "tp": 15,
+    "fp": 4,
+    "tn": 21,
+    "fn": 10,
+    "accuracy": 0.72,
+    "balanced_accuracy": 0.72
+  }
+}

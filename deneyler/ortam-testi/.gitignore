@@ -1,0 +1,8 @@
+veri/
+onizleme/
+indirilen/
+*.tmp
+*.part
+/ornekler/Uc video islem ornegi.docx
+/nvidia-labels.json
+/nvidia-chunks-range.bin

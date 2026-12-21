@@ -1,0 +1,3591 @@
+{
+  "scope": "Paired offline file analysis, using the exact standard application upload route and the fixed R3D-18 indoor route. The standard route does not expose comparable timestamp intervals.",
+  "manifest_sha256": "d4231fe9870b07bf839761c471e3f88523efeebe8d215594f25e8ebdfb88d321",
+  "standard_checkpoint_sha256": "a843a321740be002f48945e8880dcc1fa0852dd8a1da43d08d941c4bd124742c",
+  "indoor_checkpoint_sha256": "45fd0386888fb0385dc3973539a51171921558915678918a8238fe3b6fcfd40f",
+  "thresholds": {
+    "standard": 0.8,
+    "indoor": 0.82
+  },
+  "aggregate": {
+    "videos": 200,
+    "standard": {
+      "tp": 32,
+      "tn": 87,
+      "fp": 42,
+      "fn": 39,
+      "accuracy": 0.595,
+      "sensitivity": 0.4507042253521127,
+      "specificity": 0.6744186046511628,
+      "balanced_accuracy": 0.5625614150016377
+    },
+    "r3d": {
+      "tp": 66,
+      "tn": 111,
+      "fp": 18,
+      "fn": 5,
+      "accuracy": 0.885,
+      "sensitivity": 0.9295774647887324,
+      "specificity": 0.8604651162790697,
+      "balanced_accuracy": 0.895021290533901
+    },
+    "corrected_from_standard": 73,
+    "worsened_from_standard": 15
+  },
+  "by_environment": {
+    "magaza_kasa": {
+      "videos": 50,
+      "standard": {
+        "tp": 9,
+        "tn": 27,
+        "fp": 9,
+        "fn": 5,
+        "accuracy": 0.72,
+        "sensitivity": 0.6428571428571429,
+        "specificity": 0.75,
+        "balanced_accuracy": 0.6964285714285714
+      },
+      "r3d": {
+        "tp": 13,
+        "tn": 34,
+        "fp": 2,
+        "fn": 1,
+        "accuracy": 0.94,
+        "sensitivity": 0.9285714285714286,
+        "specificity": 0.9444444444444444,
+        "balanced_accuracy": 0.9365079365079365
+      },
+      "corrected_from_standard": 13,
+      "worsened_from_standard": 2
+    },
+    "kapali_gecis": {
+      "videos": 50,
+      "standard": {
+        "tp": 5,
+        "tn": 25,
+        "fp": 10,
+        "fn": 10,
+        "accuracy": 0.6,
+        "sensitivity": 0.3333333333333333,
+        "specificity": 0.7142857142857143,
+        "balanced_accuracy": 0.5238095238095238
+      },
+      "r3d": {
+        "tp": 15,
+        "tn": 30,
+        "fp": 5,
+        "fn": 0,
+        "accuracy": 0.9,
+        "sensitivity": 1.0,
+        "specificity": 0.8571428571428571,
+        "balanced_accuracy": 0.9285714285714286
+      },
+      "corrected_from_standard": 19,
+      "worsened_from_standard": 4
+    },
+    "acik_sokak_arac": {
+      "videos": 50,
+      "standard": {
+        "tp": 8,
+        "tn": 17,
+        "fp": 16,
+        "fn": 9,
+        "accuracy": 0.5,
+        "sensitivity": 0.47058823529411764,
+        "specificity": 0.5151515151515151,
+        "balanced_accuracy": 0.4928698752228164
+      },
+      "r3d": {
+        "tp": 16,
+        "tn": 30,
+        "fp": 3,
+        "fn": 1,
+        "accuracy": 0.92,
+        "sensitivity": 0.9411764705882353,
+        "specificity": 0.9090909090909091,
+        "balanced_accuracy": 0.9251336898395721
+      },
+      "corrected_from_standard": 22,
+      "worsened_from_standard": 1
+    },
+    "kontrollu_oda": {
+      "videos": 50,
+      "standard": {
+        "tp": 10,
+        "tn": 18,
+        "fp": 7,
+        "fn": 15,
+        "accuracy": 0.56,
+        "sensitivity": 0.4,
+        "specificity": 0.72,
+        "balanced_accuracy": 0.56
+      },
+      "r3d": {
+        "tp": 22,
+        "tn": 17,
+        "fp": 8,
+        "fn": 3,
+        "accuracy": 0.78,
+        "sensitivity": 0.88,
+        "specificity": 0.68,
+        "balanced_accuracy": 0.78
+      },
+      "corrected_from_standard": 19,
+      "worsened_from_standard": 8
+    }
+  },
+  "by_staging": {
+    "recorded": {
+      "videos": 144,
+      "standard": {
+        "tp": 21,
+        "tn": 66,
+        "fp": 34,
+        "fn": 23,
+        "accuracy": 0.6041666666666666,
+        "sensitivity": 0.4772727272727273,
+        "specificity": 0.66,
+        "balanced_accuracy": 0.5686363636363636
+      },
+      "r3d": {
+        "tp": 42,
+        "tn": 94,
+        "fp": 6,
+        "fn": 2,
+        "accuracy": 0.9444444444444444,
+        "sensitivity": 0.9545454545454546,
+        "specificity": 0.94,
+        "balanced_accuracy": 0.9472727272727273
+      },
+      "corrected_from_standard": 53,
+      "worsened_from_standard": 4
+    },
+    "staged": {
+      "videos": 56,
+      "standard": {
+        "tp": 11,
+        "tn": 21,
+        "fp": 8,
+        "fn": 16,
+        "accuracy": 0.5714285714285714,
+        "sensitivity": 0.4074074074074074,
+        "specificity": 0.7241379310344828,
+        "balanced_accuracy": 0.565772669220945
+      },
+      "r3d": {
+        "tp": 24,
+        "tn": 17,
+        "fp": 12,
+        "fn": 3,
+        "accuracy": 0.7321428571428571,
+        "sensitivity": 0.8888888888888888,
+        "specificity": 0.5862068965517241,
+        "balanced_accuracy": 0.7375478927203065
+      },
+      "corrected_from_standard": 20,
+      "worsened_from_standard": 11
+    }
+  },
+  "records": [
+    {
+      "id": "magaza_kasa-01",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "bea6a4b6207e8796721d207be494a10ff3284972aefc0c68a2d0dcd1359e1c26",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-01.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.956,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-02",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "4fdd791274a233b9bc28059443eb8cd4760fa40c6bb885ce1da81fc04c0d3078",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-02.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.919,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-03",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "1f738ec630fee1f8692f620d6575fb0331f0beca2bf3a30a8ce737ad13cf988f",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-03.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.578,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-04",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "849dbe122d8f6c5b72e286910992b587e98ba17e000000130856e3ccaec0f4f2",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-04.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 1,
+        "max_threat_score": 0.938,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-05",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "a2eb62f10e50c779b3377254069c78ac2267787d06ea944a2d14a49c520e5fec",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-05.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 1,
+        "max_threat_score": 0.95,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-06",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "b75113ac03e43054bfa850eb69ebdc56fa4bc2e3330a61288ec3bd66704447de",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-06.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-07",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "c3f3103b1840d6ddea19ff1ce0d41f671b869ddfb103fe837d6a9cd24a3720e7",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-07.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.959,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-08",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "0a99859723d3a6e66433974343caae7eb22aa64a81af7ce2e2798fea8595ec40",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-08.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.956,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-09",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "422ae548ea9a61a2593dd09e492fcc00161b570ed4a5f7135520e90da2561ef7",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-09.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.059,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-10",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "84e0b213e3989f8f2ff2f255ced4d066fe972d7d8d2a300741a2380880be72fe",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-10.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.845,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-11",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "db29694e7f2887b1ee9874ec4f51c5a695b170cd04ff45b7c1024ed82d34c6c7",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-11.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.954,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-12",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "4e4ee5f9e2b40641d6390168526db53ecff8cc9df61294a885db727ac0a44689",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-12.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.954,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-13",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "966bc1a0ceed1e468a121d6475b4a936729e8b6982e3746f2bebcab309e52547",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-13.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.11,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-14",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 1,
+      "sha256": "15654b41a9e0356bb8c063f5973d85bb5e6417be13afdb18a9ee1761829cae41",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-14.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.064,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-15",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "1adfa7c4a9eebdd5ba21144678d28acc6469c96d7227b22fd42cf50dced7e4ae",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-15.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-16",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "409b8a8223c1b7d006545ea6b0cdf48190c1b5aad2a5c920142a472f62d2dd1e",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-16.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.068,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-17",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "d0e1ee0d373dc6588936c5f12fb87381ae86affbcf639ae5657d57242d57f95b",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-17.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.645,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-18",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "21d1bb7049f11325fe15a6ea4dcc339bba440a6cd40350cdb259be9a8ae04ec8",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-18.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.425,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-19",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "2b172fa833214009ea9a98018c811949036c33f5cde22175d2e35e18c2c69e26",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-19.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.435,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-20",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "cc8648d3490c6d82a75bcf643698f9b0cd13775da2b9b654afb0f1ccab0b48a4",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-20.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.298,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-21",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "0d3bffd42e51daf85a64ebe850dd18fa27bee04e7a7580bc967e7ffe0098e044",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-21.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-22",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "1a5167006b9d162c47f74288631b41bc373b60479628e144dbdc4b4397983dc7",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-22.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-23",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "6bacc3fc32aec068f1ae8095b3bb6c27d5eb60e8b2b81b4949c3145a235937f1",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-23.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.644,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-24",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "62606229fb9b8fe04a2361ae5ac4f9c81b7a0752b3fa1b240223e32866a3ca24",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-24.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.572,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-25",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "aa03aaa9dd2315081c87d0d3ed755a66f140f9b2026360c3b31171e119fcf7fe",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-25.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.872,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-26",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "4897fe1431adc3da3c5575906299ea917e77c06e9ba987a27a6e1cfaa920d66f",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-26.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.949,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-27",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "f32f7e839f69b1e9468dab836e6356c1a82541c361f2c58ff6d9f845628dd3d0",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-27.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-28",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "112a12fca674427f9b88b6412ad38e30f2019714488ae330436772e0de7bfc9a",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-28.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.52,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-29",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "fed186619e83a3afd03a602b1f9daf88b9048f0498eefa4811e4d0991df8fd33",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-29.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-30",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "ad97e91bc75643a8903f309b055179a6e1920c8ccc6712bcb42fd8efb619ed05",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "magaza_kasa-30.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-31",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "61995a12373478afae61e1c5ba94338f4d30c8ccef047645bc20f59c48d87e37",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-31.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.947,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-32",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "7db5b96c66113beb87d8e8176992a45ac67326e15ae12bb29abcced60da8d1bc",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-32.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-33",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "ff1a2d61a4222360439d2c858cb576bae973edad5fef29e44c55bb3bc1727949",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-33.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.077,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-34",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "a822952040187fb1c90dc0c83d15f11a9e1388d4ce83d8bc21cfa00a4096e425",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-34.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-35",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "4150e499982adb81f236393249fb9e9d79b4dc99b317e7d9e9f8e0147884a0f2",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-35.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.543,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-36",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "c37ec08e6c904f0d1ce96b6eb05c91a8b030a2e843821a7a0236205e73ae5936",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-36.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.931,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-37",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "69a36ca00b17b37f29047fe997c9ffaee84e215e4bb46c2bfb35a01856b6b0ac",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-37.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.015,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-38",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "e41b606b76a4ec44a38c405a54dd3b42187cb101fe96e97ce6747e340d9dfc23",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-38.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.153,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-39",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "bc8ecef106437b8b1a7495afac6d2e8316c560f423e7217276f4eb3d9b9b3225",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-39.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.742,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-40",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "8ec0d0f50df802d393397b2d88b386ac67295758d5ac113beb6f8f66842f5b85",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-40.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.669,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-41",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "ab076e1272a50efedebb9d60dd58910c467a5fdeede6bab91416e9406c6b0163",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-41.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-42",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "bc90e27df2e195d629dd5b6e937053f159b3575ec9ec07f45405b96734d51ea7",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-42.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.957,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-43",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "a8035ea78f46850d2961e89e464dfff667bccf725aae35f353c0054714773ac3",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-43.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-44",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "e215e87d735f90284a16bab7905c70ac171464d124b8e3d60a32373231e718cf",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-44.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.605,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-45",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "9ab924efc0ce8817ead4fd1fa7d871fd8d9730c65924b8c87ea409600a916891",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-45.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "magaza_kasa-46",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "d42d6913fee7015c70b4ad2d135aefd7f0dc871743a2282dd0214a4af5bd6075",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-46.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.957,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-47",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "5d81a43c3d035d1aca763637b7374ed2ba6e9a90d0ee00c66c8fe583745cbed7",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-47.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.95,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-48",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "a233f5ab8b444115a0fcf69a0563fecf787210ced801ba5ea5ff9131749490ef",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-48.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.918,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-49",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "ee06b36d643a537a167bfc070857cc681ce1719bd90e3c8f7c648d9dc56c5a5d",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-49.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.954,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "magaza_kasa-50",
+      "environment": "magaza_kasa",
+      "staged": false,
+      "label": 0,
+      "sha256": "7a34e5ed7b2b6f0156eea2ecd0c04307f0c7ce5d6888158e018618a76ae61bf2",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "magaza_kasa-50.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.061,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-01",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "fdad03f2aa598a6d15e32c4fb70cf39f33f8beac9e8e9039157836dd479f6923",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-01.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-02",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "cb1c7634912d015a9e8fb490272774f7510e94acf24742e563fa415ed79f7a99",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-02.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.218,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-03",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "3d41537f1c31f7a62c4f5ed31951420029636592f12629a10eb0ede6c6900bc6",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-03.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-04",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "c99583c5886764ef3ad889a36c78b5f9cbece768d0db5600a51ec9bae2ed7301",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-04.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.626,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-05",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "cb1e1fa1a19b15948aaa5b45a4c3ee0ad509474d492a37536da75bbb90f2c925",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-05.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.19,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-06",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "c290e2e769ab3372b68a5d2ac39c1dda9b7d77ad49c3d436182cb6e1794a3a9d",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-06.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-07",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "98b3b989b922d8b1649fc4f9429abc12960eca641078fa6725764256b2d379f7",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-07.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 2,
+        "max_threat_score": 0.952,
+        "alerts_created": 2,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (2 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-08",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "a78d8f01c1182a848de695657ef39f60bfe69ac03b333280e3080feab0db95c3",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-08.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 0,
+        "max_threat_score": 0.422,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-09",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "c6329885eb29b0c5d2f46bd1b25b43e5ba01ef385b0f79adff3fabc9d5fb8934",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-09.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 2,
+        "max_threat_score": 0.939,
+        "alerts_created": 2,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (2 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-10",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "d994beda05176469ae38359e2de76fd695eac64a80f7f4e81e25a6e2c4cbb6f4",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-10.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 1,
+        "max_threat_score": 0.949,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-11",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "b8ac10d529e1e9b2ee715344c88dfa6083d859c1b7955ad20cc7f27aca5f6305",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-11.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.956,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-12",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "78d55cd33d0c8e7330337d21d3031b1eb51823bf225658ed9ecd8b2dbd832264",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-12.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-13",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 1,
+      "sha256": "e01da1a052ed084d8d62949df023dfc568f4ec869741d62f7ef7aa6ad7313fb2",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-13.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.495,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-14",
+      "environment": "kapali_gecis",
+      "staged": true,
+      "label": 1,
+      "sha256": "f8cd06377f1b5e821cf6f397bf8caf0f8173e82f988947fe90a4e33c059f8f4f",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-14.mpg",
+        "processed_frames": 4,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-15",
+      "environment": "kapali_gecis",
+      "staged": true,
+      "label": 1,
+      "sha256": "79e5bb85695611ce73246678d87710b582d79767894247118a79dc9790bf0147",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-15.mpg",
+        "processed_frames": 10,
+        "attacker_frames": 1,
+        "max_threat_score": 0.802,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-16",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "b79be83ddff1b73ab12b6192f7b3f37831b48995c5daf1fbedf4a77fde4e3114",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-16.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.808,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-17",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "e5718bd1e86f8ac868d5cb3f29368788ce3a5d9f638ac242b4366bf87114f3c2",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-17.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.265,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-18",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "7a8c293c30d0d9ea65872de9036d69ee58f296a539d7ee105864c0551109ef02",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-18.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.907,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-19",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "37a921f06db239ce74b6f673fb3406374bdcca3b611937751945b156461c06e8",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-19.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.795,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-20",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "85d07c6ba1ebc48f8064274d65d56159eabbcb4379a0ac9c138dd81608d79367",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-20.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-21",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "fffda0aa7e5bf678448a56bbfab1e261ab6f163c465e0ac3fc6e5305c5afddbf",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-21.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.881,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-22",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "cf10d69a2f46e4c3f5f4413b21ea3aba494c1a5dfbf0a208eadbae90e27a0742",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-22.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-23",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "d1cd4ead81b7ee16bbe4321dd69932598612d2deb5b2b9931537f5da93f2fd7e",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-23.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.732,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-24",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "40a43605828d7ccc25b0cdcbc0e4e19db82a610d4def4ae7a2753916b4b55ca1",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-24.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.352,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-25",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "a5316978722a5511be612c12402f34ea3c0a707635118e893dbf359ae0ed570d",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-25.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.952,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-26",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "a88daf11350ff61430d2c9666aec6c364ae82454d6f5437666205fef0abe5165",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-26.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-27",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "ecceb3d496b93572df2af3cd5c167b8e6dcbd7491686c8731863a137ef087cfb",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-27.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.955,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-28",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "4ba069709f7ac87d0a4f7c327c03125e60ff518f96d5f20982187b9d301c8e5f",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-28.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-29",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "2c9935772dc2b529e3ddf0b1ea64d05e2cdaff1075c7a57bd74e1e7174b4c259",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-29.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.075,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-30",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "6dc1008da1f5a7cf50fc056d7a9f7ba65851dbac431c24817b0386eb7d20804d",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-30.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.059,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-31",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "e2aabcc6c22544bfd8263d87d4135756733a99f4626cd8f828ecedf4e8e957b1",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-31.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.219,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-32",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "637ac41b5f6e4c36b0b4b1f4a1ef54166e0cd6f5f6d6fdc5f85720463f9c1db6",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-32.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.258,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-33",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "4209fb0f0262e8dd69c03b0bb262cac53b5cbfa38a795d00c0149d5417e22a1f",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-33.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.323,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-34",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "bb98f067f88adc29a1892effbec15b5cdc211f0a1c0992915788e108d592919f",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-34.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.96,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-35",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "beb41340844796a801cc4b543a9af4e77502c841c289df0f096ab3659d7d88ac",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-35.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-36",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "30e5ad51c2634dbccf4a6220b18103c46ce938e1fbfb11c6ab4979126aef1d29",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-36.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.955,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-37",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "bdd7b3063dc54370f645bb23900812ff6065fa38bfad613393d5e57207edf756",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-37.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.064,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-38",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "79afb2d6e3ed22cf4851c5d022de985c7ab17749d5c462e716950fd4d703dcf4",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-38.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.956,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-39",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "08be747001ae439f053620c63d69c89ff32486294b81a98ec335fbaca9c13ff4",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-39.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.719,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-40",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "638c5ebe2b25898eff0b28ad4a00d5ac824f1adb84114daa709d73ad8ec37b8d",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-40.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.022,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-41",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "d36d38e04a478cbcaaf201b09f031d4bfc68313eeb21d6a5583a6a5322af27b6",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-41.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.418,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-42",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "e0e4b16a745536e394e6c8d9ec3133cb65a511757709322706b2ff94c299c21b",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-42.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.647,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-43",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "2997f1604c50b0c718db1562f87a53d3c8c21c88271534b098e9944457603dce",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-43.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.941,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-44",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "d21a2e3f04ad6e7b6dd8fbf7bd086db41ff68a8eef5a8276bdd17e37661a6223",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-44.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.17,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-45",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "f33f8b78900007f1314b41f5977fe47e364ad1c36abe278e9ebb74af7157da4d",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kapali_gecis-45.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.179,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-46",
+      "environment": "kapali_gecis",
+      "staged": false,
+      "label": 0,
+      "sha256": "79b91d4f6612609ce4f275f3b26bb14e9564f91b6270eb2ef5234515e6d4d956",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-46.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.086,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-47",
+      "environment": "kapali_gecis",
+      "staged": true,
+      "label": 0,
+      "sha256": "223f01cdd4c6c31121a93387cb4e39305c2f6f37254d726121f39cac3729689c",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-47.mpg",
+        "processed_frames": 5,
+        "attacker_frames": 1,
+        "max_threat_score": 0.889,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kapali_gecis-48",
+      "environment": "kapali_gecis",
+      "staged": true,
+      "label": 0,
+      "sha256": "91a5b5c2a3060a02ebd1ee4264ab78ae7681e02d17d16c2546fcc7751c91805e",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-48.mpg",
+        "processed_frames": 6,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-49",
+      "environment": "kapali_gecis",
+      "staged": true,
+      "label": 0,
+      "sha256": "95969a486f39ffd7a9a0365db070aba89062ae78c021ef1afc7cabff5e9a6452",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-49.mpg",
+        "processed_frames": 7,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kapali_gecis-50",
+      "environment": "kapali_gecis",
+      "staged": true,
+      "label": 0,
+      "sha256": "06bc1d99e6766fd755adc215b3b5753f26d099f45c6578eee9c318e5c9637546",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kapali_gecis-50.mpg",
+        "processed_frames": 10,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-01",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "1423a649a8409b897e92fa82ea37f3777a0d928fbf317f71981073498403262d",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-01.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.686,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-02",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "b15dea69cfff47e0943c7399d597d5e0e2c7a648964913b8a81b9bedb43a4809",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-02.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.943,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-03",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "41574be625ab2775dc5d9137d87375d50a5e742cd3fb0efb128ae7efafcf4876",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-03.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-04",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "31a015a3b83dd64ed2438ab971fe207202481834e37187024ad28317a375cb4c",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-04.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.884,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-05",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "2191bdaebe7b74b6b7ef1c71d7df93bd2992fbe159f789080d09a50091cd3ebc",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-05.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-06",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "f03142e17b62bfe28a7f05eeca5594f24afc32de85302b534e5ae406c74df721",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-06.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.052,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-07",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "d3ed34ab0b1f3babd6f64b9433c02c4166665cb0d8a7df926747d50dffe61aff",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-07.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.933,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-08",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "a8610bde261a3a0a99deda542ebc09210bfb674e343ea169613e121239ea1bd5",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-08.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.146,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-09",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "47843f282f24a45f25a4f93ba902a1632ce5d46e45ea8ae504a6d1a9249bbef8",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-09.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 1,
+        "max_threat_score": 0.95,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-10",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "c18fe1c77d9a13ea786de52e90eb175b7127af7ed0456f0364c52d31f2a35c4d",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-10.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 1,
+        "max_threat_score": 0.939,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-11",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "c304032eec85b31eceb144df366c233d9c1f67449876c79515ade136aca9b42a",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-11.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-12",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "49f7b302cdba1b8647ff51050c69ba649d4a077e928473a2db7e520b2cae70c9",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-12.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-13",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "dc20c59bc5f7735a10328d43540a4e44a31c98d71e4fa056d262c4e6104daaed",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-13.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-14",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "1db9b514bfa184c3cbbfa7cc16aae0348f8be7f02253c668c0c8437ddffcaed4",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-14.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.946,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-15",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "fa621bb9bff6c9440ef94ebbed9772523629ac987cf88c4e19b7eb77c3aaf860",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-15.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.889,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-16",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "154772251e2c15fa5121a3063a9b5a2107d20412cdc4c4888d059d8df9908d22",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-16.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-17",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 1,
+      "sha256": "26a8ac41e26999e0f4c410788a6aeb7088f039b93f684b0eb2c20b588d593db8",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-17.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.911,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-18",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "767d87ec3020ad2dae54c0f26bd175812bf306949fc0b8a3a894f82ec932880c",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-18.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-19",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "78fd8bb24e09ac1e3d1a70c2c90acae0b7dcd3f0bff36bf714c14a9ad8839d35",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-19.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-20",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "257376209b0b1b7674937786c8d38daa1f4246c26186fbd1bd6469376ddfea48",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-20.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.67,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-21",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "779378e3558f1c14c956bc6cdd4101565a59f76b7c01e89184a68359827f3dd5",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-21.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.863,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-22",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "8dcb609fc023676af06a9c41e4e96498c76dd165d47c608caea051395a0a482f",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-22.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-23",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "d79b1b1d6cb9452a76e1e672dd79dbe1785c4d8850de85956790b2ca5d658657",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-23.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.957,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-24",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "2b7286f4f32b0b6297d76bc3ff87c42697bb8bf99be0e0f7de2c7d489a001b9d",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-24.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.953,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-25",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "dc229675e1627cd269b2558b0ce514d94957cf95c69c8c9d2eb82af46cf72742",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-25.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-26",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "88d2fde7e7940cd7b9806ea10ed76b94217dee32793a6bb5d654b4d2e897905f",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-26.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-27",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "453d907ced776bcba3c312ab183dc2e53a9e9b55c0a9a1dd532cce31a277dbbe",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-27.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.913,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-28",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "7c616415dedaea6641e94dd463037a1d9aae3bc162fa4963ad1c4645217e4c42",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-28.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.947,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-29",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "6e84e1898b0272e1deaa0b39b661cec37cab174b44f44601816e2a34ac78939e",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-29.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.751,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-30",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "01bd5774132a320fc22026755183f7472cf5dd64df66db4cf7372f56df0f2c58",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-30.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.946,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-31",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "d177565a3b04ebd7b73c641bc2e87669c4d9a3d14301bab8bbcae2fac7783a93",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-31.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.953,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-32",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "2b38f92365668fe8134fbc72077909158773289b2d6c8673764ca37a6b61aea0",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-32.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.946,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-33",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "6bcb404ecebc0106b294f60128683223b835e65ad1a6ad9ed8952e0a64f97d51",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "acik_sokak_arac-33.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-34",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "f5fc9c6d8017da3d953b2bb198bed506c46ef1901de71a1aef6a40d1d96c028d",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-34.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.261,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-35",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "3a70bf80383851deaedc1660a8896c5f969ad7ff9bbfbf4c0033681dce3f2c10",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-35.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-36",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "42512adfb9db046eedd516c65b261cebd4feff31ee11db16e63605cafc80e14d",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-36.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.88,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-37",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "208ea48f5f12d213c161caef2d50f8257203a3f37fd05688d30a0d9fac02b595",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-37.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-38",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "a488c138a266bc2601651388620bb2749cce2246334a63e386f8bb6dfd2cb73a",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-38.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.382,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-39",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "07fc3fc735c6e69d4c22ba9db0e7b9749a36f66a28a7d3be509ec78c44af8e69",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-39.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.946,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-40",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "7d0689b6966c0b5e69d1a8341df23bf901de6a18df532c6a4f16015c2ca38c00",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-40.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.944,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-41",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "7d3da2c1a2b764d27430cd434376b0a463de86e3d5754d45b30b9e8231deb8c4",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-41.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.916,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-42",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "8b8a80018eeb288727d78381a4b3210e41b04dd391b314e379f29b2569d6bc88",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-42.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.95,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-43",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "032579eacfbe22bde20b56c54deaee308052b309dd2d8107687fc11857c0b385",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-43.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.909,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-44",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "9ba1336a9194e2eddbcade88953cc039f79ef5c620fea921b5693b39d909f2c1",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-44.avi",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.845,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-45",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "4735174b850b94ac2fd34d14bc6eb2b479d398a9fa40095710ebf6cdbc6543e0",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-45.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-46",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "4d4379876d7c812099eb6df383585cc0189bca809867d2578e083dce57a615bf",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-46.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-47",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "4c92bced1b47c0157a5a7aa950e90cdba86590dffee4b1a52697f50f9a9f9ee1",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-47.avi",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-48",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "e6e82ea821365c4b9bd2c3d1d6dd92908894e21d895c2ae99105ddbb030a4ba6",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-48.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.956,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-49",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "d34c2250ee62251ad36644cac096dddfe000f5557f75c6616bd22b35e7f143b9",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-49.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.0,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "acik_sokak_arac-50",
+      "environment": "acik_sokak_arac",
+      "staged": false,
+      "label": 0,
+      "sha256": "72c4e12e7a694bbf86948daf83beb2bd2d3bc9bac6608dbe4505dcf4ae536f51",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "acik_sokak_arac-50.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.792,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-01",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "2cfe615dacde2e74055c48fd5158e75d1f2dfa4578da32c15038ee7ccbfd074b",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-01.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.145,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-02",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "2a751d87746adda7c63c0c55a67eccca5d956dd1dd46ec51e431bfd27cf08731",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-02.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.302,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-03",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "8d98ec1a60c3650fad0fe3e2998521995a68eed1b2e5f7cefef4f6dbf8ea183c",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-03.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.935,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-04",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "794f686acf7816f62e011fab6029b5abf8937e878133bc99fa8f5557f9332328",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-04.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.898,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-05",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "ef5b8d5a92b5747cfd7cc869a6aa0e99466478c25d67fc2be7edddc0bd7d533b",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-05.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.864,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-06",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "82312e50d132b280195789326d9c39374726c729de4585218b77d50a5713fed3",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-06.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.852,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-07",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "8833206a283c41e4c3ee1b552f16960f74a04c09b3db2bfa0973f189527e4342",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-07.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.877,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-08",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "a6ca8fa2403742034fd290e04b7550505585ceab18f8a3b3e407e5fa4b874d54",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-08.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.479,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-09",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "5f205fb145d07f165b9e9ec75be7fbdd69f147c416ec6da91aa0f6c5079828ee",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-09.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.706,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-10",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "ddfa202e72f8bfbd9764e57a0b0181dfbc4c2d36deb3daf61cbdabfae4bd8637",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-10.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.924,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-11",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "9f6d8f7601732a88e472f80e4ca28313eadf272fa17c884e543522442368aea2",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-11.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.456,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-12",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "cf36979aa089cbffe4efed6b328862137e44db0156766b1983134bcf82317487",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-12.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.713,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-13",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "86f22e1497c3aacf9e8f6ca31de115d7c25e8e11703cfe0206b07d3787e7801f",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-13.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.874,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-14",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "118fb203a0fc7efb13c9685cf62cbea69eb238effdcb80028a200a20923657c8",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-14.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.516,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-15",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "25d44119de01b522a589a576f7192fc7f05f757fa4e1e6e7b82deeeb6299f70f",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-15.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.849,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-16",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "36d3f043829e408a7a47d16c5a353dbefa27ee179fca482bc3520493e4af37a2",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-16.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 0,
+        "max_threat_score": 0.425,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-17",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "d3981af404b53962f2029ebe09831fc822267b244a4fc6874a1658c51e51e737",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-17.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 0,
+        "max_threat_score": 0.165,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-18",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "860f63eea41dd0e2f1382ed5fd3d2117d357acba9140b2228206aa9515e4aad9",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-18.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.152,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-19",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "793e3454373f9d2c8510903b415b3529587e2dab3040999d7b10c431783b4179",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-19.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.227,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-20",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "be34b784b83f6a9e7efbd6df19a6b26333abbdbdaf98457ac185092a95dd3391",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-20.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.253,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-21",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "781521a53eab2d04646e4732092d549ae2d8cb40f08c91d3d49891f4092373c6",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-21.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.913,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-22",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "a8893c380048907d7be5902a97c620667bdc310f0d50719950d2b964324f7324",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-22.mp4",
+        "processed_frames": 2,
+        "attacker_frames": 1,
+        "max_threat_score": 0.871,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-23",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "059d91c05a703d9f3e1e5fd96bd581b34a5dc059be1b58566033ce1cca240e61",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-23.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.799,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-24",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "4399623f8dfe8642ded5b85b5ea5b313539bebb9cc2a09ad600830ebed39ff90",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-24.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.156,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-25",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 1,
+      "sha256": "93e0718de722b762cd24414d9f1423fb523c31dd41abcce73f5b364983fbdddb",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-25.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.756,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-26",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "90496092fc21f5165ec45da0be68067045609702e2cd5e4d592e1c7419812fa0",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-26.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.184,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-27",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "2b0be13dfa77860af1db2c2d65b609a987817bd69678d79bfa0c03dbb8485fde",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-27.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.824,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-28",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "18c7016ccf2d4b900177756f70c2ae21423b1b51ff5d913c0086ab7ea2cbd19a",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-28.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.356,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-29",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "87dbe82a885c707c43ec02df26b4c6ce442570f75998ea67ea37ab767c6bf149",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-29.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.376,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-30",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "b7fd37ab2389841cc5a1de70fb23b7ee9701718f312b7e7b15a313ead0c15f75",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-30.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.074,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-31",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "a892585876b98b09a16dec90b42c98d9c34a17d4df04779861f22573205c51cc",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-31.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.922,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-32",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "67550ead83fc9b1f86eb31e6d06d6f6e73c1d3b7bd14c62b68eead011778f8e0",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-32.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.089,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-33",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "2833cf45911dcff08ee2c1fa2bc52bde10c2a6722a5271c3c54de20451476b13",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-33.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.928,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-34",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "3a12423874ae10565a8d8df654db70da6964a59f293cc579711346a9ec0306dc",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-34.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.802,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-35",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "e8ca66b64a4d6c6c1feffe67cd36e633e5c4975f106350bdbbd7e22b9efda159",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-35.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.827,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-36",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "5d1776e3cfd49a31726de55587bb26920a797414fc66a3131b7cf1a0b3969989",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-36.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.686,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-37",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "91ebb8f646ae68acf928ee1f3164b7aec7c47b70f222a89d6275b166ada0799e",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-37.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.758,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-38",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "e02a9de98dd5fe8949bc0361cd3e67a48cc737fe8ca89d09105c291be3252ce8",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-38.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.739,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-39",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "a487ec10facddb8f535063ac8d4f15d192c3d730594e57cccb76ae47a2e8b0e0",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-39.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.086,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-40",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "34debfbb18d79f1c82d7caa8e392fa856ea7614575324bf18ddf1d3c19d67f59",
+      "standard_alarm": true,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-40.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.842,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-41",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "d794afa4609d5ec26a36a7fc0aa2df4d7d9b59ca584e2ccdbc1978548ab7ad0a",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-41.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.282,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-42",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "dfd19fbc52707fce2319c7bfc930e7da99a3152567a734713b794ca0753fc684",
+      "standard_alarm": true,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-42.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 1,
+        "max_threat_score": 0.88,
+        "alerts_created": 1,
+        "verdict": "SALDIRGAN/ŞİDDET TESPİT EDİLDİ (1 pencere)"
+      }
+    },
+    {
+      "id": "kontrollu_oda-43",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "40ada6821c8137996fbe7b48750ec5cbda27df2a2ff591d2d7552e4602777713",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-43.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.11,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-44",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "84206f462a4dbdf6547baec50167eebce0bd48d5c4a83ff0373a01238326a626",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-44.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.17,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-45",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "7e95f243942b5c9b3645da774eaf9d582ea723accfdf2d5ca033f57962691863",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-45.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.404,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-46",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "8c200dab92183211d58f1fc4497e63107ed5ef8d1a7dda14f521c0c53a73b6ee",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-46.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.76,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-47",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "5fb83834913f4b545aaecdb8bdb9936ebbd28962b31625345b167a51468d723c",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-47.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.798,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-48",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "c08a89c9425c404682557d3a67f8c3f7dedce418a1730227fa47c58b573e423c",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-48.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.399,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-49",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "58974f19e0a8cd8dccffbef2aee1ef2c90b781a9107c16a67a92b714a2f3d537",
+      "standard_alarm": false,
+      "r3d_alarm": true,
+      "standard_output": {
+        "filename": "kontrollu_oda-49.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.665,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    },
+    {
+      "id": "kontrollu_oda-50",
+      "environment": "kontrollu_oda",
+      "staged": true,
+      "label": 0,
+      "sha256": "b8ccf6d0078beb36c36c8749fcf6c70abac6cd37e7d4703a1c7f4189d4b55fd9",
+      "standard_alarm": false,
+      "r3d_alarm": false,
+      "standard_output": {
+        "filename": "kontrollu_oda-50.mp4",
+        "processed_frames": 1,
+        "attacker_frames": 0,
+        "max_threat_score": 0.49,
+        "alerts_created": 0,
+        "verdict": "Temiz"
+      }
+    }
+  ]
+}
