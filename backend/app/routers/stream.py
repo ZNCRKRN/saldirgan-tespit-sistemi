@@ -257,6 +257,8 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
             if testing:
                 telemetry["test"] = {
                     "source_kind": "replay" if playback is not None else "camera",
+                    "source_time_s": timestamp if playback is not None else None,
+                    "source_frame": playback.index if playback is not None else None,
                     "consecutive_windows": indoor.consecutive_windows,
                     "target_fps": settings.target_fps,
                     "host": monitor.latest,

@@ -73,6 +73,15 @@ export default function LiveTest() {
           }}>Yeni oturum</button>
         </div>
       </header>
+      <details className="card px-4 py-3 text-sm">
+        <summary className="cursor-pointer text-blue-300">Kamera olmadan otomatik video testi</summary>
+        <p className="mt-2 text-slate-300 leading-relaxed">
+          Proje klasöründeki <strong>video_test.bat</strong> dosyasına çift tıklayın.
+          Program video-testleri/liste.csv içindeki klipleri gerçek hızda oynatır.
+          Denemeleri tek tek işaretlemeniz gerekmez. İşlem bitince ayrı bir rapor açılır.
+          Sonuçları video-testleri klasöründeki tarihli dizinde bulabilirsiniz.
+        </p>
+      </details>
       {(test.message || test.warning || error) && <p role="status" className="text-sm text-amber-300">
         {[error, test.warning, test.message].filter(Boolean).join(" ")}
       </p>}

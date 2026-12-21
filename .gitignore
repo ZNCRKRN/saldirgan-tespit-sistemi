@@ -43,3 +43,6 @@ frontend/build.err
 # Kisisel bilgiler iceren rapor taslaklari (public repoya girmesin)
 SONUC_RAPORU*.docx
 *.docx
+
+# Yerel test videoları, liste ve sonuç raporları
+/video-testleri/

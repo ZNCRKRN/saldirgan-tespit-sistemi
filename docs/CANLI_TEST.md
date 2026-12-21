@@ -5,6 +5,9 @@ zaman aralıklarında alarm ölçümü yapar. Test bağlantısı görüntüleri 
 uyarıları olay veritabanına yazmaz. Normal Canlı İzleme ekranı kendi kayıt
 ayarlarıyla çalışır. Test sırasında aynı kamerayı diğer ekranlarda kapatın.
 
+Kameraya ihtiyaç duymadan önceden etiketlenmiş kayıtları oynatmak için
+[otomatik video testini](VIDEO_TEST.md) kullanın.
+
 ## Başlatma
 
 Windows'ta proje kökünde `canli_test.bat` çalıştırın. Başlatıcı mevcut Python
