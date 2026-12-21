@@ -21,7 +21,7 @@ export function beginTrial(scenario, now, stamp, metadata) {
   };
 }
 
-export function observe(trial, now, result, host) {
+export function observe(trial, now, result, host, views) {
   if (now - trial.last > maxGap || result.warming) return "Akış kesildi veya model yeniden ısındı";
   trial.last = now;
   trial.frames++;
@@ -34,7 +34,7 @@ export function observe(trial, now, result, host) {
   }
   const bucket = Math.floor(offset / 1000);
   if (bucket !== trial.sampleBucket || trial.alarm !== result.has_attacker) {
-    trial.samples.push({ ms: offset, score: result.scene_threat, alarm: result.has_attacker, host });
+    trial.samples.push({ ms: offset, score: result.scene_threat, alarm: result.has_attacker, host, views });
     trial.sampleBucket = bucket;
   }
   trial.alarm = result.has_attacker;
@@ -86,7 +86,7 @@ export function exportText(rows, format) {
     model: "R3D-18", scenarios, totals, rows,
   }, null, 2);
   const quote = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
-  const fields = ["started", "cameraId", "sourceKind", "threshold", "windows", "targetFps", "scenario",
+  const fields = ["started", "cameraId", "sourceKind", "regional", "threshold", "windows", "targetFps", "scenario",
     "positive", "outcome", "reason", "durationMs", "frames", "fps", "peak", "firstAlarmMs", "alarmCount"];
   const lines = [fields, ...rows.map(r => fields.map(k => r[k]))];
   return "\uFEFF" + lines.map(line => line.map(quote).join(";")).join("\r\n");

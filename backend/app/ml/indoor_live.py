@@ -9,8 +9,28 @@ from . import indoor_video
 from .types import FrameResult
 
 
+VIEW_NAMES = ("full", "left", "center", "right")
+
+
+def prepare_views(frame, regional):
+    """Keep the full view and optionally three overlapping, full-height strips."""
+    views = [indoor_video.frame_rgb(frame)]
+    if regional:
+        width = frame.shape[1]
+        if width < 5:
+            raise ValueError("Bölgesel analiz için görüntü çok dar.")
+        for fraction in (0, 0.2, 0.4):
+            left = round(width * fraction)
+            right = round(width * (fraction + 0.6))
+            views.append(indoor_video.frame_rgb(frame[:, left:right]))
+    return np.stack(views)
+
+
 class IndoorLiveScorer:
-    def __init__(self, model_path, consecutive_windows=1):
+    def __init__(self, model_path, consecutive_windows=1, *, regional=False):
+        self.regional = regional
+        self.view_scores = {}
+        self.full_streak = 0
         self.consecutive_windows = consecutive_windows
         self.above_threshold_streak = 0
         self.net, self.device, self.threshold = indoor_video.load_model(
@@ -29,10 +49,12 @@ class IndoorLiveScorer:
         if self.samples and not 0 < timestamp - self.samples[-1][0] <= 0.5:
             self.samples.clear()
             self.score = None
+            self.view_scores = {}
+            self.full_streak = 0
             self.next_end = None
             self.above_threshold_streak = 0
 
-        self.samples.append((timestamp, indoor_video.frame_rgb(frame)))
+        self.samples.append((timestamp, prepare_views(frame, self.regional)))
         if self.next_end is None:
             self.next_end = timestamp + 1.6
         start = timestamp - 1.6
@@ -45,12 +67,19 @@ class IndoorLiveScorer:
         self.next_end += elapsed_windows * 0.8
         if elapsed_windows > 1:
             self.above_threshold_streak = 0
+            self.full_streak = 0
         times, frames = zip(*self.samples)
         targets = np.linspace(start, timestamp, 16)
         indices = np.abs(targets[:, None] - np.asarray(times)).argmin(axis=1)
         clip = np.stack([frames[i] for i in indices])
-        x = torch.from_numpy(clip).to(self.device).permute(3, 0, 1, 2).unsqueeze(0).contiguous().float() / 255
-        self.score = self.net((x - self.mean) / self.std).sigmoid().item()
+        # One batched inference with identical frame times for all views.
+        x = torch.from_numpy(clip).to(self.device).permute(1, 4, 0, 2, 3).contiguous().float() / 255
+        scores = self.net((x - self.mean) / self.std).sigmoid().flatten().tolist()
+        names = VIEW_NAMES if self.regional else VIEW_NAMES[:1]
+        self.view_scores = dict(zip(names, scores, strict=True))
+        self.full_streak = self.full_streak + 1 if scores[0] >= self.threshold else 0
+        # Second highest implements agreement by at least two views in one window.
+        self.score = sorted(scores)[-2] if self.regional else scores[0]
         if self.score >= self.threshold:
             self.above_threshold_streak += 1
         else:

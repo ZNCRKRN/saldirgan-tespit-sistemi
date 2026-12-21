@@ -13,6 +13,20 @@ function trial(index, flags) {
   return finishTrial(t, 100 + 500 * flags.length);
 }
 
+test("regional trial records the rule and per-view scores", () => {
+  const t = start(8);
+  t.regional = true;
+  const views = { full: 0.4, left: 0.95, center: 0.91, right: 0.3 };
+  for (const ms of [500, 1100]) {
+    observe(t, ms, { has_attacker: true, scene_threat: 0.91 }, null, views);
+  }
+  const row = finishTrial(t, 1200);
+  assert.equal(row.outcome, "TP");
+  assert.equal(row.samples[0].views.left, 0.95);
+  assert.equal(JSON.parse(exportText([row], "json")).rows[0].regional, true);
+  assert.match(exportText([row], "csv"), /"regional"/);
+});
+
 test("plan contains 25 normal and 25 positive trials", () => {
   assert.equal(goal, 50);
   assert.equal(scenarios.filter(s => s.positive).reduce((n,s) => n + s.target, 0), 25);

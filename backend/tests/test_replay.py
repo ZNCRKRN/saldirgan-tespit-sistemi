@@ -52,6 +52,21 @@ class ReplayTest(unittest.TestCase):
             save(Path(folder), data)
             self.assertTrue(all((Path(folder)/f).exists() for f in ("rapor.html","sonuc.json","sonuc.csv")))
 
+    def test_paired_summary_skips_invalid_and_escapes_clip_names(self):
+        from app.replay_report import paired_section
+        rows = [
+            dict(id="<hit>", full_alarm=False, alarm=True, label=1),
+            dict(id="miss", full_alarm=True, alarm=False, label=1),
+            dict(id="neg", full_alarm=True, alarm=False, label=0),
+            dict(error="No frames"),
+        ]
+        section = paired_section(rows)
+        self.assertIn("&lt;hit&gt;, neg", section)
+        self.assertIn("Yanlışa dönen klipler · miss", section)
+        self.assertIn("%66,7", section)
+        self.assertIn("%33,3", section)
+        self.assertEqual(paired_section([{"id": "default"}]), "")
+
     def test_local_playlist_validation(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)

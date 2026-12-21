@@ -58,11 +58,11 @@ export function useLiveTest() {
     setMessage(note);
   }
 
-  function connect(cameraId) {
+  function connect(cameraId, regional = false) {
     if (!cameraId || socket.current) return;
     setMessage("");
     let ws;
-    try { ws = new WebSocket(streamUrl(cameraId, "test")); }
+    try { ws = new WebSocket(streamUrl(cameraId, "test") + (regional ? "?regional=true" : "")); }
     catch { setMessage("Sunucu adresi geçersiz."); return; }
     socket.current = ws;
     setConnected(true);
@@ -75,12 +75,17 @@ export function useLiveTest() {
         stop(msg.error || "Sunucu canlı testi desteklemiyor.");
         return;
       }
+      if (Boolean(msg.test.regional) !== regional) {
+        stop("Sunucu seçilen bölgesel testi desteklemiyor. Sunucuyu yeniden başlatın.");
+        return;
+      }
       const meta = {
+        regional,
         cameraId, sourceKind: msg.test.source_kind, threshold: msg.threshold,
         windows: msg.test.consecutive_windows, targetFps: msg.test.target_fps,
       };
       const baseline = saved.current[0];
-      if (baseline && Object.keys(meta).some(k => meta[k] !== baseline[k])) {
+      if (baseline && Object.keys(meta).some(k => meta[k] !== (k === "regional" ? Boolean(baseline[k]) : baseline[k]))) {
         stop("Kaynak veya ayar değişti. Önce sonuçları indirip yeni oturum açın.");
         return;
       }
@@ -93,10 +98,10 @@ export function useLiveTest() {
       times.push(t);
       while (times[0] < t - 3000) times.shift();
       const fps = times.length > 1 && t > times[0] ? (times.length - 1) * 1000 / (t - times[0]) : null;
-      const next = { time: t, since, fps, meta, host: msg.test.host, image: msg.image, result: msg.result };
+      const next = { time: t, since, fps, meta, views: msg.test.views, host: msg.test.host, image: msg.image, result: msg.result };
       last.current = next;
       if (active.current) {
-        const reason = observe(active.current, t, msg.result, msg.test.host);
+        const reason = observe(active.current, t, msg.result, msg.test.host, msg.test.views);
         if (reason) finish(reason);
       }
       setLive(next);

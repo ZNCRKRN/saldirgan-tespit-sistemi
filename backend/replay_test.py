@@ -106,10 +106,12 @@ def local_backend(tmp, folder, items):
             engine.dispose()
 
 
-def replay(url, row):
+def replay(url, row, regional=False):
     from websockets.exceptions import ConnectionClosedOK
 
     samples = []
+    if regional:
+        url += "?regional=true"
     with connect(url, max_size=12 << 20, close_timeout=3) as ws:
         while True:
             try:
@@ -123,6 +125,8 @@ def replay(url, row):
             meta, result = msg["test"], msg["result"]
             if meta["source_kind"] != "replay" or msg["mode"] != "indoor" or msg["alert"] is not None:
                 raise ValueError("Beklenmeyen kaynak veya akış")
+            if meta.get("regional", False) != regional:
+                raise ValueError("Bölgesel test ayarı sunucuyla eşleşmedi")
             if not samples:
                 origin = now
             elif meta["source_time_s"] <= samples[-1]["time"]:
@@ -131,9 +135,14 @@ def replay(url, row):
                                 frame=meta["source_frame"], warming=result["warming"],
                                 score=result["scene_threat"], alarm=result["has_attacker"],
                                 host=meta["host"]))
+            if regional:
+                samples[-1].update(views=meta["views"], full_alarm=meta["full_alarm"])
     scores = measure(samples, row["duration_s"], row["start_s"], row["end_s"])
     outcome = ("TP" if scores["alarm"] else "FN") if row["label"] else ("FP" if scores["alarm"] else "TN")
-    return dict(row, **scores, outcome=outcome, samples=samples, threshold=msg["threshold"],
+    if regional:
+        scores["full_alarm"] = any(s["full_alarm"] for s in samples)
+        scores["full_peak"] = max(s["views"].get("full", 0) for s in samples)
+    return dict(row, regional=regional, **scores, outcome=outcome, samples=samples, threshold=msg["threshold"],
                 target_fps=meta["target_fps"], windows=meta["consecutive_windows"])
 
 
@@ -151,7 +160,7 @@ def save(folder, data):
     pending.write_text(json.dumps(data, ensure_ascii=False, allow_nan=False), encoding="utf8")
     pending.replace(folder / "sonuc.json")
     (folder / "rapor.html").write_text(render(data), encoding="utf8")
-    fields = "id file category group previous label outcome duration_s frames fps peak start_s end_s delay_s early event_overlap max_gap_s error".split()
+    fields = "id file category group previous label outcome duration_s frames fps peak start_s end_s delay_s early event_overlap max_gap_s regional full_alarm full_peak error".split()
     with (folder / "sonuc.csv").open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fields, delimiter=";", extrasaction="ignore")
         writer.writeheader()
@@ -160,7 +169,7 @@ def save(folder, data):
                              for k, v in row.items() if k in fields})
 
 
-def run(path):
+def run(path, regional=False):
     path = path.resolve(strict=True)
     items = playlist(path)
     folder = path.parent / datetime.now().strftime("test-%Y%m%d-%H%M%S-%f")
@@ -171,12 +180,12 @@ def run(path):
     with tempfile.TemporaryDirectory(prefix="r3d-replay-") as tmp:
         with local_backend(Path(tmp), path.parent, items) as base:
             from app.config import settings
-            metadata = dict(model="R3D-18", weights_sha256=digest(settings.model_dir / "ubi_r3d18.pt"),
+            metadata = dict(model="R3D-18", regional=regional, weights_sha256=digest(settings.model_dir / "ubi_r3d18.pt"),
                             playlist_sha256=digest(path), speed=1, timing="source_time_seconds",
                             rule="any alarm per clip; first new alarm within labelled event for latency")
             for i, row in enumerate(items, 1):
                 try:
-                    result = replay(base + str(i), row)
+                    result = replay(base + str(i), row, regional)
                 except Exception as exc:
                     result = dict(row, outcome="INVALID", error=str(exc) or type(exc).__name__)
                 records.append(result)
@@ -196,8 +205,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("liste", type=Path)
     parser.add_argument("--open", action="store_true", help="İşlem bitince raporu tarayıcıda göster")
+    parser.add_argument("--regional", action="store_true", help="Tam görüntü ve üç bölgeden en az ikisini doğrula")
     args = parser.parse_args()
-    result = run(args.liste)
+    result = run(args.liste, args.regional)
     if args.open:
         import webbrowser
         webbrowser.open(result.as_uri())

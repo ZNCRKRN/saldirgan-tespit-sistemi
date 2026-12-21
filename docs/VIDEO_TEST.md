@@ -67,3 +67,19 @@ süreye bölümüdür. Sunucu kaynak zamanını ve kare numarasını da gönderi
 JSON dosyası skorları, alarm başlangıçlarını, kare zamanlarını ve bulunabilen
 sistem yükü ölçümlerini içerir. Görüntü içermez. Kısa kliplerdeki oranlar ve
 aynı kameradan gelen örnekler bağımsız saha performansı olarak yorumlanmamalıdır.
+
+## Bölgesel karşılaştırma
+
+Proje kökünde `bolgesel_test.bat` çalıştırın veya backend klasöründe
+`python -B -u replay_test.py ../video-testleri/liste.csv --regional --open`
+komutunu kullanın. Standart `video_test.bat` tam kareyle çalışmaya devam eder.
+
+HTML çıktısındaki **Aynı karelerde iki karar** tablosu, aynı akıştan alınan tam
+kare kararını [bölgesel kararla](CANLI_TEST.md#bölgesel-analiz) karşılaştırır.
+Klipte en az bir alarm varsa klip pozitif sayılır. Geçersiz kayıtlar ve önceki
+kontrol klipleri karşılaştırmaya katılmaz. CSV içindeki `full_alarm` ve
+`full_peak` tam karenin alarmını ve en yüksek skorunu verir. JSON, her
+örnekte dört görünümün skorlarını saklar. Isınma döneminde skorlar boştur.
+
+Hız ve olay zamanlaması bölgesel akışta ölçülür. Tam karenin tek başına
+işlem hızını ölçmek için aynı listeyi standart modda ayrıca çalıştırın.

@@ -65,3 +65,21 @@ bağımlılıkları kurun. [Model yönergelerine](../backend/models/README.md) g
 
 Proje kökünden `node --test frontend/tests/trials.test.js` çalıştırın.
 Ardından backend dizininden `python -m unittest discover -s tests` çalıştırın.
+
+## Bölgesel analiz
+
+Bağlanmadan önce **Bölgesel analiz** kutusunu işaretleyin. Varsayılan ayar
+kapalıdır. Aynı oturumda iki yöntemi karıştırmamak için önce kayıtları indirip
+bağlantıyı kesin ve yeni oturum açın. Canlı İzleme ayarları değişmez.
+
+R3D-18, 1,6 saniyelik pencereden seçilen aynı 16 kareyi dört görünümde
+işler. Tam kareye ek olarak genişliğin %0–60, %20–80 ve %40–100 kısımları
+alınır. Her bölge görüntünün tüm yüksekliğini kapsar. Ekran dört skoru ayrı
+gösterir. Ana skor ikinci en yüksek değerdir. Böylece aynı pencerede en az iki
+görünüm eşik değerine ulaştığında o pencere olumlu sayılır. Ardışık pencere
+ayarı ayrıca geçerlidir. JSON örneklerinde görünüm skorları, CSV satırlarında
+bölgesel mod seçimi bulunur.
+
+Bölgeler örtüşür ve tek kameraya aittir. Aynı hareket iki bölgeyi de
+etkileyebilir. Tek görünümde belirgin bir kavga da elenebilir. Denemelerde
+yanlış alarmlarla birlikte kaçan olayları ve akış hızını kontrol edin.

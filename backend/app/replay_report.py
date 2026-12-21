@@ -53,6 +53,29 @@ def format_rows(records):
                number(r.get("fps"), 3), delay(first), delay(r.get("delay_s"))]
 
 
+def paired_section(main):
+    paired = [r for r in main if "full_alarm" in r and not r.get("error")]
+    if not paired:
+        return ""
+    rows = []
+    for field, label in [("full_alarm", "Tam kare"), ("alarm", "Bölgesel")]:
+        tp = sum(bool(r["label"]) and r[field] for r in paired)
+        fn = sum(bool(r["label"]) and not r[field] for r in paired)
+        fp = sum(not r["label"] and r[field] for r in paired)
+        tn = len(paired) - tp - fn - fp
+        rows.append([label, tp, fn, fp, tn, pct(100*(tp+tn)/len(paired))])
+    scores = table(["Yöntem", "Yakalanan kavga", "Kaçan kavga", "Yanlış alarm", "Doğru normal", "Doğruluk"], rows)
+    changed = [r for r in paired if r["full_alarm"] != r["alarm"]]
+    def codes(correct):
+        return ", ".join(escape(r["id"]) for r in changed
+                         if (r["alarm"] == bool(r["label"])) == correct) or "—"
+    return f"""<section><h2>Aynı karelerde iki karar</h2>{scores}
+    <p>Doğruya dönen klipler · {codes(True)}</p><p>Yanlışa dönen klipler · {codes(False)}</p>
+    <small>Tam kare skoru aynı çalıştırmada alındı. Bölgesel karar için tam kare, sol, orta ve sağ
+    görünümlerden en az ikisi aynı pencerede eşiğe ulaşmalıdır. Dört görünüm tek kameraya aittir.
+    Tablodaki hız, dört görünümün birlikte işlendiği akışa aittir.</small></section>"""
+
+
 def render(data):
     rows = data["records"]
     main = [r for r in rows if not r["previous"]]
@@ -74,6 +97,8 @@ def render(data):
         sensors.append(key.upper() + " " + pct(mean(readings) if readings else None))
     valid = next((r for r in rows if r.get("threshold") is not None), {})
     settings = f'Eşik {number(valid.get("threshold"), 2)} · {valid.get("windows", "—")} pencere'
+    if data["protocol"].get("regional"):
+        settings += " · Bölgesel analiz (4 görüntüden en az 2 onay)"
     progress = f'{data["processed"]} / {data["planned"]} işlendi'
     status = "Tamamlandı" if data["processed"] == data["planned"] else "Ara sonuç"
     auxiliary = ""
@@ -105,6 +130,7 @@ summary,a{{color:#155ba0;font-weight:600;cursor:pointer}}footer{{padding:16px 0;
 <h1>Kayıtlı videolarla canlı akış testi</h1>
 <div>{settings} · Ana listede {len(main)} klip, {groups} kaynak grubu · {stats['invalid']} geçersiz deneme</div></header>
 <div class="grid">{metrics(stats)}</div>
+{paired_section(main)}
 <section><h2>Senaryoya göre sonuçlar</h2>{categories}</section>
 <div class="split"><section><h2>Karışıklık matrisi</h2>{matrix}
 <p>Kesinlik {pct(stats["precision"])} · F1 {pct(stats["f1"])}</p></section>

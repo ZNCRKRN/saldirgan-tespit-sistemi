@@ -104,12 +104,12 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
 
 
 @router.websocket("/ws/live-test/{camera_id}")
-async def live_test(websocket: WebSocket, camera_id: int):
+async def live_test(websocket: WebSocket, camera_id: int, regional: bool = False):
     """R3D-18 rehearsal only. Never persist events or snapshots."""
-    await _stream(websocket, camera_id, "indoor", testing=True)
+    await _stream(websocket, camera_id, "indoor", testing=True, regional=regional)
 
 
-async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: bool):
+async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: bool, regional: bool = False):
     await websocket.accept()
     monitor = None
     pipeline = get_pipeline()
@@ -140,7 +140,7 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
             from ..ml.indoor_live import IndoorLiveScorer
 
             indoor = await asyncio.to_thread(
-                IndoorLiveScorer, model_path, settings.r3d_live_consecutive_windows,
+                IndoorLiveScorer, model_path, settings.r3d_live_consecutive_windows, regional=regional,
             )
 
         demo = DemoScene() if source == "demo" else None
@@ -256,6 +256,7 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
             telemetry = {}
             if testing:
                 telemetry["test"] = {
+                    "regional": regional,
                     "source_kind": "replay" if playback is not None else "camera",
                     "source_time_s": timestamp if playback is not None else None,
                     "source_frame": playback.index if playback is not None else None,
@@ -263,6 +264,9 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
                     "target_fps": settings.target_fps,
                     "host": monitor.latest,
                 }
+                if regional:
+                    telemetry["test"]["views"] = indoor.view_scores
+                    telemetry["test"]["full_alarm"] = indoor.full_streak >= indoor.consecutive_windows
             await websocket.send_json(
                 {
                     **telemetry,

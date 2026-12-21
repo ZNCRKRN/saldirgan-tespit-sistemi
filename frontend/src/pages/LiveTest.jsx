@@ -34,6 +34,7 @@ export default function LiveTest() {
   const { live, current, connected, rows, now, stale } = test;
   const [cameras, setCameras] = useState(null);
   const [cameraId, setCamera] = useState(rows[0]?.cameraId || "");
+  const [regional, setRegional] = useState(Boolean(rows[0]?.regional));
   const [scenarioId, setScenario] = useState(0);
   const [error, setError] = useState("");
   const stats = useMemo(() => summary(rows), [rows]);
@@ -77,6 +78,7 @@ export default function LiveTest() {
         <summary className="cursor-pointer text-blue-300">Kamera olmadan otomatik video testi</summary>
         <p className="mt-2 text-slate-300 leading-relaxed">
           Proje klasöründeki <strong>video_test.bat</strong> dosyasına çift tıklayın.
+          Bölgesel deneme için <strong>bolgesel_test.bat</strong> dosyasını kullanın.
           Program video-testleri/liste.csv içindeki klipleri gerçek hızda oynatır.
           Denemeleri tek tek işaretlemeniz gerekmez. İşlem bitince ayrı bir rapor açılır.
           Sonuçları video-testleri klasöründeki tarihli dizinde bulabilirsiniz.
@@ -94,9 +96,20 @@ export default function LiveTest() {
               {cameras?.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
             </select>
             <button className="btn-ghost text-sm shrink-0" disabled={!connected && !cameras?.some(c => c.id === cameraId)}
-              onClick={() => connected ? test.stop() : test.connect(cameraId)}>
+              onClick={() => connected ? test.stop() : test.connect(cameraId, regional)}>
               {connected ? "Bağlantıyı kes" : "Bağlan"}
             </button>
+          </div>
+          <div className="px-4 pb-3 space-y-1">
+            <label className="inline-flex items-center gap-2 text-sm font-medium">
+              <input type="checkbox" className="h-4 w-4 accent-blue-500" checked={regional}
+                onChange={e => setRegional(e.target.checked)} disabled={connected || rows.length > 0} />
+              Bölgesel analiz · Deneysel
+            </label>
+            <p className={note}>{regional
+              ? "Aynı kameradan dört görünüm. Alarm için aynı anda en az iki skor eşiğe ulaşmalı."
+              : "Yalnızca tam kare değerlendirilir."}
+              {rows.length > 0 && " Yöntemi değiştirmek için yeni oturum açın."}</p>
           </div>
           <div className="bg-black aspect-video grid place-items-center relative">
             {live && !stale ? <img className="absolute inset-0 w-full h-full object-contain"
@@ -112,13 +125,24 @@ export default function LiveTest() {
           </div>
           <div className="p-4 space-y-3">
             <div className="flex justify-between text-sm">
-              <span>Sahne skoru <strong>{pct(score)}</strong></span>
+              <span>{regional ? "İkinci en yüksek skor" : "Sahne skoru"} <strong>{pct(score)}</strong></span>
               <span className="text-slate-400">{live ? "Eşik " + pct(100 * live.meta.threshold) + " · " + live.meta.windows + " pencere" : "R3D-18"}</span>
             </div>
             <div className="h-1.5 bg-ink-600 rounded-full relative">
               <div className={"h-full rounded-full " + (alert ? "bg-threat" : "bg-accent")} style={{ width: (score || 0) + "%" }} />
               {live && <span className="absolute -top-1 h-3.5 w-0.5 bg-white" style={{ left: (100 * live.meta.threshold) + "%" }} />}
             </div>
+            {regional && <div className="grid grid-cols-4 gap-2" aria-label="Görüntü bölgeleri">
+              {[["full", "Tam kare"], ["left", "Sol"], ["center", "Orta"], ["right", "Sağ"]].map(([key, label]) => {
+                const value = stale ? null : live?.views?.[key];
+                const over = value != null && value >= live.meta.threshold;
+                return <div key={key} className={"rounded-lg p-2 text-center text-sm " +
+                  (over ? "bg-amber-500/15 text-amber-300" : "bg-ink-700 text-slate-300")}>
+                  <div>{label}</div>
+                  <strong>{value == null ? "—" : pct(100 * value)}</strong>
+                </div>;
+              })}
+            </div>}
             <div className="grid grid-cols-4 gap-2">
               <Metric label="Akış FPS" value={stale ? "—" : live?.fps?.toFixed(1) ?? "—"} />
               {["cpu", "gpu", "ram"].map(k => <Metric key={k} label={k.toUpperCase()} value={pct(stale ? null : live?.host?.[k])} />)}
