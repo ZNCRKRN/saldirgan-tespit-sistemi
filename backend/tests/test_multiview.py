@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 from app.ml.multiview import PairScorer, reasons, combine
 from app.paired_video import Replay, catalog
-from app.routers.multiview import live_sources
+from app.routers.multiview import live_sources, LivePair
 from pair_test import metrics
 
 
@@ -64,6 +64,20 @@ class TestPair(TestCase):
                     live_sources(1, 2)
             get.side_effect = [camera("0", "X"), camera("1", " x ")]
             self.assertEqual(live_sources(1, 2), ["0", "1"])
+
+    def test_slow_consumer_skips_stale_pairs(self):
+        with patch("app.routers.multiview.threading.Thread") as worker, \
+                patch("app.routers.multiview.time.monotonic", return_value=10.0):
+            live = LivePair(["0", "1"])
+            self.assertEqual(worker.call_count, 3)
+            for idx in range(7):
+                live.pending.append((9., (idx, [], 0)))
+            self.assertEqual(len(live.pending), 4)
+            live.pending.append((9.95, (7, ["A", "B"], .1)))
+            self.assertEqual(live.read(), (7, ["A", "B"], .1))
+            live.close()
+            with self.assertRaises(ValueError):
+                live.read()
 
     def test_catalog_confines_recordings(self):
         with TemporaryDirectory() as root, patch("app.paired_video.ROOT", Path(root)/"pairs"):

@@ -1,5 +1,6 @@
 """Isolated two-camera rehearsal. No snapshots or incident writes."""
 import asyncio
+from collections import deque
 import logging
 import threading
 import time
@@ -42,8 +43,12 @@ class LivePair:
         self.latest = [None, None]
         self.used = [0, 0]
         self.start = None
+        # Keep sampling during inference. Never let slow clients accumulate video.
+        self.pending = deque(maxlen=4)
+        self.ready = threading.Condition()
         self.threads = [threading.Thread(target=self._reader, args=(i, s), daemon=True)
                         for i, s in enumerate(sources)]
+        self.threads.append(threading.Thread(target=self._sample, daemon=True))
         for th in self.threads:
             th.start()
 
@@ -66,9 +71,11 @@ class LivePair:
             if cap is not None:
                 cap.release()
 
-    def read(self):
-        deadline = time.monotonic() + (10 if self.start is None else 2)
-        while not self.stop.is_set() and time.monotonic() < deadline:
+    def _sample(self):
+        due = time.monotonic()
+        while not self.stop.is_set():
+            if self.stop.wait(max(0., due - time.monotonic())):
+                break
             with self.lock:
                 pair = self.latest.copy()
             if all(p and p[0] > u for p, u in zip(pair, self.used)):
@@ -77,8 +84,29 @@ class LivePair:
                 if gap <= .20 and time.monotonic()-min(times) <= .40:
                     self.used = times
                     self.start = self.start or max(times)
-                    return max(times)-self.start, [p[1] for p in pair], gap
-            self.stop.wait(.01)
+                    sample = (max(times)-self.start, [p[1] for p in pair], gap)
+                    with self.ready:
+                        self.pending.append((min(times), sample))
+                        self.ready.notify()
+                    # Do not burst if the stream stalled.
+                    due = max(due + .1, time.monotonic() + .08)
+                    continue
+            self.stop.wait(.005)
+        with self.ready:
+            self.ready.notify_all()
+
+    def read(self):
+        deadline = time.monotonic() + (10 if self.start is None else 2)
+        with self.ready:
+            while not self.stop.is_set():
+                while self.pending:
+                    oldest, sample = self.pending.popleft()
+                    if time.monotonic() - oldest <= .40:
+                        return sample
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    break
+                self.ready.wait(remaining)
         raise ValueError("Kameralardan güncel bir çift alınamadı. Kaynakları ve gecikmeyi kontrol edin.")
 
     def close(self):
@@ -110,11 +138,11 @@ async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0):
                 raise ValueError("Kayıt çifti bulunamadı.")
         else:
             sources = await asyncio.to_thread(live_sources, a, b)
-        from ..ml.multiview import PairScorer
+        from ..ml.window_bank import active_scorer
         path = settings.model_dir / INDOOR_WEIGHTS
         if not path.is_file():
             raise ValueError("R3D-18 ağırlığı bulunamadı.")
-        model = await asyncio.to_thread(PairScorer, path)
+        model = await asyncio.to_thread(active_scorer, path)
         if clip:
             reader = await asyncio.to_thread(Replay, spec)
         else:
@@ -122,7 +150,6 @@ async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0):
         started = time.monotonic()
         current = None
         while True:
-            tick = time.monotonic()
             pair = await asyncio.to_thread(reader.read)
             if pair is None:
                 if current is None:
@@ -139,8 +166,8 @@ async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0):
             await ws.send_json(dict(time=round(t, 3), images=images, decision=current,
                                     skewMs=round(skew*1000), elapsed=round(time.monotonic()-started, 3)))
             # Replay preserves every sample even on slower machines.
-            target = started+t+.1 if clip else tick+.1
-            await asyncio.sleep(max(0, target-time.monotonic()))
+            if clip:
+                await asyncio.sleep(max(0, started + t + .1 - time.monotonic()))
     except WebSocketDisconnect:
         pass
     except Exception as exc:

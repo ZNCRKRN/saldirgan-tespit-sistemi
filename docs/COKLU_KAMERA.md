@@ -16,9 +16,9 @@ Tek kamera ekranı ayrı çalışır. Aynı kamerayı iki ekranda aynı anda aç
 
 ## Karar
 
-Her kameraya ayrı 1,6 saniyelik tampon verilir. Aynı R3D-18 ağırlıkları
-kullanılarak yaklaşık 0,8 saniyede bir tam kare, sol, orta ve sağ skorları
-alınır. Her kamera aşağıdaki koşullardan biri sağlandığında sinyal verir.
+Sistem 0,4 saniyede bir son 0,8, 1,2 ve 1,6 saniyeyi değerlendirir.
+R3D-18 her kamera ve süre için tam kare, sol, orta ve sağ skorlarını üretir.
+Her kamera aşağıdaki koşullardan biri sağlandığında bir oy verir.
 
 - Tam kare en az %82.
 - Herhangi bir görünüm %90 üzerinde.
@@ -26,8 +26,22 @@ alınır. Her kamera aşağıdaki koşullardan biri sağlandığında sinyal ver
 - Aynı pencerede en az üç görünüm %77 üzerinde.
 - Aynı görünüm art arda iki pencerede %80 üzerinde.
 
-İki açı da aynı pencerede sinyal verirse ortak alarm, bir açı sinyal
-verirse inceleme uyarısı gösterilir. Kişi kimliği eşleştirilmez. İki ayrı
+Bir sürenin değerlendirmeye girmesi için o sürede iki kamera da oy
+vermelidir. Ardından şu üç koşuldan biri ortak alarm için yeterlidir.
+
+- 0,8 saniyelik pencerede iki kamerayı birleştiren modelin skoru en az %48.
+- 1,2 veya 1,6 saniyelik pencerede bu skor en az %40.
+- Aynı anda biten iki farklı sürede de ikişer kamera oyu ve her sürede en az %35.
+
+Örneğin V22 kaydında 3,20 saniyede 0,8 saniyelik skor %39,9 ve 1,2 saniyelik
+skor %38,0 olur. Bu iki sürede de iki kamera oy verdiği için üçüncü koşul
+sağlanır. Uygulamada **Zaman deneyi** grubundan bu örneği seçebilirsiniz.
+İki açı aynı anda oy verse bile doğrulama yetersizse sonuç incelemedir.
+Karar modeli yoksa sistem önceki kurala döner ve ekranda bildirir. Önceki
+kuralda 1,6 saniyelik pencere yaklaşık 0,8 saniyede bir taranır ve ortak
+oy doğrudan alarm üretir.
+
+Kişi kimliği eşleştirilmez. İki ayrı
 olayın aynı anda görünmesi de ortak alarm verebilir. Kutucuklar pencere
 sayısını gösterir. Art arda gelen uyarılar aynı olaya ait olabilir.
 Modelin yüksek skoru bir kişinin saldırgan olduğuna dair kanıt değildir.
@@ -46,8 +60,9 @@ ortak örnekle iki dosyayı kısa olanın sonuna kadar okur. Hesaplama yavaşsa
 oynatma süresi uzayabilir. Skorlar video zamanına göre hesaplanır.
 `backend` içinde `python -B pair_test.py` çalıştırmak aynı kodla toplu sonuç
 üretir. Etiket normal için 0, şiddet için 1 olmalıdır. Etiket ve dosya adı
-modele verilmez. Aynı anda iki sinyal, tek kamera ve herhangi bir kamera
-kararları kaynak grubuna göre ayrı hesaplanır.
+modele verilmez. Toplu çıktıda `both` otomatik alarmı, `learned` gösterilen
+pencerenin model önerisini belirtir. `a` ve `b` tek kamera oylarını, `either`
+en az bir açının sinyalini sayar. Örnekler test grubuna katılmaz.
 
 - [AIRTLab](https://github.com/airtlab/A-Dataset-for-Automatic-Violence-Detection-in-Videos)
   için iki kamera dizininde aynı sınıf ve dosya numarası aynı canlandırmayı
@@ -66,13 +81,16 @@ seçeneğiyle iki kaynağı belirleyin. Yalnızca izinli görüntüleri kullanı
 
 Eşleme sunucunun kareyi aldığı zamana dayanır. Birbirinden 200 ms'den uzak
 ya da 400 ms'den eski kareler birleştirilmez. Yeterli güncel çift gelmezse
-test durur. Ağ ve cihaz tamponları nedeniyle gerçek çekim zamanları farklı
+test durur. Model çalışırken ayrı bir iş parçacığı saniyede yaklaşık on çift
+örnekler. En fazla dört çift sırada bekler. Eski çiftler işlenmeden atılır.
+Ağ ve cihaz tamponları nedeniyle gerçek çekim zamanları farklı
 olabilir. Bu prototip fiziksel olarak eşzamanlı kayıt garantisi vermez.
 
 ## Öğrenilmiş karar katmanı
 
-Ekrandaki **Deneysel model** iki kameranın bölgesel skorlarını birlikte
-değerlendirir. Bu gösterge ortak alarmı bastırmaz. Her karar penceresinde
+Ekrandaki **Model skoru** iki kameranın bölgesel skorlarını birlikte
+değerlendirir. Mavi önerinin eşiği %48 olarak kalır. Ortak alarm kararı
+yukarıdaki süreye bağlı kuralları kullanır. Her karar penceresinde
 iki kameranın tam kare skorları ve büyüklük sırasına dizilmiş üçer bölge
 skoru kullanılır. Her sıradaki iki değer küçükten büyüğe dizilir. Böylece
 kameraların veya sol ve sağ bölgelerin yer değiştirmesi modeli etkilemez.
@@ -92,8 +110,8 @@ yerel skorlar ve temel R3D-18 ağırlıkları depoda tutulmaz. Ek testler için
 `video-testleri/coklu-kamera/degerlendirme` altında `split.json`,
 `scores/<kimlik>.json` ve test videolarına işaret eden `kayitlar.json`
 gereklidir. `split.json` dosyasında her çiftin benzersiz kimliği, farklı
-görüntü yolları, etiketi ve dev veya test grubu bulunur. Pencere skorları
-`pair_test.score` fonksiyonundan alınır. Masaüstündeki test paketinde
+görüntü yolları, etiketi ve dev veya test grubu bulunur. Eğitimde saklanan
+skorlar önceki 1,6 saniyelik `PairScorer` uygulamasından gelir. Masaüstündeki test paketinde
 skorlar hazırdır. Aynı sonuçları üretmek için backend klasöründe çalıştırın.
 
 ```powershell
@@ -115,7 +133,7 @@ JSON dosyasında oturum özeti ve her pencerenin model önerisi bulunur.
 Oynatma sonundaki durum, son pencereye aittir. İlk uyarı zamanları ile
 geçmiş, daha önce oluşup bitmiş alarmları incelemek için kullanılır.
 
-## Ek inceleme ve eşik deneyi
+## Ek inceleme ve önceki eşik deneyi
 
 Mavi nokta model önerisini, sarı elmas ek inceleme işaretini gösterir.
 Modelin o penceredeki skoru kendi eşiğinin altındaysa şu iki koşuldan biri
@@ -129,8 +147,7 @@ Ek inceleme iki açıdan alarm kararını, model skorunu veya eşiği değiştir
 Oturum özeti ilk işaretin zamanını, dışa aktarılan her pencere ise
 `review_reasons` alanında gerekçeleri içerir. Aynı kayıt farklı anlarda
 hem model önerisi hem de ek inceleme alabilir. Karşılaştırmada kayıt bir kez
-sayılır. Örneğin V01'de 4,80 saniyede tek açıdan güçlü sinyal, N40'ta
-3,20 saniyede normal harekete rağmen ortak alarm görülür.
+sayılır. Aşağıdaki karşılaştırma önceki 1,6 saniyelik taramanın kayıtlarıyla yapılır.
 
 Skor dosyaları yerelde hazırsa backend dizininde sırayla çalıştırın.
 
@@ -153,3 +170,67 @@ oldu. Ayrı çalışan ortak alarmın sayıları 108 ve 24 kaldı. Sabit %48 eş
 model 52 kayıt üzerinde 32 şiddet sahnesini ve 2 normal sahneyi işaretledi.
 Ek incelemeyle bu sayılar 32 ve 4 oldu. Bu iki değerlendirme örtüşür.
 Aynı kayıtlar daha önce de incelendiğinden yeni bir saha testi sayılmaz.
+
+## Otomatik alarm ve zaman penceresi deneyi
+
+Ortak alarm kararı `state == "alarm"` koşuluna göre verilir. Aynı sahne
+içindeki tekrarlar tek bir pozitif karar sayılır. Model önerisi veya ek
+inceleme tek başına bu kararı vermez. Ekrandaki oturum özeti alarm verilen
+ilk anı saklar. Akış durduğunda **İlk alarmı göster** düğmesiyle o andaki
+iki görüntüye dönülebilir. Görüntüler yalnızca sayfanın belleğinde tutulur.
+Karar indirmesinde son 60 pencere ve ilk alarmın görüntüsüz kaydı bulunur.
+
+Önceki karar, 1,6 saniyelik pencereyi yaklaşık 0,8 saniyede bir değerlendirir.
+Deneyde 0,8 / 1,2 / 1,6 saniyelik pencereler 0,4 saniyede bir aynı zaman
+damgasında biter. Her kamera ve her süre kendi geçmişini kullanır. İki ayrı
+sürede farklı kameralardan gelen tekil oylar birleştirilmez. Oynatmada saniyede
+10 kare örneklendiği için kısa pencerelerde bazı görüntüler ağın 16 karelik
+girişinde tekrarlanır. Örtüşen pencereler bağımsız gözlem değildir.
+
+Geliştirme sahnelerinde önceki yöntem kadar şiddet olayı yakalayan ve daha
+fazla yanlış alarm vermeyen adaylar arasından duyarlılık ve özgüllük
+ortalaması en yüksek olan seçilir. Ayrı kontrol gruplarında kaçırılanların
+veya yanlış alarmların sayısı artarsa aday varsayılan yapılmaz. Adayların
+ayrıntılı tabloları keşif amaçlıdır. Çalışmada kullanılan AIRTLab sahneleri
+daha önce de incelendi. Yeni CAVIAR grubu sekiz normal kayıttan oluştuğu
+için o ortamda şiddet yakalama başarısını ölçmez.
+
+| Değerlendirme | Eski yakalanan | Yeni yakalanan | Eski yanlış alarm | Yeni yanlış alarm |
+|---|---:|---:|---:|---:|
+| Geliştirme | 76/83 | 79/83 | 17/40 | 10/40 |
+| Ayrılmış kayıtlar | 32/32 | 32/32 | 7/20 | 6/20 |
+| Sabit modelle toplam | 108/115 | 111/115 | 24/60 | 16/60 |
+| Aynı sahneler, beş blok | 108/115 | 107/115 | 24/60 | 12/60 |
+| Yeni CAVIAR kayıtları | — | — | 0/8 | 0/8 |
+
+Sabit modelin eğitiminde 123 geliştirme sahnesi kullanıldı. V01, V02 ve V22
+ek olarak yakalandı. V11, V12, V14 ve V46 kaçtı. Dokuz yanlış alarm önlendi,
+N51'de yeni bir yanlış alarm oluştu. Toplam doğruluk %82,29'dan %88,57'ye
+yükseldi. Ayrılmış 52 sahnede doğruluk %86,54'ten %88,46'ya yükseldi.
+İlk denemelerden sonra hata örnekleri incelenerek farklı sürelerde doğrulama
+kuralı eklendi. Test grubu önceki deneylerde de kullanılmıştır.
+
+Beş blok denetiminde süreye bağlı eşikler sabit kalır. Her bloğun karar modeli
+katsayıları diğer dört blok kullanılarak yeniden eğitilir. Bu kontrol daha az
+yanlış alarm buldu, ancak yakalama artışı tekrarlanmadı. Yeni ortamda şiddet
+yakalamayı doğrulamak için eşzamanlı, etiketli yeni olaylar gerekir.
+
+Masaüstünde `video-testleri/coklu-kamera/degerlendirme/zaman/karsilastirma.html`
+ile örnek çiftleri ve ilk alarm anlarını inceleyebilirsiniz. Altı çift ayrıca
+canlı hızda dosyadan beslendi. Bu denemede fiziksel kamera kullanılmadı.
+Her iki yöntemin sahne düzeyinde alarm kararı aynı kaldı. Zamanlar değişebildi.
+
+Yeniden hesaplamak için backend klasöründe aşağıdaki komutları çalıştırın.
+İlk komut, tüm AIRTLab videolarının bulunduğu kök dizini gerektirir. Çıktı
+klasörü boş olmalıdır. İkinci komut mevcut 175 eski pencere kaydını kullanır.
+İsteğe bağlı `--external` dizininde `external.json`, eski kararlar için
+`baseline` ve sık tarama sonuçları için `scores` bulunmalıdır.
+
+```powershell
+python -B scan_pair_windows.py ../video-testleri/coklu-kamera/degerlendirme/split.json C:/veri/airtlab ../video-testleri/coklu-kamera/yeni-tarama
+python -B check_temporal_alarm.py ../video-testleri/coklu-kamera/yeni-tarama ../video-testleri/coklu-kamera/karar.json --blocks --external ../video-testleri/coklu-kamera/degerlendirme/zaman
+```
+
+Masaüstündeki mevcut taramayı tekrar değerlendirmek için ikinci komutta
+`../video-testleri/coklu-kamera/yeni-tarama` yerine
+`../video-testleri/coklu-kamera/degerlendirme/zaman/airtlab-skor` kullanılabilir.

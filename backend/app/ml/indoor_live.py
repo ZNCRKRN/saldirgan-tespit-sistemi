@@ -72,11 +72,8 @@ class IndoorLiveScorer:
         targets = np.linspace(start, timestamp, 16)
         indices = np.abs(targets[:, None] - np.asarray(times)).argmin(axis=1)
         clip = np.stack([frames[i] for i in indices])
-        # One batched inference with identical frame times for all views.
-        x = torch.from_numpy(clip).to(self.device).permute(1, 4, 0, 2, 3).contiguous().float() / 255
-        scores = self.net((x - self.mean) / self.std).sigmoid().flatten().tolist()
-        names = VIEW_NAMES if self.regional else VIEW_NAMES[:1]
-        self.view_scores = dict(zip(names, scores, strict=True))
+        self.view_scores = self.score_views(clip)
+        scores = list(self.view_scores.values())
         self.full_streak = self.full_streak + 1 if scores[0] >= self.threshold else 0
         # Second highest implements agreement by at least two views in one window.
         self.score = sorted(scores)[-2] if self.regional else scores[0]
@@ -85,6 +82,14 @@ class IndoorLiveScorer:
         else:
             self.above_threshold_streak = 0
         return self.result()
+
+    @torch.inference_mode()
+    def score_views(self, clip):
+        # One batched inference with identical frame times for all views.
+        x = torch.from_numpy(clip).to(self.device).permute(1, 4, 0, 2, 3).contiguous().float() / 255
+        scores = self.net((x - self.mean) / self.std).sigmoid().flatten().tolist()
+        names = VIEW_NAMES if self.regional else VIEW_NAMES[:1]
+        return dict(zip(names, scores, strict=True))
 
     def result(self):
         score = self.score if self.score is not None else 0.0

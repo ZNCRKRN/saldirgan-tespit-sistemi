@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { api, backendBase } from "../api/client";
 
-const labels = { alarm: "İki açıdan alarm", review: "Tek açı · İncele", quiet: "Sinyal yok", warming: "Kare toplanıyor" };
+const labels = { alarm: "İki açıdan alarm", review: "İnceleme gerekli", quiet: "Sinyal yok", warming: "Kare toplanıyor" };
 const tone = { alarm: "bg-red-500/15 text-red-300", review: "bg-amber-500/15 text-amber-300", quiet: "bg-emerald-500/15 text-emerald-300", warming: "bg-ink-600 text-slate-300" };
 const field = "rounded-lg border border-white/10 bg-ink-700 px-3 py-2 text-sm disabled:opacity-60";
 const seconds = t => t == null ? "—" : t.toFixed(2).replace(".", ",") + " sn";
@@ -49,6 +49,7 @@ export default function MultiView() {
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState("Hazır");
   const [inspect, setInspect] = useState(null);
+  const [firstAlarm, setFirstAlarm] = useState(null);
   const [stale, setStale] = useState(false);
   const socket = useRef(null);
   const received = useRef(0);
@@ -66,7 +67,7 @@ export default function MultiView() {
   const cams = ids.map(id=>cameras.find(c=>String(c.id)===id));
   const valid = live ? cams.every(Boolean) && ids[0]!==ids[1] && cams[0].zone.trim().toLowerCase()===cams[1].zone.trim().toLowerCase() : Boolean(clip);
   function clear() {
-    setSummary(null); setHistory([]); setFrame(null); setInspect(null); setStale(false); setStatus("Hazır");
+    setSummary(null); setFirstAlarm(null); setHistory([]); setFrame(null); setInspect(null); setStale(false); setStatus("Hazır");
     frames.current=0; received.current=0;
   }
   function stop(message) {
@@ -92,6 +93,7 @@ export default function MultiView() {
       if (data.decision && data.decision.time!==lastTime) {
         lastTime=data.decision.time;
         const dec = data.decision;
+        if (dec.state==="alarm") setFirstAlarm(old=>old ?? data);
         setSummary(old=>({
           windows: (old?.windows || 0) + 1,
           alarm: old?.alarm ?? (dec.state==="alarm" ? dec.time : null),
@@ -108,7 +110,7 @@ export default function MultiView() {
   }
   function download() {
     const rows=history.map(({decision,skewMs})=>({...decision,skewMs}));
-    const blob=new Blob([JSON.stringify({model:"R3D-18",source:live?ids:clip,summary,rows},null,2)],{type:"application/json"});
+    const blob=new Blob([JSON.stringify({model:"R3D-18",source:live?ids:clip,summary,firstAlarm:firstAlarm?.decision ?? null,rows},null,2)],{type:"application/json"});
     const link=document.createElement("a");
     link.href=URL.createObjectURL(blob); link.download="iki-aci-"+Date.now()+".json"; link.click();
     setTimeout(()=>URL.revokeObjectURL(link.href),3000);
@@ -116,6 +118,8 @@ export default function MultiView() {
   const shown=stale ? null : inspect || frame;
   const state=shown?.decision?.state || "warming";
   const fusion=shown?.decision?.fusion;
+  const decision=shown?.decision;
+  const timed=decision?.policy==="timed";
   const finished=!busy && !inspect && summary && status==="Kayıt tamamlandı";
   const fps=!stale && frame?.elapsed>0 ? ((frames.current-1)/frame.elapsed).toFixed(1) : "—";
   return <div className="max-w-7xl mx-auto p-5 lg:p-7 space-y-4">
@@ -133,7 +137,7 @@ export default function MultiView() {
         <option value="">Kamera {i+1} seçin</option>
         {cameras.map(c=><option key={c.id} value={c.id}>{c.name} · {c.zone}</option>)}
       </select>) : <select className={field+" flex-1 min-w-0"} aria-label="Kayıt çifti" value={clip} disabled={busy} onChange={e=>{clear();setClip(e.target.value);}}>
-        {[["pilot","İlk denemeler"],["test","Ayrı test grubu"]].map(([split,title])=>{
+        {[["pilot","İlk denemeler"],["test","Ayrı test grubu"],["example","Zaman deneyi · Geliştirme örnekleri"]].map(([split,title])=>{
           const group=clips.filter(c=>(c.split || "pilot")===split);
           return group.length ? <optgroup key={split} label={title}>{group.map(c=><option key={c.id} value={c.id}>{c.title}</option>)}</optgroup> : null;
         })}
@@ -146,13 +150,40 @@ export default function MultiView() {
       <strong>{stale ? "Akış gecikti" : !shown ? status : (finished ? "Son pencere · " : "") + labels[state]}</strong>
       <span className="text-sm tabular-nums">{shown && (inspect?"Pencere incelemesi":status)} · {seconds(shown?.time)} · {fps} FPS</span>
     </div>
+    {summary && <div className={"flex flex-wrap items-center justify-between gap-2 rounded-xl border px-4 py-3 text-sm "+
+      (firstAlarm?"border-red-500/40 bg-red-500/10 text-red-200":"border-white/10 text-slate-300")}>
+      <div>
+        <strong>{firstAlarm ? "Oturumda ortak alarm verildi · İlk alarm "+seconds(summary.alarm) :
+          busy ? "Henüz ortak alarm yok" : "Bu oturumda ortak alarm verilmedi"}</strong>
+        {firstAlarm?.decision?.confirmation && <div className="mt-1 text-xs">{firstAlarm.decision.confirmation}</div>}
+        <div className="mt-1 text-xs">{decision && !fusion ? "Karar modeli bulunamadı. Önceki iki kamera kuralı etkin." :
+          "Model önerisi ve sarı inceleme işareti tek başına alarm oluşturmaz."}</div>
+      </div>
+      {!busy && firstAlarm && <button className={field} onClick={()=>setInspect(inspect===firstAlarm?null:firstAlarm)}>
+        {inspect===firstAlarm?"Son kareye dön":"İlk alarmı göster"}
+      </button>}
+    </div>}
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">{[0,1].map(i=><View key={i} frame={shown} index={i} title={live ? cams[i]?.name || "Kamera "+(i+1) : "Kamera "+(i+1)} />)}</div>
     {fusion && <div className="rounded-xl border border-white/10 bg-ink-800 p-4 grid lg:grid-cols-2 gap-4">
       <div>
-        <div className="text-xs text-blue-300 font-semibold">Deneysel model · {seconds(shown.decision.time)}</div>
+        <div className="text-xs text-blue-300 font-semibold">Karar anı {seconds(decision.time)} · Gösterilen pencere {seconds(decision.duration ?? 1.6)}</div>
+        {timed && <>
+          <div className="grid grid-cols-3 gap-2 my-2">
+            {[8,12,16].map(s=>{
+              const score=decision.joint_scores?.[s];
+              return <div key={s} className={"rounded-lg px-2 py-1 text-xs "+(score!=null?"bg-blue-500/15 text-blue-200":"bg-ink-700 text-slate-400")}>
+                <div>{seconds(s/10)}</div>
+                <strong className="tabular-nums">{score!=null?"İki oy · "+percent(score):decision.scales?.[s]?"İki oy yok":"Bekleniyor"}</strong>
+              </div>;
+            })}
+          </div>
+          <div className={"text-xs "+(decision.confirmation?"text-red-300":"text-slate-300")}>
+            {decision.confirmation || (decision.joint_seconds?.length ? "İki oy var. Doğrulama için skor yetersiz." : "Ortak alarm için aynı pencerede iki kamera oyu gerekiyor.")}
+          </div>
+        </>}
         <div className="mt-1 flex gap-3 justify-between items-center text-sm">
-          <strong className={fusion.alarm ? "text-amber-300" : "text-slate-200"}>{fusion.alarm ? "Alarm önerisi" : "Eşik altında"}</strong>
-          <span className="tabular-nums">Skor {percent(fusion.score)} · Eşik {percent(fusion.threshold)}</span>
+          <strong className={fusion.alarm ? "text-blue-300" : "text-slate-200"}>Model skoru</strong>
+          <span className="tabular-nums">{percent(fusion.score)} · Öneri eşiği {percent(fusion.threshold)}</span>
         </div>
         <div className="mt-2 h-1.5 relative rounded bg-ink-600">
           <div className="rounded h-full bg-blue-500" style={{width:(100*fusion.score)+"%"}}/>
@@ -160,7 +191,7 @@ export default function MultiView() {
         </div>
         {shown.decision.review_reasons?.length > 0
           ? <div className="mt-2 text-xs text-amber-300">Ek inceleme · {shown.decision.review_reasons.join(" · ")}</div>
-          : <div className="mt-2 text-xs text-slate-400">Model önerisi ve ek inceleme ortak alarmı değiştirmez.</div>}
+          : <div className="mt-2 text-xs text-slate-400">Öneri tek başına ortak alarm oluşturmaz.</div>}
       </div>
       <div className="lg:pl-4 lg:border-l border-white/10">
         <div className="text-xs text-slate-400 mb-1">Tüm oturum · {summary?.windows} pencere · İlk uyarı zamanları</div>
@@ -183,7 +214,17 @@ export default function MultiView() {
       </div>
       <p className="mt-3 text-xs text-slate-400">{fusion && <><span className="text-blue-300">● Model önerisi · </span><span className="text-amber-300">◆ Ek inceleme · </span></>}{busy?"Akış durduğunda bir zaman seçerek iki kareyi inceleyebilirsin.":"Bir zamana tıklayarak o kararı incele. Tekrar tıklayarak son kareye dön."}</p>
     </section>
-    <p className="text-xs text-slate-400 leading-relaxed">Tek açı sinyali incelemeye ayrılır. Aynı zaman penceresinde iki sinyal ortak alarm üretir.
+    {timed && <details className="rounded-lg bg-ink-800 p-3 text-sm text-slate-300">
+      <summary className="cursor-pointer">Ortak alarm nasıl veriliyor?</summary>
+      <p className="mt-2">Her 0,4 saniyede son 0,8, 1,2 ve 1,6 saniye ayrı ayrı taranır. İki kamera aynı pencerede oy verdiğinde üç koşuldan biri yeterlidir.</p>
+      <ul className="mt-1 list-disc pl-5">
+        <li>0,8 saniyelik pencerede model skoru en az %48.</li>
+        <li>1,2 veya 1,6 saniyelik pencerede model skoru en az %40.</li>
+        <li>Aynı anda biten iki farklı sürede de iki kamera oyu ve her birinde en az %35 model skoru.</li>
+      </ul>
+      <p className="mt-1">Mavi nokta, gösterilen pencerenin model skorunun %48’e ulaştığını belirtir. Bu skor olay olasılığı değildir.</p>
+    </details>}
+    <p className="text-xs text-slate-400 leading-relaxed">Ortak alarm için aynı zaman penceresinde iki ayrı kameradan sinyal gerekir.
       {live ? " Canlı eşleme sunucuya geliş zamanına dayanır." : " Kayıtlar ortak başlangıçtan örneklenir."} Görüntü ve uyarılar olay veritabanına yazılmaz.</p>
   </div>;
 }

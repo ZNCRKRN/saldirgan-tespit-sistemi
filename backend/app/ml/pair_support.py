@@ -18,7 +18,7 @@ def review_reasons(views, previous, state, fusion):
     paired, sustained = supports(views, previous, state)
     reasons = []
     if paired:
-        reasons.append("İki açıdan alarm ve tam kare skoru en az %82")
+        reasons.append("İki açıdan sinyal ve tam kare skoru en az %82")
     if sustained:
         reasons.append("Aynı kamerada art arda iki tam kare skoru en az %90")
     return reasons

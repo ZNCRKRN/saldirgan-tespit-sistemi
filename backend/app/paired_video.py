@@ -13,7 +13,9 @@ ROOT = BASE_DIR.parent / "video-testleri" / "coklu-kamera"
 def catalog():
     entries = {}
     rows = []
-    for manifest in (ROOT / "pairs.json", ROOT / "degerlendirme" / "kayitlar.json"):
+    evaluation = ROOT / "degerlendirme"
+    for manifest in (ROOT / "pairs.json", evaluation / "kayitlar.json",
+                     evaluation / "zaman" / "ornekler.json"):
         if manifest.is_file():
             rows.extend(json.loads(manifest.read_text(encoding="utf-8-sig")))
     for row in rows:

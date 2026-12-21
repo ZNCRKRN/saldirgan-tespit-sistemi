@@ -6,12 +6,12 @@ import cv2
 import torch
 
 from app.config import settings
-from app.ml.multiview import PairScorer
+from app.ml.window_bank import active_scorer
 from app.paired_video import ROOT, Replay, catalog
 
 
 def score(spec):
-    scorer = PairScorer(settings.model_dir / "ubi_r3d18.pt")
+    scorer = active_scorer(settings.model_dir / "ubi_r3d18.pt")
     replay = Replay(spec)
     windows = []
     try:
