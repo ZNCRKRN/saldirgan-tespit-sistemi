@@ -5,6 +5,7 @@ import { api, backendBase, setBackendBase } from "./api/client";
 // Sayfalar lazy yüklenir: her sayfa ayrı bir parça (chunk) olur,
 // kullanıcı sadece açtığı sayfanın kodunu indirir.
 const Dashboard = lazy(() => import("./pages/Dashboard"));
+const MultiView = lazy(() => import("./pages/MultiView"));
 const LiveTest = lazy(() => import("./pages/LiveTest"));
 const LiveMonitor = lazy(() => import("./pages/LiveMonitor"));
 const Alerts = lazy(() => import("./pages/Alerts"));
@@ -17,6 +18,7 @@ const NAV = [
   { to: "/dashboard", label: "Genel Bakış", icon: "▦" },
   { to: "/live", label: "Canlı İzleme", icon: "◉" },
   { to: "/live-test", label: "Canlı Test", icon: "◫" },
+  { to: "/multiview", label: "Çoklu Kamera", icon: "◉◉" },
   { to: "/alerts", label: "Uyarılar", icon: "⚠" },
   { to: "/events", label: "Olay Geçmişi", icon: "≣" },
   { to: "/reports", label: "Raporlar", icon: "📊" },
@@ -25,7 +27,8 @@ const NAV = [
 ];
 
 function Sidebar({ model }) {
-  const testing = useMatch("/live-test");
+  const multi = useMatch("/multiview");
+  const testing = useMatch("/live-test") || multi;
   return (
     <aside className="w-64 shrink-0 bg-ink-800 border-r border-white/5 flex flex-col">
       <div className="px-6 py-5 border-b border-white/5">
@@ -129,6 +132,7 @@ export default function App() {
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/live" element={<LiveMonitor />} />
             <Route path="/live-test" element={<LiveTest />} />
+            <Route path="/multiview" element={<MultiView />} />
             <Route path="/alerts" element={<Alerts />} />
             <Route path="/events" element={<Events />} />
             <Route path="/reports" element={<Reports model={model} />} />
