@@ -97,6 +97,7 @@ export default function MultiView() {
           alarm: old?.alarm ?? (dec.state==="alarm" ? dec.time : null),
           review: old?.review ?? (dec.state==="review" ? dec.time : null),
           learned: old?.learned ?? (dec.fusion?.alarm ? dec.time : null),
+          priority: old?.priority ?? (dec.review_reasons?.length ? dec.time : null),
           peak: dec.fusion ? Math.max(old?.peak ?? 0, dec.fusion.score) : null,
         }));
         setHistory(old=>[...old.slice(-59),data]);
@@ -157,12 +158,14 @@ export default function MultiView() {
           <div className="rounded h-full bg-blue-500" style={{width:(100*fusion.score)+"%"}}/>
           <i className="absolute -top-1 w-0.5 bg-white h-3.5" style={{left:(100*fusion.threshold)+"%"}}/>
         </div>
-        <div className="mt-2 text-xs text-slate-400">Model önerisi iki kamera kuralını değiştirmez.</div>
+        {shown.decision.review_reasons?.length > 0
+          ? <div className="mt-2 text-xs text-amber-300">Ek inceleme · {shown.decision.review_reasons.join(" · ")}</div>
+          : <div className="mt-2 text-xs text-slate-400">Model önerisi ve ek inceleme ortak alarmı değiştirmez.</div>}
       </div>
       <div className="lg:pl-4 lg:border-l border-white/10">
         <div className="text-xs text-slate-400 mb-1">Tüm oturum · {summary?.windows} pencere · İlk uyarı zamanları</div>
-        <div className="grid grid-cols-3 gap-2 text-sm">
-          {[["İncele","review"],["Ortak alarm","alarm"],["Model önerisi","learned"]].map(([label,key])=>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+          {[["İncele","review"],["Ortak alarm","alarm"],["Model önerisi","learned"],["Ek inceleme","priority"]].map(([label,key])=>
             <div key={key}><div className="text-xs text-slate-400">{label}</div>
               <div className="font-semibold tabular-nums">{seconds(summary?.[key])}</div>
             </div>)}
@@ -175,10 +178,10 @@ export default function MultiView() {
         <span className="text-xs text-slate-400">İki açıdan alarm {history.filter(h=>h.decision.state==="alarm").length} · İncele {history.filter(h=>h.decision.state==="review").length}</span></div>
       <div className="flex flex-wrap gap-2">
         {!history.length && <span className="text-sm text-slate-500">İlk karar için 1,6 saniyelik görüntü gerekir.</span>}
-        {history.map(h=><button key={h.time} disabled={busy} title={labels[h.decision.state]+(h.decision.fusion?.alarm?" · Model alarm önerisi":"")} onClick={()=>setInspect(h===inspect?null:h)}
-          className={"rounded-md text-xs tabular-nums px-3 py-2 "+tone[h.decision.state]+(inspect===h?" ring-2 ring-white":"")}>{seconds(h.time)}{h.decision.fusion?.alarm && <span className="text-blue-300"> ●</span>}</button>)}
+        {history.map(h=><button key={h.time} disabled={busy} title={labels[h.decision.state]+(h.decision.fusion?.alarm?" · Model alarm önerisi":"")+(h.decision.review_reasons?.length?" · "+h.decision.review_reasons.join(" · "):"")} onClick={()=>setInspect(h===inspect?null:h)}
+          className={"rounded-md text-xs tabular-nums px-3 py-2 "+tone[h.decision.state]+(inspect===h?" ring-2 ring-white":"")}>{seconds(h.time)}{h.decision.fusion?.alarm && <span className="text-blue-300"> ●</span>}{h.decision.review_reasons?.length > 0 && <span className="text-amber-300"> ◆</span>}</button>)}
       </div>
-      <p className="mt-3 text-xs text-slate-400">{fusion && <span className="text-blue-300">● Model önerisi · </span>}{busy?"Akış durduğunda bir zaman seçerek iki kareyi inceleyebilirsin.":"Bir zamana tıklayarak o kararı incele. Tekrar tıklayarak son kareye dön."}</p>
+      <p className="mt-3 text-xs text-slate-400">{fusion && <><span className="text-blue-300">● Model önerisi · </span><span className="text-amber-300">◆ Ek inceleme · </span></>}{busy?"Akış durduğunda bir zaman seçerek iki kareyi inceleyebilirsin.":"Bir zamana tıklayarak o kararı incele. Tekrar tıklayarak son kareye dön."}</p>
     </section>
     <p className="text-xs text-slate-400 leading-relaxed">Tek açı sinyali incelemeye ayrılır. Aynı zaman penceresinde iki sinyal ortak alarm üretir.
       {live ? " Canlı eşleme sunucuya geliş zamanına dayanır." : " Kayıtlar ortak başlangıçtan örneklenir."} Görüntü ve uyarılar olay veritabanına yazılmaz.</p>

@@ -114,3 +114,42 @@ Ekranda oturum boyunca ilk uyarı zamanları tutulur. Son 60 pencereyi içeren
 JSON dosyasında oturum özeti ve her pencerenin model önerisi bulunur.
 Oynatma sonundaki durum, son pencereye aittir. İlk uyarı zamanları ile
 geçmiş, daha önce oluşup bitmiş alarmları incelemek için kullanılır.
+
+## Ek inceleme ve eşik deneyi
+
+Mavi nokta model önerisini, sarı elmas ek inceleme işaretini gösterir.
+Modelin o penceredeki skoru kendi eşiğinin altındaysa şu iki koşuldan biri
+elmas için yeterlidir.
+
+- İki kamera aynı pencerede oy verir ve en az bir tam kare skoru ≥ %82 olur.
+- Aynı kameranın tam kare skoru art arda iki pencerede ≥ %90 olur.
+  Akış kesildiğinde önceki skor temizlenir.
+
+Ek inceleme iki açıdan alarm kararını, model skorunu veya eşiği değiştirmez.
+Oturum özeti ilk işaretin zamanını, dışa aktarılan her pencere ise
+`review_reasons` alanında gerekçeleri içerir. Aynı kayıt farklı anlarda
+hem model önerisi hem de ek inceleme alabilir. Karşılaştırmada kayıt bir kez
+sayılır. Örneğin V01'de 4,80 saniyede tek açıdan güçlü sinyal, N40'ta
+3,20 saniyede normal harekete rağmen ortak alarm görülür.
+
+Skor dosyaları yerelde hazırsa backend dizininde sırayla çalıştırın.
+
+```powershell
+python -B check_pair_thresholds.py
+python -B check_pair_thresholds.py --evaluate
+```
+
+İlk komut 123 geliştirme sahnesindeki beş blokta adayları karşılaştırır.
+Normal kayıtların işaretlenme oranını en fazla 5 yüzde puan artıran adaylar
+arasında en çok olayı bulana, eşitlikte daha az yanlış işaret verene bakar.
+İkinci komut seçimi 52 ayrılmış sahnede ve tüm 175 sahnenin beş bloklu
+kontrolünde ölçer. Çıktılar `degerlendirme/esik` altındadır.
+`sweep` dizisi, modelin kendi eşiğine −20 ile +15 yüzde puan arası farklar
+uygulandığında çıkan sayıları verir. Bu tarama analiz amaçlıdır.
+
+AIRTLab kayıtlarında beş blokta model 115 şiddet sahnesinden 100'ünü ve
+60 normal sahneden 7'sini işaretledi. Ek incelemeyle birleşim 111 ve 12
+oldu. Ayrı çalışan ortak alarmın sayıları 108 ve 24 kaldı. Sabit %48 eşikli
+model 52 kayıt üzerinde 32 şiddet sahnesini ve 2 normal sahneyi işaretledi.
+Ek incelemeyle bu sayılar 32 ve 4 oldu. Bu iki değerlendirme örtüşür.
+Aynı kayıtlar daha önce de incelendiğinden yeni bir saha testi sayılmaz.

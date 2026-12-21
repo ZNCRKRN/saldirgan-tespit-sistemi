@@ -1,6 +1,7 @@
 """Two views of the same scene. Each camera keeps its own temporal history."""
 from .indoor_live import IndoorLiveScorer
 from .pair_fusion import parameters, predict
+from .pair_support import review_reasons
 
 
 def reasons(views, previous):
@@ -49,8 +50,10 @@ class PairScorer:
             self.previous = [{}, {}]
         scores = [s.view_scores for s in self.scorers]
         rules = [reasons(v, old) for v, old in zip(scores, self.previous)]
+        state = combine([bool(r) for r in rules])
+        fusion = predict(scores, self.fusion) if self.fusion else None
+        extra = review_reasons(scores, self.previous, state, fusion)
         self.previous = scores
         self.last_decision = timestamp
         return dict(time=round(timestamp, 4), views=scores, reasons=rules,
-                    state=combine([bool(r) for r in rules]),
-                    fusion=predict(scores, self.fusion) if self.fusion else None)
+                    state=state, fusion=fusion, review_reasons=extra)
