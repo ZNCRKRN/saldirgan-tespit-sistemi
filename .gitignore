@@ -15,6 +15,7 @@ backend/.env
 backend/models/*.h5
 backend/models/*.keras
 backend/models/*.pt
+backend/models/pair_fusion.json
 backend/models/*.pth
 backend/models/behavior_model/
 *.pth

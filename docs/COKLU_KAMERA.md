@@ -68,3 +68,49 @@ Eşleme sunucunun kareyi aldığı zamana dayanır. Birbirinden 200 ms'den uzak
 ya da 400 ms'den eski kareler birleştirilmez. Yeterli güncel çift gelmezse
 test durur. Ağ ve cihaz tamponları nedeniyle gerçek çekim zamanları farklı
 olabilir. Bu prototip fiziksel olarak eşzamanlı kayıt garantisi vermez.
+
+## Öğrenilmiş karar katmanı
+
+Ekrandaki **Deneysel model** iki kameranın bölgesel skorlarını birlikte
+değerlendirir. Bu gösterge ortak alarmı bastırmaz. Her karar penceresinde
+iki kameranın tam kare skorları ve büyüklük sırasına dizilmiş üçer bölge
+skoru kullanılır. Her sıradaki iki değer küçükten büyüğe dizilir. Böylece
+kameraların veya sol ve sağ bölgelerin yer değiştirmesi modeli etkilemez.
+Girdiler 0,001 ile 0,999 arasına sınırlandırılıp logit dönüşümünden geçirilir.
+Model, sekiz özellik üzerinde negatif olmayan ağırlıklı lojistik bir
+sınıflandırıcıdır. Yüzde olarak gösterilen skor kalibre edilmiş risk olasılığı
+değildir. Bir kişinin kimliğini veya suçunu belirlemez.
+
+R3D-18 sabittir. Eğitimde her sahnenin tüm zaman pencereleri aynı örnekte
+tutulur. Kayıp için pencere değerleri yumuşak maksimumla birleştirilir.
+Sınıflar eşit ağırlık alır. Düzenlileştirme katsayısı ve eşik, geliştirme
+verisindeki beş katlı doğrulamada duyarlılık ve özgüllük ortalamasına göre
+seçilir. Çalışma sırasında yalnızca mevcut pencere kullanılır.
+
+Masaüstü kopyasındaki `backend/models/pair_fusion.json` dosyası bu deneyin katsayılarını tutar. Dosya yoksa yalnızca kural tabanlı sonuç gösterilir. Videolar,
+yerel skorlar ve temel R3D-18 ağırlıkları depoda tutulmaz. Ek testler için
+`video-testleri/coklu-kamera/degerlendirme` altında `split.json`,
+`scores/<kimlik>.json` ve test videolarına işaret eden `kayitlar.json`
+gereklidir. `split.json` dosyasında her çiftin benzersiz kimliği, farklı
+görüntü yolları, etiketi ve dev veya test grubu bulunur. Pencere skorları
+`pair_test.score` fonksiyonundan alınır. Masaüstündeki test paketinde
+skorlar hazırdır. Aynı sonuçları üretmek için backend klasöründe çalıştırın.
+
+```powershell
+python -B train_pair_fusion.py ../video-testleri/coklu-kamera/degerlendirme ../video-testleri/coklu-kamera/tekrar.json
+python -B evaluate_fusion.py
+python -B check_pair_blocks.py
+python -B pair_test.py --split test
+```
+
+İlk komut karşılaştırma için ayrı bir model üretir. Sonraki komutlar sırasıyla
+uygulamaya eklenen modeli ayrılmış skorlar üzerinde değerlendirir, beş ayrı
+sahne grubuyla yeniden eğitim denetimi yapar ve test videolarından skorları
+yeniden çıkarır. `pair_test.py` varsayılan olarak yalnızca ilk deneme grubunu
+işler. Tekrarlanan denemeler aynı kayıtları kullandığından bağımsız yeni saha
+ölçümü sayılmaz.
+
+Ekranda oturum boyunca ilk uyarı zamanları tutulur. Son 60 pencereyi içeren
+JSON dosyasında oturum özeti ve her pencerenin model önerisi bulunur.
+Oynatma sonundaki durum, son pencereye aittir. İlk uyarı zamanları ile
+geçmiş, daha önce oluşup bitmiş alarmları incelemek için kullanılır.

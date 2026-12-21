@@ -11,11 +11,12 @@ ROOT = BASE_DIR.parent / "video-testleri" / "coklu-kamera"
 
 
 def catalog():
-    manifest = ROOT / "pairs.json"
-    if not manifest.is_file():
-        return {}
     entries = {}
-    for row in json.loads(manifest.read_text(encoding="utf-8-sig")):
+    rows = []
+    for manifest in (ROOT / "pairs.json", ROOT / "degerlendirme" / "kayitlar.json"):
+        if manifest.is_file():
+            rows.extend(json.loads(manifest.read_text(encoding="utf-8-sig")))
+    for row in rows:
         key = row["id"]
         if not key.isalnum() or key in entries:
             raise ValueError("Çift kimliği geçersiz.")

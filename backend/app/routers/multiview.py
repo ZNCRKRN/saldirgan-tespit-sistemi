@@ -96,7 +96,7 @@ def preview(frame):
 
 @router.get("/api/multiview")
 def recordings():
-    return [dict(id=k, title=v["title"]) for k, v in catalog().items()]
+    return [dict(id=k, title=v["title"], split=v.get("split", "pilot")) for k, v in catalog().items()]
 
 
 @router.websocket("/ws/multiview")
