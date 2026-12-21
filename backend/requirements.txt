@@ -22,3 +22,6 @@ cryptography>=42.0
 #   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
 torch>=2.3.1
 torchvision>=0.18.1
+
+# Canlı test sırasında CPU ve RAM kullanımı
+psutil>=5.9.0

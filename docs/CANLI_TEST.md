@@ -1,0 +1,64 @@
+# Canlı Test
+
+R3D-18 için tek kamera veya yerel kayıt üzerinden, bir gözlemcinin işaretlediği
+zaman aralıklarında alarm ölçümü yapar. Test bağlantısı görüntüleri ve
+uyarıları olay veritabanına yazmaz. Normal Canlı İzleme ekranı kendi kayıt
+ayarlarıyla çalışır. Test sırasında aynı kamerayı diğer ekranlarda kapatın.
+
+## Başlatma
+
+Windows'ta proje kökünde `canli_test.bat` çalıştırın. Başlatıcı mevcut Python
+ortamını kullanır ve modeli yükledikten sonra `http://127.0.0.1:8019/live-test`
+adresini açar. Sunucuyu kapatmak için terminalde Ctrl+C kullanın.
+Yeni bir kurulumda `python -m pip install -r backend/requirements.txt` komutuyla
+bağımlılıkları kurun. [Model yönergelerine](../backend/models/README.md) göre
+`backend/models/ubi_r3d18.pt` dosyasını yerleştirin. Hazır arayüz depoya dahildir.
+
+1. **Kameralar** sayfasından etkin bir kaynak seçin. Windows'ta ilk web kamerası
+   genellikle `0` değerini kullanır. Yerel bir video seçerseniz sonuçlarda
+   kaynak türü `replay` olarak görünür. Demo kaynağı kullanılamaz.
+2. **Canlı Test** sayfasında **Bağlan** düğmesine basın. Kareler gelince alanı
+   kontrol edin. Katılımcıların iznini alın ve temassız canlandırmalar kullanın.
+3. Önceden belirlediğiniz senaryoyu seçin. Gözlemci, modelin kararına bakmadan
+   fiziksel hareket başladığında **Denemeyi başlat**, bittiğinde **Denemeyi bitir**
+   düğmesine bassın. Her denemede tek olay kullanın. Normal senaryolarda da süreyi
+   önceden belirleyin. Başlangıçta aktif alarm varsa sönmesini bekleyin.
+4. Sonraki denemeden önce **Hazır** durumunu bekleyin. İki deneme arasında
+   1,6 saniyelik pencere yenilenir. Bir saniyeden kısa veya iki kareden az
+   ölçümler, 1,5 saniyeyi aşan ileti kesintisi, yeniden ısınma, elle iptal,
+   sekmenin gizlenmesi ve bağlantı kaybı geçersiz sayılır. Geçersiz denemeyi
+   tekrarlayın. Kaçırılan olayları veya yanlış alarmları sonuçtan çıkarmayın.
+5. Toplam 25 normal ve 25 kavga canlandırması önerilir. İlerleme sayacı her
+   senaryonun kotasını ayrı izler. Fazladan geçerli denemeler de istatistiklere
+   girer. Ortamı, kamera açısını ve mesafeyi saha notuna yazın. Farklı koşullar
+   için sonuçları indirip yeni oturum açın.
+6. **CSV indir** ile deneme satırlarını, **JSON indir** ile ölçüm ayrıntılarını
+   ve özetleri saklayın. Tamamlanan kayıtlar sekmenin oturum belleğindedir.
+   Sekmeyi kapatmadan veya yeni oturum açmadan önce dosyaları dışarı aktarın.
+   Kesintisiz çalışma provası için tek bir normal denemeyi 30 dakika sürdürebilirsiniz.
+   Bunu 50 tekrardan ayrı bir oturumda gerçekleştirin.
+
+## Ölçümlerin yorumu
+
+- Deneme süresinde en az bir alarm varsa pozitif karar verilir. TP yakalanan
+  kavga, FN kaçırılan kavga, FP yanlış alarm verilen normal deneme, TN doğru
+  normal denemedir. Alarm tekrarları tek bir denemenin ağırlığını artırmaz.
+- Doğruluk (TP + TN) / toplam, kavga yakalama TP / (TP + FN), yanlış alarm
+  oranı FP / (FP + TN) olarak hesaplanır. Payda sıfırsa oran boş görünür.
+  `falseAlarmsPerHour` yalnız normal denemelerde başlayan alarmların süreye
+  oranıdır. Kısa ölçümlerden saatlik saha performansı çıkarılamaz.
+- Gecikme, gözlemci işareti ile tarayıcının ilk alarm mesajını alması arasındaki
+  süredir. Medyan ve p95 yalnız TP denemelerini kapsar. Gözlemcinin tepki
+  süresi ve ağ koşulları ölçümü etkiler. Kare hızında WebSocket mesajları sayılır.
+- JSON içinde yaklaşık saniyede bir ve alarm durumu değiştiğinde skor ile
+  mevcut kaynak kullanım değerleri yer alır. CPU ve RAM sunucu genelini,
+  GPU ise nvidia-smi ile okunabilen NVIDIA aygıtları arasındaki en yüksek
+  kullanımı gösterir. Ölçülemeyen değerler null olarak kalır.
+- Varsayılan tek pencere, kayıtlı model eşiği ve çalıştırılan pencere sayısı
+  sonuçlarla saklanır. Gerçek kamera, dosya oynatma ve sentetik otomasyon
+  kontrollerini ayrı raporlayın.
+
+## Otomatik kontroller
+
+Proje kökünden `node --test frontend/tests/trials.test.js` çalıştırın.
+Ardından backend dizininden `python -m unittest discover -s tests` çalıştırın.

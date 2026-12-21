@@ -19,9 +19,9 @@ from fastapi import APIRouter, Depends, File, HTTPException, UploadFile, WebSock
 from sqlalchemy.orm import Session
 
 from .. import crud
+from ..live_metrics import HostMonitor
 from ..config import settings
 from ..database import SessionLocal, get_db
-from ..ml import indoor_video
 from ..ml.demo_source import DemoScene
 from ..ml import indoor_video
 from ..ml.pipeline import get_pipeline
@@ -100,7 +100,18 @@ class TimedFilePlayback:
 
 @router.websocket("/ws/stream/{camera_id}")
 async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard", "indoor"] = "standard"):
+    await _stream(websocket, camera_id, mode, testing=False)
+
+
+@router.websocket("/ws/live-test/{camera_id}")
+async def live_test(websocket: WebSocket, camera_id: int):
+    """R3D-18 rehearsal only. Never persist events or snapshots."""
+    await _stream(websocket, camera_id, "indoor", testing=True)
+
+
+async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: bool):
     await websocket.accept()
+    monitor = None
     pipeline = get_pipeline()
     db: Session = SessionLocal()
 
@@ -117,7 +128,7 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
         zone = (getattr(cam, "zone", "") or "").strip() or None
 
         if mode == "indoor":
-            if cam is None or source == "demo":
+            if cam is None or source == "demo" or (testing and not cam.is_active):
                 await websocket.send_json({"error": "R3D-18 için bir kamera veya video kaynağı seçin."})
                 await websocket.close()
                 return
@@ -128,19 +139,23 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
                 return
             from ..ml.indoor_live import IndoorLiveScorer
 
-            indoor = await asyncio.to_thread(IndoorLiveScorer, model_path)
+            indoor = await asyncio.to_thread(
+                IndoorLiveScorer, model_path, settings.r3d_live_consecutive_windows,
+            )
 
         demo = DemoScene() if source == "demo" else None
         # Açılış (webcam'de yeniden denemeli) olay döngüsünü kilitlemesin
         cap = None if demo else await asyncio.to_thread(_open_capture, source)
         if cap is not None and not cap.isOpened():
-            await websocket.send_json({"error": f"Kaynak açılamadı: {source}"})
+            await websocket.send_json({"error": "Kamera veya video kaynağı açılamadı."})
             await websocket.close()
             return
 
         if indoor is not None and Path(source).is_file():
             playback = TimedFilePlayback(cap)
 
+        if testing:
+            monitor = HostMonitor()
         frame_interval = 1.0 / max(settings.target_fps, 1)
         snapshot_cooldown = 0.0  # aynı olayı saniyede bir kez kaydet
 
@@ -206,7 +221,7 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
             alert_payload = None
             alert = None
             if indoor is not None:
-                if result.has_attacker and not indoor_alarm_active:
+                if not testing and result.has_attacker and not indoor_alarm_active:
                     snap_path = None
                     if settings.save_snapshots:
                         fname = f"{uuid.uuid4().hex}.jpg"
@@ -238,8 +253,17 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
                     "created_at": alert.created_at.isoformat(),
                 }
 
+            telemetry = {}
+            if testing:
+                telemetry["test"] = {
+                    "source_kind": "replay" if playback is not None else "camera",
+                    "consecutive_windows": indoor.consecutive_windows,
+                    "target_fps": settings.target_fps,
+                    "host": monitor.latest,
+                }
             await websocket.send_json(
                 {
+                    **telemetry,
                     "image": _encode_jpeg(annotated),
                     "result": result.to_dict(),
                     "alert": alert_payload,
@@ -255,7 +279,7 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
         pass
     except Exception as exc:  # noqa: BLE001
         try:
-            await websocket.send_json({"error": str(exc)})
+            await websocket.send_json({"error": "Test akışı durdu. Kaynağı ve modeli kontrol edin." if testing else str(exc)})
         except Exception:  # noqa: BLE001
             pass
     finally:
@@ -264,6 +288,8 @@ async def stream(websocket: WebSocket, camera_id: int, mode: Literal["standard",
         if mode == "standard":
             pipeline.reset_stream(str(camera_id))
         db.close()
+        if monitor is not None:
+            await monitor.close()
 
 
 @router.post("/api/analyze")

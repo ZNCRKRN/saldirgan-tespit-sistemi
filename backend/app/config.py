@@ -4,6 +4,7 @@ Ayarlar ortam değişkenleri (.env) ile geçersiz kılınabilir.
 """
 from pathlib import Path
 
+from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BASE_DIR = Path(__file__).resolve().parent.parent  # backend/
@@ -44,6 +45,8 @@ class Settings(BaseSettings):
     save_snapshots: bool = True
     # Canlı akışta hedef FPS (işlem yükünü sınırlamak için).
     target_fps: int = 12
+    # Canlı R3D-18 alarmı için eşik değerine ulaşması gereken ardışık pencere sayısı.
+    r3d_live_consecutive_windows: int = Field(default=1, ge=1)
     # Şiddet (klip) modelinin canlı akışta kaç karede bir çalışacağı.
     # CPU'da çıkarım ~0.5 sn sürdüğü için her karede çalıştırmak akışı kilitler;
     # bu aralıkta bir kez çalışıp skoru aradaki karelerde tekrar kullanılır.

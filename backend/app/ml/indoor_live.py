@@ -10,7 +10,9 @@ from .types import FrameResult
 
 
 class IndoorLiveScorer:
-    def __init__(self, model_path):
+    def __init__(self, model_path, consecutive_windows=1):
+        self.consecutive_windows = consecutive_windows
+        self.above_threshold_streak = 0
         self.net, self.device, self.threshold = indoor_video.load_model(
             model_path, model_path.stat().st_mtime_ns
         )
@@ -28,6 +30,7 @@ class IndoorLiveScorer:
             self.samples.clear()
             self.score = None
             self.next_end = None
+            self.above_threshold_streak = 0
 
         self.samples.append((timestamp, indoor_video.frame_rgb(frame)))
         if self.next_end is None:
@@ -38,13 +41,20 @@ class IndoorLiveScorer:
         if timestamp < self.next_end or len(self.samples) < 8:
             return self.result()
 
-        self.next_end += (math.floor((timestamp - self.next_end) / 0.8) + 1) * 0.8
+        elapsed_windows = math.floor((timestamp - self.next_end) / 0.8) + 1
+        self.next_end += elapsed_windows * 0.8
+        if elapsed_windows > 1:
+            self.above_threshold_streak = 0
         times, frames = zip(*self.samples)
         targets = np.linspace(start, timestamp, 16)
         indices = np.abs(targets[:, None] - np.asarray(times)).argmin(axis=1)
         clip = np.stack([frames[i] for i in indices])
         x = torch.from_numpy(clip).to(self.device).permute(3, 0, 1, 2).unsqueeze(0).contiguous().float() / 255
         self.score = self.net((x - self.mean) / self.std).sigmoid().item()
+        if self.score >= self.threshold:
+            self.above_threshold_streak += 1
+        else:
+            self.above_threshold_streak = 0
         return self.result()
 
     def result(self):
@@ -53,7 +63,7 @@ class IndoorLiveScorer:
             frame_index=self.frame_count,
             max_threat=score,
             scene_threat=score,
-            has_attacker=score >= self.threshold,
+            has_attacker=self.above_threshold_streak >= self.consecutive_windows,
             model_name="R3D-18",
             warming=self.score is None,
         )
