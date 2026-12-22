@@ -36,6 +36,7 @@ class RehearsalTests(IsolatedAsyncioTestCase):
         ):
             pipeline.return_value.annotate.return_value = np.zeros((360, 960, 3), dtype=np.uint8)
             await stream.live_test(ws, 1)
+        scorer.warm_up.assert_called_once_with()
         message = ws.send_json.await_args_list[0].args[0]
         self.assertTrue(message["result"]["has_attacker"])
         self.assertEqual(message["test"]["source_kind"], "camera")
@@ -95,3 +96,32 @@ class RehearsalTests(IsolatedAsyncioTestCase):
     def test_gpu_reading_is_optional(self):
         with patch("app.live_metrics.shutil.which", return_value=None):
             self.assertIsNone(gpu_usage())
+
+
+class SnapshotTests(IsolatedAsyncioTestCase):
+    async def test_small_preview_keeps_original_alarm_snapshot(self):
+        ws = AsyncMock()
+        feed = Mock()
+        image = np.zeros((540, 960, 3), dtype=np.uint8)
+        feed.read.side_effect = [(0, 2., image), stream.WebSocketDisconnect()]
+        db = Mock()
+        db.get.return_value = SimpleNamespace(source='0', is_active=True)
+        scorer = Mock(threshold=.82)
+        scorer.update.return_value = FrameResult(
+            frame_index=20, scene_threat=.95, has_attacker=True, model_name='R3D-18')
+        with (
+            patch.object(stream, 'SessionLocal', return_value=db),
+            patch.object(stream, 'get_pipeline') as pipeline,
+            patch.object(stream, 'LatestCamera', return_value=feed),
+            patch.object(stream, '_encode_jpeg', return_value='ok') as encode,
+            patch.object(stream, '_save_snapshot') as save,
+            patch.object(stream.settings, 'save_snapshots', True),
+            patch.object(stream.crud, 'record_scene_alarm', return_value=None),
+            patch('app.ml.indoor_live.IndoorLiveScorer', return_value=scorer),
+            patch.object(stream.Path, 'is_file', return_value=True),
+        ):
+            pipeline.return_value.annotate.side_effect = lambda frame, *a, **kw: frame
+            await stream.stream(ws, 1, mode='indoor')
+        self.assertIs(scorer.update.call_args.args[0], image)
+        self.assertEqual(encode.call_args.args[0].shape, (360, 640, 3))
+        self.assertIs(save.call_args.args[1], image)

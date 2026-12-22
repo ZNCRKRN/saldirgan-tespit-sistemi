@@ -62,3 +62,24 @@ class IndoorAlarmConfirmationTest(TestCase):
                 result = scorer.update(frame, index / 10)
             self.assertFalse(result.warming)
             self.assertFalse(result.has_attacker)
+
+
+class WarmUpTests(TestCase):
+    def test_warmup_is_per_network_and_batch_size_without_a_real_decision(self):
+        scorer = IndoorLiveScorer.__new__(IndoorLiveScorer)
+        scorer.net = Mock()
+        scorer.score_views = Mock()
+        scorer.regional = False
+        scorer.device = 'cpu'
+        scorer.warm_up()
+        scorer.score_views.assert_not_called()
+        scorer.device = 'cuda'
+        scorer.warm_up()
+        scorer.warm_up()
+        self.assertEqual(scorer.score_views.call_count, 1)
+        self.assertEqual(scorer.score_views.call_args.args[0].shape, (16, 1, 112, 112, 3))
+        scorer.regional = True
+        scorer.warm_up()
+        self.assertEqual(scorer.score_views.call_count, 2)
+        self.assertEqual(scorer.score_views.call_args.args[0].shape, (16, 4, 112, 112, 3))
+        self.assertFalse(hasattr(scorer, 'score'))

@@ -141,3 +141,27 @@ class CameraGridTests(TestCase):
             self.assertFalse(cam.pending)
             self.assertEqual(cam.generation, 1)
             cap.release.assert_called_once()
+
+    def test_http_startup_keeps_slow_frames_and_preserves_fast_grid(self):
+        for rate in (10, 30):
+            clock = CameraGrid(0.)
+            got = [(i, clock.sample(20 + i / rate)) for i in range(3 * rate)]
+            actual = [(i, t) for i, t in got if t is not None]
+            self.assertEqual(actual, [(n * (rate // 10), n / 10) for n in range(30)])
+
+    def test_startup_burst_does_not_duplicate_or_reverse_frames(self):
+        clock = CameraGrid(0.)
+        samples = [clock.sample(t) for t in [0., 0., .1, .17, .26, .36, .43, .52, .7]]
+        stamps = [t for t in samples if t is not None]
+        self.assertEqual(stamps, sorted(set(stamps)))
+
+    def test_stalled_reads_followed_by_bursts_do_not_change_rate(self):
+        grid = CameraGrid(0.)
+        arrivals = [0., .03, .17, .29, .32, .47, .49, .51, .55]
+        for t in arrivals:
+            grid.sample(t)
+        self.assertEqual(grid.fps, 30.)
+        for n in range(1, 23):
+            grid.sample(.55 + n / 30)
+        grid.sample(1.61)
+        self.assertEqual(grid.fps, 30.)

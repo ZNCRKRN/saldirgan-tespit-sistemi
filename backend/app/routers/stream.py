@@ -152,6 +152,8 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
         demo = DemoScene() if source == "demo" else None
         # Açılış (webcam'de yeniden denemeli) olay döngüsünü kilitlemesin
         if demo is None and is_live(source):
+            if indoor is not None:
+                await asyncio.to_thread(indoor.warm_up)
             feed = LatestCamera(source, _open_capture, regular=indoor is not None)
         elif demo is None:
             cap = await asyncio.to_thread(_open_capture, source)
@@ -244,8 +246,15 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
                         scene_score=scene, stream_id=str(camera_id),
                     )
 
+            # Scale only the preview, before copying and drawing. Inference and
+            # saved alarm snapshots retain the original camera resolution.
+            preview = frame
+            if regular and frame.shape[1] > 640:
+                h, w = frame.shape[:2]
+                preview = cv2.resize(frame, (640, max(1, round(h * 640 / w))),
+                                     interpolation=cv2.INTER_LINEAR)
             annotated = pipeline.annotate(
-                frame,
+                preview,
                 result,
                 stream_id=str(camera_id) if indoor is None else None,
                 scene_only=indoor is not None,
@@ -259,7 +268,10 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
                     snap_path = None
                     if settings.save_snapshots:
                         fname = f"{uuid.uuid4().hex}.jpg"
-                        _save_snapshot(settings.snapshot_dir / fname, annotated)
+                        snapshot = annotated
+                        if preview is not frame:
+                            snapshot = pipeline.annotate(frame, result, scene_only=True)
+                        _save_snapshot(settings.snapshot_dir / fname, snapshot)
                         snap_path = f"/snapshots/{fname}"
                     alert = crud.record_scene_alarm(db, result.scene_threat, camera_id, snap_path)
                 indoor_alarm_active = result.has_attacker
@@ -302,10 +314,6 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
                 if regional:
                     telemetry["test"]["views"] = indoor.view_scores
                     telemetry["test"]["full_alarm"] = indoor.full_streak >= indoor.consecutive_windows
-            if regular and annotated.shape[1] > 640:
-                h, w = annotated.shape[:2]
-                annotated = cv2.resize(annotated, (640, max(1, round(h * 640 / w))),
-                                       interpolation=cv2.INTER_AREA)
             await websocket.send_json(
                 {
                     **telemetry,

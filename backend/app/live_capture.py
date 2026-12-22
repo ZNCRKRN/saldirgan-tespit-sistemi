@@ -1,5 +1,6 @@
 """One decoder per live source. Local file playback never enters this module."""
 from collections import deque
+from statistics import median
 import threading
 import time
 from urllib.parse import urlparse
@@ -15,7 +16,9 @@ class CameraGrid:
     """Select unique frames on a 10 Hz media clock before inference or rendering."""
 
     def __init__(self, fps):
-        self.fps = fps if 1 <= fps <= 240 else 30.
+        self.probing = not 1 <= fps <= 240
+        self.fps = 30. if self.probing else fps
+        self.intervals = deque(maxlen=90)
         self.last = self.anchor = None
         self.index = self.slot = 0
         self.due = 0.
@@ -27,14 +30,34 @@ class CameraGrid:
             # Preserve the interruption so the scorer discards its previous window.
             self.slot += round((now - self.last) * 10)
             self.anchor, self.index, self.due = now, 0, 0.
+            self.intervals.clear()
+        else:
+            self.intervals.append(now - self.last)
         self.last = now
         elapsed = now - self.anchor
+        # Unknown HTTP clocks can run at 10 Hz. Do not discard most of
+        # the first window while waiting for the longer rate estimate.
+        if self.probing and self.index and elapsed > 0:
+            # A single stalled decode must not turn a 30 Hz source into a
+            # slow camera. Require several consistent intervals before locking.
+            if elapsed / self.index >= .075 and elapsed >= self.slot / 10 - .025:
+                self.due = float(self.index)
+            if elapsed >= .35 and self.index >= 4:
+                self.probing = False
+                typical = median(self.intervals)
+                if typical >= .070 and sum(t >= .065 for t in self.intervals) >= .75 * self.index:
+                    self.fps = 10 if .08 <= typical <= .12 else round(1 / typical)
+                    self.due = float(self.index)
         if elapsed >= 1.5:
-            # A driver can report a nominal rate unrelated to actual delivery.
-            # Ignore small drift and decode jitter. Re-anchor only the rate probe.
+            # A backlog produces short bursts followed by long pauses.
+            # Only revise the media clock if typical spacing agrees with
+            # the rate measured across the entire observation interval.
             measured = self.index / elapsed
-            if 1 <= measured <= 240 and abs(measured - self.fps) > .10 * self.fps:
+            typical = median(self.intervals)
+            if (1 <= measured <= 240 and abs(measured - self.fps) > .10 * self.fps
+                    and abs(typical * measured - 1) < .15):
                 self.fps = round(measured)
+            self.intervals.clear()
             self.due -= self.index
             self.anchor, self.index = now, 0
         current = self.index

@@ -95,15 +95,26 @@ kamera donanımının gerçek çekim saati değildir.
 
 USB veya RTSP için başlangıçta sürücünün bildirdiği hız kullanılır.
 HTTP ve geçersiz hız bildiren cihazlarda ilk varsayım 30 kare/sn'dir.
+İlk hız tahmini için en az 350 ms ve dört kare aralığı beklenir. Düşük hızlı
+kaynakta ilk karar penceresinin çoğunu kaybetmemek için saniyede yaklaşık
+10 kare geldiğinde o kareler doğrudan örneklenir.
 Okuyucu yaklaşık 1,5 saniyelik aralıklarda hızı ölçer. Fark %10'u
-aştığında kare seçme adımını günceller. Düşük hızda aynı kare çoğaltılmaz.
+aştığında ve kare aralıklarının ortancası ölçülen hızı desteklediğinde
+kare seçme adımını günceller. Düşük hızda aynı kare çoğaltılmaz.
 Yarım saniyeyi aşan kopukluk karar penceresini yeniler.
 
 Kısa hesaplama gecikmelerinde seçilmiş kareler sırayla işlenir. En çok
 altı kare bekler. Bellek tüketimini sınırlamak için büyük görüntülerde
 kuyruk kısalır. Okuyucuya 400 ms'den önce ulaşmış bekleyen kareler atılır.
 Bu sınır cihaz ve ağ tamponlarını kapsamaz. Model orijinal kareyi alır.
-Tarayıcı önizlemesi en fazla 640 piksel genişliğindedir.
+Tarayıcı önizlemesi en fazla 640 piksel genişliğindedir. Önizlemenin
+üzerine skor, görüntü küçültüldükten sonra çizilir. Alarm kaydı açıksa
+kaydedilen kare orijinal çözünürlüğü korur.
+
+CUDA kullanılan bir sunucuda ağın ilk hesabı, kamera açılmadan önce
+boş bir görüntü dizisiyle yapılır. Bu adım tam kare ve bölgesel mod için
+ayrı ayrı birer kez çalışır. İlk açılış biraz uzayabilir. Bu hesaplama
+alarmı tetiklemez, karar geçmişine veya test ölçümlerine eklenmez.
 
 Standart izleme en güncel kareyi alır. Dosyadan oynatma, çevrimdışı tarama
 ve çift kamera eşleme yolları kendi zamanlamalarını kullanır.

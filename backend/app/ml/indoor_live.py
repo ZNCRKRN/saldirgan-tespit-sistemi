@@ -1,6 +1,8 @@
 """Causal R3D-18 scene scores from time-stamped frames."""
 from collections import deque
 import math
+from threading import Lock
+from weakref import WeakKeyDictionary
 
 import numpy as np
 import torch
@@ -8,6 +10,9 @@ import torch
 from . import indoor_video
 from .types import FrameResult
 
+
+_warm_lock = Lock()
+_warmed = WeakKeyDictionary()
 
 VIEW_NAMES = ("full", "left", "center", "right")
 
@@ -42,6 +47,17 @@ class IndoorLiveScorer:
         self.next_end = None
         self.frame_count = 0
         self.score = None
+
+    def warm_up(self):
+        """Initialize CUDA kernels before capture, without advancing the live scorer."""
+        if torch.device(self.device).type != "cuda":
+            return
+        views = len(VIEW_NAMES) if self.regional else 1
+        with _warm_lock:
+            sizes = _warmed.setdefault(self.net, set())
+            if views not in sizes:
+                self.score_views(np.zeros((16, views, 112, 112, 3), dtype=np.uint8))
+                sizes.add(views)
 
     @torch.inference_mode()
     def update(self, frame, timestamp):
