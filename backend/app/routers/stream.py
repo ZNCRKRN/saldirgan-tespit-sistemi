@@ -20,6 +20,7 @@ from sqlalchemy.orm import Session
 
 from .. import crud
 from ..live_metrics import HostMonitor
+from ..live_capture import LatestCamera, is_live
 from ..config import settings
 from ..database import SessionLocal, get_db
 from ..ml.demo_source import DemoScene
@@ -58,6 +59,9 @@ def _open_capture(source: str):
     cihazı ~1-2 sn rehin tutabiliyor.
     """
     if not source.isdigit():
+        if is_live(source):
+            return cv2.VideoCapture(source, cv2.CAP_FFMPEG, [
+                cv2.CAP_PROP_OPEN_TIMEOUT_MSEC, 5000, cv2.CAP_PROP_READ_TIMEOUT_MSEC, 3000])
         return cv2.VideoCapture(source)
 
     idx = int(source)
@@ -120,6 +124,8 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
     indoor = None
     playback = None
     indoor_alarm_active = False
+    feed = None
+    generation = None
     try:
         from ..models import Camera
 
@@ -145,13 +151,16 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
 
         demo = DemoScene() if source == "demo" else None
         # Açılış (webcam'de yeniden denemeli) olay döngüsünü kilitlemesin
-        cap = None if demo else await asyncio.to_thread(_open_capture, source)
+        if demo is None and is_live(source):
+            feed = LatestCamera(source, _open_capture)
+        elif demo is None:
+            cap = await asyncio.to_thread(_open_capture, source)
         if cap is not None and not cap.isOpened():
             await websocket.send_json({"error": "Kamera veya video kaynağı açılamadı."})
             await websocket.close()
             return
 
-        if indoor is not None and Path(source).is_file():
+        if indoor is not None and cap is not None and Path(source).is_file():
             playback = TimedFilePlayback(cap)
 
         if testing:
@@ -162,8 +171,27 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
         while True:
             tick = time.time()
 
+            if feed is not None:
+                sample = await asyncio.to_thread(feed.read)
+                if sample is None:
+                    await websocket.send_json({"retrying": True})
+                    continue
+                epoch, timestamp, frame = sample
+                if generation is not None and epoch != generation:
+                    if indoor is not None:
+                        indoor = await asyncio.to_thread(
+                            IndoorLiveScorer, model_path, settings.r3d_live_consecutive_windows,
+                            regional=regional)
+                        indoor_alarm_active = False
+                    else:
+                        pipeline.reset_stream(str(camera_id))
+                    await websocket.send_json({"retrying": True})
+                generation = epoch
+
             if indoor is not None:
-                if playback is not None:
+                if feed is not None:
+                    ok = True
+                elif playback is not None:
                     ok, frame, timestamp = await asyncio.to_thread(playback.read)
                 else:
                     ok, frame = await asyncio.to_thread(cap.read)
@@ -180,7 +208,10 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
                 frame, persons = demo.next()
                 result = pipeline.process(frame, persons=persons)
             else:
-                ok, frame = cap.read()
+                if feed is not None:
+                    ok = True
+                else:
+                    ok, frame = await asyncio.to_thread(cap.read)
                 if not ok:
                     # Dosya bittiyse başa sar (canlı his). Tamponu da sıfırla:
                     # son kareler + ilk kareler yan yana gelirse modele ani
@@ -262,6 +293,7 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
                     "source_frame": playback.index if playback is not None else None,
                     "consecutive_windows": indoor.consecutive_windows,
                     "target_fps": settings.target_fps,
+                    "reconnects": generation or 0,
                     "host": monitor.latest,
                 }
                 if regional:
@@ -289,11 +321,15 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
         except Exception:  # noqa: BLE001
             pass
     finally:
+        if feed is not None:
+            feed.stop.set()
         if cap is not None:
             cap.release()
         if mode == "standard":
             pipeline.reset_stream(str(camera_id))
         db.close()
+        if feed is not None:
+            await asyncio.to_thread(feed.close)
         if monitor is not None:
             await monitor.close()
 

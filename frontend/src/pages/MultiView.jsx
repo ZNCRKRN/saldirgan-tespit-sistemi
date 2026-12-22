@@ -50,6 +50,10 @@ export default function MultiView() {
   const [status, setStatus] = useState("Hazır");
   const [inspect, setInspect] = useState(null);
   const [firstAlarm, setFirstAlarm] = useState(null);
+  const [syncMode, setSyncMode] = useState("auto");
+  const [offset, setOffset] = useState("0");
+  const validOffset = !live || syncMode !== "manual" ||
+    (offset !== "" && Number.isInteger(+offset) && Math.abs(+offset) <= 500);
   const [stale, setStale] = useState(false);
   const socket = useRef(null);
   const received = useRef(0);
@@ -79,6 +83,8 @@ export default function MultiView() {
     clear();
     const base=(backendBase() || location.origin).replace(/^http/,"ws");
     const params=new URLSearchParams(live ? {a:ids[0],b:ids[1]} : {clip});
+    if (live && syncMode === "auto") params.set("auto", "true");
+    if (live && syncMode === "manual") params.set("delay_ms", offset);
     let s;
     try { s=new WebSocket(base+"/ws/multiview?"+params); }
     catch { setStatus("Sunucu adresi geçersiz"); return; }
@@ -87,6 +93,11 @@ export default function MultiView() {
     s.onmessage = event => {
       if (socket.current!==s) return;
       const data=JSON.parse(event.data);
+      if (data.retrying) {
+        setStatus("Güncel kare çifti bekleniyor…");
+        setFrame(null); setStale(false); received.current=0;
+        return;
+      }
       if (data.error || data.done) { stop(data.error || "Kayıt tamamlandı"); return; }
       received.current=Date.now(); frames.current++;
       setStatus(live ? "Canlı" : "Oynatılıyor"); setStale(false); setFrame(data);
@@ -109,7 +120,7 @@ export default function MultiView() {
     s.onerror=()=>{ if (socket.current===s) stop("Bağlantı kurulamadı"); };
   }
   function download() {
-    const rows=history.map(({decision,skewMs})=>({...decision,skewMs}));
+    const rows=history.map(({decision,skewMs,arrivalMs,offsetMs,motionLock,reconnects})=>({...decision,skewMs,arrivalMs,offsetMs,motionLock,reconnects}));
     const blob=new Blob([JSON.stringify({model:"R3D-18",source:live?ids:clip,summary,firstAlarm:firstAlarm?.decision ?? null,rows},null,2)],{type:"application/json"});
     const link=document.createElement("a");
     link.href=URL.createObjectURL(blob); link.download="iki-aci-"+Date.now()+".json"; link.click();
@@ -143,8 +154,36 @@ export default function MultiView() {
         })}
       </select>}
       <button className="rounded-lg bg-accent px-5 py-2 text-white font-semibold text-sm disabled:opacity-40"
-        disabled={!busy && !valid} onClick={busy ? ()=>stop("Durduruldu") : start}>{busy?"Durdur":"Analizi başlat"}</button>
+        disabled={!busy && (!valid || !validOffset)} onClick={busy ? ()=>stop("Durduruldu") : start}>{busy?"Durdur":"Analizi başlat"}</button>
     </div>
+    {live && <div className="rounded-xl border border-white/10 bg-ink-800 p-3 text-sm space-y-2">
+      <div className="flex gap-3 items-center flex-wrap">
+        <label htmlFor="sync">Kamera eşleme</label>
+        <select id="sync" disabled={busy} value={syncMode} className={field}
+          onChange={e=>{clear(); setSyncMode(e.target.value);}}>
+          <option value="auto">Hareketten tahmin et</option>
+          <option value="manual">Bilinen gecikmeyi gir</option>
+          <option value="arrival">Geliş zamanını kullan</option>
+        </select>
+        {syncMode==="manual" && <label>Kamera 2 gecikmesi (ms)
+          <input type="number" step="1" min="-500" max="500" value={offset} disabled={busy}
+            onChange={e=>{clear();setOffset(e.target.value);}} className={field+" w-24 ml-2"}/>
+        </label>}
+      </div>
+      <div className="text-xs text-slate-300">
+        {syncMode==="manual" ? "Kamera 2 geç geliyorsa pozitif, kamera 1 geç geliyorsa negatif değer gir. Aralık −500 ile 500 ms." :
+          syncMode==="auto" ? "İki tutarlı hareket ölçümüne kadar karelerin geliş zamanı kullanılır. Tahmin gerçek çekim saatini doğrulamaz." :
+          "Kamera ve ağ tamponlarından kaynaklanan farklar düzeltilmez."}
+      </div>
+      {!validOffset && <p className="text-amber-300">−500 ile 500 arasında tam sayı gir.</p>}
+      {shown && <div className="text-xs flex gap-4 flex-wrap tabular-nums text-blue-200">
+        <span>{syncMode==="auto" ? (shown.motionLock?"Hareket eşleşti":"Tahmin bekleniyor") : syncMode==="manual"?"Elle düzeltme":"Geliş zamanı"}</span>
+        <span>Uygulanan fark {shown.offsetMs} ms</span>
+        <span>Eşlenen karelerin alım farkı {shown.arrivalMs} ms</span>
+        <span>Kalan fark {shown.skewMs} ms</span>
+        <span>Yeniden bağlanma {shown.reconnects}</span>
+      </div>}
+    </div>}
     {!valid && <p className="text-amber-300 text-sm">{live ? <>Aynı bölgedeki iki kaynağı <Link to="/cameras" className="underline">Kameralar</Link> sayfasında tanımlayın.</> : "Yerel kayıtlar için video-testleri/coklu-kamera/pairs.json gerekli."}</p>}
     <div className={"flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-xl "+tone[state]} role="status">
       <strong>{stale ? "Akış gecikti" : !shown ? status : (finished ? "Son pencere · " : "") + labels[state]}</strong>
@@ -201,7 +240,7 @@ export default function MultiView() {
               <div className="font-semibold tabular-nums">{seconds(summary?.[key])}</div>
             </div>)}
         </div>
-        <div className="text-xs text-slate-400 mt-2">Kare {live?"alım":"örnekleme"} farkı {shown.skewMs} ms · En yüksek model skoru {percent(summary?.peak)}</div>
+        <div className="text-xs text-slate-400 mt-2">{live?"Düzeltme sonrası fark":"Kare örnekleme farkı"} {shown.skewMs} ms · En yüksek model skoru {percent(summary?.peak)}</div>
       </div>
     </div>}
     <section className="rounded-xl bg-ink-800 border border-white/10 p-4">
@@ -225,6 +264,6 @@ export default function MultiView() {
       <p className="mt-1">Mavi nokta, gösterilen pencerenin model skorunun %48’e ulaştığını belirtir. Bu skor olay olasılığı değildir.</p>
     </details>}
     <p className="text-xs text-slate-400 leading-relaxed">Ortak alarm için aynı zaman penceresinde iki ayrı kameradan sinyal gerekir.
-      {live ? " Canlı eşleme sunucuya geliş zamanına dayanır." : " Kayıtlar ortak başlangıçtan örneklenir."} Görüntü ve uyarılar olay veritabanına yazılmaz.</p>
+      {live ? " Canlı eşlemede çekim saatleri doğrulanmaz." : " Kayıtlar ortak başlangıçtan örneklenir."} Görüntü ve uyarılar olay veritabanına yazılmaz.</p>
   </div>;
 }

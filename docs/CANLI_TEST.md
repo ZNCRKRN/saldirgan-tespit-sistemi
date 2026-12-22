@@ -83,3 +83,15 @@ bölgesel mod seçimi bulunur.
 Bölgeler örtüşür ve tek kameraya aittir. Aynı hareket iki bölgeyi de
 etkileyebilir. Tek görünümde belirgin bir kavga da elenebilir. Denemelerde
 yanlış alarmlarla birlikte kaçan olayları ve akış hızını kontrol edin.
+
+## Canlı kaynak kesintisi ve kare seçimi
+
+USB ve ağ kameralarında okuyucu, model çalışırken yayını almaya devam eder.
+Model hazır olduğunda en güncel kullanılmamış kareyi seçer. Aradaki kareler
+atlanabildiğinden, 30 FPS giriş modelin saniyede 30 kare işlediği anlamına
+gelmez. Dosya oynatımı kendi zamanlamasını kullanır.
+
+Kaynak kapanırsa okuyucu 0,5 saniyeden başlayıp en çok 4 saniyeye çıkan
+aralıklarla yeniden dener. Tekrar bağlantıda karar geçmişi sıfırlanır.
+Kesinti sırasında işaretlenmiş bir denemeyi tekrarlayın. Tarayıcı ile
+sunucu arasındaki bağlantı kapanırsa oturumu yeniden açın.

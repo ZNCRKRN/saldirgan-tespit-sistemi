@@ -71,9 +71,9 @@ class TestPair(TestCase):
             live = LivePair(["0", "1"])
             self.assertEqual(worker.call_count, 3)
             for idx in range(7):
-                live.pending.append((9., (idx, [], 0)))
+                live.pending.append((9., (idx, [], 0), (0, 0), 0., 0, False))
             self.assertEqual(len(live.pending), 4)
-            live.pending.append((9.95, (7, ["A", "B"], .1)))
+            live.pending.append((9.95, (7, ["A", "B"], .1), (0, 0), .1, 0, False))
             self.assertEqual(live.read(), (7, ["A", "B"], .1))
             live.close()
             with self.assertRaises(ValueError):

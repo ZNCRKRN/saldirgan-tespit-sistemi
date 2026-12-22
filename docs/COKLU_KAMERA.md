@@ -79,12 +79,31 @@ Kameralar ekranında aynı alanı gören iki farklı kaynağı etkinleştirin.
 indeks, ağ kamerası için RTSP veya HTTP akışı kullanın. **İki canlı kamera**
 seçeneğiyle iki kaynağı belirleyin. Yalnızca izinli görüntüleri kullanın.
 
-Eşleme sunucunun kareyi aldığı zamana dayanır. Birbirinden 200 ms'den uzak
-ya da 400 ms'den eski kareler birleştirilmez. Yeterli güncel çift gelmezse
-test durur. Model çalışırken ayrı bir iş parçacığı saniyede yaklaşık on çift
-örnekler. En fazla dört çift sırada bekler. Eski çiftler işlenmeden atılır.
-Ağ ve cihaz tamponları nedeniyle gerçek çekim zamanları farklı
-olabilir. Bu prototip fiziksel olarak eşzamanlı kayıt garantisi vermez.
+**Kamera eşleme** için üç yöntem vardır.
+
+- **Hareketten tahmin et** başlangıçta sunucuya geliş zamanını kullanır.
+  İki açıdaki hareket şiddeti saniyede on kez örneklenir. En az 45 örnekten
+  sonra ±500 ms aralıkta 100 ms adımlarla gecikme aranır. Korelasyonun en az
+  0,88 olması, komşu olmayan diğer tepelere en az 0,10 fark atması ve bir
+  saniye arayla iki kontrolde aynı gecikmenin bulunması gerekir. Tahmin
+  bağlantı yenilenene kadar sabit kalır. Hareket belirsizse eşleşme hiç
+  oluşmayabilir. Bu sırada analiz geliş zamanına göre devam eder.
+- **Bilinen gecikmeyi gir** iki kaynak arasındaki ölçülmüş sabit fark içindir.
+  İkinci kamera 300 ms geç geliyorsa 300, birinci geç geliyorsa −300 girin.
+  −500 ile 500 arasında tam sayı kabul edilir.
+- **Geliş zamanını kullan** hareketten düzeltme yapmaz.
+
+Eşlenen karelerin alım farkı ikinci kameranın zamanından birincinin zamanı
+çıkarılarak hesaplanır. Kalan fark uygulanan düzeltmeden sonraki mutlak
+farktır. Küçük bir değer çekim anlarının aynı olduğunu kanıtlamaz.
+
+Model çalışırken iki okuyucu yayınları ayrı ayrı tüketir. Hedef saniyede
+on çifttir. En çok dört çift bekler. Düzeltme sonrası fark 200 ms'yi veya
+çiftin son karesinin yaşı 400 ms'yi aşarsa çift atılır. Kaynak kesilirse
+okuyucu yeniden bağlanmayı dener. Yeni bağlantıda ya da zaman düzeltmesi
+değiştiğinde model yeni bir karar penceresi toplar. Önceki oturum içi
+kararlar geçmişte görünür. Tarayıcı ile sunucunun bağlantısı tamamen
+kapanırsa analizi yeniden başlatın.
 
 ## Öğrenilmiş karar katmanı
 

@@ -14,7 +14,8 @@ class RehearsalTests(IsolatedAsyncioTestCase):
     async def test_alarm_never_writes_snapshot_or_event(self):
         ws = AsyncMock()
         cap = Mock()
-        cap.read.side_effect = [(True, np.zeros((8, 8, 3), dtype=np.uint8)), (False, None)]
+        cap.read.side_effect = [(0, 0., np.zeros((8, 8, 3), dtype=np.uint8)),
+                                stream.WebSocketDisconnect()]
         db = Mock()
         db.get.return_value = SimpleNamespace(source="0", is_active=True)
         scorer = Mock(threshold=0.82, consecutive_windows=1)
@@ -26,7 +27,7 @@ class RehearsalTests(IsolatedAsyncioTestCase):
             patch.object(stream, "SessionLocal", return_value=db),
             patch.object(stream, "get_pipeline"),
             patch.object(stream, "HostMonitor", return_value=host),
-            patch.object(stream, "_open_capture", return_value=cap),
+            patch.object(stream, "LatestCamera", return_value=cap),
             patch.object(stream, "_encode_jpeg", return_value="test"),
             patch.object(stream, "_save_snapshot") as save,
             patch.object(stream.crud, "record_scene_alarm") as record,
@@ -41,7 +42,7 @@ class RehearsalTests(IsolatedAsyncioTestCase):
         save.assert_not_called()
         record.assert_not_called()
         host.close.assert_awaited_once()
-        cap.release.assert_called_once()
+        cap.close.assert_called_once()
         db.close.assert_called_once()
 
     async def test_disabled_or_demo_source_never_opens(self):

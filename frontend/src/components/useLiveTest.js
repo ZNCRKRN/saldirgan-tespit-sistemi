@@ -68,9 +68,22 @@ export function useLiveTest() {
     setConnected(true);
     let since = null;
     let times = [];
+    let retrying = false;
     ws.onmessage = event => {
       if (socket.current !== ws) return;
       const msg = JSON.parse(event.data);
+      if (msg.retrying) {
+        finish("Kamera bağlantısı kesildi");
+        last.current = null;
+        setLive(null);
+        setMessage("Kameradan görüntü bekleniyor. Bağlantı otomatik yenilenecek.");
+        retrying = true;
+        return;
+      }
+      if (retrying) {
+        setMessage("");
+        retrying = false;
+      }
       if (msg.error || !msg.test || !msg.result || msg.mode !== "indoor") {
         stop(msg.error || "Sunucu canlı testi desteklemiyor.");
         return;

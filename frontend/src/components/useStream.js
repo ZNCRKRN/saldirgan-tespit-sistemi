@@ -28,13 +28,19 @@ export function useStream(cameraId, enabled = true, mode = "standard") {
     ws.onclose = () => setStatus((current) => current === "error" ? current : "closed");
     ws.onmessage = (ev) => {
       const msg = JSON.parse(ev.data);
+      if (msg.retrying) {
+        setStatus("connecting");
+        setFrame(null);
+        setResult(null);
+        return;
+      }
       if (msg.error) {
         setError(msg.error);
         setStatus("error");
         return;
       }
       if (typeof msg.threshold === "number") setThreshold(msg.threshold);
-      if (msg.image) setFrame(msg.image);
+      if (msg.image) { setStatus("open"); setFrame(msg.image); }
       if (msg.result) setResult(msg.result);
       if (msg.alert) {
         setAlerts((prev) => [{ ...msg.alert, _t: Date.now() }, ...prev].slice(0, 30));

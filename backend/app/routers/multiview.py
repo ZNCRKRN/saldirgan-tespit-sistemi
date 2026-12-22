@@ -1,7 +1,6 @@
 """Isolated two-camera rehearsal. No snapshots or incident writes."""
 import asyncio
 from collections import deque
-import logging
 import threading
 import time
 from urllib.parse import urlparse
@@ -12,6 +11,8 @@ from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 from ..config import settings
 from ..database import SessionLocal
 from ..models import Camera
+from ..live_capture import LatestCamera
+from ..motion_clock import MotionClock
 from ..paired_video import Replay, catalog
 from .stream import _encode_jpeg, _open_capture, INDOOR_WEIGHTS
 
@@ -35,84 +36,111 @@ def live_sources(a, b):
         return sources
 
 
+def align_frames(history, used, now, delay):
+    """Positive delay means camera 2 arrives later. No shared capture clock assumed."""
+    if not all(history):
+        return None
+    slow = 1 if delay >= 0 else 0
+    fast = 1 - slow
+    t, frame = history[slow][-1]
+    if t <= used[slow] or now - t > .4:
+        return None
+    target = t - abs(delay)
+    candidates = [item for item in history[fast] if item[0] > used[fast]]
+    if not candidates:
+        return None
+    other, image = min(candidates, key=lambda p: abs(p[0] - target))
+    if abs(other - target) > .20 or now - other > .40 + abs(delay):
+        return None
+    # Without enough history, wait rather than using a frame from the future.
+    if delay and (other > target + .065 or t < other):
+        return None
+    pair = [(other, image), (t, frame)]
+    if slow == 0:
+        pair.reverse()
+    return pair
+
+
 class LivePair:
-    """Read continuously, so slow inference cannot build an unbounded frame queue."""
-    def __init__(self, sources):
+    """Pair at 10 Hz while the model processes the preceding sample."""
+
+    def __init__(self, sources, delay_ms=0, auto=False):
+        if not -500 <= delay_ms <= 500:
+            raise ValueError("Gecikme −500 ile 500 ms arasında olmalı.")
+        self.manual = delay_ms / 1000
+        self.auto = auto and not delay_ms
+        self.correction = delay_ms
+        self.locked = False
         self.stop = threading.Event()
-        self.lock = threading.Lock()
-        self.latest = [None, None]
-        self.used = [0, 0]
+        self.used = [-1., -1.]
         self.start = None
-        # Keep sampling during inference. Never let slow clients accumulate video.
         self.pending = deque(maxlen=4)
         self.ready = threading.Condition()
-        self.threads = [threading.Thread(target=self._reader, args=(i, s), daemon=True)
-                        for i, s in enumerate(sources)]
-        self.threads.append(threading.Thread(target=self._sample, daemon=True))
-        for th in self.threads:
-            th.start()
-
-    def _reader(self, i, source):
-        cap = None
-        try:
-            cap = (_open_capture(source) if source.isdecimal() else
-                   cv2.VideoCapture(source, cv2.CAP_FFMPEG, [
-                       cv2.CAP_PROP_OPEN_TIMEOUT_MSEC, 5000, cv2.CAP_PROP_READ_TIMEOUT_MSEC, 3000]))
-            while cap.isOpened() and not self.stop.is_set():
-                ok, frame = cap.read()
-                if not ok:
-                    break
-                with self.lock:
-                    self.latest[i] = (time.monotonic(), frame)
-        except Exception:
-            logging.warning("Çoklu kamera %d okunamadı.", i+1)
-        finally:
-            self.stop.set()
-            if cap is not None:
-                cap.release()
+        self.cameras = [LatestCamera(s, _open_capture, history=True) for s in sources]
+        self.epoch = None
+        self.last_arrival_gap = 0.
+        self.threads = [c.thread for c in self.cameras]
+        sampler = threading.Thread(target=self._sample, daemon=True)
+        self.threads.append(sampler)
+        sampler.start()
 
     def _sample(self):
         due = time.monotonic()
-        while not self.stop.is_set():
-            if self.stop.wait(max(0., due - time.monotonic())):
-                break
-            with self.lock:
-                pair = self.latest.copy()
-            if all(p and p[0] > u for p, u in zip(pair, self.used)):
-                times = [p[0] for p in pair]
-                gap = abs(times[0] - times[1])
-                if gap <= .20 and time.monotonic()-min(times) <= .40:
-                    self.used = times
-                    self.start = self.start or max(times)
-                    sample = (max(times)-self.start, [p[1] for p in pair], gap)
-                    with self.ready:
-                        self.pending.append((min(times), sample))
-                        self.ready.notify()
-                    # Do not burst if the stream stalled.
-                    due = max(due + .1, time.monotonic() + .08)
-                    continue
-            self.stop.wait(.005)
-        with self.ready:
-            self.ready.notify_all()
+        epoch = None
+        clock = MotionClock()
+        while not self.stop.wait(max(0., due - time.monotonic())):
+            versions, history = zip(*(c.snapshot() for c in self.cameras))
+            if versions != epoch:
+                with self.ready:
+                    self.pending.clear()
+                epoch = versions
+                self.used = [-1., -1.]
+                clock = MotionClock()
+            if self.auto:
+                clock.observe(history, time.monotonic())
+            delay = self.manual if clock.locked_ms is None else clock.locked_ms / 1000
+            pair = align_frames(history, self.used, time.monotonic(), delay)
+            if pair is None:
+                self.stop.wait(.005)
+                continue
+            times, images = zip(*pair)
+            self.used = times
+            self.start = self.start if self.start is not None else max(times)
+            gap = times[1] - times[0]
+            sample = (max(times) - self.start, list(images), abs(gap - delay))
+            with self.ready:
+                self.pending.append((max(times), sample, versions, gap, round(delay * 1000),
+                                     clock.locked_ms is not None))
+                self.ready.notify()
+            due = max(due + .1, time.monotonic() + .08)
 
     def read(self):
-        deadline = time.monotonic() + (10 if self.start is None else 2)
+        deadline = time.monotonic() + 1.
         with self.ready:
             while not self.stop.is_set():
                 while self.pending:
-                    oldest, sample = self.pending.popleft()
-                    if time.monotonic() - oldest <= .40:
+                    latest, sample, epoch, gap, correction, locked = self.pending.popleft()
+                    if epoch != tuple(c.generation for c in self.cameras):
+                        continue
+                    if time.monotonic() - latest <= .40:
+                        self.correction = correction
+                        self.locked = locked
+                        self.epoch = epoch
+                        self.last_arrival_gap = gap
                         return sample
                 remaining = deadline - time.monotonic()
                 if remaining <= 0:
-                    break
+                    return None
                 self.ready.wait(remaining)
-        raise ValueError("Kameralardan güncel bir çift alınamadı. Kaynakları ve gecikmeyi kontrol edin.")
+        raise ValueError("Akış kapandı.")
 
     def close(self):
         self.stop.set()
-        for th in self.threads:
-            th.join(.5)
+        with self.ready:
+            self.ready.notify_all()
+        for camera in self.cameras:
+            camera.close()
+        self.threads[-1].join(.5)
 
 
 def preview(frame):
@@ -128,7 +156,8 @@ def recordings():
 
 
 @router.websocket("/ws/multiview")
-async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0):
+async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0,
+                    delay_ms: int = 0, auto: bool = False):
     await ws.accept()
     reader = None
     try:
@@ -146,16 +175,27 @@ async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0):
         if clip:
             reader = await asyncio.to_thread(Replay, spec)
         else:
-            reader = LivePair(sources)
+            reader = LivePair(sources, delay_ms, auto)
+        epoch = None
         started = time.monotonic()
         current = None
         while True:
             pair = await asyncio.to_thread(reader.read)
+            if pair is None and not clip:
+                await ws.send_json({"retrying": True})
+                current = None
+                continue
             if pair is None:
                 if current is None:
                     raise ValueError("Kayıt ortak karar penceresi için çok kısa.")
                 await ws.send_json({"done": True})
                 break
+            if not clip and epoch != (reader.epoch, reader.correction):
+                if epoch is not None:
+                    current = None
+                    model = await asyncio.to_thread(active_scorer, path)
+                    await ws.send_json({"retrying": True})
+                epoch = (reader.epoch, reader.correction)
             t, frames, skew = pair
             result = await asyncio.to_thread(model.update, frames, t)
             if result is not None:
@@ -164,6 +204,10 @@ async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0):
                 current = None
             images = await asyncio.to_thread(lambda: [preview(f) for f in frames])
             await ws.send_json(dict(time=round(t, 3), images=images, decision=current,
+                                    arrivalMs=None if clip else round(reader.last_arrival_gap*1000),
+                                    offsetMs=0 if clip else reader.correction,
+                                    motionLock=False if clip else reader.locked,
+                                    reconnects=0 if clip else sum(reader.epoch),
                                     skewMs=round(skew*1000), elapsed=round(time.monotonic()-started, 3)))
             # Replay preserves every sample even on slower machines.
             if clip:
@@ -178,6 +222,10 @@ async def multiview(ws: WebSocket, clip: str = "", a: int = 0, b: int = 0):
             pass
     finally:
         if reader is not None:
+            if not clip:
+                reader.stop.set()
+                for camera in reader.cameras:
+                    camera.stop.set()
             await asyncio.to_thread(reader.close)
         try:
             await ws.close()
