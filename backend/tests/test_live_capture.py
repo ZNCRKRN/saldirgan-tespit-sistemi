@@ -3,7 +3,7 @@ from unittest.mock import Mock, patch
 
 import numpy as np
 
-from app.live_capture import LatestCamera, is_live
+from app.live_capture import CameraGrid, LatestCamera, is_live
 from app.motion_clock import MotionClock, estimate_delay
 from app.routers.multiview import align_frames, LivePair
 
@@ -76,3 +76,68 @@ class CaptureTest(TestCase):
             cam.stop.wait = Mock(return_value=True)
             cam._run("0", Mock(side_effect=OSError()))
             self.assertEqual(cam.snapshot(), (0, ()))
+
+
+class CameraGridTests(TestCase):
+    def test_input_frame_step_is_independent_of_small_network_jitter(self):
+        for rate in (15, 24, 25, 30, 50, 60):
+            grid = CameraGrid(rate)
+            frames = []
+            for i in range(rate * 6):
+                arrival = i / rate + (.004 if i % 2 else 0.)
+                stamp = grid.sample(arrival)
+                if stamp is not None:
+                    frames.append((i, stamp))
+            self.assertEqual([t for _, t in frames], [n / 10 for n in range(60)])
+            self.assertTrue(all(abs(i - t * rate) <= .5001 for i, t in frames))
+            if rate == 30:
+                self.assertEqual([i for i, _ in frames], list(range(0, 180, 3)))
+
+    def test_missing_or_wrong_rate_is_estimated_from_delivery(self):
+        for rate in (float("nan"), 0, 60):
+            grid = CameraGrid(rate)
+            stamps = [(i, grid.sample(i / 20)) for i in range(100)]
+            self.assertEqual(grid.fps, 20)
+            keep = [i for i, t in stamps if t is not None and i >= 40]
+            self.assertEqual(len(keep), 30)
+            self.assertTrue(all(b - a == 2 for a, b in zip(keep, keep[1:])))
+
+    def test_slow_camera_has_no_duplicate_and_gap_resets_the_window(self):
+        grid = CameraGrid(5)
+        times = [grid.sample(n / 5) for n in range(12)]
+        self.assertTrue(all(a < b for a, b in zip(times, times[1:])))
+        self.assertGreater(grid.sample(3.3) - times[-1], .5)
+
+    def test_reader_consumes_short_backlog_in_order_and_drops_stale_frames(self):
+        with patch("app.live_capture.threading.Thread"), patch(
+                "app.live_capture.time.monotonic", return_value=9.):
+            cam = LatestCamera("0", Mock(), regular=True)
+            cam.pending.extend([(8.55, .2, "stale"), (8.72, .3, "a"), (8.81, .4, "b")])
+            self.assertEqual(cam.read(0), (0, .3, "a"))
+            self.assertEqual(cam.read(0), (0, .4, "b"))
+            self.assertIsNone(cam.read(0))
+            cam.close()
+        with self.assertRaises(ValueError):
+            LatestCamera("0", Mock(), regular=True, history=True)
+
+    def test_reader_sampling_and_disconnect_cleanup(self):
+        with patch("app.live_capture.threading.Thread"):
+            cam = LatestCamera("0", Mock(), regular=True)
+            cap = Mock()
+            cap.get.return_value = 30
+            seen = []
+
+            def frames():
+                for i in range(90):
+                    yield True, np.array([i])
+                seen.extend((stamp, int(frame[0])) for _, stamp, frame in cam.pending)
+                yield False, None
+
+            cap.read.side_effect = frames()
+            cam.stop.wait = Mock(return_value=True)
+            with patch("app.live_capture.time.monotonic", side_effect=[i/30 for i in range(90)]):
+                cam._run("0", lambda _: cap)
+            self.assertEqual(seen, [(n/10, n*3) for n in range(24, 30)])
+            self.assertFalse(cam.pending)
+            self.assertEqual(cam.generation, 1)
+            cap.release.assert_called_once()

@@ -86,10 +86,27 @@ yanlış alarmlarla birlikte kaçan olayları ve akış hızını kontrol edin.
 
 ## Canlı kaynak kesintisi ve kare seçimi
 
-USB ve ağ kameralarında okuyucu, model çalışırken yayını almaya devam eder.
-Model hazır olduğunda en güncel kullanılmamış kareyi seçer. Aradaki kareler
-atlanabildiğinden, 30 FPS giriş modelin saniyede 30 kare işlediği anlamına
-gelmez. Dosya oynatımı kendi zamanlamasını kullanır.
+Tek kamerada Canlı Test ve Canlı İzleme ekranlarının R3D-18 modu aynı
+örnekleyiciyi kullanır. Okuyucu, model çalışırken de görüntü alır. Hedef
+saniyede 10 farklı karedir. Örneğin 30 kare/sn hızında normal akışta 0, 3,
+6, 9 numaralı kareler seçilir. Kareler modele sunucuya varış zamanıyla
+değil, sıradaki 100 ms'lik örnekleme noktasının zamanıyla iletilir. Bu süre
+kamera donanımının gerçek çekim saati değildir.
+
+USB veya RTSP için başlangıçta sürücünün bildirdiği hız kullanılır.
+HTTP ve geçersiz hız bildiren cihazlarda ilk varsayım 30 kare/sn'dir.
+Okuyucu yaklaşık 1,5 saniyelik aralıklarda hızı ölçer. Fark %10'u
+aştığında kare seçme adımını günceller. Düşük hızda aynı kare çoğaltılmaz.
+Yarım saniyeyi aşan kopukluk karar penceresini yeniler.
+
+Kısa hesaplama gecikmelerinde seçilmiş kareler sırayla işlenir. En çok
+altı kare bekler. Bellek tüketimini sınırlamak için büyük görüntülerde
+kuyruk kısalır. Okuyucuya 400 ms'den önce ulaşmış bekleyen kareler atılır.
+Bu sınır cihaz ve ağ tamponlarını kapsamaz. Model orijinal kareyi alır.
+Tarayıcı önizlemesi en fazla 640 piksel genişliğindedir.
+
+Standart izleme en güncel kareyi alır. Dosyadan oynatma, çevrimdışı tarama
+ve çift kamera eşleme yolları kendi zamanlamalarını kullanır.
 
 Kaynak kapanırsa okuyucu 0,5 saniyeden başlayıp en çok 4 saniyeye çıkan
 aralıklarla yeniden dener. Tekrar bağlantıda karar geçmişi sıfırlanır.

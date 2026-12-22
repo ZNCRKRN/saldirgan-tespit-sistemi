@@ -152,7 +152,7 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
         demo = DemoScene() if source == "demo" else None
         # Açılış (webcam'de yeniden denemeli) olay döngüsünü kilitlemesin
         if demo is None and is_live(source):
-            feed = LatestCamera(source, _open_capture)
+            feed = LatestCamera(source, _open_capture, regular=indoor is not None)
         elif demo is None:
             cap = await asyncio.to_thread(_open_capture, source)
         if cap is not None and not cap.isOpened():
@@ -165,7 +165,10 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
 
         if testing:
             monitor = HostMonitor()
-        frame_interval = 1.0 / max(settings.target_fps, 1)
+        # Sampled live cameras already pace the scorer. A second sleep would
+        # leave it behind after every inference spike.
+        regular = feed is not None and indoor is not None
+        frame_interval = 0. if regular else 1.0 / max(settings.target_fps, 1)
         snapshot_cooldown = 0.0  # aynı olayı saniyede bir kez kaydet
 
         while True:
@@ -292,13 +295,17 @@ async def _stream(websocket: WebSocket, camera_id: int, mode: str, *, testing: b
                     "source_time_s": timestamp if playback is not None else None,
                     "source_frame": playback.index if playback is not None else None,
                     "consecutive_windows": indoor.consecutive_windows,
-                    "target_fps": settings.target_fps,
+                    "target_fps": 10 if regular else settings.target_fps,
                     "reconnects": generation or 0,
                     "host": monitor.latest,
                 }
                 if regional:
                     telemetry["test"]["views"] = indoor.view_scores
                     telemetry["test"]["full_alarm"] = indoor.full_streak >= indoor.consecutive_windows
+            if regular and annotated.shape[1] > 640:
+                h, w = annotated.shape[:2]
+                annotated = cv2.resize(annotated, (640, max(1, round(h * 640 / w))),
+                                       interpolation=cv2.INTER_AREA)
             await websocket.send_json(
                 {
                     **telemetry,

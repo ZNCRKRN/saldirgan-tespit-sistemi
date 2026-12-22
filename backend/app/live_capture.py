@@ -11,10 +11,62 @@ def is_live(source):
     return source.isdecimal() or urlparse(source).scheme in ("rtsp", "rtsps", "http", "https")
 
 
+class CameraGrid:
+    """Select unique frames on a 10 Hz media clock before inference or rendering."""
+
+    def __init__(self, fps):
+        self.fps = fps if 1 <= fps <= 240 else 30.
+        self.last = self.anchor = None
+        self.index = self.slot = 0
+        self.due = 0.
+
+    def sample(self, now):
+        if self.last is None:
+            self.anchor = now
+        elif now - self.last > .5:
+            # Preserve the interruption so the scorer discards its previous window.
+            self.slot += round((now - self.last) * 10)
+            self.anchor, self.index, self.due = now, 0, 0.
+        self.last = now
+        elapsed = now - self.anchor
+        if elapsed >= 1.5:
+            # A driver can report a nominal rate unrelated to actual delivery.
+            # Ignore small drift and decode jitter. Re-anchor only the rate probe.
+            measured = self.index / elapsed
+            if 1 <= measured <= 240 and abs(measured - self.fps) > .10 * self.fps:
+                self.fps = round(measured)
+            self.due -= self.index
+            self.anchor, self.index = now, 0
+        current = self.index
+        self.index += 1
+        if current < round(self.due):
+            return None
+        # A slow camera contributes each real frame once; no synthetic duplicates.
+        stamp = self.slot / 10
+        self.slot += 1
+        self.due += self.fps / 10
+        while round(self.due) <= current:
+            self.due += self.fps / 10
+            self.slot += 1
+        return stamp
+
+
+def camera_fps(cap, source):
+    # Multipart HTTP streams often have no timebase. FFmpeg then reports a
+    # default frame rate. Bootstrap at 30 Hz and measure the actual delivery.
+    if urlparse(source).scheme in ("http", "https"):
+        return 0.
+    return cap.get(cv2.CAP_PROP_FPS)
+
+
 class LatestCamera:
     """Drain camera buffers independently of inference and reconnect in the owner thread."""
 
-    def __init__(self, source, opener, history=False):
+    def __init__(self, source, opener, history=False, *, regular=False):
+        if regular and history:
+            raise ValueError("Pair history and single-camera sampling cannot be combined.")
+        self.regular = regular
+        self.pending = deque(maxlen=6)
         self.stop = threading.Event()
         self.ready = threading.Condition()
         self.frames = deque(maxlen=24 if history else 1)
@@ -31,6 +83,7 @@ class LatestCamera:
             connected = False
             try:
                 cap = opener(source)
+                grid = CameraGrid(camera_fps(cap, source)) if self.regular else None
                 while not self.stop.is_set() and cap.isOpened():
                     ok, frame = cap.read()
                     if not ok:
@@ -38,6 +91,17 @@ class LatestCamera:
                     connected = True
                     now = time.monotonic()
                     delay = .5
+                    if grid is not None:
+                        timestamp = grid.sample(now)
+                        if timestamp is None:
+                            continue
+                        with self.ready:
+                            limit = max(1, 96 * 1024 * 1024 // frame.nbytes)
+                            while len(self.pending) >= limit:
+                                self.pending.popleft()
+                            self.pending.append((now, timestamp, frame))
+                            self.ready.notify_all()
+                        continue
                     with self.ready:
                         if self.history:
                             while self.frames and now - self.frames[0][0] > .65:
@@ -55,6 +119,7 @@ class LatestCamera:
             finally:
                 with self.ready:
                     self.frames.clear()
+                    self.pending.clear()
                     if connected:
                         self.generation += 1
                     self.ready.notify_all()
@@ -73,6 +138,10 @@ class LatestCamera:
         with self.ready:
             while not self.stop.is_set():
                 now = time.monotonic()
+                while self.pending:
+                    arrived, stamp, image = self.pending.popleft()
+                    if now - arrived <= .4:
+                        return self.generation, stamp, image
                 if self.frames:
                     t, frame = self.frames[-1]
                     if t > self.used and now - t <= .4:

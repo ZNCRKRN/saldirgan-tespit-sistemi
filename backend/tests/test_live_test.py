@@ -25,7 +25,7 @@ class RehearsalTests(IsolatedAsyncioTestCase):
         host = SimpleNamespace(latest={"cpu": 5, "gpu": None, "ram": 37}, close=AsyncMock())
         with (
             patch.object(stream, "SessionLocal", return_value=db),
-            patch.object(stream, "get_pipeline"),
+            patch.object(stream, "get_pipeline") as pipeline,
             patch.object(stream, "HostMonitor", return_value=host),
             patch.object(stream, "LatestCamera", return_value=cap),
             patch.object(stream, "_encode_jpeg", return_value="test"),
@@ -34,16 +34,49 @@ class RehearsalTests(IsolatedAsyncioTestCase):
             patch("app.ml.indoor_live.IndoorLiveScorer", return_value=scorer),
             patch.object(stream.Path, "is_file", side_effect=[True, False]),
         ):
+            pipeline.return_value.annotate.return_value = np.zeros((360, 960, 3), dtype=np.uint8)
             await stream.live_test(ws, 1)
         message = ws.send_json.await_args_list[0].args[0]
         self.assertTrue(message["result"]["has_attacker"])
         self.assertEqual(message["test"]["source_kind"], "camera")
+        self.assertEqual(message["test"]["target_fps"], 10)
         self.assertIsNone(message["alert"])
         save.assert_not_called()
         record.assert_not_called()
         host.close.assert_awaited_once()
         cap.close.assert_called_once()
         db.close.assert_called_once()
+
+    async def test_indoor_monitor_uses_the_same_grid_and_restarts_on_reconnect(self):
+        ws = AsyncMock()
+        feed = Mock()
+        frame = np.zeros((18, 32, 3), dtype=np.uint8)
+        feed.read.side_effect = [(0, .9, frame), None, (1, 0., frame), stream.WebSocketDisconnect()]
+        db = Mock()
+        db.get.return_value = SimpleNamespace(source="0", is_active=True)
+        first, second = Mock(threshold=.82), Mock(threshold=.82)
+        for scorer in [first, second]:
+            scorer.update.return_value = FrameResult(frame_index=1, warming=True, model_name="R3D-18")
+        with (
+            patch.object(stream, "SessionLocal", return_value=db),
+            patch.object(stream, "get_pipeline") as pipeline,
+            patch.object(stream, "LatestCamera", return_value=feed) as reader,
+            patch.object(stream, "_encode_jpeg", return_value="jpeg"),
+            patch.object(stream.crud, "record_scene_alarm") as record,
+            patch("app.ml.indoor_live.IndoorLiveScorer", side_effect=[first, second]),
+            patch.object(stream.Path, "is_file", return_value=True),
+        ):
+            pipeline.return_value.annotate.return_value = frame
+            await stream.stream(ws, 1, mode="indoor")
+        reader.assert_called_once_with("0", stream._open_capture, regular=True)
+        first.update.assert_called_once_with(frame, .9)
+        second.update.assert_called_once_with(frame, 0.)
+        responses = [call.args[0] for call in ws.send_json.await_args_list]
+        self.assertEqual(sum("image" in msg for msg in responses), 2)
+        self.assertTrue(any(msg.get("retrying") for msg in responses))
+        self.assertFalse(any("error" in msg for msg in responses))
+        record.assert_not_called()
+        feed.close.assert_called_once()
 
     async def test_disabled_or_demo_source_never_opens(self):
         for source, enabled in [("demo", True), ("0", False)]:
