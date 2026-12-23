@@ -100,7 +100,9 @@ export const api = {
 // Canlı akış WebSocket URL'i — backend adresi ayarlıysa onu kullan
 export const streamUrl = (cameraId, mode = "standard") => {
   const base = backendBase();
-  const path = `/ws/stream/${cameraId}?mode=${encodeURIComponent(mode)}`;
+  const path = mode === "test"
+    ? `/ws/live-test/${cameraId}`
+    : `/ws/stream/${cameraId}?mode=${encodeURIComponent(mode)}`;
   if (base) return base.replace(/^http/, "ws") + path;
   const proto = location.protocol === "https:" ? "wss" : "ws";
   return `${proto}://${location.host}${path}`;

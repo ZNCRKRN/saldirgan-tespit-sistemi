@@ -15,6 +15,7 @@ backend/.env
 backend/models/*.h5
 backend/models/*.keras
 backend/models/*.pt
+backend/models/pair_fusion.json
 backend/models/*.pth
 backend/models/behavior_model/
 *.pth
@@ -61,3 +62,6 @@ SONUC_RAPORU*.docx
 /deneyler/yeni-kamera-verisi/ucf-zaman-etiketleri.zip
 /deneyler/yeni-kamera-verisi/belirsiz-kesit-inceleme.html
 /deneyler/yeni-kamera-verisi/ortak-100-alarm/inceleme/
+
+# Yerel test videoları, liste ve sonuç raporları
+/video-testleri/

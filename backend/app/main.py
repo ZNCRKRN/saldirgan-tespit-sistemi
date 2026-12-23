@@ -22,7 +22,7 @@ from fastapi.responses import FileResponse, Response
 from .config import settings
 from .database import init_db
 from .ml.pipeline import get_pipeline
-from .routers import cameras, events, preprocess, reports, stream
+from .routers import cameras, events, preprocess, reports, stream, multiview
 
 
 @asynccontextmanager
@@ -81,6 +81,7 @@ app.include_router(events.router)
 app.include_router(preprocess.router)
 app.include_router(reports.router)
 app.include_router(stream.router)
+app.include_router(multiview.router)
 
 
 @app.get("/api/health", tags=["system"])
