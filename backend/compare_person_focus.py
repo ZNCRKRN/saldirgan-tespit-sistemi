@@ -16,7 +16,7 @@ import torch
 from app.ml.indoor_live import IndoorLiveScorer, prepare_views
 from app.ml.indoor_video import frame_rgb
 from app.ml.person_detector import KeypointRCNNDetector
-from app.ml.person_focus import choose_pair, motion_map
+from offline_person_focus import choose_pair, motion_map
 from app.paired_video import catalog
 from app.routers.stream import INDOOR_WEIGHTS
 

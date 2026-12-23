@@ -26,6 +26,32 @@ class IndoorAlarmConfirmationTest(TestCase):
             self.assertTrue(scorer.update(frame, 1.6).has_attacker)
             net.assert_called_once()
 
+    def test_full_frame_decisions_include_exact_window_boundaries(self):
+        net = Mock(return_value=torch.tensor(4.0))
+        frame = np.zeros((16, 24, 3), dtype=np.uint8)
+        with patch.object(indoor_video, "load_model", return_value=(net, "cpu", 0.82)):
+            scorer = IndoorLiveScorer(Path(__file__))
+        ends = []
+        for tick in range(65):
+            before = net.call_count
+            scorer.update(frame, tick / 10)
+            if net.call_count != before:
+                ends.append(tick)
+                self.assertEqual(tuple(scorer.view_scores), ("full",))
+        self.assertEqual(ends, [16, 24, 32, 40, 48, 56, 64])
+
+    def test_a_real_early_frame_does_not_trigger_inference(self):
+        net = Mock(return_value=torch.tensor(4.0))
+        frame = np.zeros((16, 24, 3), dtype=np.uint8)
+        with patch.object(indoor_video, "load_model", return_value=(net, "cpu", 0.82)):
+            scorer = IndoorLiveScorer(Path(__file__))
+        for tick in range(24):
+            scorer.update(frame, tick / 10)
+        scorer.update(frame, 2.39999)
+        self.assertEqual(net.call_count, 1)
+        scorer.update(frame, 2.4)
+        self.assertEqual(net.call_count, 2)
+
     def test_only_new_windows_count_and_a_low_score_clears_the_streak(self):
         net = Mock(side_effect=[torch.tensor(float(score)) for score in (4, 4, -4, 4, 4)])
         frame = np.zeros((16, 24, 3), dtype=np.uint8)

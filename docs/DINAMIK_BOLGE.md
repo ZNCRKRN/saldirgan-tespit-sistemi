@@ -3,6 +3,11 @@
 Bu araç yalnızca çevrimdışı ölçüm yapar. Canlı alarm yolu, veritabanı, model
 ağırlıkları ve eşikler değişmez. Fiziksel kameraya bağlanmaz.
 
+Kişi çiftini seçen kod `backend/offline_person_focus.py` içinde tutulur.
+Bu sayfadaki sonuçlar `8fc8f9f` sürümüne aittir. Daha sonraki canlı zamanlama
+düzeltmesi, tam sınırdaki karelerin hangi pencerede işlendiğini değiştirebilir.
+Önceki sonuçları aynen yeniden üretmek için bu sürümün kodunu kullanın.
+
 ## Çalıştırma
 
 Uygulamanın Python ortamını kullanın. R3D-18 ağırlığı backend/models/ubi_r3d18.pt
@@ -16,7 +21,7 @@ yerel arşivin konumuna göre ayarlayın. Her deneme için yeni bir çıktı ad�
 $base = 'video-testleri/coklu-kamera/degerlendirme'
 $logs = Join-Path $base 'dis-test-102-20261222'
 $run = Join-Path $base 'dinamik-152-20261222'
-$archive = '../tübitak2209/deneyler/ortam-testi'
+$archive = 'deneyler/ortam-testi'
 python -B backend/compare_person_focus.py $logs $archive "$run/tekrar102.json"
 python -B backend/compare_person_focus.py $run $archive "$run/tekrar50.json" --native
 ```

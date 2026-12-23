@@ -2,7 +2,7 @@ from unittest import TestCase
 
 import numpy as np
 
-from app.ml.person_focus import choose_pair, motion_map
+from offline_person_focus import choose_pair, motion_map
 from app.ml.types import PersonDetection, BBox
 from compare_person_focus import decisions
 

@@ -14,6 +14,8 @@ from .types import FrameResult
 _warm_lock = Lock()
 _warmed = WeakKeyDictionary()
 
+# Tolerate floating point roundoff at exact frame boundaries.
+_CLOCK_EPS = 1e-7
 VIEW_NAMES = ("full", "left", "center", "right")
 
 
@@ -72,15 +74,19 @@ class IndoorLiveScorer:
 
         self.samples.append((timestamp, prepare_views(frame, self.regional)))
         if self.next_end is None:
-            self.next_end = timestamp + 1.6
+            self.anchor = timestamp
+            self.window_index = 2
+            self.next_end = self.anchor + 1.6
         start = timestamp - 1.6
         while len(self.samples) > 1 and self.samples[1][0] <= start:
             self.samples.popleft()
-        if timestamp < self.next_end or len(self.samples) < 8:
+        remaining = self.next_end - timestamp
+        if remaining > _CLOCK_EPS or len(self.samples) < 8:
             return self.result()
 
-        elapsed_windows = math.floor((timestamp - self.next_end) / 0.8) + 1
-        self.next_end += elapsed_windows * 0.8
+        elapsed_windows = math.floor((_CLOCK_EPS - remaining) / 0.8) + 1
+        self.window_index += elapsed_windows
+        self.next_end = self.anchor + self.window_index * 0.8
         if elapsed_windows > 1:
             self.above_threshold_streak = 0
             self.full_streak = 0

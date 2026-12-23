@@ -4,6 +4,28 @@ TÜBİTAK 2209-A araştırma projesi: güvenlik kamerası görüntülerinden
 **derin öğrenme ile gerçek zamanlı saldırgan/şiddet tespiti** yapan
 uçtan uca sistem.
 
+## Güncel çalışma modları
+
+- **Tek kamera, kapalı alan** — [Canlı test](docs/CANLI_TEST.md) için
+  `canli_test.bat` dosyasını çalıştırın. R3D-18, 10 Hz hedefiyle seçilen
+  karelerden 1,6 saniyelik pencereler oluşturur. Adım 0,8 saniyedir.
+  Varsayılan karar tek tam kare penceresinde en az 0,82 skordur.
+- **İki kamera** — [Çoklu kamera](docs/COKLU_KAMERA.md) için
+  `coklu_kamera.bat` dosyasını çalıştırın. Aynı sahnenin iki açısı
+  0,8 / 1,2 / 1,6 saniyelik pencerelerde birlikte değerlendirilir.
+  Öğrenilmiş doğrulama için yerel `backend/models/pair_fusion.json`
+  gerekir. Bu dosya eksikse sistem tek süreli kural tabanlı karara döner.
+  İncelemeye ayrılan kayıtlar alarm sayılmaz.
+- Her iki mod da yerel [R3D-18 ağırlığını](backend/models/README.md)
+  kullanır. Kişi odaklı [dinamik bölge deneyi](docs/DINAMIK_BOLGE.md)
+  yalnızca çevrimdışı karşılaştırma içindir. Canlı sistemdeki sabit
+  sol, orta ve sağ kırpımlar ayrı bir yöntemdir.
+
+## Standart izleme modeli
+
+Aşağıdaki doğrulama oranı standart modelin eğitim deneyine aittir.
+Canlı R3D-18 veya iki kamera başarımını ölçmez.
+
 - **Şiddet tespiti:** ResNet50 + BiLSTM + Attention (PyTorch) — [RWF-2000](https://www.kaggle.com/datasets/vulamnguyen/rwf2000), [Real Life Violence Situations](https://www.kaggle.com/datasets/mohamedmustafa/real-life-violence-situations-dataset) ve [CCTV Aggressive Poses / Fight Detection](https://www.kaggle.com/code/ocwerfrancis/cctv-aggressive-poses-fight-detection) veri setleri birleştirilerek toplam **4000+ video ile eğitildi**, doğrulama doğruluğu **%97.7**
 - **Kişi tespiti + iskelet:** Keypoint R-CNN (torchvision) — 17 noktalı
   COCO insan iskeleti
